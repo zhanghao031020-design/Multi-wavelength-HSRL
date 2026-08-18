@@ -1,0 +1,486 @@
+[
+ {
+  "title": "Upgraded Three-Wavelength Lidar for Real-Time Observations of Volcanic Aerosol Optical and Microphysical Properties at Etna (Italy): Calibration Procedures and Measurement Tests",
+  "title_norm": "upgraded three wavelength lidar for real time observations of volcanic aerosol o",
+  "abstract": "An innovative mobile lidar device, developed to monitor volcanic plumes during explosive eruptions at Mt. Etna (Italy) and to analyse the optical properties of volcanic particles, was upgraded in October 2023 with the aim of improving volcanic plume retrievals. The new configuration of the lidar allows it to obtain new data on both the optical and the microphysical properties of the atmospheric aerosol. In fact, after the upgrade, the lidar is able to measure three backscattering coefficients, two extinction coefficients and two depolarisation ratios in a configuration defined as “state-of-the-art lidar”, where properties such as particle size distribution and the refractive index can be derived. During the lidar implementation, we were able to test the system’s performance through specific calibration measurements. A comparison in an aerosol-free region (7.2–12 km) between lidar signals at 1064 nm, 532 nm and 355 nm and the corresponding pure molecular profiles showed a relative difference of <1% between them for all the wavelengths, highlighting the good dynamic of the signals. The overlap correction allowed us to reduce the underestimation of the backscattering coefficient from 50% to 10% below 450 m and 750 m at both 355 and 532 nm, respectively. The correct alignment between the laser beam and the receiver optical chain was tested using the signal received from the different quadrants of the telescope, and the relative differences between the four directions were comparable to zero, within the margin of error. Finally, the first measurement results are shown and compared with results obtained by other instruments, with the aim of proving the ability of the upgraded system to more precisely characterise aerosol optical and microphysical properties.",
+  "tldr": "",
+  "year": 2024,
+  "venue": "Italian National Conference on Sensors",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "M. Manzo",
+   "Gianpiero Aiesi",
+   "A. Boselli",
+   "S. Consoli",
+   "R. Damiano",
+   "G. Donfrancesco"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "d4ca225ecd7d47c5cb0af4259d646748faf67e2d",
+  "paper_id": "dblp:journals/sensors/ManzoABCDDSS24",
+  "doi": "10.3390/s24061762",
+  "arxiv_id": "",
+  "dblp_key": "journals/sensors/ManzoABCDDSS24",
+  "paper_url": "https://www.mdpi.com/1424-8220/24/6/1762/pdf?version=1709910302",
+  "published_iso": "2024-03-01",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "A Modified Look-Up Table Based Algorithm with a Self-Posed Scheme for Fine-Mode Aerosol Microphysical Properties Inversion by Multi-Wavelength Lidar",
+  "title_norm": "a modified look up table based algorithm with a self posed scheme for fine mode ",
+  "abstract": "Aerosol microphysical properties, including aerosol particle size distribution, complex refractive index and concentration properties, are key parameters evaluating the impact of aerosols on climate, meteorology, and human health. High Spectral Resolution Lidar (HSRL) is an efficient tool for probing the vertical optical properties of aerosol particles, including the aerosol backscatter coefficient (β) and extinction coefficient (α), at multiple wavelengths. To swiftly process vast data volumes, address the ill-posedness of retrieval problems, and suit simpler lidar systems, this study proposes an algorithm (modified algorithm) for retrieving microphysical property profiles from the HSRL optical data targeting fine-mode aerosols, building upon a previous algorithm (basic algorithm). The modified algorithm is based on a look-up table (LUT) approach, combined with the k-nearest neighbor (k-NN) and random forest (RF) algorithms, and it optimizes the decision tree generation strategy, incorporating a self-posed scheme. In numerical simulation tests for different lidar configurations, the modified algorithm reduced retrieval errors by 41%, 30%, and 32% compared to the basic algorithm for 3β + 2α, 3β + 1α, and 2β + 1α, respectively, with a remarkable improvement of stability. In two observation scenes of a field campaign, the median relative errors of the effective radius for 3β + 2α were 6% and −3%, and the median absolute errors of single-scattering albedo were 0.012 and 0.005. This method represents a further step toward the use of the LUT approach, with the potential to provide effective and efficient aerosol microphysical retrieval for simpler lidar systems, which could advance our understanding of aerosols’ climatic, meteorological, and health impacts.",
+  "tldr": "",
+  "year": 2024,
+  "venue": "Remote Sensing",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Zeyu Zhou",
+   "Yingying Ma",
+   "Zhenping Yin",
+   "Qiaoyun Hu",
+   "I. Veselovskii",
+   "Detlef Müller"
+  ],
+  "citations": 6,
+  "source": "semanticscholar",
+  "source_id": "7918ded4b9280f32139b682ca1967b3c11157ca9",
+  "paper_id": "dblp:journals/remotesensing/ZhouMYHVMG24",
+  "doi": "10.3390/rs16132265",
+  "arxiv_id": "",
+  "dblp_key": "journals/remotesensing/ZhouMYHVMG24",
+  "paper_url": "https://www.mdpi.com/2072-4292/16/13/2265/pdf?version=1718963356",
+  "published_iso": "2024-06-21",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "The algorithm of microphysical-parameter profiles of aerosol and small cloud droplets based on the dual-wavelength lidar data",
+  "title_norm": "the algorithm of microphysical parameter profiles of aerosol and small cloud dro",
+  "abstract": "Abstract. This study proposed an inversion method for atmospheric-aerosol or cloud microphysical parameters based on dual-wavelength lidar data. The matching characteristics between aerosol and cloud particle size distributions and gamma distributions were studied using aircraft observation data. The feasibility of the retrieval of the particle effective radius from lidar ratios and backscatter ratios was simulated and studied. A method for inverting the effective radius and number concentration of atmospheric aerosols or small cloud droplets using the backscatter ratio was proposed, and the error sources and applicability of the algorithm were analyzed. This algorithm was suitable for the inversion of uniformly mixed and single-property aerosol layers or small cloud droplets. Compared with the previous study, this algorithm could quickly obtain the microphysical parameters of atmospheric particles and has good robustness. For aerosol particles, the inversion range that this algorithm can achieve is 0.3–1.7 µm. For cloud droplets, it is 1.0–10 µm. An atmospheric-observation experiment was conducted using the multi-wavelength lidar developed by Xi'an University of Technology, and a thin cloud layer was captured. The microphysical parameters of aerosol and clouds during this process were retrieved. The results clearly demonstrate the growth of the effective radius and number concentration.\n",
+  "tldr": "",
+  "year": 2024,
+  "venue": "Atmospheric Measurement Techniques",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Huige Di",
+   "Xinhong Wang",
+   "Ning Chen",
+   "Jing Guo",
+   "W. Xin",
+   "Shichun Li"
+  ],
+  "citations": 4,
+  "source": "semanticscholar",
+  "source_id": "0861110f1c90050071456b0f996d18c6894d2461",
+  "paper_id": "doi:10.5194/amt-17-4183-2024",
+  "doi": "10.5194/amt-17-4183-2024",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://amt.copernicus.org/articles/17/4183/2024/amt-17-4183-2024.pdf",
+  "published_iso": "2024-07-15",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Results of Lidar Observations of Long-Range Transport of Dust Aerosol from the Gobi and Taklamakan Deserts to the Troposphere of Vladivostok",
+  "title_norm": "results of lidar observations of long range transport of dust aerosol from the g",
+  "abstract": "",
+  "tldr": "",
+  "year": 2024,
+  "venue": "Bulletin of the Russian Academy of Sciences: Physics",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "V. Lisitsa",
+   "K. Shmirko",
+   "A. N. Pavlov",
+   "O. Konstantinov"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "5a2ed0d97f8d77bfad28663e39e48445c41cfeb4",
+  "paper_id": "doi:10.1134/S1062873824709954",
+  "doi": "10.1134/S1062873824709954",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/5a2ed0d97f8d77bfad28663e39e48445c41cfeb4",
+  "published_iso": "2024-12-01",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Simultaneous Inversion of the Complex Refraction Index and the Particle Size Distribution of Nonspherical Aerosol Particles Using Latin Hypercube Sampling Method",
+  "title_norm": "simultaneous inversion of the complex refraction index and the particle size dis",
+  "abstract": "The complex refraction index (CRI) and particle size distribution (PSD) are the most important microphysical properties of atmospheric aerosol. They play an important role in the light scattering characteristics of aerosol and atmospheric radiative forcing. Therefore, accurate and rapid inversion of the CRI and PSD of aerosols is very important to study the microphysical properties of aerosols and their effects on climate. Since most of the aerosol particles are nonspherical, the interaction between aerosol CRI and PSD makes it very difficult to invert aerosol CRI and PSD simultaneously. In order to solve the above problems, a method of simultaneous retrieval of aerosol CRI and PSD using Latin hypercube sampling (LHS) is proposed in this study. The T-matrix method is used to calculate the light scattering parameters of nonspherical aerosol particles, and the multi wavelength lidar is used to detect the extinction and backscattering parameters of aerosols. In this article, the LHS algorithm is used to sample real and imaginary parts of the aerosol CRI and the total number of particles, the median radius, and the mode width of the particle PSD. According to the sampling results, the aerosol optical parameters calculated by T-matrix are compared with those measured by the lidar system, and the root mean square error between them is calculated. The CRI and PSD of the actual aerosol are obtained by the successive approximation method. In this article, field experiments and sampling inversion are carried out at three different weather conditions. The result shows that the inversion of CRI is in accordance with the CRI of local typical aerosol types. The error between the inversion PSD and the measured PSD by particle spectrometer is all within 10%. The method proposed in this article for simultaneous inversion of aerosol CRI and PSD is of great practical value for further study of aerosol microphysical properties and their effects on climate.",
+  "tldr": "",
+  "year": 2025,
+  "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Siqi Gao",
+   "Hu Zhao",
+   "J.-Y. Cheng",
+   "Qiangqiang He",
+   "Jiandong Mao",
+   "Zhimin Rao"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "c184935082d3cc266e06d3facdfbbdd4e95813b6",
+  "paper_id": "dblp:journals/tgrs/GaoZCHMRZG25",
+  "doi": "10.1109/TGRS.2025.3592656",
+  "arxiv_id": "",
+  "dblp_key": "journals/tgrs/GaoZCHMRZG25",
+  "paper_url": "https://www.semanticscholar.org/paper/c184935082d3cc266e06d3facdfbbdd4e95813b6",
+  "published_iso": null,
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Aerosol Typing from Linear estimations for the Analytical Separation (ATLAS) of complex aerosol mixtures and improved identification of microphysical parameters from multiwavelength lidar data, part 2: case studies.",
+  "title_norm": "aerosol typing from linear estimations for the analytical separation atlas of co",
+  "abstract": "We developed a new methodology for the improved identification of particle microphysical parameters (PMPs) from multiwavelength lidar measurements. The underlying problem is underdetermined and relates to the class of ill-posed problems. In this study, we apply our new methodology to lidar measurements. We investigate how results obtained for typical aerosol mixtures (AMs) in the atmosphere can be improved if information about aerosol types and the number of aerosol types in such an AM is available. We have developed a methodology of Aerosol Typing from Linear estimations for the Analytical Separation (ATLAS) of complex aerosol mixtures in the first part of our study. ATLAS allows us to decompose a complex AM into individual aerosol types in terms of optical data measured by lidar. Optical data derived for individual aerosol types are then separately considered and inverted into PMPs with our automated unsupervised data-inversion methodology TiARA (Tikhonov Advanced Regularization Algorithm). We apply our new two-stage (ATLAS-TiARA) synergetic methodology to three lidar-measurement cases corresponding to two-, three-, and four-component AMs. The measurements we use for this study were carried out in the frameworks of the ORACLES-2016 and SHADOW field campaigns and lidar observations at the University of Lille (France), respectively. Results of the new methodology agree with results obtained with data collected by in situ instruments during the ORACLES-2016 campaign. Deviations of number concentration and single-scattering albedo at 532 nm retrieved with the new methodology from respective in situ measurements do not exceed 25% and 0.05, respectively. We find both fine- and coarse-mode particles from all three measurement cases. Fine-mode particles are represented by urban and smoke (haze), whereas coarse-mode particles can be attributed to dust, marine, and pollen aerosols. In summary, the methodology allows us to obtain a more detailed insight into microphysical particle properties.",
+  "tldr": "",
+  "year": 2024,
+  "venue": "Journal of The Optical Society of America A-optics Image Science and Vision",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Alexei Kolgotin",
+   "Detlef Mueller",
+   "P. Goloub",
+   "Qiaoyun Hu",
+   "T. Podvin",
+   "Xuan Wang"
+  ],
+  "citations": 3,
+  "source": "semanticscholar",
+  "source_id": "5e1fd8eec7462d69ab603e69d2d06b66843ffe07",
+  "paper_id": "doi:10.1364/josaa.537287",
+  "doi": "10.1364/josaa.537287",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/5e1fd8eec7462d69ab603e69d2d06b66843ffe07",
+  "published_iso": "2024-12-12",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "AecroFormer: First Noise-Robust Aerosol Microphysical Retrieval With Transformer Framework for Multiwavelength Raman Lidar Data",
+  "title_norm": "aecroformer first noise robust aerosol microphysical retrieval with transformer ",
+  "abstract": "In this study, we present AecroFormer, a novel neural network model for aerosol microphysical retrieval from multiwavelength Raman lidar observations. Integrating multihead attention (MHA) into a lightweight multilayer perceptron (MLP) backbone, AecroFormer addresses the limitations of traditional retrieval methods in terms of accuracy, noise sensitivity, and computational efficiency. The model effectively captures the nonlinear and coupled relationships inherent in inversions based on Mie light-scattering theory, which assumes spherical particle geometry. It is trained on 1.1 million synthetic samples using various channel combinations (e.g., <inline-formula> <tex-math notation=\"LaTeX\">$3\\beta + 3\\alpha $ </tex-math></inline-formula> and <inline-formula> <tex-math notation=\"LaTeX\">$3\\beta + 2 \\alpha $ </tex-math></inline-formula>), where <inline-formula> <tex-math notation=\"LaTeX\">$\\beta $ </tex-math></inline-formula> represents particle backscatter coefficients and <inline-formula> <tex-math notation=\"LaTeX\">$\\alpha $ </tex-math></inline-formula> represents particle extinction coefficients at one or more of the commonly used observation wavelengths (355, 532, and 1064 nm). Under 10% Gaussian noise, AecroFormer achieves mean absolute errors (MAEs) below 0.07 (<inline-formula> <tex-math notation=\"LaTeX\">$m_{r}$ </tex-math></inline-formula>) and 0.015 (<inline-formula> <tex-math notation=\"LaTeX\">$m_{i}$ </tex-math></inline-formula>) of the real and imaginary part of the complex refractive index of aerosol particles. AecroFormer keeps the relative error of the effective radius (<inline-formula> <tex-math notation=\"LaTeX\">$r_{e}$ </tex-math></inline-formula>) of the investigated monomodal particle size distributions (PSDs) below 30%. The per-point inference time is <inline-formula> <tex-math notation=\"LaTeX\">$7.4\\times 10^{-5}$ </tex-math></inline-formula> s. The <inline-formula> <tex-math notation=\"LaTeX\">$3\\beta + 2 \\alpha $ </tex-math></inline-formula> configuration is identified as the minimal viable Raman lidar setup, with extinction channels critical for constraining refractive index-related parameters. Validation is limited by the availability of suitable datasets. However, we identified one published case that enabled testing the AecroFormer concept using real lidar and in situ aircraft observations, confirming its physical consistency under realistic atmospheric conditions. Overall, AecroFormer offers a robust, generalizable, and efficient solution for lidar-based aerosol retrieval, demonstrating strong potential for operational deployment.",
+  "tldr": "Overall, AecroFormer offers a robust, generalizable, and efficient solution for lidar-based aerosol retrieval, demonstrating strong potential for operational deployment.",
+  "year": 2025,
+  "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Weijie Zou",
+   "Detlef Müller"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "3611a2822c18e742e0523b019a5f98b39579d210",
+  "paper_id": "dblp:journals/tgrs/ZouM25",
+  "doi": "10.1109/TGRS.2025.3594223",
+  "arxiv_id": "",
+  "dblp_key": "journals/tgrs/ZouM25",
+  "paper_url": "https://doi.org/10.1109/tgrs.2025.3594223",
+  "published_iso": null,
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Retrievals of vertically resolved aerosol microphysical particle parameters with regularization from spaceborne Aerosol and Carbon dioxide Detection Lidar (ACDL)",
+  "title_norm": "retrievals of vertically resolved aerosol microphysical particle parameters with",
+  "abstract": "Abstract. Using an improved regularization method, we attempt to derive microphysical parameters (effective radius reff, surface area concentration St, volume concentration Vt) of aerosol particle size distribution directly from the detection results of Aerosol and Carbon dioxide Detection Lidar (ACDL), which is the first spaceborne high spectral resolution lidar (HSRL) based iodine filter. The backscatter and extinction coefficients at 532, 1064, and 1572 nm are adopted for regularization algorithm. Preliminary simulations for different aerosol types with monomodal and bimodal lognormal size distributions demonstrate the algorithm performance of the 3α + 3β optical data combination. For monomodal aerosols, the retrieval errors are constrained within 15 % for reff, 30 % for St, and 35 % for Vt. In bimodal cases, errors increase to 18 %–35 % for reff, 35 % for St, and up to 60 % for Vt. Sensitivity analysis confirms that systematic errors of ±20 % in input optical data induce parameter uncertainties below 60 %. Case studies reveal four typical aerosols profiles: urban (reff ∼ 0.47 µm), smoke (reff ∼ 0.57 µm), dust (reff ∼ 0.61 µm), and marine (reff ∼ 0.83 µm). The inversion reff is compared with CALIPSO and LIVAS, which confirms high consistency for marine and dust, while urban and smoke retrievals show slightly larger. The inclusion of 1572 nm significantly enhances coarse-mode retrieval accuracy. The error statistics of the simulations and the actual comparison results show that the proposed inversion algorithm can reliably derive the particle size distribution parameters from the spaceborne multi-wavelength lidar ACDL. This work provides preliminary validation of ACDL's capability to retrieve vertically resolved global aerosol microphysical characterization.",
+  "tldr": "",
+  "year": 2025,
+  "venue": "Atmospheric Measurement Techniques",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Ziyu Bi",
+   "Jianbo Hu",
+   "Yuan Xie",
+   "D. Bi",
+   "Xiaopeng Zhu",
+   "Jiqiao Liu"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+  "paper_id": "doi:10.5194/amt-18-7565-2025",
+  "doi": "10.5194/amt-18-7565-2025",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://doi.org/10.5194/amt-18-7565-2025",
+  "published_iso": "2025-12-12",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Retrieval of microphysical properties of dust aerosols from extinction, backscattering and depolarization lidar measurements using various particle scattering models",
+  "title_norm": "retrieval of microphysical properties of dust aerosols from extinction backscatt",
+  "abstract": "Abstract. Mineral dust is a key atmospheric aerosol agent that impacts the radiation budget and plays a significant role in cloud formation. However, studies on retrieving height-resolved microphysical properties of dust aerosols, which are crucial for understanding dust evolution, transport processes, and radiative effects, from lidar measurements are still insufficient. Here, we retrieve dust aerosol microphysical properties, including the volume size distribution (VSD), total volume concentration (Vt), effective radius (reff), complex refractive index (CRI), and single-scattering albedo (SSA), from spectral extinction (α), backscattering (β), and depolarization (δ) lidar measurements. We evaluate the performance of three particle scattering models, namely the spherical, spheroidal, and irregular–hexahedral (IH) models, in terms of mimicking dust optical properties and deriving retrieval results when different measurement combinations are inverted. Both simulations and inversions of real lidar measurements confirm the superiority of the IH model and the significance of spectral depolarization measurements to improve the retrieval accuracy. An increase in discrepancy in depolarization ratio produced by the IH and spheroid models is observed for reff>0.5 µm, resulting in larger retrieval difference between the two non-spherical models after the inclusion of 3δ. Comparisons of the real case retrievals with Aerosol Robotic Network (AERONET) retrievals and previous in situ results indicate relatively smaller reff and larger SSA derived from the lidar retrievals. A discussion of the possible reasons is presented.\n",
+  "tldr": "",
+  "year": 2025,
+  "venue": "Atmospheric Chemistry and Physics",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Yuyang Chang",
+   "Qiaoyun Hu",
+   "P. Goloub",
+   "T. Podvin",
+   "I. Veselovskii",
+   "F. Ducos"
+  ],
+  "citations": 11,
+  "source": "semanticscholar",
+  "source_id": "4da7612bdd6f94e88cd0dced93dbf12e730994b0",
+  "paper_id": "doi:10.5194/acp-25-6787-2025",
+  "doi": "10.5194/acp-25-6787-2025",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://acp.copernicus.org/articles/25/6787/2025/acp-25-6787-2025.pdf",
+  "published_iso": "2025-07-03",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Research on the Correction Algorithm for Ozone Inversion in Differential Absorption Lidar",
+  "title_norm": "research on the correction algorithm for ozone inversion in differential absorpt",
+  "abstract": "Due to the complex and variable nature of the atmospheric conditions, traditional multi-wavelength differential absorption lidar (DIAL) methods often suffer from significant errors when inverting ozone concentrations. As the detection range increases, there is a higher demand for Signal to Noise Ratio (SNR) in lidar signals. Based on this, the paper discusses the impact of different atmospheric factors on the accuracy of ozone concentration inversion. It also compares the advantages and disadvantages of the two-wavelength differential method and the three-wavelength dual-differential method under both noisy and noise-free conditions. Firstly, the errors caused by air molecular extinction, aerosol extinction, and backscatter terms in the inversion using the two-wavelength differential method were simulated. Secondly, the corrected inversion errors were obtained through direct correction and the introduction of a three-wavelength dual differential correction. Finally, addressing the issue of insufficient SNR in practical inversions, the inversion errors of the two correction methods were simulated by constructing lidar parameters and incorporating appropriate noise. The results indicate that the traditional two-wavelength differential algorithm is significantly affected by aerosols, making it more sensitive to aerosol concentration and structural changes. On the other hand, the three-wavelength dual differential algorithm requires a higher SNR in lidar signals. Therefore, we propose a novel strategy for inverting atmospheric ozone concentration, which prioritizes the use of the three-wavelength dual-differential method in regions with high SNR and high aerosol concentration. Conversely, the direct correction method utilizing the two-wavelength differential approach is used. This approach holds the potential for high-precision ozone concentration profile inversion under different atmospheric conditions.",
+  "tldr": "",
+  "year": 2024,
+  "venue": "Photonics",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Leyong Li",
+   "Chenbo Xie",
+   "Jie Ji",
+   "K. Xing"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "4e91106326f1fc061dd59fd76bc4c41c9a66b170",
+  "paper_id": "doi:10.3390/photonics11060510",
+  "doi": "10.3390/photonics11060510",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.mdpi.com/2304-6732/11/6/510/pdf?version=1716816406",
+  "published_iso": "2024-05-27",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Characterization of Fresh and Aged Smoke Particles Simultaneously Observed with an ACTRIS Multi-Wavelength Raman Lidar in Potenza, Italy",
+  "title_norm": "characterization of fresh and aged smoke particles simultaneously observed with ",
+  "abstract": "This study describes a quite special and interesting atmospheric event characterized by the simultaneous presence of fresh and aged smoke layers. These peculiar conditions occurred on 16 July 2024 at the CNR-IMAA atmospheric observatory (CIAO) in Potenza (Italy), and represent an ideal case for the evaluation of the impact of aging and transport mechanisms on both the optical and microphysical properties of biomass burning aerosol. The fresh smoke was originated by a local wildfire about 2 km from the measurement site and observed about one hour after its ignition. The other smoke layer was due to a wide wildfire occurring in Canada that, according to backward trajectory analysis, traveled for about 5–6 days before reaching the observatory. Synergetic use of lidar, ceilometer, radar, and microwave radiometer measurements revealed that particles from the local wildfire, located at about 3 km a.s.l., acted as condensation nuclei for cloud formation as a result of high humidity concentrations at this altitude range. Optical characterization of the fresh smoke layer based on Raman lidar measurements provided lidar ratio (LR) values of 46 ± 4 sr and 34 ± 3 sr, at 355 and 532 nm, respectively. The particle linear depolarization ratio (PLDR) at 532 nm was 0.067 ± 0.002, while backscatter-related Ångström exponent (AEβ) values were 1.21 ± 0.03, 1.23 ± 0.03, and 1.22 ± 0.04 in the spectral ranges of 355–532 nm, 355–1064 nm and 532–1064 nm, respectively. Microphysical inversion caused by these intensive optical parameters indicates a low contribution of black carbon (BC) and, despite their small size, particles remained outside the ultrafine range. Moreover, a combined use of CIAO remote sensing and in situ instrumentation shows that the particle properties are affected by humidity variations, thus suggesting a marked particle hygroscopic behavior. In contrast, the smoke plume from the Canadian wildfire traveled at altitudes between 6 and 8 km a.s.l., remaining unaffected by local humidity. Absorption in this case was higher, and, as observed in other aged wildfires, the LR at 532 nm was larger than that at 355 nm. Specifically, the LR at 355 nm was 55 ± 2 sr, while at 532 nm it was 82 ± 3 sr. The AEβ values were 1.77 ± 0.13 and 1.41 ± 0.07 at 355–532 nm and 532–1064 nm, respectively and the PLDR at 532 nm was 0.040 ± 0.003. Microphysical analysis suggests the presence of larger, yet much more absorbent particles. This analysis indicates that both optical and microphysical properties of smoke can vary significantly depending on its origin, persistence, and transport in the atmosphere. These factors that must be carefully incorporated into future climate models, especially considering the frequent occurrences of fire events worldwide.",
+  "tldr": "",
+  "year": 2025,
+  "venue": "Remote Sensing",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "B. De Rosa",
+   "A. Amodeo",
+   "G. D’Amico",
+   "N. Papagiannopoulos",
+   "M. Rosoldi",
+   "I. Veselovskii"
+  ],
+  "citations": 4,
+  "source": "semanticscholar",
+  "source_id": "ba6caec69f0a84be3f29bc91738a6e34f79c1f46",
+  "paper_id": "doi:10.3390/rs17152538",
+  "doi": "10.3390/rs17152538",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.mdpi.com/2072-4292/17/15/2538/pdf?version=1753172595",
+  "published_iso": "2025-07-22",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Model of Randomly Oriented Spheroids for the Retrieval of Non-Spherical Particle Microphysical Parameters from 3β + 2α + 3δ Lidar Measurements, Part 1: Structure and Analysis of the Information Content of a Central Spheroid Look-Up Table",
+  "title_norm": "model of randomly oriented spheroids for the retrieval of non spherical particle",
+  "abstract": "We developed a reference look-up table (RLUT) of particles of spheroidal shape. This RLUT will be used in our lidar-data inversion algorithm we have developed in the past 25 years for the retrieval of microphysical parameters of non-spherical particles from 3β + 2α + 3δ optical datasets measured with Raman/HSRL lidar. The optical datasets are described by particle backscatter coefficients (β) at three wavelengths λ = 355, 532, and 1064 nm, particle extinction coefficients (α) at two wavelengths λ = 355 and 532 nm, and particle linear depolarization ratios (PLDRs, δ) at three wavelengths λ = 355, 532, and 1064 nm. The RLUT contains 64,032 synthetic 3β + 2α + 3δ—datasets calculated on the basis of a light-scattering model of randomly oriented spheroids and spheroid particle size distributions described by different particle complex refractive indices (CRIs) and lognormal functions with different Gauss parameters such as mean radius (μ) and standard deviation (σ). We investigate major features of the RLUT such as information content encoded in the 3β + 2α + 3δ datasets, conditionality, determinacy and the sensitivity of the retrievals to the underlying measurement errors. We find that major features of the sphere and spheroid RLUTs are similar; however, extra information is encoded in the PLDRs. The PLDR spectrum on the domain λ ∈ [355; 1064] μm contains significant information about the size of spheroid particles. The analysis of the information content is more productive if we use the cross-polarized backscatter-related Ångström exponent (CrPBAE) at the wavelength pairs 355 and 532 nm [β˙⊥(355/532)] and the wavelength pairs 532 and 1064 nm [β˙⊥(532/1064)]. In particular, the cycloid-like behavior of the interdependency β˙⊥(355/532) versus β˙⊥(532/1064), i.e., hysteresis, means that non-spherical particle size changes.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "Remote Sensing",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Alexei Kolgotin",
+   "Detlef Müller"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d",
+  "paper_id": "doi:10.3390/rs18101595",
+  "doi": "10.3390/rs18101595",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://doi.org/10.3390/rs18101595",
+  "published_iso": "2026-05-16",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Optical and Microphysical Properties of the Aerosols during a Rare Event of Biomass-Burning Mixed with Polluted Dust",
+  "title_norm": "optical and microphysical properties of the aerosols during a rare event of biom",
+  "abstract": "A rare event of mixed biomass-burning and polluted dust aerosols was observed over Athens, Greece (37.9° N, 23.6° E), during 21–26 May 2014. This event was studied using a synergy of a 6-wavelength elastic-Raman-depolarization lidar measurements, a CIMEL sun photometer, and in situ instrumentation. The FLEXPART dispersion model was used to identify the aerosol sources and quantify the contribution of dust and black carbon particles to the mass concentration. The identified air masses were found to originate from Kazakhstan and Saharan deserts, under a rare atmospheric pressure system. The lidar ratio (LR) values retrieved from the Raman lidar ranged within 25–89 sr (355 nm) and 35–70 sr (532 nm). The particle linear depolarization ratio (δaer) ranged from 7 to 28% (532 nm), indicating mixing of dust with biomass-burning particles. The aerosol optical depth (AOD) values derived from the lidar ranged from 0.09–0.43 (355 nm) to 0.07–0.25 (532 nm). An inversion algorithm was used to derive the mean aerosol microphysical properties (mean effective radius (reff), single scattering albedo (SSA), and mean complex refractive index (m)) inside selected atmospheric layers. We found that reff was 0.12–0.51 (±0.04) µm, SSA was 0.94–0.98 (±0.19) (at 532 nm), while m ranged between 1.39 (±0.05) + 0.002 (±0.001)i and 1.63 (±0.05) + 0.008 (±0.004)i. The polarization lidar photometer networking (POLIPHON) algorithm was used to estimate the vertical profile of the mass concentration for the dust and non-dust components. A mean mass concentration of 15 ± 5 μg m−3 and 80 ± 29 μg m−3 for smoke and dust was estimated for selected days, respectively. Finally, the retrieved aerosol microphysical properties were compared with column-integrated sun photometer CIMEL data with good agreement.",
+  "tldr": "",
+  "year": 2024,
+  "venue": "Atmosphere",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Marilena Gidarakou",
+   "A. Papayannis",
+   "P. Kokkalis",
+   "N. Evangeliou",
+   "S. Vratolis",
+   "E. Remoundaki"
+  ],
+  "citations": 9,
+  "source": "semanticscholar",
+  "source_id": "867020622e5e84aface21d90af0d0e34abe20372",
+  "paper_id": "doi:10.3390/atmos15020190",
+  "doi": "10.3390/atmos15020190",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.mdpi.com/2073-4433/15/2/190/pdf?version=1706797678",
+  "published_iso": "2024-02-01",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Vertical profiles of aerosol chemical species concentration retrieved through synergy of spaceborne lidar and polarimeter observations",
+  "title_norm": "vertical profiles of aerosol chemical species concentration retrieved through sy",
+  "abstract": "Abstract. We present a novel methodology, AEROCHEMPro/GRASP (AEROsol CHEMical PROfiling), for retrieving vertical concentration profiles of aerosol chemical species by synergistically combining co-located measurements from a multiwavelength lidar and a multi-angular polarimeter. AEROCHEMPro represents the first retrieval framework for remote sensing of the vertically-resolved aerosol chemical composition. It is based on an improved version of the GRASP (Generalized Retrieval of Aerosol and Surface Properties) chemical component framework. The methodology is developed within the context of the Atmosphere Observing System (AOS) international initiative, which proposes a spaceborne observing system to advance our knowledge of aerosols, clouds, convection, and precipitation. Moreover, the retrieval strategy remains broadly applicable to future satellite missions and observing systems involving combined lidar and multi-angular polarimeter aerosol remote sensing. Based on a statistically optimized and physically-constrained inversion, AEROCHEMPro/GRASP delivers three distinct aerosol vertical profiles: (i) a fine mode composed of black carbon, brown carbon, inorganic salts, and associated water uptake; (ii) a hydrophobic coarse mode representing mineral dust, decomposed into iron oxide and quartz species; and (iii) a hydrophilic coarse mode consisting of sea salt particles and their associated water content. The approach explicitly retrieves these three aerosol profiles, along with the fractional abundance of each of the six mentioned aerosol chemical species and their water content. This retrieval of aerosol chemical composition vertical profiles offers, for the first time, a direct observational link between aerosol optical measurements and their speciation resolved in altitude. We demonstrate the feasibility and performance of this technique through an innovative retrieval experiment, where synthetic lidar and polarimeter observations are generated using the MOCAGE chemical transport model and a comprehensive radiative transfer simulator (GRASP forward model). These pseudo-observations include multi-wavelength attenuated backscatter and depolarization ratios, along with polarized radiances across multiple viewing angles and spectral bands. Results from global-scale transects spanning marine, urban, dust, and complex mixture-dominated regions show that the retrieval captures with good fidelity the main features of vertical aerosol composition and their bulk optical properties. Fine-mode species are well retrieved, particularly in the boundary layer, even for atmospheres with complex mixtures of multiple aerosol species. Dust is accurately retrieved and well defined in terms of vertical extent, load, and composition, and sea salt concentrations are very well reproduced. Some limitations for deriving water content in the upper atmospheric layers are remarked. AEROCHEMPro/GRASP reliably derives optical properties such as aerosol optical depth (AOD), single scattering albedo (SSA), and lidar ratio (LR), demonstrating the approach's robustness. As this initial validation relies on a self-consistent simulation framework over a spatially uniform surface baseline, these results represent an optimistic, idealized theoretical performance limit. This new retrieval approach represents a significant advancement in spaceborne aerosol remote sensing, as it provides vertically resolved chemical speciation that is directly related to chemical transport model results. It offers new opportunities to improve our understanding of aerosol processes and their effects on climate and air quality.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "Atmospheric Measurement Techniques",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Abou Bakr Merdji",
+   "Juan Cuesta",
+   "Fazzal Qayyum",
+   "A. Lopatin",
+   "O. Dubovik",
+   "D. N. Piyush"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "011108702197f2e8880bdf9889eb3743501969c5",
+  "paper_id": "doi:10.5194/amt-19-4669-2026",
+  "doi": "10.5194/amt-19-4669-2026",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://doi.org/10.5194/amt-19-4669-2026",
+  "published_iso": "2026-07-21",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Vertical Distribution of Water Vapor During Haze Processes in Northeast China Based on Raman Lidar Measurements",
+  "title_norm": "vertical distribution of water vapor during haze processes in northeast china ba",
+  "abstract": "Haze refers to an atmospheric phenomenon with extremely low visibility, which has significant impacts on human health and safety. Water vapor alters the scattering properties of atmospheric particulate matter, thus affecting visibility. A comprehensive analysis of the role of water vapor in haze formation is of great scientific significance for forecasting severe pollution weather events. This study investigates the distribution characteristics and variations of water vapor during haze weather in Changchun City (44°N, 125.5°E) in autumn and winter seasons, aiming to reveal the relationship between haze and atmospheric water vapor content. Analysis of observational results for a period of two months (October to November 2023) from a three-wavelength Raman lidar deployed at the site reveals that atmospheric water vapor content is mainly concentrated below 5 km, accounting for 64% to 99% of the total water vapor below 10 km. Furthermore, water vapor content in air pollution exhibits distinct stratification characteristics with altitude, especially within the height range of 1–3 km, where significant water vapor variation layers exist, showing spatial consistency with inversion layers. Statistical analysis of haze events at the site indicates a high correlation between the concentration variations of PM2.5 and PM10 and the variations in average water vapor mixing ratio (WVMR). During haze episodes, the average WVMR within 3 km altitude is 3–4 times higher than that during clear weather. Analysis of spatiotemporal height maps of aerosols and water vapor during a typical haze event suggests that the relative stability of the atmospheric boundary layer may hinder the vertical transport and diffusion of aerosols. This, in turn, could lead to a sharp increase in aerosol extinction coefficients through hygroscopic growth, thereby possibly exacerbating haze processes. These observational findings indicate that water vapor might play a significant role in haze formation, emphasizing the potential importance of observing the vertical distribution of water vapor for better simulation and prediction of haze events.",
+  "tldr": "",
+  "year": 2024,
+  "venue": "Remote Sensing",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Tianpei Zhang",
+   "Zhenping Yin",
+   "Yubin Wei",
+   "Yaru Dai",
+   "Longlong Wang",
+   "Xiangyu Dong"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "7cab315817151cca5a12e6840263e5fe036d5d05",
+  "paper_id": "dblp:journals/remotesensing/ZhangYWDWDGWZHZ24",
+  "doi": "10.3390/rs16193713",
+  "arxiv_id": "",
+  "dblp_key": "journals/remotesensing/ZhangYWDWDGWZHZ24",
+  "paper_url": "https://www.mdpi.com/2072-4292/16/19/3713/pdf?version=1728193805",
+  "published_iso": "2024-10-06",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Retrieving UV–Vis spectral single-scattering albedo of absorbing aerosols above clouds from synergy of ORACLES airborne and A-train sensors",
+  "title_norm": "retrieving uv vis spectral single scattering albedo of absorbing aerosols above ",
+  "abstract": "Abstract. Inadequate knowledge about the complex microphysical and optical processes of the aerosol–cloud system severely restricts our ability to quantify the resultant impact on climate. Contrary to the negative radiative forcing (cooling) exerted by aerosols in cloud-free skies over dark surfaces, the absorbing aerosols, when lofted over the clouds, can potentially lead to significant warming of the atmosphere. The sign and magnitude of the aerosol radiative forcing over clouds are determined mainly by the amount of aerosol loading, the absorption capacity of aerosols or single-scattering albedo (SSA), and the brightness of the underlying cloud cover. In satellite-based algorithms that use measurements from passive sensors, the assumption of aerosol SSA is known to be the largest source of uncertainty in quantifying above-cloud aerosol optical depth (ACAOD). In this paper, we introduce a novel synergy algorithm that combines direct airborne measurements of ACAOD and the top-of-atmosphere (TOA) spectral reflectance from Ozone Monitoring Instrument (OMI) and Moderate Resolution Imaging Spectroradiometer (MODIS) sensors of NASA's A-train satellites to retrieve (1) SSA of light-absorbing aerosols lofted over the clouds and (2) aerosol-corrected cloud optical depth (COD). Radiative transfer calculations show a marked sensitivity of the TOA measurements to ACAOD, SSA, and COD, further suggesting that the availability of accurate ACAOD allows retrieval of SSA for above-cloud aerosol scenes using the “color ratio” algorithm developed for satellite sensors carrying ultraviolet (UV) and visible-near-IR (VNIR) wavelength bands. The proposed algorithm takes advantage of airborne measurements of ACAOD acquired from the High Spectral Resolution Lidar-2 (HSRL-2) and Spectrometer for Sky-Scanning, Sun-Tracking Atmospheric Research (4STAR) sun photometer operated during the ORACLES (ObseRvations of Aerosols above CLouds and their intEractionS) field campaign (September 2016, August 2017, and October 2018) over the southeastern Atlantic Ocean and synergizes them with TOA reflectance from OMI and MODIS to derive spectral SSA in the near-UV (354–388 nm) and VNIR (470–860 nm), respectively. When compared against the ORACLES airborne remote sensing and in situ measurements and the inversion dataset of the ground-based Aerosol Robotic Network (AERONET) over land, the retrieved spectral SSAs from the satellites, on average, were found to be within agreement of ∼ 0.01 – the difference well within the uncertainties involved in all these inversion datasets. The retrieved SSA above the clouds at UV–Vis-NIR wavelengths shows a distinct increasing trend from August to October, which is consistent with the ORACLES in situ measurements, AERONET inversions, and previous findings. The sensitivity analysis quantifying theoretical uncertainties in the retrieved SSA shows that errors in the measured ACAOD, aerosol layer height, and the ratio of the imaginary part of the refractive index (spectral dependence) of aerosols by 20 %, 1 km, and 10 %, respectively, produce an error in the retrieved SSA at 388 nm (470 nm) by 0.017 (0.015), 0.008 (0.002), and 0.03 (0.005). The development of the proposed aerosol–cloud algorithm implies a possible synergy of Cloud–Aerosol Lidar with Orthogonal Polarization (CALIOP) and OMI–MODIS passive sensors to deduce a global product of ACAOD and SSA. Furthermore, the presented synergy algorithm assumes implications for future missions, such as the Atmosphere Observing System (AOS) and the Earth Cloud Aerosol and Radiation Explorer (EarthCARE). The availability of the intended global dataset can help constrain climate models with the much-needed observational estimates of the radiative effects of aerosols in cloudy regions and expand our ability to study aerosol effects on clouds.\n",
+  "tldr": "",
+  "year": 2024,
+  "venue": "Atmospheric Measurement Techniques",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "H. Jethva",
+   "O. Torres",
+   "R. Ferrare",
+   "S. Burton",
+   "Anthony L. Cook",
+   "D. Harper"
+  ],
+  "citations": 6,
+  "source": "semanticscholar",
+  "source_id": "1f0cd526c2487d3b8c53caa1cb9b99c38215e9d8",
+  "paper_id": "doi:10.5194/amt-17-2335-2024",
+  "doi": "10.5194/amt-17-2335-2024",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://amt.copernicus.org/articles/17/2335/2024/amt-17-2335-2024.pdf",
+  "published_iso": "2024-04-18",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ }
+]

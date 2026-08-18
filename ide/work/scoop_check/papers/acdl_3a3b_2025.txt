@@ -1,0 +1,1324 @@
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+https://doi.org/10.5194/amt-18-7565-2025
+© Author(s) 2025. This work is distributed under
+the Creative Commons Attribution 4.0 License.
+Retrievals of vertically resolved aerosol microphysical particle
+parameters with regularization from spaceborne Aerosol and
+Carbon dioxide Detection Lidar (ACDL)
+Ziyu Bi1,3, Jianbo Hu1,3, Yuan Xie1,2, Decang Bi1,2,3, Xiaopeng Zhu1,2,3, Jiqiao Liu1,2,3, and Weibiao Chen1,2,3
+1Wangzhijiang Innovation Center for Laser, Aerospace Laser Technology and System Department, Shanghai Institute of
+Optics and Fine Mechanics, Chinese Academy of Sciences, Shanghai 201800, China
+2Shanghai Key Laboratory of All Solid-State Laser and Applied Techniques, Shanghai Institute of Optics and Fine
+Mechanics, Chinese Academy of Sciences, Shanghai 201800, China
+3Center of Materials Science and Optoelectronics Engineering, University of Chinese Academy of Sciences,
+Beijing 100049, China
+Correspondence: Jiqiao Liu (liujiqiao@siom.ac.cn) and Weibiao Chen (wbchen@siom.ac.cn)
+Received: 28 August 2025 – Discussion started: 11 September 2025
+Revised: 27 November 2025 – Accepted: 1 December 2025 – Published: 12 December 2025
+Abstract. Using an improved regularization method, we at-
+tempt to derive microphysical parameters (effective radius
+reff, surface area concentration St, volume concentration Vt)
+of aerosol particle size distribution directly from the detec-
+tion results of Aerosol and Carbon dioxide Detection Lidar
+(ACDL), which is the ﬁrst spaceborne high spectral resolu-
+tion lidar (HSRL) based iodine ﬁlter. The backscatter and ex-
+tinction coefﬁcients at 532, 1064, and 1572 nm are adopted
+for regularization algorithm. Preliminary simulations for dif-
+ferent aerosol types with monomodal and bimodal lognormal
+size distributions demonstrate the algorithm performance
+of the 3α + 3β optical data combination. For monomodal
+aerosols, the retrieval errors are constrained within 15 % for
+reff, 30 % for St, and 35 % for Vt. In bimodal cases, errors
+increase to 18 %–35 % for reff, 35 % for St, and up to 60 %
+for Vt. Sensitivity analysis conﬁrms that systematic errors
+of ±20 % in input optical data induce parameter uncertain-
+ties below 60 %. Case studies reveal four typical aerosols
+proﬁles: urban (reff ∼0.47 µm), smoke (reff ∼0.57 µm), dust
+(reff ∼0.61 µm), and marine (reff ∼0.83 µm). The inversion
+reff is compared with CALIPSO and LIVAS, which conﬁrms
+high consistency for marine and dust, while urban and smoke
+retrievals show slightly larger. The inclusion of 1572 nm sig-
+niﬁcantly enhances coarse-mode retrieval accuracy. The er-
+ror statistics of the simulations and the actual comparison
+results show that the proposed inversion algorithm can reli-
+ably derive the particle size distribution parameters from the
+spaceborne multi-wavelength lidar ACDL. This work pro-
+vides preliminary validation of ACDL’s capability to retrieve
+vertically resolved global aerosol microphysical characteri-
+zation.
+1
+Introduction
+Aerosols are dispersed particle systems consisting of atmo-
+spheric medium and the solid or liquid particles suspended
+in the atmosphere (Mao et al., 2002). Atmospheric aerosols
+impact the Earth’s radiation budget balance through scat-
+tering and absorption of solar radiation, cooling or warm-
+ing the Earth-atmosphere system (IPCC, 2007). Further-
+more, aerosols act as cloud condensation nuclei (CCN) and
+ice-nucleating particles (INPs) and eventually evolve into
+cloud droplets, which indirectly inﬂuence cloud albedo ef-
+fects. In addition, aerosols–cloud interactions (ACIs) perturb
+cloud properties, life cycle and precipitation patterns (Pa-
+tel et al., 2024). It is clear that aerosol particles play a vi-
+tal role in the Earth’s energy balance and climate change.
+However, aerosols are highly variable and complex both in
+time and space, which makes monitoring of aerosols ardu-
+ous. Lack of fully determined and known of the aerosol na-
+ture leads aerosol to being one of the largest uncertainties as-
+sessments in climate forcing (IPCC, 2013). The microphys-
+Published by Copernicus Publications on behalf of the European Geosciences Union.
+
+
+7566
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+ical properties of the aerosol associated with radiative prop-
+erties are needed to accurately assess the impact of aerosols
+on climate forcing. Difﬁculty in achieving the global cov-
+erage of aerosol monitoring with traditional ground-based
+in situ instruments measurements, while spaceborne multi-
+wavelength (MW) lidar is capable of providing aerosol ob-
+servations with a continuous spatial and temporal distribution
+on a global scale, which is a momentous and fundamental
+tool for probing the complex physical processes and proper-
+ties of aerosols. The Aerosol and Carbon dioxide Detection
+Lidar (ACDL) onboard AEMS (Atmospheric Environment
+Monitoring Satellite, also named as DQ-1) gives a novel per-
+spective on aerosol proﬁle measurements and scientiﬁc re-
+search with high accuracy (Chen et al., 2023).
+During the past 30 years, numerous studies have attempted
+to obtain information on aerosol microphysical properties
+from MW lidar. Regularization algorithm performed by gen-
+eralized cross-validation was ﬁrst tried in the Institute for
+Tropospheric Research in Leipzig to retrieve aerosol particle
+size distribution (APSD) from MW Raman lidar (Müller et
+al., 1999). The algorithm used backscatter coefﬁcients at six
+wavelengths and extinction coefﬁcients at two wavelengths,
+which was possible to give reliable results of aerosol micro-
+physical parameters (AMP). Veselovskii et al. (2004) used
+Tikhonov’s inversion with regularization to derive AMP from
+Mie-Raman lidar, and extended the particle size range to
+10 µm, which made the algorithm applicable to large parti-
+cles. Besides, averaging the solutions was performed to fur-
+ther stabilize the inversion results (Veselovskii et al., 2002).
+In the case of known refractive index distribution, principal
+component analysis method was chosen to retrieve aerosol
+bulk physical and optical properties from MW Raman lidar
+(Donovan and Carswell, 1997). Li et al. (2023) attempted to
+reduce the aerosol optical data required for the algorithm,
+using 3–4 optical parameters for inversion based on the prin-
+cipal component analysis. Linear estimation algorithm was
+used to estimate aerosol concentration directly from charac-
+teristics measured by MW lidar without deriving the APSD
+(Veselovskii et al., 2012).
+Among the several algorithms mentioned above, the reg-
+ularization algorithm requires neither a priori estimation of
+the error in the original data nor a priori assumptions about
+the systematic error. Thus, the algorithm is widely used and
+further developed by other studies. Kolgotin et al. (2023)
+retrieved microphysical properties of pollution aerosol with
+regularization algorithm. The algorithm used three backscat-
+ter coefﬁcients and two extinction coefﬁcients obtained by
+NASA Langley Research Center’s airborne high-spectral-
+Resolution lidar (HSRL-2), and found good agreement be-
+tween inversion results and in situ measurements. Signiﬁcant
+progress was also made within the framework of the NASA
+Aerosol-Clouds-Ecosystems (ACE) mission, which served
+as the baseline for the upcoming Atmospheric Observing
+System (AOS) mission. Whiteman et al. (2018) used HSRL-
+2 simulations to assess the capability of inversion by regular-
+ization for aerosol microphysical retrievals and highlighted
+the limitations. Subsequently, Tikhonov Advanced Regular-
+ization Algorithm (TiARA) was proposed, which is an au-
+tomated and unsupervised algorithm for the autonomous re-
+trieval of AMP. The credibility of TiARA was conﬁrmed by
+extensive simulation studies (Müller et al., 2019). In paral-
+lel, case-dependent optimized-constraints were proposed to
+further optimize regularization. Pérez-Ramírez et al. (2019)
+demonstrated improved retrievals of aerosol single scattering
+albedo and other AMP with HSRL-2 measurements, and then
+extended this approach to simulated spaceborne lidar obser-
+vations and conﬁrmed its potential for future satellite mis-
+sions (Pérez-Ramírez et al., 2020). Wang et al. (2022) devel-
+oped a machine learning method for inverting MW lidar data
+into AMP and improved the retrieval of ﬁne mode aerosol
+particle parameters. Moreover, to address particle shape ef-
+fects, Veselovskii et al. (2010) applied non-spherical kernel
+function for dust particles, extending the applicability of reg-
+ularization methods to more realistic aerosol scenarios.
+In this paper, the regularization algorithm is adopted for
+the ﬁrst attempt to directly derive AMP from backscatter sig-
+nals observed with spaceborne lidar ACDL. The algorithm
+inputs optical data obtained by ACDL consist of vertical pro-
+ﬁles of three backscatter coefﬁcients and three extinction co-
+efﬁcients measured at 532, 1064, and 1572 nm, and outputs
+the AMP (effective radius, surface area concentration and
+volume concentration). Based on the use of simulation mod-
+els to verify the reliability of the algorithm, this work focuses
+on the inversion results of microphysical properties of four
+typical aerosols detected by ACDL.
+The paper is organized as follows. The introduction ad-
+dresses the signiﬁcance for research on APSD and AMP. Sec-
+tion 2 shows the data sources for the inversion of aerosols
+and modelling, in particular the satellite observations from
+ACDL. Section 3 describes the algorithmic principles and
+ﬂow. Section 4 encompasses simulation inversion, extensive
+validation efforts and sensitivity analysis. Case studies of ob-
+servations of four typical aerosols with ACDL are discussed
+in Sect. 5. Finally, Sect. 6 gives a summary.
+2
+Dataset
+2.1
+ACDL
+AEMS was launched successfully on 16 April 2022, which
+is a new-generation satellite including active and passive in-
+struments for environment monitoring and climate changing.
+The satellite provides global comprehensive measurement
+of carbon dioxide (CO2), atmospheric clouds and aerosols
+particles, and has been in continuous operation for more
+than three years in a sun-synchronous orbit at the altitude of
+705 km. The ACDL, as the primary payload onboard AEMS,
+integrates two lidar sub-systems into one lidar system and si-
+multaneously outputs single-beam with double-pulse lasers
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+https://doi.org/10.5194/amt-18-7565-2025
+
+
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+7567
+at three wavelengths (532, 1064, and 1572 nm) (Chen et
+al., 2024). One is the high-spectral-resolution lidar (HSRL)
+(Dong et al., 2018), which gives vertical proﬁles measure-
+ments of clouds and aerosols with high accuracy (Liu et
+al., 2024). The other is an integrated path differential absorp-
+tion (IPDA) lidar (Zhu et al., 2021), which provides all-time
+and high-accuracy observations for atmosphere column CO2
+(Fan et al., 2024). Table 1 shows the main parameters of the
+ACDL system. In previous studies, the inversion algorithms
+for processing the echo backscatter signals collected by the
+ACDL (Dai et al., 2024) and further obtaining high-precision
+aerosol type classiﬁcation proﬁles (Hu et al., 2023) have been
+described in detail. This paper provides insight into the abil-
+ity of ACDL to derive microphysical parameters for the four
+typical aerosol types using aerosol extinction coefﬁcient pro-
+ﬁles, backscattering coefﬁcient proﬁles, and aerosol classiﬁ-
+cation results from data products measured with ACDL.
+2.2
+AERONET
+The Aerosol Robotic Network (AERONET) is a ground-
+based aerosol remote sensing network consisting of glob-
+ally distributed sun photometers, which are capable of au-
+tomatic tracking and scanning. Generally, the aerosol opti-
+cal depth (AOD) obtained by AERONET are used as truth
+values to assess the accuracy of remote sensing measure-
+ments. In addition, long-term continuous and easily acces-
+sible data on the optical, microphysical and radiative proper-
+ties of aerosol are provided for optimization of inversion al-
+gorithms, data assimilation and aerosol monitoring research
+(Giles et al., 2019). Based on many years of AERONET
+radiometer observations, Dubovik et al. (2002) have given
+the optical characteristics for desert dust, biomass burning,
+urban-industrial, and marine aerosols. In this paper, the sum-
+mary of aerosol optical properties is used in simulation to
+randomly generate different types (urban aerosol, dust and
+marine, biomass burning) of lognormal aerosol models.
+2.3
+CALIPSO and LIVAS
+Cloud Aerosol Lidar and Infrared Pathﬁnder Satellite Obser-
+vation (CALIPSO) launched successfully on 28 April 2006,
+which aims to observe the vertical structure and properties of
+clouds and atmospheric aerosols (Hunt et al., 2009). Cloud-
+Aerosol Lidar with Orthogonal Polarization (CALIOP) is the
+primary payload of the CALIPSO, which emits pulsed laser
+at two wavelengths (532 and 1064 nm) simultaneously and
+is operated in 705 km sun-synchronous polar orbit until the
+end of the mission in August 2023 (Winker et al., 2009).
+CALIPSO has proven data processing solutions and the abil-
+ity to identify and characterize a wide range of aerosols (Kim
+et al., 2018). The CALIPSO aerosol models are developed
+based on cluster analysis of the AERONET multiyear dataset
+(Omar et al., 2005), using almost simultaneous observations
+of physical and optical properties to determine the type of
+aerosol (Omar et al., 2009). The model contains six repre-
+sentative aerosol types, which are biomass burning, polluted
+dust, polluted continental, clean continental, marine and dust.
+Lidar climatology of Vertical Aerosol Structures (LIVAS)
+is a 3-D MW global aerosol and cloud optical database pro-
+posed by the National Observatory of Athens (NOA), the
+Leibniz Institute for Tropospheric Research (TROPOS) in
+Germany, and the Institute of Methodologies for Environ-
+mental Analysis in Italy. Based on CALIPSO observations
+and ground-based EARLINET measurements, the LIVAS
+provides the average proﬁles of aerosol optical properties
+at ﬁve operating wavelengths (355, 532, 1064, 1570, and
+2050 nm), and the average proﬁle of optical properties of
+clouds at 532 nm, providing a realistic and reliable environ-
+ment simulation for satellite observation missions (Amiridis
+et al., 2015). The LIVAS aerosol model consists of six typical
+aerosol types, namely dust, polluted dust, clean continental,
+polluted continental, smoke and marine.
+Four aerosol types (urban, smoke, dust and marine) of the
+representative aerosol classiﬁcation provided by CALIPSO
+model and LIVAS model are used in this paper. Subse-
+quently, based on the APSD, the microphysical parameter,
+i.e., the effective radius is calculated to compare the data with
+the ACDL inversion results and assess the credibility of the
+ACDL inversion results.
+3
+Methodology
+Most of the previous studies used the backscattering coef-
+ﬁcients at 355, 532, and 1064 nm, and the extinction coefﬁ-
+cients at 355 and 532 nm to invert the APSD and AMP, which
+is also the most classical combination of the input optical
+data. However, considering the operating wavelengths of the
+ACDL, both the backscattering coefﬁcients and the extinc-
+tion coefﬁcients at 532, 1064, and 1572 nm are chosen for
+the regularization algorithm.
+The optical data obtained from lidar are related to the mi-
+crophysical properties by Fredholm integral equations of the
+ﬁrst kind in the following form:
+gi(λ) =
+Z rmax
+rmin
+Ki (r,m,λ)v(r)dr,
+(1)
+where gi(λ) is the optical data at the different operating
+wavelengths λ, i denotes aerosol backscattering coefﬁcient
+(β) and extinction coefﬁcient (α). r is the particles radius.
+The upper limit of integration of Eq. (1) is determined by
+rmax, and the lower limit of the integration is determined by
+rmin. v(r) describes the volume concentration of aerosol par-
+ticles per radius interval dr. Ki(r,m,λ) represents the volume
+kernel function for backscatter or extinction, which depend
+on the particle radius r, the complex refractive index m, and
+the incident wavelength λ. In case the particles are assumed
+to be spherical, the kernel function can be calculated from
+the Mie theory.
+https://doi.org/10.5194/amt-18-7565-2025
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+
+
+7568
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+Table 1. Main parameters of the ACDL system.
+Parameters
+Value
+Laser wavelength
+532 nm
+1064 nm
+1572 nm
+Laser energy
+150 mJ (532 nm)
+110 mJ (1064 nm)
+75 mJ (1572 nm)
+Laser repetition rate
+20 Hz
+Laser pulse width
+≤50 ns
+Divergence angle after laser beam expansion
+≤0.1 mrad
+Field of view
+≤0.2 mrad
+Telescope aperture
+1000 mm
+Data acquisition
+50 M s−1
+Further information about the aerosol effective radius, vol-
+ume concentration and surface area concentration can be de-
+rived from the volume concentration distribution. Neverthe-
+less, the volume cannot be solved analytically from the opti-
+cal data, which will lead to ill-posed problem. Therefore, reg-
+ularization algorithm is proposed here. The main processes
+are described below.
+The solution of the Eq. (1) can be approximated by a linear
+superposition of base functions as follows:
+v(r) =
+X
+j
+ωjBj + ε,
+(2)
+where ωj are weight factors. Bj are base functions and B-
+spline functions of ﬁrst degree are chosen here. ε represents
+the mathematical error due to approximation. The subscript j
+marks the different base functions and weight factors, which
+is numerically equal to the total number of optical data. Ac-
+cording to Eqs. (1) and (2), the optical data can be written
+as:
+gi =
+X
+j
+Aij(m)ωj + ε,
+(3)
+where kernel function matrix Aij is calculated from the re-
+spective kernel function and the base function:
+Aij =
+Z rmax
+rmin
+Ki (r,m)Bj(r)dr.
+(4)
+By representing the optical data g, the weighting factors ω as
+vectors, the weight factor matrix can be derived as:
+ω =
+ ATA + γ H
+−1ATg,
+(5)
+where A is weight matrix, AT is the transposed matrix of
+weight matrix. γ denotes Lagrange multiplier, which de-
+termined by generalized cross-validation. H represents the
+smoothness matrix. Substituting the solution of Eq. (5) into
+Eq. (2) and then linearly superimposing it with the base func-
+tions allows ultimate reconstruction of the aerosol volume
+concentration distribution.
+Both the complex refractive index and the particle radius
+of aerosols have a signiﬁcant effect on optical properties.
+While the complex refractive index in the actual atmosphere
+is difﬁcult to obtain, and the stand-alone lidar inversion is
+sensitive to the assumed complex refractive index. Thus, this
+work does not assume complex refractive index to a single
+value for inversion, but adopt all possible complex refractive
+index (for real parts of the refractive index, values of 1.3–
+1.6 are used, and for the imaginary part, values of 0.001–
+0.2 are chosen) to retrieve distributions. This process leads
+to extensive inversion results, however not all of them are
+expected and acceptable. Results containing negative values
+are ﬁrst excluded, due to the non-negative nature of the vol-
+ume concentration distribution. And then selected the accept-
+able solutions by the method described as Eq. (6), this pro-
+cedure has been widely used in previous studies (Veselovskii
+et al., 2002; Di et al., 2018; Yan et al., 2019):
+ρ = 1
+M
+X
+p
+gp −Kpv(r)
+
+gp
+,
+(6)
+where M is numerically equal to the total amount of opti-
+cal data. The subscript p marks the input optical data and
+the kernel functions. Optical data are derived again from the
+volumetric concentration distribution obtained by inversion,
+which is needed to calculate the average relative error (ARE)
+with the optical data from lidar measurements. An average
+of a large number solutions near the minimum ARE should
+be regarded as the ﬁnal solution. The average process avoids
+under ﬁtting problem associated with a particular individual
+solution, which is expressed as follows:
+vmean = 1
+N
+N
+X
+k=1
+vk(r),
+(7)
+where N denotes the number of solutions, and vmean indi-
+cates the ﬁnal volume concentration distribution after aver-
+aging. The effective radius, surface area concentration and
+volume concentration of the aerosol can be further revealed
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+https://doi.org/10.5194/amt-18-7565-2025
+
+
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+7569
+from vmean which is calculated as follows:
+reff =
+R
+vmean(r)dr
+R vmean(r)
+r
+dr
+,
+(8)
+St = 3
+Z
+vmean(r)
+r
+dr,
+(9)
+Vt =
+Z
+vmean(r)dr.
+(10)
+4
+Simulation
+4.1
+Lognormal aerosol size distribution
+As the acceleration of industrialization pace, APSD becomes
+more complex and diverse. Numerous studies have shown
+that the lognormal distribution, especially the bimodal log-
+normal distribution, better describes the aerosol scale distri-
+bution. The lognormal distribution can be expressed as:
+dv(r)
+dlnr =
+X
+δ
+CV,δ
+√
+2πσδ
+exp
+"
+−
+ lnr −lnrV,δ
+2
+2σδ
+#
+,
+(11)
+where subscript δ indicates the number of aerosol modes.
+CV,δ stands for the particle volume concentration of the δ
+mode (ﬁne mode and coarse mode). σδ is the standard de-
+viation, and rV,δ is the median radius. Aerosol simulation
+is developed in order to verify the feasibility and assess the
+accuracy of the algorithm. Aerosols are generally classiﬁed
+into four typical categories (urban industrial aerosol, biomass
+burning aerosol, desert dust blown into the atmosphere, and
+marine aerosol) associated with different sources and emis-
+sion mechanisms. In this paper, the marine aerosols are sim-
+ulated together with dust aerosols, both dominated by coarse
+modes. Assuming the particles are spherical, aerosol models
+are deﬁned as urban aerosol, dust and marine, biomass burn-
+ing with unimodal and bimodal lognormal distribution. The
+simulation parameters are shown in Table 2.
+Through the regularization process described in the pre-
+vious section, the APSD can be reconstructed as Fig. 1. The
+green solid line represents the given distribution based on the
+Table 1 and the tangerine dash line represents the retrieved
+distribution.
+As can be seen in Fig. 1, the algorithm is capable to recon-
+struct the volume concentration distribution of the aerosol
+with acceptable results. The inversion APSD has good con-
+sistency with the given unimodal lognormal distribution. For
+bimodal lognormal distribution aerosol models, oscillation
+occurs at the edge of the inversion radius interval (d), which
+is due to insufﬁcient optical data input. Furthermore, the in-
+version results of the APSD are more stable for dust and ma-
+rine (e), where coarse mode particles are the dominant form,
+than for urban aerosol (d) and biomass burning (f) domi-
+nated by ﬁne mode. The enhancement can be attributed to
+the introduction of 1572 nm into the wavelength combina-
+tion selected for regularization, which has a peak extinction
+efﬁciency that corresponds to an aerosol particle sensitivity
+radius of approximately 1–2 µm. This facilitates the acquisi-
+tion of more microphysical properties of aerosols dominated
+by coarse mode and is advantageous in the APSD inversion.
+4.2
+AMP inversion
+Based on the Eqs. (8)–(10), the AMP such as effective ra-
+dius, surface area concentration, and volume concentration
+can be derived from the retrieved distribution and given dis-
+tribution, respectively. The relative error between actual and
+inverse AMP can now be calculated. A substantial number
+of models are generated at random in accordance with the
+parameters set forth in Table 1. Figure 2 illustrates the de-
+gree of discrepancy between the initial and retrieved values
+for the AMP results across the three aerosol models. Each
+model comprises 10 unimodal distributions and 14 sets of
+bimodal distributions.
+The inversion errors for effective radius (a, b), surface
+area concentration (c, d), and volume concentration (e, f) are
+shown in Fig. 2. The effective radius inversion error for uni-
+modal distribution aerosols is the lowest (a), basically stay-
+ing below 15 %. The effective radius of the bimodal distri-
+bution modals inversion is characterised by an error below
+18 % for urban aerosol, essentially below ∼30 % for dusty
+and marine, and no more than 35 % for biomass burning with
+bimodal distribution (b). It can be seen that the inversion
+errors for the unimodal distributions are, in general, lower
+than those for the bimodal distributions. This same pattern is
+demonstrated in the error statistics for the surface-area con-
+centration and the volume concentration. The maximum per-
+missible errors for surface area concentration inversion are
+30 % for unimodal aerosols (c) and are basically below 35 %
+for bimodal distributions (d). The errors in the derived vol-
+ume concentration for aerosols with unimodal distribution do
+not exceed 35 % (e). Although the errors of bimodal volume
+concentration can reach near the 60 %, the 92 % of which
+are controlled below 40 % (f). For the bimodal distribution,
+variation of the scattering properties become more compli-
+cated and the inversion becomes more ill-posed. It is difﬁ-
+cult to perform stable retrieval with a few kernels function
+(equal to the number of the input optical data at different
+wavelengths and the base function) due to insufﬁcient opti-
+cal constraints, because they overlap in radius range, which
+makes separate the ﬁne and coarse mode hard. Regulariza-
+tion stabilizes the solution but tends to smooth the peaks and
+inﬂuence the mode width of the reconstructed bimodal dis-
+tribution near the retrieval radius edge (as shown in Fig. 1).
+Analysing the algorithm in terms of its mathematical princi-
+ples, the process of regularization employs a ﬁnite number
+of discrete base functions, each carrying a distinct weighting
+factor, to approximate the original distribution curve through
+superposition. Thus, in the case of an equivalent number of
+base functions, the reconstruction results of the bimodal dis-
+tribution show more differences from the original APSD, and
+https://doi.org/10.5194/amt-18-7565-2025
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+
+
+7570
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+Table 2. Parameters of lognormal distribution for urban aerosol, dust and marine, and biomass burning.
+Aerosol Type
+rV,f
+rV,c
+σf
+σc
+CV,f/CV,c
+(µm)
+(µm)
+Urban aerosol
+0.14–0.18
+2.70–3.20
+0.38–0.46
+0.60–0.80
+0.80–2.00
+Dust and marine
+0.12–0.16
+1.90–2.70
+0.40–0.53
+0.60–0.70
+0.10–0.50
+Biomass burning
+0.13–0.16
+3.20–3.70
+0.40–0.47
+0.70–0.80
+1.30–2.50
+Figure 1. Retrieved APSD for urban aerosol (a, d), dust and marine (b, e), and biomass burning (c, f).
+leads to an increased inversion errors for AMP calculated
+based on Eqs. (8)–(10). Besides, for both the unimodal and
+the bimodal distribution, the errors for volume concentration
+are slight larger than the errors for effective radius as shown
+in Fig. 2, among the AMP, volume concentration is a direct
+integral of APSD (Eq. 10) and the effective radius is a ratio
+of integrals (Eq. 8). Thus, the small reconstructed distribu-
+tion errors will be accumulated, and the inversion error for
+the volume concentration will be larger than effective radius.
+This behaviour has consistency with the results reported by
+Di et al. (2018).
+4.3
+Sensitivity analysis
+Spaceborne lidar is a complex detection system, and two
+main unavoidable uncertainties are inherent to its detection
+process. The ﬁrst is the random error caused by the gener-
+ation of scattering noise, thermal noise, and other forms of
+noise during the operation of photodetectors. Secondly, de-
+fective optics, non-linearities in photodetectors and inaccu-
+rate calibration may result in the occurrence of systematic
+errors in detection. Furthermore, the optical data obtained
+from the spaceborne lidar signal, which serves as the input
+to the algorithm, is also susceptible to inversion errors due to
+factors such as the selected atmospheric mode and lidar ratio
+(Liu et al., 2006). Notably, ACDL’s high-spectral-resolution
+allows direct retrieval of the lidar ratio at 532 nm, reducing
+dependence on atmospheric assumptions. In order to evalu-
+ate the sensitivity of the AMP inversion results to errors in
+the optical data, systematic errors ranging from −20 % to
+20 % are introduced separately into the simulations for the
+optical data. This range of error is reasonable for the major-
+ity of lidar systems. Assuming the systematic errors between
+individual optical data are independent of one another. The
+variation of AMP with optical data errors for three typical
+aerosols are presented in Fig. 3.
+Systematic errors of ±20 %, ±15 %, ±10 %, ±5 % are in-
+troduced for the six input optical data respectively. The rel-
+ative error distributions of effective radius, surface area con-
+centration, and volume concentration for the three types of
+aerosols are shown in Fig. 3. As the error in the input optical
+data increases, so does the error in the inverted particle size
+distribution parameters, but the relationship between the two
+is not always linear. In general, when systematic errors of
+between −20 % and 20 % are introduced to the optical data,
+the majority of the output inversion results can be controlled
+within 50 % of the error, up to 60 % (b). Of the six input opti-
+cal data, the inversion results are most sensitive to changes in
+the 532 nm extinction coefﬁcient, represented as yellow dots
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+https://doi.org/10.5194/amt-18-7565-2025
+
+
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+7571
+Figure 2. AMP error statistics for simulations of three aerosol modals. The statistical data for the unimodal distribution are presented on the
+left side, and the bimodal distribution are shown on the right.
+in Fig. 3. Previous study has carried out extensive analyses of
+the impact of systematic and random errors on inversion by
+regularization, with particular emphasis on the importance of
+extinction measurement errors (Pérez-Ramírez et al., 2013).
+Our sensitivity analysis, based on simulations, is consistent
+with the ﬁndings, showing that when introducing systematic
+errors of the same magnitude, perturbations in the 532-nm
+extinction coefﬁcient generally lead to larger retrieval errors.
+It should be noted that these results are still derived from
+idealized simulations, however, our goal is to extend the re-
+trievals to real observations from spaceborne lidar system.
+As the ﬁrst spaceborne HSRL, ACDL can directly derive ex-
+tinction coefﬁcients without assuming a lidar ratio, thereby
+reducing potential biases and is expected to enhance the reli-
+ability of AMP retrievals under the real observational condi-
+tions.
+5
+Results
+5.1
+ACDL inversion of AMP
+ACDL provides high-precision vertical proﬁles of cloud and
+aerosol optical properties (backscatter and extinction coef-
+ﬁcients) at three wavelengths (532, 1064, and 1572 nm), as
+shown in Fig. 4, along with cloud and aerosol classiﬁcation
+results presented in Fig. 5.
+The retrieval methodology for 532 nm channel utilizes the
+HSRL technique (Dai et al., 2024) and will not be repeated
+here. For both the 1064 and 1572 nm channels, we adopted
+the Fernald forward integration method. Unlike conventional
+method, our approach leverages the advantage of the HSRL
+capability at 532 nm. Specially, the retrieval process ﬁrst
+uses the cloud-aerosol classiﬁcation product retrieved from
+532 nm to identify the aerosol type. Then, based on this clas-
+siﬁcation and relevant prior knowledge, an appropriate li-
+https://doi.org/10.5194/amt-18-7565-2025
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+
+
+7572
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+Figure 3. Relative error of effective radius (a, d, g), surface area concentration (b, e, h), and volume concentration (c, f, i) of three typical
+aerosols varies with optical data introduced to different systematic errors.
+dar ratio is selected for the subsequent retrieval. The cross-
+validation with CALIPSO shows a good consistency and
+stability as shown in Fig. 6. Figure 6 shows the retrieved
+aerosol extinction coefﬁcients (a) and backscattering coefﬁ-
+cients (b). The two sets of proﬁles are respectively retrieved
+from ACDL on 5 June 2023 within the latitude of 69.22–
+70.69, and from CALIPSO on the same day within the lati-
+tude of 69.217–70.692. Under the inﬂuence of slight tempo-
+ral and spatial differences, the extinction and backscattering
+coefﬁcients at the 1064nm obtained from two spaceborne li-
+dar system still have good consistency, and the uncertainty of
+ACDL is signiﬁcantly smaller than CALIPSO, which proves
+the effectiveness of our improved inversion method.
+The vertical proﬁles aerosol backscattering and extinction
+coefﬁcients at 532, 1064, 1572 nm obtained from ACDL,
+along with their corresponding standard deviation estimates,
+are shown in Fig. 7, which selected from ACDL measure-
+ments on 1 March 2023. Figure 7a shows the retrieved
+aerosol extinction coefﬁcients proﬁle, and Fig. 7b shows the
+backscatter coefﬁcients proﬁle. The blue curves represent the
+1064 nm signals, and the red curves correspond to 1572 nm.
+The shaded areas denote the estimated standard deviations. It
+can be observed that the uncertainty associated with 1572 nm
+signal is slightly larger than that of the 1064 nm signal.
+This behaviour is physically explainable, the design of the
+1572 nm channel is mainly for detecting the column concen-
+tration of carbon dioxide, thus, the laser pulse energy at this
+wavelength is lower compared to which at 532 and 1064 nm,
+leading to the smaller signal-noise ratio.
+Meanwhile, the reliability of ACDL data has been vali-
+dated in existing studies (Liu et al., 2024). the deviations
+of extinction and backscattering coefﬁcients at 532 nm are
+controlled within approximately 30 % and 25 % respectively,
+compared to ground-based lidar. Considering the results of
+this study and the comparison with CALIPSO in Fig. 6, the
+uncertainty levels presented in Fig. 7 are acceptable. These
+results demonstrate good observational consistency and low
+systematic errors with ACDL, which provides a solid foun-
+dation for the regularization inversion in this work.
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+https://doi.org/10.5194/amt-18-7565-2025
+
+
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+7573
+Figure 4. Attenuated backscatter on 13 June 2023, 20:13–21:02, retrieved from ACDL at 532 nm (a), 1064 nm (b), and 1572 nm (c), respec-
+tively. The white line denotes the surface elevation.
+This section presents four aerosol scenarios, extracted
+from ACDL data products, which are urban, smoke, dust and
+marine, respectively. The regularization algorithm described
+is employed to invert AMP proﬁle for four typical aerosols.
+The speciﬁc case studies are as follows.
+5.1.1
+Urban aerosol
+The formation and evolution of urban aerosols can be inﬂu-
+enced by a range of natural and anthropogenic factors, in-
+cluding water vapour and humidity, different emission and
+input sources, and combustion of various chemical fuels.
+These factors can lead to notable variations in the optical
+properties of urban aerosols. One data set recorded at 17:54
+Universal Time Coordinated (UTC) time on the night of
+1 March 2023, is selected for analysis. Figure 8 illustrates
+the urban AMP variation trend obtained from the inversion.
+The effective radius size of urban aerosols ﬂuctuates around
+0.5 µm, as shown in Fig. 8a. Urban aerosol effective radius
+for this proﬁle range from a minimum of 0.298 µm to a max-
+imum of 0.683 µm. The vertical distribution of surface area
+concentration and volume concentration are shown in Fig. 8b
+and c, respectively. Both exhibit lower concentrations at the
+top of this aerosol but a sudden increase in surface area con-
+centration and volume concentration at the bottom, 5.19–
+5.23 km, and a simultaneous reduction in the effective ra-
+dius is observed. The particle size of the urban aerosol clus-
+ter demonstrates a notable variation across vertical distances,
+exhibiting a lower concentration distribution at the top and a
+higher concentration at the bottom, which is predominantly
+composed of ﬁne mode particles.
+https://doi.org/10.5194/amt-18-7565-2025
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+
+
+7574
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+Figure 5. Cloud and aerosol classiﬁcation on 13 June 2023, 20:13–21:02, retrieved from ACDL. The red line denotes the surface elevation.
+Figure 6. Vertical proﬁles of aerosol backscattering and extinction
+coefﬁcients at 1064 nm from ACDL and CALIPSO, along with their
+corresponding standard deviation estimates.
+Figure 7. Vertical proﬁles aerosol backscattering and extinction co-
+efﬁcients at 532 nm, 1064 nm, 1572 nm obtained from ACDL, along
+with their corresponding standard deviation estimates.
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+https://doi.org/10.5194/amt-18-7565-2025
+
+
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+7575
+Figure 8. Urban aerosol AMP inversion from ACDL data products.
+5.1.2
+Smoke aerosol
+Smoke aerosol is produced by the biomass burning. The char-
+acteristics of smoke aerosol, including particle size, can be
+inﬂuenced by various factors such as the type and quantity of
+combustible materials, the stage and intensity of combustion,
+and the environmental conditions, including humidity and
+temperature (Ansmann et al., 2021). In the summer of 2023,
+a wildﬁre event occurred in Canada that lasted for a period
+exceeding 2 months. During this time, there were more than
+200 monitored ﬁres, spanning an area of 80 000 km2. The
+wildﬁre produces substantial quantities of smoke, which can
+have a detrimental impact on coastal regions of the United
+States and Europe with the atmospheric circulation patterns
+(Jain et al., 2024). Figure 9 shows the trend of smoke AMP
+obtained from the inversion of a track of ACDL data on
+14 June 2023. As can be seen from the height, this smoke
+aerosol is distributed in the range of 10.04–10.37 km and
+has reached the tropopause in altitude. This smoke has a
+relatively uniform particle size, with an effective radius of
+around 0.6 µm, with a minimum of 0.42 µm and a maxi-
+mum of 0.64 µm (a). Surface area concentrations are mainly
+maintained in the range of 4–8 µm2 cm−3 (b), and volume
+concentrations are basically distributed in the range of 0.7–
+1.8 µm3 cm−3 (c). Nevertheless, both values are markedly
+lower at 10.04 and 10.37 km. The smoke has a more homoge-
+neous particle size distribution and a lower concentration at
+high altitude. Furthermore, the concentration of smoke parti-
+cles is signiﬁcantly lower at the boundary.
+5.1.3
+Dust aerosol
+Atmospheric dust plays a complex role in the climate system
+and contributes to the deterioration of air quality. The ver-
+tical distribution of the particle size distribution is closely
+related to the life cycle of the transport and settlement of
+dust particles. Coarse particles typically settle in close prox-
+imity to the source, whereas ﬁne particles tend to be trans-
+ported over longer distances. Coarse dust particles are more
+likely to converted into CCN or INP, which have an im-
+pact on the Earth’s marine and terrestrial ecosystems. In con-
+trast, ﬁne mode dust particles are more likely to have an ad-
+verse effect on human health (Proestakis et al., 2024). In the
+spring of 2023, Beijing was subjected to a series of dusty
+weather events, the formation of which was caused by the
+high-altitude transport of dust from the deserts and the Gobi
+of Mongolia, which settled in areas surrounding Beijing. In-
+version and analysis of the vertical distribution of dust AMP
+for the one-track data transiting Beijing on 1 March at UTC
+time was selected. In order to invert and analyse the verti-
+cal distribution of dust AMP, a set of data from the tran-
+sit of Beijing on 1 March is selected. The results of the
+dust aerosol proﬁle inversion at low altitude from 0.67 to
+1.05 km are shown in Fig. 10. The effective radius of the
+dust is predominantly in the range of 0.6–0.7 µm, decreas-
+ing abruptly to 0.45 µm at 1 km (a). Surface area concentra-
+tion distribution between 400 and 1000 µm2 cm−3 (b). Vol-
+ume concentrations are mainly distributed between 100 and
+200 µm3 cm−3, with the lowest at the bottom (0.67 km) and
+it is only 80.32 µm3 cm−3 (c). It can be surmised that this
+low-altitude aerosol is predominantly constituted by coarse-
+modelled dust particles, with a signiﬁcant increase in the
+concentration of aerosol clusters at an altitude of 0.7–0.9 km
+and a slight decrease in the size of the particles. Larger dust
+aerosols settle at the bottom of the atmosphere and have a
+relatively low concentration.
+5.1.4
+Marine aerosol
+Marine aerosols are formed by sea fog, which carries sea
+salt and organic matter from the surface of the sea. This pro-
+cess occurs in more than 70 % of the Earth’s oceans. Marine
+aerosols act as CCN and INP over the oceans and are of a
+relatively homogeneous origin. Consequently, their proper-
+ties are not inﬂuenced by the source of emissions but rather
+by relative humidity (Haarig et al., 2017). Data from 13 June
+2023 are selected for inversion, and the results of the vertical
+distribution of marine AMP are shown in Fig. 11. The effec-
+tive radius size of this marine aerosol is mainly distributed
+within the range of 0.8–0.9 µm (a), which is more evenly dis-
+tributed over the vertical distance, with a slight increase in
+the effective radius at 3.7–3.8 km, while at the bottom bound-
+https://doi.org/10.5194/amt-18-7565-2025
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+
+
+7576
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+Figure 9. Smoke aerosol AMP inversion from ACDL data products.
+Figure 10. Dust aerosol AMP inversion from ACDL data products.
+ary, the effective radius decreases from 0.95 to 0.64 µm.
+Surface-area concentrations are predominantly distributed
+between 370 and 500 µm2 cm−3, reaching a maximum of
+517 µm2 cm−3, while at the bottom they decrease sharply
+to below 30 µm2 cm−3 (b). The volume concentrations are
+mainly distributed between 100 and 130 µm3 cm−3, attain-
+ing a maximum of 140 µm3 cm−3, and subsequently declin-
+ing to a value below 9.6 µm3 cm−3 at the lowest height (c). In
+general, the particle size and concentration of marine aerosol
+clusters at this site are uniformly distributed over vertical al-
+titude. As the altitude decreases, the marine aerosol particle
+size decreases signiﬁcantly at the bottom boundary after be-
+coming slightly larger. Following a uniform distribution over
+a distance, the concentration of particles declines gradually
+at the base of the marine aerosol.
+5.2
+Comparison
+In order to verify the inversion results of ACDL, the aerosol
+effective radius results obtained from the inversion are com-
+pared with the effective radii of four typical aerosols given
+by LIVAS (Amiridis et al., 2015) and CALIPSO (Omar et
+al., 2009, 2005). ACDL presents the inverse result of the pro-
+ﬁle, reﬂecting microphysical properties in the vertical struc-
+ture, whereas both LIVAS and CALIPSO give the mean
+value. The mean effective radius of the ACDL inversions
+is thus calculated, along with the standard deviations. It is
+important to highlight that there are inherent discrepancies
+between models that assess aerosol particle parameters and
+the actual spatial and temporal distributions. In this compari-
+son, we are examining the general trends rather than the pre-
+cise values of the microphysical properties derived for vari-
+ous types of aerosols. And the comparison results are shown
+in Fig. 12. For urban aerosol, effective radius is 0.28 µm
+from LIVAS and 0.26 µm from CALIPSO, while retrieved re-
+sults from ACDL is 0.47 ± 0.127 µm. For smoke aerosol, the
+effective radius results are 0.26, 0.36, and 0.57 ± 0.065 µm
+from LIVAS, CALIPSO, and ACDL, respectively. The effec-
+tive radius for dust is 0.65 µm from LIVAS, 0.36 µm from
+CALIPSO and 0.61 ± 0.075 µm from ACDL. The results for
+marine aerosol are 0.75, 0.93, and 0.83 ± 0.083 µm, respec-
+tively. Figure 12 shows that the effective radius of urban
+aerosols and smoke derived from the ACDL inversion are
+sight larger than the values given by CALIPSO and LIVAS.
+This is because both urban and smoke aerosols are character-
+ized by the dominance of ﬁne-mode particles, as indicated
+by the aerosol volume distributions from Omar et al. and
+the LIVAS climatology. In this study, the retrieval is per-
+formed based on a wavelength combination of 532, 1064,
+and 1572 nm. Compared with conventional combinations in-
+cluded 355 nm, which exhibits stronger scattering sensitiv-
+ity to smaller aerosol particles for retrievals, with extinction
+and backscatter efﬁciency peaks at ∼0.48 and ∼0.92 µm, re-
+spectively (Di et al., 2018; Whiteman et al., 2018), our con-
+ﬁguration provides reduced sensitivity to ﬁne mode particles.
+As a result, the absence of the 355 nm channel may lead to
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+https://doi.org/10.5194/amt-18-7565-2025
+
+
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+7577
+Figure 11. Marine aerosol AMP inversion from ACDL data products.
+an underestimation of the relative contribution of ﬁne-mode
+particles and a slight shift of the reconstructed distribution
+toward larger radius, resulting larger discrepancies in effec-
+tive radius for urban and smoke aerosols. In addition, for dust
+aerosols, the inversion results from ACDL are in good agree-
+ment with LIVAS. CALIPSO model gives a higher propor-
+tion of ﬁne-mode particles in the dust aerosol distribution,
+resulting in a slightly smaller than the remaining two data
+sets. With regard to marine aerosols, the radius results ob-
+tained from the ACDL inversion are in close agreement with
+the values provided by CALIPSO and LIVAS, and there is
+a strong degree of consistency among the three datasets. In
+addition, results from ground-based system are also consid-
+ered for comparison. For urban and smoke aerosol, ground-
+based multiwavelength Raman lidar studies have generally
+reported smaller effective radius (Pérez-Ramírez et al., 2021;
+Veselovskii et al., 2015), however, these studies also pointed
+out that processes such as aging during transport and hy-
+groscopic growth can signiﬁcantly increase aerosol particle
+radius, which indicates that our inversion results likely rep-
+resent more aged and mixed aerosol. Studies with ground-
+based lidar measurements provide effective radius for dust
+in the range of ∼0.6–0.9 µm over regions such as Takla-
+makan Desert and West Africa (Hu et al., 2020; Veselovskii
+et al., 2016), and occasionally approaching 1.0 µm, which
+agree well with our results.
+6
+Summary
+In this work, the initial attempt is to derive typical aerosols
+particle size distribution parameters with vertical resolution
+from the ﬁrst spaceborne HSRL lidar observations based on
+ACDL onboard AEMS satellite.
+A simulation is conducted in advance of the experi-
+ment. Unlike the conventional optical data combinations
+(3β + 2α), the input optical data selected for regularization in
+this paper are at ACDL operating wavelengths of 532, 1064,
+and 1572 nm. The simulation demonstrates an improvement
+in inversion accuracy for coarse mode particle without in-
+troducing supplementary a priori constraints. Inevitably, we
+Figure 12. Comparison of ACDL inversion effective radius results
+with CALIPSO and LIVAS.
+lose some information on the ﬁne mode particle. However,
+the inversion error of the overall distribution is acceptable. In
+addition, a sensitivity analysis is carried out, which demon-
+strates that the output AMP remained within a reasonable
+margin of error when the optical data introduced errors in the
+range of ± 20 %.
+We then carried out case studies of the ACDL. We select
+scenarios from ACDL’s aerosol classiﬁcation products such
+as urban pollution, smoke aerosol intrusion from wildﬁres
+into the tropopause, dusty weather, and marine aerosols on
+the sea surface, from which we derive and analyse the micro-
+physical properties of the typical aerosols. Furthermore, the
+credibility of the inversion results is enhanced through com-
+parison of the effective radius with data from the CALIPSO
+and LIVAS. The vertical distribution of aerosol particle size
+parameters in these special weather scenarios is related to
+the radiative properties of aerosols. Long term continuous
+observations will facilitate the assessment of the impact of
+aerosols on climate events and the radiation balance of the
+Earth-atmosphere.
+In future work, we could construct scattering lookup tables
+for different aerosol shapes based on the depolarization ratio
+https://doi.org/10.5194/amt-18-7565-2025
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+
+
+7578
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+data. The next stage of research will also focus on improv-
+ing the quality of inversion for ﬁne mode particles. We look
+forward to further improving the accuracy of data products
+for the derivation of aerosol particle size parameters from
+ACDL.
+Data availability. Data underlying the results presented in this pa-
+per are not publicly available at this time but may be obtained from
+the authors upon reasonable request.
+Author contributions. ZB conceived and designed the regulariza-
+tion algorithms; JH prepared the algorithm for inversion and clas-
+siﬁcation of aerosol optical parameters. ZB wrote the manuscript;
+YX, JL, and WC provided the supervision and participated in the
+scientiﬁc discussion. All the co-authors reviewed and edited the
+manuscript.
+Competing interests. The contact author has declared that none of
+the authors has any competing interests.
+Disclaimer. Publisher’s note: Copernicus Publications remains
+neutral with regard to jurisdictional claims made in the text, pub-
+lished maps, institutional afﬁliations, or any other geographical rep-
+resentation in this paper. While Copernicus Publications makes ev-
+ery effort to include appropriate place names, the ﬁnal responsibil-
+ity lies with the authors. Views expressed in the text are those of the
+authors and do not necessarily reﬂect the views of the publisher.
+Acknowledgements. The authors gratefully acknowledge the sup-
+port from the Integrated Space–Air–Ground Application Demon-
+stration Project for Atmospheric Environment Monitoring Satel-
+lite: Spaceborne Aerosol and Carbon dioxide Detection Lidar
+(ACDL) Integrated Calibration and Data Validation Using Space–
+Air–Ground Observations (F-202412-0070). The authors also ac-
+knowledge the Major Project Engineering Center of State Admin-
+istration of Science, Technology and Industry for National Defence
+and the Shanghai Institute of Satellite Engineering for their support.
+Financial support. This research has been supported by the Shang-
+hai Institute of Satellite Engineering (grant no. F-202412-0070).
+Review statement. This paper was edited by Daniel Perez-Ramirez
+and reviewed by three anonymous referees.
+References
+Amiridis, V., Marinou, E., Tsekeri, A., Wandinger, U., Schwarz, A.,
+Giannakaki, E., Mamouri, R., Kokkalis, P., Binietoglou, I., Solo-
+mos, S., Herekakis, T., Kazadzis, S., Gerasopoulos, E., Proes-
+takis, E., Kottas, M., Balis, D., Papayannis, A., Kontoes, C.,
+Kourtidis, K., Papagiannopoulos, N., Mona, L., Pappalardo, G.,
+Le Rille, O., and Ansmann, A.: LIVAS: a 3-D multi-wavelength
+aerosol/cloud database based on CALIPSO and EARLINET, At-
+mos. Chem. Phys., 15, 7127–7153, https://doi.org/10.5194/acp-
+15-7127-2015, 2015.
+Ansmann, A., Ohneiser, K., Mamouri, R.-E., Knopf, D. A.,
+Veselovskii, I., Baars, H., Engelmann, R., Foth, A., Jimenez,
+C., Seifert, P., and Barja, B.: Tropospheric and stratospheric
+wildﬁre smoke proﬁling with lidar: mass, surface area, CCN,
+and INP retrieval, Atmos. Chem. Phys., 21, 9779–9807,
+https://doi.org/10.5194/acp-21-9779-2021, 2021.
+Chen, W., Liu, J., Hou, X., Zang, H., Ma, X., Wan, Y., and Zhu,
+X.: Lidar Technology for Atmosphere Environment Monitor-
+ing Satellite, Aerospace Shangha (Chinese and English), 40, 13,
+https://doi.org/10.19328/j.cnki.2096-8655.2023.03.002, 2023.
+Chen, W. B., Liu, J. Q., Hou, X., Zang, H. G., Wan, Y., Zhu, X.
+P., Ma, X. H., Chen, D. J., and Li, R.: Spaceborne Aerosol and
+Carbon Dioxide Detection Lidar (ACDL) Status and Progress,
+3rd International Workshop on Space-Based Lidar Remote Sens-
+ing Techniques and Emerging Technologies, Greece, 18–23 June,
+WOS:001265236100009, 97–107, https://doi.org/10.1007/978-
+3-031-53618-2_9, 2024.
+Dai, G., Wu, S., Long, W., Liu, J., Xie, Y., Sun, K., Meng, F.,
+Song, X., Huang, Z., and Chen, W.: Aerosol and cloud data
+processing and optical property retrieval algorithms for the
+spaceborne ACDL/DQ-1, Atmos. Meas. Tech., 17, 1879–1890,
+https://doi.org/10.5194/amt-17-1879-2024, 2024.
+Di, H., Wang, Q., Hua, H., Li, S., Yan, Q., Liu, J., Song, Y., and
+Hua, D.: Aerosol Microphysical Particle Parameter Inversion and
+Error Analysis Based on Remote Sensing Data, Remote Sensing,
+10, 1753, https://doi.org/10.3390/rs10111753, 2018.
+Dong, J., Liu, J., Bi, D., Ma, X., Zhu, X., Zhu, X., and Chen,
+W.: Optimal iodine absorption line applied for spaceborne
+high spectral resolution lidar, Appl. Optics, 57, 5413–5419,
+https://doi.org/10.1364/AO.57.005413, 2018.
+Donovan, D. P. and Carswell, A. I.: Principal component anal-
+ysis applied to multiwavelength lidar aerosol backscatter
+and extinction measurements, Appl. Optics, 36, 9406–9424,
+https://doi.org/10.1364/AO.36.009406, 1997.
+Dubovik, O., Holben, B., Eck, T. F., Smirnov, A., Kauf-
+man, Y. J., King, M. D., Tanré, D., and Slutsker, I.:
+Variability of Absorption and Optical Properties of Key
+Aerosol
+Types
+Observed
+in
+Worldwide
+Locations,
+J.
+Atmos.
+Sci.,
+59,
+590–608,
+https://doi.org/10.1175/1520-
+0469(2002)059<0590:VOAAOP>2.0.CO;2, 2002.
+Fan, C., Chen, C., Liu, J., Xie, Y., Li, K., Zhu, X., Zhang, L.,
+Cao, X., Han, G., Huang, Y., Gu, Q., and Chen, W.: Pre-
+liminary analysis of global column-averaged CO2 concentra-
+tion data from the spaceborne aerosol and carbon dioxide de-
+tection lidar onboard AEMS, Opt. Express, 32, 21870–21886,
+https://doi.org/10.1364/OE.517736, 2024.
+Giles, D. M., Sinyuk, A., Sorokin, M. G., Schafer, J. S., Smirnov,
+A., Slutsker, I., Eck, T. F., Holben, B. N., Lewis, J. R., Campbell,
+J. R., Welton, E. J., Korkin, S. V., and Lyapustin, A. I.: Advance-
+ments in the Aerosol Robotic Network (AERONET) Version 3
+database – automated near-real-time quality control algorithm
+with improved cloud screening for Sun photometer aerosol op-
+tical depth (AOD) measurements, Atmos. Meas. Tech., 12, 169–
+209, https://doi.org/10.5194/amt-12-169-2019, 2019.
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+https://doi.org/10.5194/amt-18-7565-2025
+
+
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+7579
+Haarig, M., Ansmann, A., Gasteiger, J., Kandler, K., Althausen, D.,
+Baars, H., Radenz, M., and Farrell, D. A.: Dry versus wet marine
+particle optical properties: RH dependence of depolarization ra-
+tio, backscatter, and extinction from multiwavelength lidar mea-
+surements during SALTRACE, Atmos. Chem. Phys., 17, 14199–
+14217, https://doi.org/10.5194/acp-17-14199-2017, 2017.
+Hu, J., Wang, X., Zhao, S., Wang, Z., Yang, J., Dai, G., Xie, Y.,
+Zhu, X., Liu, D., Hou, X., Liu, J., and Chen, W.: Spaceborne
+High Spectral Resolution Lidar for Atmospheric Aerosols and
+Clouds Proﬁles Measurement, Acta Optica Sinica, 43, 1899901,
+https://doi.org/10.3788/AOS231437, 2023.
+Hu, Q., Wang, H., Goloub, P., Li, Z., Veselovskii, I., Podvin, T.,
+Li, K., and Korenskiy, M.: The characterization of Taklamakan
+dust properties using a multiwavelength Raman polarization li-
+dar in Kashi, China, Atmos. Chem. Phys., 20, 13817–13834,
+https://doi.org/10.5194/acp-20-13817-2020, 2020.
+Hunt, W. H., Winker, D. M., Vaughan, M. A., Powell, K. A., Lucker,
+P. L., and Weimer, C.: CALIPSO Lidar Description and Per-
+formance Assessment, J. Atmos. Ocean. Tech., 26, 1214–1228,
+https://doi.org/10.1175/2009JTECHA1223.1, 2009.
+IPCC: Climate change 2007: Synthesis Report. Contribution of
+Working Group I, II and III to the Fourth Assessment Report of
+the Intergovernmental Panel on Climate Change, IPCC, Geneva,
+Switzerland, 104 pp., ISBN 92-9169-122-4, 2007.
+IPCC: Climate Change 2013: The Physical Science Basis. Contri-
+bution of Working Group I to the Fifth Assessment Report of the
+Intergovernmental Panel on Climate Change, Cambridge Uni-
+versity Press, Cambridge, United Kingdom and New York, NY,
+USA, 1535 pp., ISBN 978-1-107-05799-1, 2013.
+Jain, P., Barber, Q. E., Taylor, S. W., Whitman, E., Castellanos
+Acuna, D., Boulanger, Y., Chavardès, R. D., Chen, J., Engle-
+ﬁeld, P., Flannigan, M., Girardin, M. P., Hanes, C. C., Lit-
+tle, J., Morrison, K., Skakun, R. S., Thompson, D. K., Wang,
+X., and Parisien, M.-A.: Drivers and Impacts of the Record-
+Breaking 2023 Wildﬁre Season in Canada, Nat. Commun., 15,
+6764, https://doi.org/10.1038/s41467-024-51154-7, 2024.
+Kim, M.-H., Omar, A. H., Tackett, J. L., Vaughan, M. A., Winker,
+D. M., Trepte, C. R., Hu, Y., Liu, Z., Poole, L. R., Pitts, M. C.,
+Kar, J., and Magill, B. E.: The CALIPSO version 4 automated
+aerosol classiﬁcation and lidar ratio selection algorithm, At-
+mos. Meas. Tech., 11, 6107–6135, https://doi.org/10.5194/amt-
+11-6107-2018, 2018.
+Kolgotin, A., Müller, D., Korenskiy, M., and Veselovskii, I.: ORA-
+CLES Campaign, September 2016: Inversion of HSRL-2 Obser-
+vations with Regularization Algorithm into Particle Microphysi-
+cal Parameters and Comparison to Airborne In-Situ Data, Atmo-
+sphere, 14, 1661, https://doi.org/10.3390/atmos14111661, 2023.
+Li, S. W., Di, H. G., Zhang, X. Q., Xin, W. H., Zeng, N., Ma, H., Li,
+Y., and Hua, D. X.: Retrieval of aerosol microphysical parame-
+ters based on a few optical parameters from lidar, Microw. Opt.
+Techn. Let., 65, 1065–1072, https://doi.org/10.1002/mop.33131,
+2023.
+Liu, Q., Huang, Z., Liu, J., Chen, W., Dong, Q., Wu, S., Dai, G.,
+Li, M., Li, W., Li, Z., Song, X., and Xie, Y.: Validation of initial
+observation from the ﬁrst spaceborne high-spectral-resolution li-
+dar with a ground-based lidar network, Atmos. Meas. Tech., 17,
+1403–1417, https://doi.org/10.5194/amt-17-1403-2024, 2024.
+Liu, Z., Hunt, W., Vaughan, M., Hostetler, C., McGill, M., Powell,
+K., Winker, D., and Hu, Y.: Estimating random errors due to shot
+noise in backscatter lidar observations, Appl. Optics, 45, 4437–
+4447, https://doi.org/10.1364/AO.45.004437, 2006.
+Mao, J., Zhang, J., and Wang, M.: Summary comment on research
+of atmospheric aerosl in China, Acta Meteorol. Sin., 60, 625–
+634, 2002.
+Müller, D., Wandinger, U., and Ansmann, A.: Microphysical parti-
+cle parameters from extinction and backscatter lidar data by in-
+version with regularization: theory, Appl. Optics, 38, 2346–2357,
+https://doi.org/10.1364/AO.38.002346, 1999.
+Müller,
+D.,
+Chemyakin,
+E.,
+Kolgotin,
+A.,
+Ferrare,
+R.
+A.,
+Hostetler, C. A., and Romanov, A.: Automated, unsuper-
+vised inversion of multiwavelength lidar data with TiARA:
+assessment of retrieval performance of microphysical param-
+eters using simulated data, Appl. Optics, 58, 4981–5008,
+https://doi.org/10.1364/AO.58.004981, 2019.
+Omar, A. H., Won, J.-G., Winker, D. M., Yoon, S.-C., Dubovik,
+O., and McCormick, M. P.: Development of global aerosol
+models using cluster analysis of Aerosol Robotic Network
+(AERONET) measurements, J. Geophys. Res., 110, D10S14,
+https://doi.org/10.1029/2004JD004874, 2005.
+Omar, A. H., Winker, D. M., Vaughan, M. A., Hu, Y., Trepte,
+C. R., Ferrare, R. A., Lee, K.-P., Hostetler, C. A., Kit-
+taka, C., Rogers, R. R., Kuehn, R. E., and Liu, Z.: The
+CALIPSO Automated Aerosol Classiﬁcation and Lidar Ratio
+Selection Algorithm, J. Atmos. Ocean. Tech., 26, 1994–2014,
+https://doi.org/10.1175/2009JTECHA1231.1, 2009.
+Patel, P. N., Jiang, J. H., Gautam, R., Gadhavi, H., Kalash-
+nikova, O., Garay, M. J., Gao, L., Xu, F., and Omar, A.: A re-
+mote sensing algorithm for vertically resolved cloud conden-
+sation nuclei number concentrations from airborne and space-
+borne lidar observations, Atmos. Chem. Phys., 24, 2861–2883,
+https://doi.org/10.5194/acp-24-2861-2024, 2024.
+Pérez-Ramírez, D., Whiteman, D. N., Veselovskii, I., Kolgotin, A.,
+Korenskiy, M., and Alados-Arboledas, L.: Effects of system-
+atic and random errors on the retrieval of particle microphysical
+properties from multiwavelength lidar measurements using in-
+version with regularization, Atmos. Meas. Tech., 6, 3039–3054,
+https://doi.org/10.5194/amt-6-3039-2013, 2013.
+Pérez-Ramírez, D., Whiteman, D. N., Veselovskii, I., Colarco,
+P., Korenski, M., and da Silva, A.: Retrievals of aerosol sin-
+gle scattering albedo by multiwavelength lidar measurements:
+Evaluations with NASA Langley HSRL-2 during discover-
+AQ ﬁeld campaigns, Remote Sens. Environ., 222, 144–164,
+https://doi.org/10.1016/j.rse.2018.12.022, 2019.
+Pérez-Ramírez, D., Whiteman, D. N., Veselovskii, I., Korenski,
+M., Colarco, P. R., and da Silva, A. M.: Optimized proﬁle
+retrievals of aerosol microphysical properties from simulated
+spaceborne multiwavelength Lidar, J. Quant. Spectrosc. Ra., 246,
+https://doi.org/10.1016/j.jqsrt.2020.106932, 2020.
+Pérez-Ramírez, D., Whiteman, D. N., Veselovskii, I., Ferrare, R.,
+Titos, G., Granados-Muñoz, M. J., Sánchez-Hernández, G., and
+Navas-Guzmán, F.: Spatiotemporal changes in aerosol proper-
+ties by hygroscopic growth and impacts on radiative forcing
+and heating rates during DISCOVER-AQ 2011, Atmos. Chem.
+Phys., 21, 12021–12048, https://doi.org/10.5194/acp-21-12021-
+2021, 2021.
+Proestakis, E., Gkikas, A., Georgiou, T., Kampouri, A., Drakaki,
+E., Ryder, C. L., Marenco, F., Marinou, E., and Amiridis, V.:
+A near-global multiyear climate data record of the ﬁne-mode
+https://doi.org/10.5194/amt-18-7565-2025
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+
+
+7580
+Z. Bi et al.: Retrievals of AMP from spaceborne ACDL
+and coarse-mode components of atmospheric pure dust, At-
+mos. Meas. Tech., 17, 3625–3667, https://doi.org/10.5194/amt-
+17-3625-2024, 2024.
+Veselovskii, I., Kolgotin, A., Griaznov, V., Müller, D., Franke, K.,
+and Whiteman, D. N.: Inversion of multiwavelength Raman li-
+dar data for retrieval of bimodal aerosol size distribution, Appl.
+Optics, 43, 1180–1195, https://doi.org/10.1364/AO.43.001180,
+2004.
+Veselovskii, I., Kolgotin, A., Griaznov, V., Müller, D., Wandinger,
+U., and Whiteman, D. N.: Inversion with regularization for
+the retrieval of tropospheric aerosol parameters from mul-
+tiwavelength lidar sounding, Appl. Optics, 41, 3685–3699,
+https://doi.org/10.1364/AO.41.003685, 2002.
+Veselovskii, I., Dubovik, O., Kolgotin, A., Korenskiy, M., White-
+man, D. N., Allakhverdiev, K., and Huseyinoglu, F.: Linear
+estimation of particle bulk parameters from multi-wavelength
+lidar measurements, Atmos. Meas. Tech., 5, 1135–1145,
+https://doi.org/10.5194/amt-5-1135-2012, 2012.
+Veselovskii, I., Dubovik, O., Kolgotin, A., Lapyonok, T., Di Giro-
+lamo, P., Summa, D., Whiteman, D. N., Mishchenko, M.,
+and Tanré, D.: Application of randomly oriented spheroids
+for retrieval of dust particle parameters from multiwave-
+length lidar measurements, J. Geophys. Res., 115, D21203,
+https://doi.org/10.1029/2010JD014139, 2010.
+Veselovskii, I., Whiteman, D. N., Korenskiy, M., Suvorina, A., Kol-
+gotin, A., Lyapustin, A., Wang, Y., Chin, M., Bian, H., Kucsera,
+T. L., Pérez-Ramírez, D., and Holben, B.: Characterization of
+forest ﬁre smoke event near Washington, DC in summer 2013
+with multi-wavelength lidar, Atmos. Chem. Phys., 15, 1647–
+1660, https://doi.org/10.5194/acp-15-1647-2015, 2015.
+Veselovskii, I., Goloub, P., Podvin, T., Bovchaliuk, V., Derimian, Y.,
+Augustin, P., Fourmentin, M., Tanre, D., Korenskiy, M., White-
+man, D. N., Diallo, A., Ndiaye, T., Kolgotin, A., and Dubovik,
+O.: Retrieval of optical and physical properties of African dust
+from multiwavelength Raman lidar measurements during the
+SHADOW campaign in Senegal, Atmos. Chem. Phys., 16, 7013–
+7028, https://doi.org/10.5194/acp-16-7013-2016, 2016.
+Wang, N., Xiao, D., Veselovskii, I., Wang, Y., Russell, L. M.,
+Zhao, C., Guo, J., Li, C., Gross, S., Liu, X., Ni, X., Tan, L.,
+Liu, Y., Zhang, K., Tong, Y., Wu, L., Chen, F., Wang, B.,
+Liu, C., Chen, W., and Liu, D.: This is FAST: multivariate
+Full-permutAtion based Stochastic foresT method–improving
+the retrieval of ﬁne-mode aerosol microphysical properties with
+multi-wavelength lidar, Remote Sens. Environ., 280, 113226,
+https://doi.org/10.1016/j.rse.2022.113226, 2022.
+Whiteman,
+D.
+N.,
+Pérez-Ramírez,
+D.,
+Veselovskii,
+I.,
+Co-
+larco, P., and Buchard, V.: Retrievals of aerosol micro-
+physics from simulations of spaceborne multiwavelength li-
+dar measurements, J. Quant. Spectrosc. Ra., 205, 27–39,
+https://doi.org/10.1016/j.jqsrt.2017.09.009, 2018.
+Winker, D. M., Vaughan, M. A., Omar, A., Hu, Y., Pow-
+ell, K. A., Liu, Z., Hunt, W. H., and Young, S. A.:
+Overview of the CALIPSO Mission and CALIOP Data Pro-
+cessing Algorithms, J. Atmos. Ocean. Tech., 26, 2310–2323,
+https://doi.org/10.1175/2009JTECHA1281.1, 2009.
+Yan, Q., Di, H., Zhao, J., Wen, X., Wang, Y., Song, Y., and
+Hua, D.: Improved algorithm of aerosol particle size distribu-
+tion based on remote sensing data, Appl. Optics, 58, 8075–8082,
+https://doi.org/10.1364/ao.58.008075, 2019.
+Zhu, Y., Yang, J., Zhang, X., Liu, J., Zhu, X., Zang, H., Xia, T.,
+Fan, C., Chen, X., Sun, Y., Hou, X., and Chen, W.: Performance
+Improvement of Spaceborne Carbon Dioxide Detection IPDA
+LIDAR Using Linearty Optimized Ampliﬁer of Photo-Detector,
+Remote Sens., 13, 2007, https://doi.org/10.3390/rs13102007,
+2021.
+Atmos. Meas. Tech., 18, 7565–7580, 2025
+https://doi.org/10.5194/amt-18-7565-2025

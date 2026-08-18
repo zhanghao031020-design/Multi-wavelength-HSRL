@@ -1,0 +1,157 @@
+[
+ {
+  "title": "Aerosol Typing from Linear estimations for the Analytical Separation (ATLAS) of complex aerosol mixtures and improved identification of microphysical parameters from multiwavelength lidar data, part 2: case studies",
+  "title_norm": "aerosol typing from linear estimations for the analytical separation atlas of co",
+  "abstract": "We developed a new methodology for the improved identification of particle microphysical parameters (PMPs) from multiwavelength lidar measurements. The underlying problem is underdetermined and relates to the class of ill-posed problems. In this study, we apply our new methodology to lidar measurements. We investigate how results obtained for typical aerosol mixtures (AMs) in the atmosphere can be improved if information about aerosol types and the number of aerosol types in such an AM is available. We have developed a methodology of Aerosol Typing from Linear estimations for the Analytical Separation (ATLAS) of complex aerosol mixtures in the first part of our study. ATLAS allows us to decompose a complex AM into individual aerosol types in terms of optical data measured by lidar. Optical data derived for individual aerosol types are then separately considered and inverted into PMPs with our automated unsupervised data-inversion methodology TiARA (Tikhonov Advanced Regularization Algorithm). We apply our new two-stage (ATLAS–TiARA) synergetic methodology to three lidar-measurement cases corresponding to two-, three-, and four-component AMs. The measurements we use for this study were carried out in the frameworks of the ORACLES-2016 and SHADOW field campaigns and lidar observations at the University of Lille (France), respectively. Results of the new methodology agree with results obtained with data collected by in situ instruments during the ORACLES-2016 campaign. Deviations of number concentration and single-scattering albedo at 532 nm retrieved with the new methodology from respective in situ measurements do not exceed 25% and 0.05, respectively. We find both fine- and coarse-mode particles from all three measurement cases. Fine-mode particles are represented by urban and smoke (haze), whereas coarse-mode particles can be attributed to dust, marine, and pollen aerosols. In summary, the methodology allows us to obtain a more detailed insight into microphysical particle properties.",
+  "year": 2024,
+  "venue": "Journal of the Optical Society of America A",
+  "authors": [
+   "Alexei Kolgotin",
+   "D. Mueller",
+   "Philippe Goloub",
+   "Qiaoyun Hu",
+   "Thierry Podvin",
+   "Xuan Wang"
+  ],
+  "citations": 4,
+  "source": "openalex",
+  "source_id": "W4405318141",
+  "doi": "10.1364/josaa.537287",
+  "arxiv_id": null,
+  "paper_url": "https://openalex.org/W4405318141",
+  "published_iso": "2024-12-12",
+  "oa_field": "Environmental Science",
+  "semantic_recall": true,
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Direct Inversion for Bidimensional Distributions of Aerosol Characteristics",
+  "title_norm": "direct inversion for bidimensional distributions of aerosol characteristics",
+  "abstract": "",
+  "year": 2025,
+  "venue": "SSRN Electronic Journal",
+  "authors": [
+   "Timothy A. Sipkens",
+   "Joel C. Corbin"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W4409106213",
+  "doi": "10.2139/ssrn.5203085",
+  "arxiv_id": null,
+  "paper_url": "https://openalex.org/W4409106213",
+  "published_iso": "2025-01-01",
+  "oa_field": "Environmental Science",
+  "semantic_recall": true,
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Retrieval of microphysical properties of dust aerosols from extinction, backscattering and depolarization lidar measurements using various particle scattering models",
+  "title_norm": "retrieval of microphysical properties of dust aerosols from extinction backscatt",
+  "abstract": "Abstract. Mineral dust is a key atmospheric aerosol agent that impacts the radiation budget and plays a significant role in cloud formation. However, studies on retrieving height-resolved microphysical properties of dust aerosols, which are crucial for understanding dust evolution, transport processes, and radiative effects, from lidar measurements are still insufficient. Here, we retrieve dust aerosol microphysical properties, including the volume size distribution (VSD), total volume concentration (Vt), effective radius (reff), complex refractive index (CRI), and single-scattering albedo (SSA), from spectral extinction (α), backscattering (β), and depolarization (δ) lidar measurements. We evaluate the performance of three particle scattering models, namely the spherical, spheroidal, and irregular–hexahedral (IH) models, in terms of mimicking dust optical properties and deriving retrieval results when different measurement combinations are inverted. Both simulations and inversions of real lidar measurements confirm the superiority of the IH model and the significance of spectral depolarization measurements to improve the retrieval accuracy. An increase in discrepancy in depolarization ratio produced by the IH and spheroid models is observed for reff&gt;0.5 µm, resulting in larger retrieval difference between the two non-spherical models after the inclusion of 3δ. Comparisons of the real case retrievals with Aerosol Robotic Network (AERONET) retrievals and previous in situ results indicate relatively smaller reff and larger SSA derived from the lidar retrievals. A discussion of the possible reasons is presented.",
+  "year": 2025,
+  "venue": "Atmospheric chemistry and physics",
+  "authors": [
+   "Yuyang Chang",
+   "Qiaoyun Hu",
+   "Philippe Goloub",
+   "Thierry Podvin",
+   "Igor Veselovskii",
+   "Fabrice Ducos"
+  ],
+  "citations": 8,
+  "source": "openalex",
+  "source_id": "W4412006535",
+  "doi": "10.5194/acp-25-6787-2025",
+  "arxiv_id": null,
+  "paper_url": "https://acp.copernicus.org/articles/25/6787/2025/acp-25-6787-2025.pdf",
+  "published_iso": "2025-07-03",
+  "oa_field": "Environmental Science",
+  "semantic_recall": true,
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "The Profiles of Aerosol Microphysical Properties and PM2.5 Mass Concentration Retrieve Based on HSRL",
+  "title_norm": "the profiles of aerosol microphysical properties and pm2 5 mass concentration re",
+  "abstract": "Abstract High Spectral Resolution Lidar (HSRL) is a powerful tool for retrieving aerosol microphysical properties. This paper proposes a modified algorithm based on Look-Up Table (LUT) that enhances inversion stability and accuracy for fine-mode aerosols, particularly in lidar configurations such as 3β+2α, 3β+1α and 2β+1α. Compared to conventional methods, the proposed algorithm significantly reduces retrieval errors, especially for non-grid data, and improves robustness by mitigating ill-posedness. Furthermore, this study extends the application of retrieved aerosol microphysical properties to estimate PM2.5 mass concentration profiles, providing a novel approach for deriving PM2.5 vertical distributions from HSRL measurements. The PM2.5 mass concentration is obtained by integrating the volume concentration of particles with diameters below 2.5 μm and applying an assumed aerosol density. Validation using ground-based lidar networks and monitoring stations demonstrates that the 3β+2α configuration achieves high consistency with ground-truth PM2.5 measurements. These results highlight the potential of HSRL in air quality monitoring and address the research gap in PM2.5 vertical distribution inversion.",
+  "year": 2025,
+  "venue": "Journal of Physics Conference Series",
+  "authors": [
+   "Zeyu Zhou",
+   "Yingying Ma",
+   "Zhenping Yin",
+   "Shikuan Jin",
+   "Wei Gong"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W4412526521",
+  "doi": "10.1088/1742-6596/3055/1/012040",
+  "arxiv_id": null,
+  "paper_url": "https://openalex.org/W4412526521",
+  "published_iso": "2025-07-01",
+  "oa_field": "Environmental Science",
+  "semantic_recall": true,
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "A Bayesian approach for the retrieval of atmospheric particle properties from lidar data with uncertainty quantification",
+  "title_norm": "a bayesian approach for the retrieval of atmospheric particle properties from li",
+  "abstract": "Abstract We consider the inverse problem of recovering the particle size distribution of atmospheric aerosol from backscattering and extiction coefficients at three wavelengths, as attainable using ground lidar measurements. We set up a Bayesian model composed of a collection of fixed-dimensional models, and devise a sequential Monte Carlo algorithm to sample its posterior distribution, allowing for automated model selection. As the target distribution is a complex, often multimodal distribution, we first assess the degree of reliability of the sampling procedure. We then go on to characterize the ill-posedness in terms of multimodality of the posterior distribution, in order to verify the presence of multiple alternative scenarios that are compatible with the measured data. We finally assess the accuracy of the reconstruction for practical use. Our results show that the proposed approach can successfully retrieve the particle size distribution from lidar data even under complex circumstances, and reliably characterize the uncertainty that inevitably arises due to the nature of the data.",
+  "year": 2025,
+  "venue": "Inverse Problems",
+  "authors": [
+   "Giacomo Varini",
+   "Alessia Sannino",
+   "Antonella Boselli",
+   "Riccardo Damiano",
+   "Alberto Sorrentino"
+  ],
+  "citations": 0,
+  "source": "openalex",
+  "source_id": "W4412463310",
+  "doi": "10.1088/1361-6420/adf003",
+  "arxiv_id": null,
+  "paper_url": "https://openalex.org/W4412463310",
+  "published_iso": "2025-07-15",
+  "oa_field": "Environmental Science",
+  "semantic_recall": true,
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Accurate retrieval of blue-band aerosol optical parameters by a combined Scheimpflug lidar and Raman-Mie lidar system",
+  "title_norm": "accurate retrieval of blue band aerosol optical parameters by a combined scheimp",
+  "abstract": "",
+  "year": 2025,
+  "venue": "Optics & Laser Technology",
+  "authors": [
+   "Xinhong Wang",
+   "Zhihong Zhou",
+   "Huige Di",
+   "Zheng Kong",
+   "Liang Mei"
+  ],
+  "citations": 3,
+  "source": "openalex",
+  "source_id": "W4415447993",
+  "doi": "10.1016/j.optlastec.2025.114122",
+  "arxiv_id": null,
+  "paper_url": "https://openalex.org/W4415447993",
+  "published_iso": "2025-10-23",
+  "oa_field": "Environmental Science",
+  "semantic_recall": true,
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ }
+]

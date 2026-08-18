@@ -1,0 +1,130 @@
+[
+  {
+    "title": "Retrievals of vertically resolved aerosol microphysical particle parameters with regularization from spaceborne Aerosol and Carbon dioxide Detection Lidar (ACDL)",
+    "title_norm": "retrievals of vertically resolved aerosol microphysical particle parameters with",
+    "abstract": "Abstract. Using an improved regularization method, we attempt to derive microphysical parameters (effective radius reff, surface area concentration St, volume concentration Vt) of aerosol particle size distribution directly from the detection results of Aerosol and Carbon dioxide Detection Lidar (ACDL), which is the first spaceborne high spectral resolution lidar (HSRL) based iodine filter. The backscatter and extinction coefficients at 532, 1064, and 1572 nm are adopted for regularization algorithm. Preliminary simulations for different aerosol types with monomodal and bimodal lognormal size distributions demonstrate the algorithm performance of the 3α + 3β optical data combination. For monomodal aerosols, the retrieval errors are constrained within 15 % for reff, 30 % for St, and 35 % for Vt. In bimodal cases, errors increase to 18 %–35 % for reff, 35 % for St, and up to 60 % for Vt. Sensitivity analysis confirms that systematic errors of ±20 % in input optical data induce parameter uncertainties below 60 %. Case studies reveal four typical aerosols profiles: urban (reff ∼ 0.47 µm), smoke (reff ∼ 0.57 µm), dust (reff ∼ 0.61 µm), and marine (reff ∼ 0.83 µm). The inversion reff is compared with CALIPSO and LIVAS, which confirms high consistency for marine and dust, while urban and smoke retrievals show slightly larger. The inclusion of 1572 nm significantly enhances coarse-mode retrieval accuracy. The error statistics of the simulations and the actual comparison results show that the proposed inversion algorithm can reliably derive the particle size distribution parameters from the spaceborne multi-wavelength lidar ACDL. This work provides preliminary validation of ACDL's capability to retrieve vertically resolved global aerosol microphysical characterization.",
+    "tldr": "",
+    "year": 2025,
+    "venue": "Atmospheric Measurement Techniques",
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "authors": [
+      "Ziyu Bi",
+      "Jianbo Hu",
+      "Yuan Xie",
+      "D. Bi",
+      "Xiaopeng Zhu",
+      "Jiqiao Liu"
+    ],
+    "citations": 0,
+    "source": "semanticscholar",
+    "source_id": "21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+    "paper_id": "semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+    "doi": "10.5194/amt-18-7565-2025",
+    "arxiv_id": "",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.5194/amt-18-7565-2025",
+    "published_iso": "2025-12-12",
+    "from_query": [
+      "three wavelength lidar aerosol microphysical inversion identifiability"
+    ],
+    "year_month": "2025-12",
+    "retrieved_via": "semanticscholar",
+    "relevance": "core"
+  },
+  {
+    "title": "Retrieval of microphysical properties of dust aerosols from extinction, backscattering and depolarization lidar measurements using various particle scattering models",
+    "title_norm": "retrieval of microphysical properties of dust aerosols from extinction backscatt",
+    "abstract": "Abstract. Mineral dust is a key atmospheric aerosol agent that impacts the radiation budget and plays a significant role in cloud formation. However, studies on retrieving height-resolved microphysical properties of dust aerosols, which are crucial for understanding dust evolution, transport processes, and radiative effects, from lidar measurements are still insufficient. Here, we retrieve dust aerosol microphysical properties, including the volume size distribution (VSD), total volume concentration (Vt), effective radius (reff), complex refractive index (CRI), and single-scattering albedo (SSA), from spectral extinction (α), backscattering (β), and depolarization (δ) lidar measurements. We evaluate the performance of three particle scattering models, namely the spherical, spheroidal, and irregular–hexahedral (IH) models, in terms of mimicking dust optical properties and deriving retrieval results when different measurement combinations are inverted. Both simulations and inversions of real lidar measurements confirm the superiority of the IH model and the significance of spectral depolarization measurements to improve the retrieval accuracy. An increase in discrepancy in depolarization ratio produced by the IH and spheroid models is observed for reff>0.5 µm, resulting in larger retrieval difference between the two non-spherical models after the inclusion of 3δ. Comparisons of the real case retrievals with Aerosol Robotic Network (AERONET) retrievals and previous in situ results indicate relatively smaller reff and larger SSA derived from the lidar retrievals. A discussion of the possible reasons is presented.\n",
+    "tldr": "",
+    "year": 2025,
+    "venue": "Atmospheric Chemistry and Physics",
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "authors": [
+      "Yuyang Chang",
+      "Qiaoyun Hu",
+      "P. Goloub",
+      "T. Podvin",
+      "I. Veselovskii",
+      "F. Ducos"
+    ],
+    "citations": 11,
+    "source": "semanticscholar",
+    "source_id": "4da7612bdd6f94e88cd0dced93dbf12e730994b0",
+    "paper_id": "semanticscholar:4da7612bdd6f94e88cd0dced93dbf12e730994b0",
+    "doi": "10.5194/acp-25-6787-2025",
+    "arxiv_id": "",
+    "dblp_key": "",
+    "paper_url": "https://acp.copernicus.org/articles/25/6787/2025/acp-25-6787-2025.pdf",
+    "published_iso": "2025-07-03",
+    "from_query": [
+      "three wavelength lidar aerosol microphysical inversion identifiability"
+    ],
+    "year_month": "2025-07",
+    "retrieved_via": "semanticscholar",
+    "relevance": "core"
+  },
+  {
+    "title": "Model of Randomly Oriented Spheroids for the Retrieval of Non-Spherical Particle Microphysical Parameters from 3β + 2α + 3δ Lidar Measurements, Part 1: Structure and Analysis of the Information Content of a Central Spheroid Look-Up Table",
+    "title_norm": "model of randomly oriented spheroids for the retrieval of non spherical particle",
+    "abstract": "We developed a reference look-up table (RLUT) of particles of spheroidal shape. This RLUT will be used in our lidar-data inversion algorithm we have developed in the past 25 years for the retrieval of microphysical parameters of non-spherical particles from 3β + 2α + 3δ optical datasets measured with Raman/HSRL lidar. The optical datasets are described by particle backscatter coefficients (β) at three wavelengths λ = 355, 532, and 1064 nm, particle extinction coefficients (α) at two wavelengths λ = 355 and 532 nm, and particle linear depolarization ratios (PLDRs, δ) at three wavelengths λ = 355, 532, and 1064 nm. The RLUT contains 64,032 synthetic 3β + 2α + 3δ—datasets calculated on the basis of a light-scattering model of randomly oriented spheroids and spheroid particle size distributions described by different particle complex refractive indices (CRIs) and lognormal functions with different Gauss parameters such as mean radius (μ) and standard deviation (σ). We investigate major features of the RLUT such as information content encoded in the 3β + 2α + 3δ datasets, conditionality, determinacy and the sensitivity of the retrievals to the underlying measurement errors. We find that major features of the sphere and spheroid RLUTs are similar; however, extra information is encoded in the PLDRs. The PLDR spectrum on the domain λ ∈ [355; 1064] μm contains significant information about the size of spheroid particles. The analysis of the information content is more productive if we use the cross-polarized backscatter-related Ångström exponent (CrPBAE) at the wavelength pairs 355 and 532 nm [β˙⊥(355/532)] and the wavelength pairs 532 and 1064 nm [β˙⊥(532/1064)]. In particular, the cycloid-like behavior of the interdependency β˙⊥(355/532) versus β˙⊥(532/1064), i.e., hysteresis, means that non-spherical particle size changes.",
+    "tldr": "",
+    "year": 2026,
+    "venue": "Remote Sensing",
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "authors": [
+      "Alexei Kolgotin",
+      "Detlef Müller"
+    ],
+    "citations": 1,
+    "source": "semanticscholar",
+    "source_id": "3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d",
+    "paper_id": "semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d",
+    "doi": "10.3390/rs18101595",
+    "arxiv_id": "",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.3390/rs18101595",
+    "published_iso": "2026-05-16",
+    "from_query": [
+      "three wavelength lidar aerosol microphysical inversion identifiability"
+    ],
+    "year_month": "2026-05",
+    "retrieved_via": "semanticscholar",
+    "relevance": "core"
+  },
+  {
+    "title": "A Bayesian approach for the retrieval of atmospheric particle properties from lidar data with uncertainty quantification",
+    "title_norm": "a bayesian approach for the retrieval of atmospheric particle properties from li",
+    "abstract": "Abstract We consider the inverse problem of recovering the particle size distribution of atmospheric aerosol from backscattering and extiction coefficients at three wavelengths, as attainable using ground lidar measurements. We set up a Bayesian model composed of a collection of fixed-dimensional models, and devise a sequential Monte Carlo algorithm to sample its posterior distribution, allowing for automated model selection. As the target distribution is a complex, often multimodal distribution, we first assess the degree of reliability of the sampling procedure. We then go on to characterize the ill-posedness in terms of multimodality of the posterior distribution, in order to verify the presence of multiple alternative scenarios that are compatible with the measured data. We finally assess the accuracy of the reconstruction for practical use. Our results show that the proposed approach can successfully retrieve the particle size distribution from lidar data even under complex circumstances, and reliably characterize the uncertainty that inevitably arises due to the nature of the data.",
+    "year": 2025,
+    "venue": "Inverse Problems",
+    "authors": [
+      "Giacomo Varini",
+      "Alessia Sannino",
+      "Antonella Boselli",
+      "Riccardo Damiano",
+      "Alberto Sorrentino"
+    ],
+    "citations": 0,
+    "source": "openalex",
+    "source_id": "W4412463310",
+    "doi": "10.1088/1361-6420/adf003",
+    "arxiv_id": null,
+    "paper_url": "https://openalex.org/W4412463310",
+    "published_iso": "2025-07-15",
+    "oa_field": "Environmental Science",
+    "semantic_recall": true,
+    "from_query": [
+      "three wavelength lidar aerosol microphysical inversion identifiability"
+    ],
+    "paper_id": "openalex:W4412463310",
+    "year_month": "2025-07",
+    "retrieved_via": "openalex",
+    "relevance": "core"
+  }
+]

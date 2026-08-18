@@ -1,0 +1,100 @@
+{
+  "gap_closure_reject_check": {
+    "entries": [
+      {
+        "gap": "No retrieved frontier method shows that composition and aerosol water can be separated when two realistic mixtures generate the same single-state multiwavelength HSRL vector; the missing outcome is an experimentally demonstrated increase in inverse-problem distinguishability under model mismatch rather than lower error on an assumed particle family — stakes: instrument builders may spend laser power and receiver complexity on redundant channels, while climate and air-quality users receive apparently precise but composition-biased vertical products.",
+        "main_pattern": "controlled_diagnostic_design",
+        "sub_pattern": "C02 (Design a Confound-Isolating Diagnostic)",
+        "tactical_failure_mode_quoted": "Papers attempting this tactic fail most often when the constructed instrument isolates the confound only inside an artificial regime and never demonstrates that the isolated signal transfers to real deployment conditions. A second recurring shape is circularity: the diagnostic is validated against the same definition, assumption, or system population it was built to interrogate.",
+        "reject_lessons_evaluated": [
+          {
+            "lesson_quoted": "A diagnostic that only re-confirms a shortcut already known in advance, surfacing no previously unmeasurable failure, is read as confirmatory rather than as a contribution.",
+            "candidate_match": "borderline",
+            "reasoning": "Static optical ambiguity and aerosol humidification are known, while the candidate's potentially new measurement is whether a paired RH observation beats an additional static wavelength under the same hardware budget; that counterfactual is present only implicitly in channel optimization and is not yet the headline controlled arm."
+          },
+          {
+            "lesson_quoted": "Validating a synthetic-ground-truth instrument only on synthetic data, without demonstrating that the controlled finding transfers to real-world instances, leaves ecological validity unestablished and undermines the central claim.",
+            "candidate_match": "no",
+            "reasoning": "The proposal includes chamber truth and a field transfer campaign at an ACTRIS/EARLINET supersite with independent in-situ references."
+          },
+          {
+            "lesson_quoted": "Building the instrument around one contested definition of the target property means it cannot independently confirm that the definition is correct, and reviewers flag the resulting circularity.",
+            "candidate_match": "no",
+            "reasoning": "HTDMA, SMPS, nephelometer, and aerosol-mass-spectrometer measurements provide independent truth rather than reusing the retrieval's own definition."
+          },
+          {
+            "lesson_quoted": "Resting an unsupervised evaluation on the unverified premise that the systems under test can reliably judge one another stakes the entire method on an assumption that collapses under scrutiny.",
+            "candidate_match": "no",
+            "reasoning": "No system self-judgment supplies ground truth; external chamber and in-situ instruments do."
+          },
+          {
+            "lesson_quoted": "Pairing a single-task or small-sample instrument with broad capability claims triggers a scope-mismatch rejection, and assembling retrieval or engineering blocks without an isolating scientific insight reads as application rather than research.",
+            "candidate_match": "no",
+            "reasoning": "Claims are scoped to gated aerosol parcels and three primary dry basis families, and the isolating insight is the rank change from a controlled thermodynamic state transition."
+          }
+        ],
+        "verdict": "borderline"
+      }
+    ],
+    "verdict": "borderline",
+    "reasoning": "The sole controlled_diagnostic_design entry is clear on independent truth, real transfer, and scoped claims. The first reject lesson carries weight because the known humidity-growth fact is not itself new; the hardware-counterfactual information gain must become an explicit controlled arm rather than an implicit optimization detail."
+  },
+  "recipe_application_check": {
+    "entries": [
+      {
+        "gap": "No retrieved frontier method shows that composition and aerosol water can be separated when two realistic mixtures generate the same single-state multiwavelength HSRL vector; the missing outcome is an experimentally demonstrated increase in inverse-problem distinguishability under model mismatch rather than lower error on an assumed particle family — stakes: instrument builders may spend laser power and receiver complexity on redundant channels, while climate and air-quality users receive apparently precise but composition-biased vertical products.",
+        "sub_pattern": "C02 (Design a Confound-Isolating Diagnostic)",
+        "tactical_pattern_quoted": "The shared move is to construct a controlled set of evaluation instances in which exactly one named confound is either structurally blocked or independently varied, then report the divergence between apparent and de-confounded performance as the primary result rather than an aggregate leaderboard score. The load-bearing artifact is always the controlled instance set paired with an oracle independent of the system under test.",
+        "instantiation_in_core_mechanism": "Steps 3-4 construct chamber mixture pairs that match within single-state HSRL noise while dry composition is fixed and RH alone is varied, and independent HTDMA/SMPS/nephelometer/AMS instruments provide the oracle; Steps 5-6 report paired-versus-static rank and product errors.",
+        "verdict": "applied"
+      }
+    ],
+    "verdict": "applied",
+    "reasoning": "The mechanism performs C02's distinctive matched-instance, single-confound, independent-oracle move rather than merely citing the parent pattern."
+  },
+  "anti_pattern_check": {
+    "composition_set": [
+      "controlled_diagnostic_design",
+      "heterogeneous_decomposition"
+    ],
+    "matched_pattern_id": null,
+    "required_mitigation_quoted": null,
+    "mitigation_substantively_delivered": "n/a",
+    "reasoning": "The controlled-diagnostic plus decomposition pair is not one of the three documented reject-favored compositions."
+  },
+  "paper_pointed_threat": {
+    "threat_paper_id": "no_threat_found",
+    "threat_source": "n/a",
+    "threat_channel": null,
+    "subsumption_argument": null,
+    "addressable_via": null,
+    "parametric_family_concern": "The pool did not cover the older aerosol hygroscopic-enhancement literature; run a dedicated scoop check for the families 'Raman-lidar aerosol hygroscopic growth factor f(RH)', 'multiwavelength lidar hygroscopicity retrieval', and 'humidified nephelometer/HTDMA optical closure' before hardware investment."
+  },
+  "falsification_structure_check": {
+    "minimal_experiment_named": "yes",
+    "outcome_metric_named": "yes",
+    "load_bearing_variable": "I_pair, the whitened paired-Jacobian smallest singular value",
+    "negative_control_target": "outcome_metric",
+    "numeric_bar_provenance": "none",
+    "verdict": "sound",
+    "reasoning": "The chamber-plus-field procedure names kappa RMSE and dry-extinction MAE with decreasing direction, and RH/pair permutation predicts those downstream errors return toward the static baseline. Numeric content is setup or campaign scale, not an outcome bar."
+  },
+  "blocking_findings_disposition": [],
+  "verdict": "revise",
+  "verdict_layer": "soft_judgment",
+  "verdict_rationale": "C02 is semantically applied and the falsification structure is sound, but gap_closure_reject_check.entries[0] is borderline on the lesson 'A diagnostic that only re-confirms a shortcut already known in advance, surfacing no previously unmeasurable failure, is read as confirmatory rather than as a contribution.' The fix is to make the fixed-budget hardware counterfactual explicit: paired RH information versus one more static wavelength, with the same photon/detector budget; no retrieved paper or collision hit subsumes that mechanism, although the older f(RH) family remains a soft scoop concern.",
+  "revision_targets": [
+    {
+      "scope": "tactical",
+      "field": "core_mechanism",
+      "issue": "gap_closure_reject_check borderline confirmatory-diagnostic lesson",
+      "fix_direction": "Add a pre-registered fixed-hardware-budget counterfactual as the diagnostic's primary comparison: reallocate the same detector count and pulse/throughput budget either to an extra static optical wavelength or to the Raman RH/T paired-state channels, define the information-per-budget divergence, and make clear that this previously unmeasurable channel-utility ordering is the headline result rather than the known fact that aerosols grow with RH."
+    },
+    {
+      "scope": "falsification",
+      "field": "falsification_prediction",
+      "issue": "strengthen-only control required by the confirmatory-diagnostic borderline",
+      "fix_direction": "Keep the existing chamber/field experiment, metrics, I_pair variable, RH-label negative control, and HTDMA positive control verbatim; ADD one equal-budget control arm that reallocates the same detector and photon budget to an additional static wavelength and predicts whether kappa RMSE and dry-extinction MAE remain worse than with the paired RH/T arm."
+    }
+  ]
+}

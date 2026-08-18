@@ -1,0 +1,659 @@
+[
+ {
+  "title": "Treatment of Key Aerosol and Cloud Processes in Earth System Models – Recommendations from the FORCeS Project",
+  "title_norm": "treatment of key aerosol and cloud processes in earth system models recommendati",
+  "abstract": "Uncertainty in estimations of the net contribution of anthropogenic aerosol particles, particularly of aerosol-cloud interactions (ACIs) to the Earth’s radiation budget, limits our ability to understand past and project future climate change. Earth System Models (ESMs) are among the key tools for assessing the magnitude and impacts of changes in various forcing agents on the global climate system. Hence, improving aerosol and cloud descriptions in ESMs is an important way forward to increase the confidence in estimates of climate impacts of aerosol perturbations in the past, present and future. In the framework of the FORCeS project, experimental and theoretical approaches were combined to bridge the current key gaps in the fundamental understanding of essential aerosol and cloud processes and their descriptions in selected European ESMs. Regarding aerosol types and processes, we focused on organic aerosol, particulate nitrate, absorbing aerosols, and ultrafine aerosol sources including new particle formation and growth. In terms of cloud processes, we targeted cloud droplet activation, hydrometeor growth and evaporation, ice formation and multiplication as well as aerosol processing and scavenging by clouds. The selection was made based on the identified knowledge gaps in the scientific understanding of these processes and/or their current representation in ESMs, as well as a novel perturbed parameter ensemble approach to detecting potential structural deficiencies in an ESM. Here, we review the state-of-the-art, outline our approach for arriving at recommendations for improving the representation of key aerosol and cloud processes within ESMs, and then provide such recommendations applicable in models operating at the Earth system scale. The limitations of the recommendations, applicability, as well as alternative approaches and future research directions are discussed. Overall, the findings highlight the need for continuous efforts towards smart ways for representing the aerosol number size distribution as well as consistent representations of key parameters (e.g., liquid water content and cloud droplet number concentration). Furthermore, we provide guidance for future ESM evaluation emphasising, in particular, the need for exploring the consistency of key parameters, process-based (as opposed to parameter-based), and the complementarity of in-situ and remote-sensed measurements for model evaluation.",
+  "year": 2026,
+  "venue": "Tellus B",
+  "authors": [
+   "Ilona Riipinen",
+   "Sini Talvinen",
+   "Anouck Chassaing",
+   "Paraskevi Georgakaki",
+   "Xinyang Li",
+   "Carlos Pérez García-Pando"
+  ],
+  "citations": 4,
+  "source": "openalex",
+  "source_id": "W7119518082",
+  "doi": "10.16993/tellusb.1883",
+  "arxiv_id": null,
+  "paper_url": "https://b.tellusjournals.se/articles/1883/files/695fa57239101.pdf",
+  "published_iso": "2026-01-01",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Quality over Quantity: Organic Compounds Altering the Antarctic Sea Spray Aerosol Concentrations",
+  "title_norm": "quality over quantity organic compounds altering the antarctic sea spray aerosol",
+  "abstract": "The Antarctic coastal zones are among the most biologically productive areas on Earth. The effect of marine microbiota on the emissions of sea spray particles, a critical factor for global climate and clouds, remains an open and actively researched question. Here, by means of in situ ship-borne bubble-bursting SSA production experiments at multiple locations around the Antarctic Peninsula, we show a 2-fold variability in the 10-500 nm size-resolved SSA number concentrations. We observed that the organic chemical composition of seawater (SW) and surface microlayers (SML) clearly impacts SSA number concentrations. SW and SML samples with saccharides, proteins, and N-osmolytes were less efficient at emitting SSA compared with waters rich in biotic material originating from lipids, such as fatty acids and polyols. We found that the dissolved organic carbon (DOC) fraction containing lipid degradation products and polyols indicates higher SSA production. Our results indicate that low concentration organic components, rather than the most abundant classes of biomolecules, influence the ability to be aerosolized, with strong chemical selectivity affecting SSA production.",
+  "year": 2026,
+  "venue": "Environmental Science & Technology",
+  "authors": [
+   "Manuel Dall’Osto",
+   "Matteo Rinaldi",
+   "Marta Estrada",
+   "M. Rivera Vidal",
+   "E. Berdalet",
+   "Ana Sotomayor"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W7118190519",
+  "doi": "10.1021/acs.est.5c07574",
+  "arxiv_id": null,
+  "paper_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.est.5c07574?ref=article_openPDF",
+  "published_iso": "2026-01-05",
+  "oa_field": "Earth and Planetary Sciences",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "A large-scale, multitask, multisensory dataset for climate-aware crop monitoring in the US from 2018–2022",
+  "title_norm": "a large scale multitask multisensory dataset for climate aware crop monitoring i",
+  "abstract": "The escalating challenges of climate change, extreme weather events, and increasing food demand impose a significant strain on global food production. To develop and apply sustainable agriculture practices, farmers and organizations require detailed, timely information about weather, crops, and yields. While efficient agricultural monitoring relies heavily on remote sensing, the existing literature suffers from a notable lack of comprehensive, large-scale crop monitoring datasets. This paper introduces CropClimateX, a novel database built by optimizing location sampling to substantially cover cultivated areas throughout the contiguous United States. The database comprises 15,500 small 12 × 12 km data cubes spanning 1,527 counties. Crucially, each data cube integrates a rich array of multi-source information, including multi-sensor imagery (Sentinel-1/2, Landsat-8, MODIS), weather and extreme events (Daymet, heat/cold waves, and drought monitor maps), and environmental features (soil and terrain characteristics). This comprehensive, integrated dataset is designed to support a wide range of agricultural monitoring tasks, providing a vital resource for advancing research in sustainable farming and crop modeling.",
+  "year": 2026,
+  "venue": "Scientific Data",
+  "authors": [
+   "Aaron Hohl",
+   "Stella Ofori-Ampofo",
+   "Miguel‐Ángel Fernández‐Torres",
+   "Rıdvan Salih Kuzu",
+   "Xiao Xiang Zhu"
+  ],
+  "citations": 3,
+  "source": "openalex",
+  "source_id": "W7124911798",
+  "doi": "10.1038/s41597-026-06611-x",
+  "arxiv_id": null,
+  "paper_url": "https://www.nature.com/articles/s41597-026-06611-x_reference.pdf",
+  "published_iso": "2026-01-20",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "AerChemMIP2 – unraveling the role of reactive gases, aerosol particles, and land use for air quality and climate change in CMIP7",
+  "title_norm": "aerchemmip2 unraveling the role of reactive gases aerosol particles and land use",
+  "abstract": "Abstract. Phase 2 of the Aerosol and Chemistry Model Intercomparison Project (AerChemMIP2) is a registered model intercomparison project (MIP) of the Coupled Model Intercomparison Project phase 7 (CMIP7). The focus of AerChemMIP2 is the quantification of the atmospheric composition, biogeochemical feedbacks, air quality and climate responses to changes in emissions of chemically reactive gases, aerosol particles, and land use. AerChemMIP2 aims to facilitate a better understanding of their relative contributions to changes in atmospheric composition, radiative forcing, and the climate response and feedbacks from the pre-industrial period to the present day and for projected future emission pathways. Some experiments from the first phase of AerChemMIP are requested in the second phase to track changes in the results of CMIP7 compared to phase six of CMIP. New experiments in AerChemMIP2 open scientific opportunities to address knowledge gaps and persistent uncertainties. Specifically, AerChemMIP2 requests experiments (1) to assess the dependence of effective radiative forcing for aerosols on the fidelity of resolved processes and the simulated base climate, (2) to provide first estimates of forcing for hydrogen and individual volatile organic compounds in the context of CMIP, (3) to enable studies on non-linearity in the Earth system response, (4) to understand the response of wild fires to historical forcings, and (5) to quantify the influence of desert dust increases on climate change. AerChemMIP2 further requests variants of the ScenarioMIP-CMIP7 high-end and overshoot scenarios to quantify future responses to policy implementations for air quality management. Diagnostic requests of AerChemMIP2 are made from CMIP7 core experiments to facilitate offline experiments for chemistry and aerosols. The experimental protocol of AerChemMIP2 presented here closely aligns with the CMIP7 core experimental design, and its other registered MIPs. Selected AerChemMIP2 experiments are performed in the Assessment Fast Track (AFT) of CMIP7. Participation of modelling centres in AerChemMIP2 would help to gain new insights for atmospheric composition and implications for air quality in a warming world with rapidly changing emissions.",
+  "year": 2026,
+  "venue": "Geoscientific model development",
+  "authors": [
+   "Stephanie Fiedler",
+   "Fiona M. O’Connor",
+   "Duncan Watson‐Parris",
+   "Robert J. Allen",
+   "W. J. Collins",
+   "Paul T. Griffiths"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W4416673082",
+  "doi": "10.5194/gmd-19-3477-2026",
+  "arxiv_id": null,
+  "paper_url": "https://gmd.copernicus.org/articles/19/3477/2026/gmd-19-3477-2026.pdf",
+  "published_iso": "2026-04-28",
+  "oa_field": "Earth and Planetary Sciences",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "GAIR: Location-aware self-supervised contrastive pre-training with geo-aligned implicit representations",
+  "title_norm": "gair location aware self supervised contrastive pre training with geo aligned im",
+  "abstract": "",
+  "year": 2026,
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "authors": [
+   "Zeping Liu",
+   "Ni Lao",
+   "Zhangyu Wang",
+   "Junfeng Jiao",
+   "Gengchen Mai"
+  ],
+  "citations": 2,
+  "source": "openalex",
+  "source_id": "W4417150304",
+  "doi": "10.1016/j.isprsjprs.2026.04.035",
+  "arxiv_id": null,
+  "paper_url": "https://arxiv.org/pdf/2503.16683",
+  "published_iso": "2026-04-24",
+  "oa_field": "Engineering",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Effectiveness of digital storytelling comics based on a deep learning approach in enhancing environmental awareness among elementary school students",
+  "title_norm": "effectiveness of digital storytelling comics based on a deep learning approach i",
+  "abstract": "Environmental awareness in elementary school students generally still focuses on cognitive knowledge, without being followed by reflective understanding or real behavior in daily life. This condition highlights a gap in environmental education practices, particularly the lack of integration between affective and behavioral aspects, indicating a need for a learning strategy that fosters a meaningful attitude of environmental care. This study examined the effectiveness of immersive digital storytelling comics developed based on a deep learning approach in enhancing environmental awareness among elementary school students. The method used is quasi-experimental with a pretest-posttest design model. The research subjects consisted of 34 grade V students at one of the East Jakarta public elementary schools in the even semester of the 2024/2025 school year. The instrument is in the form of an environmental awareness questionnaire compiled based on indicators of environmental care attitudes, supported by observations and interviews. Data were analyzed descriptively, using paired t-tests, and N-Gain calculations. The results revealed a significant increase in environmental awareness, with the average score increasing from 42.06 (pretest) to 83.09 (posttest), and p&lt;0.001. The N-Gain analysis of 71.40% indicates a high level of improvement. These findings demonstrate that integrating digital storytelling comics with a deep learning pedagogical approach effectively fosters environmental understanding, empathy, and pro-environmental behavior among elementary school students.",
+  "year": 2025,
+  "venue": "Journal of Environment and Sustainability Education",
+  "authors": [
+   "Wirastusrini Tjakrawerdaja",
+   "Firmanul Catur Wıbowo",
+   "Cecep Kustandi",
+   "Beken Arymbekov"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W4417236478",
+  "doi": "10.62672/joease.v3i4.169",
+  "arxiv_id": null,
+  "paper_url": "http://joease.id/index.php/joease/article/download/169/85",
+  "published_iso": "2025-12-01",
+  "oa_field": "Health Professions",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Pollutant-Specific Deep Learning Architectures for Multi-Species Air Quality Bias Correction: Application to NO2 and PM10 in California",
+  "title_norm": "pollutant specific deep learning architectures for multi species air quality bia",
+  "abstract": "Accurate air quality forecasting remains challenging due to persistent biases in chemical transport models. Addressing this challenge, the current study develops pollutant-specific deep learning frameworks that correct systematic errors in the Community Multiscale Air Quality (CMAQ) simulations of nitrogen dioxide (NO2) and coarse particulate matter (PM10) over California. Building upon a previous study on ozone bias correction, a hybrid CNN–Attention–LSTM architecture is adapted, and a weighted Huber loss function is introduced for PM10 to enhance the detection of extreme pollution events through a gated tail-weighting mechanism. Using data from twenty EPA monitoring stations (ten per pollutant) for 2010–2014, the proposed approach achieves substantial performance gains over the CMAQ baseline. For NO2, RMSE decreases by ~51% with an average systematic bias reduction of ~80% and a random error reduction of ~42%. For PM10, RMSE improves by ~49% while the systematic and random errors decrease by ~94% and ~33%, respectively. The PM10 model also shows high consistency with observations (Index of Agreement improvement of ~105%) and a strong ability to capture peak events (F1 score improvement of ~270%), while the NO2 model achieves large gains in explanatory power (R2 improvement averaging ~816%). Both pollutants also demonstrate enhanced temporal agreement between predictions and observations, as confirmed by the Dynamic Time Warping analysis (NO2: ~55%, PM10: ~58%). These results indicate that pollutant-specific loss functions and architectural tuning can significantly improve both accuracy and event sensitivity, offering a transferable framework for bias correction across multiple pollutants and regions.",
+  "year": 2026,
+  "venue": "Forecasting",
+  "authors": [
+   "Ioannis Stergiou",
+   "Nektaria Traka",
+   "Dimitrios Melas",
+   "Efthimios Tagaris",
+   "Rafaella-Eleni P. Sotiropoulou"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W7119505911",
+  "doi": "10.3390/forecast8010005",
+  "arxiv_id": null,
+  "paper_url": "https://www.mdpi.com/2571-9394/8/1/5/pdf?version=1767954231",
+  "published_iso": "2026-01-09",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Electronic cigarettes for smoking cessation",
+  "title_norm": "electronic cigarettes for smoking cessation",
+  "abstract": "RATIONALE: Electronic cigarettes (EC) are handheld electronic vaping devices that produce an aerosol by heating a liquid. People who smoke, healthcare providers, and regulators want to know if EC can help people quit smoking, and if they are safe to use for this purpose. This review update was conducted as part of a living systematic review. OBJECTIVES: To examine the safety, tolerability, and effectiveness of EC for helping people who smoke tobacco achieve long-term smoking abstinence, in comparison to non-nicotine EC, other smoking cessation treatments, and no treatment. SEARCH METHODS: We searched the Cochrane Central Register of Controlled Trials (CENTRAL), MEDLINE, Embase, and PsycINFO to 1 March 2025, reference-checked, and contacted study authors. ELIGIBILITY CRITERIA: We included trials randomising people who smoked to an EC or control condition. We also included uncontrolled intervention studies where all participants received an EC intervention. Studies had to measure an eligible outcome. OUTCOMES: Critical outcomes were abstinence from smoking after at least six months, adverse events (AEs), and serious adverse events (SAEs). Important outcomes were biomarkers, toxicants/carcinogens, and longer-term EC use. RISK OF BIAS: We used the RoB 1 tool to assess risk of bias for each study and GRADE to assess evidence certainty. SYNTHESIS METHODS: We followed standard Cochrane methods for screening and data extraction. Where appropriate, we pooled data using random-effects models to calculate risk ratios (RRs) with 95% confidence intervals (CIs) for dichotomous outcomes. For continuous outcomes, we calculated mean differences with 95% CIs. INCLUDED STUDIES: We included 104 completed studies (14 new to this update), representing 30,366 participants, of which 61 were randomised controlled trials (RCTs). We rated 11 included studies as being at low risk of bias, 70 at high risk (including all non-randomised studies), and the remainder at unclear risk overall. SYNTHESIS OF RESULTS: Nicotine EC result in increased quit rates compared to nicotine replacement therapy (NRT) (high-certainty evidence) (RR 1.55, 95% CI 1.28 to 1.88; I² = 0%; 9 studies, 2703 participants). In absolute terms, this might translate to an additional three quitters per 100 (95% CI 2 to 5 more). The rate of occurrence of AEs is probably similar between groups (moderate-certainty evidence (limited by imprecision)) (RR 1.00, 95% CI 0.73 to 1.37; I² = 58%; 7 studies, 2241 participants). SAEs were rare, and there is insufficient evidence to determine whether rates differ between groups due to very serious imprecision (RR 1.22, 95% CI 0.73 to 2.03; I² = 30%; 8 studies, 2950 participants; low-certainty evidence). Nicotine EC probably result in increased quit rates compared to non-nicotine EC (moderate-certainty evidence, limited by imprecision) (RR 1.34, 95% CI 1.06 to 1.70; I² = 0%; 7 studies, 1918 participants). In absolute terms, this might lead to an additional two quitters per 100 (95% CI 0 to 4 more). There is probably little to no difference in the rate of AEs between these groups (moderate-certainty evidence) (RR 1.01, 95% CI 0.95 to 1.08; I² = 0%; 5 studies, 840 participants). There is insufficient evidence to determine whether rates of SAEs differ between groups, due to very serious imprecision (RR 0.98, 95% CI 0.55 to 1.73; I² = 0%; 10 studies, 1717 participants; low-certainty evidence). Compared to behavioural support only or no support, quit rates may be higher for participants randomised to nicotine EC (low-certainty evidence due to risk of bias) (RR 1.78, 95% CI 1.42 to 2.25; I² = 13%; 11 studies, 6819 participants). In absolute terms, this represents an additional three quitters per 100 (95% CI 2 to 5 more). There was some evidence that (non-serious) AEs may be more common in people randomised to nicotine EC (RR 1.22, 95% CI 0.96 to 1.55; I² = 66%; 8 studies, 2485 participants; very low-certainty evidence) but the evidence is uncertain and, again, there was insufficient evidence to determine whether rates of SAEs differed between groups (RR 0.93, 95% CI 0.67 to 1.29; I² = 0%; 15 studies, 4716 participants; very low-certainty evidence). Data from non-randomised studies were consistent with RCT data. The most commonly reported AEs were throat/mouth irritation, headache, cough, and nausea, which tended to dissipate with continued EC use. Very few studies reported data on other outcomes or comparisons; hence, evidence for these is limited, with CIs often encompassing both clinically significant harm and benefit. AUTHORS' CONCLUSIONS: There is high-certainty evidence that nicotine EC increase quit rates compared to NRT, and moderate-certainty evidence that they probably increase quit rates compared to EC without nicotine. Evidence comparing nicotine EC with behavioural support or no support also suggests benefit, but is less certain due to risk of bias inherent in the study designs. CIs were, for the most part, wide for data on AEs, SAEs, and other safety markers, with no evidence of a difference in AEs between nicotine and non-nicotine EC nor between nicotine EC and NRT, but low-certainty evidence for increased AEs compared with behavioural support/no support. Overall incidence of SAEs was low across all study arms. We did not detect evidence of serious harm from nicotine EC, but longer, larger trials are needed to fully evaluate safety. Included studies tested regulated nicotine-containing EC; illicit products and/or products containing other active substances (e.g. tetrahydrocannabinol (THC)) may have different harm profiles. The main limitation of the evidence base remains imprecision for some comparisons and for safety outcomes due to the relatively small number of RCTs contributing, often with low event rates. Further RCTs are underway. To ensure the review continues to provide up-to-date information to decision-makers, this is a living systematic review. We run and screen searches monthly, with the review updated when relevant new evidence becomes available. Please refer to the Cochrane Database of Systematic Reviews for the review's current status. FUNDING: Cancer Research UK (PICCTR-2024/100012). REGISTRATION: Original 2012 protocol available via DOI: 10.1002/14651858.CD010216. Updated 2023 protocol available via DOI 10.17605/OSF.IO/ZWGSK (https://osf.io/ZWGSK/). 2025 updates to protocol available via DOI: 10.17605/OSF.IO/59M4U (https://osf.io/59M4U/) and DOI: 10.17605/OSF.IO/UPGJC (https://osf.io/UPGJC/).",
+  "year": 2025,
+  "venue": "Cochrane Database of Systematic Reviews",
+  "authors": [
+   "Nicola Lindson",
+   "Jonathan Livingstone‐Banks",
+   "Ailsa R. Butler",
+   "Hayden McRobbie",
+   "Chris Bullen",
+   "Peter Hájek"
+  ],
+  "citations": 19,
+  "source": "openalex",
+  "source_id": "W4415789022",
+  "doi": "10.1002/14651858.cd010216.pub10",
+  "arxiv_id": null,
+  "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12599494/pdf/CD010216.pdf",
+  "published_iso": "2025-11-03",
+  "oa_field": "Medicine",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Pollution-Aware Pedestrian Routing in Thessaloniki, Greece: A Data-Driven Approach to Sustainable Urban Mobility",
+  "title_norm": "pollution aware pedestrian routing in thessaloniki greece a data driven approach",
+  "abstract": "Urban air pollution remains a critical public health issue, especially in densely populated cities where pedestrians experience direct exposure to traffic-related and environmental emissions. This study develops and tests a pollution-aware pedestrian routing framework for Thessaloniki, Greece, designed to minimize environmental exposure while maintaining route efficiency. The framework combines high-resolution air-quality data and computational techniques to represent pollution patterns at pedestrian scale. Air-quality is expressed as a continuous European Air Quality Index (EAQI) and is embedded in a network-based routing engine (OSRM) that balances exposure and distance through a weighted optimization function. Using 3000 randomly sampled origin-destination pairs, exposure-aware routes are compared with conventional shortest-distance paths across short, medium, and long walking trips. Results show that exposure-aware routes reduce cumulative AQI exposure by an average of 4% with only 3% distance increase, while maintaining stable scaling across all route classes. Exposure benefits exceeding 5% are observed for approximately 8% of medium-length routes and 24% of long routes, while short routes present minimal or no detours, but lower exposure benefits. These findings confirm that integrating high-resolution environmental data into pedestrian navigation systems is both feasible and operationally effective, providing a practical foundation for future real-time, pollution-aware mobility services in smart cities.",
+  "year": 2026,
+  "venue": "Smart Cities",
+  "authors": [
+   "Josep Maria Salanova Grau",
+   "Thomas Dimos",
+   "Eleftherios Pavlou",
+   "Georgia Ayfantopoulou",
+   "Dimitrios Margaritis",
+   "Theodosios Kassandros"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W7125708457",
+  "doi": "10.3390/smartcities9020024",
+  "arxiv_id": null,
+  "paper_url": "https://www.mdpi.com/2624-6511/9/2/24/pdf?version=1769443389",
+  "published_iso": "2026-01-26",
+  "oa_field": "Engineering",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Drone measurements reveal high near-surface urban haze",
+  "title_norm": "drone measurements reveal high near surface urban haze",
+  "abstract": "Abstract Post-winter haze events in Delhi, India, comprise great air quality challenges, yet remain poorly understood due to limited measurements of vertical profiles of particulate matter (PM) concentrations. This study employs a drone-mounted PM low-cost sensor (PM-LCS) with an optimized sampling system to capture vertical PM 2.5 profiles during March 2021. Elevated PM 2.5 concentrations (160 µg/m 3 ) were observed at an altitude of 100 m, being 60% higher than ground level. Vertical profiles of the PM 1 /PM 2.5 ratio under humid conditions (RH &gt; 70%), showed that haze formation is likely driven by hygroscopic inorganic aerosols. Comparison with model simulations showed significant underestimation of PM 2.5 (−52.6 ± 5.5%) during morning haze episodes, coinciding with a dry bias in modeled RH (−30.1 ± 8.3%). During non-hazy episodes, PM 2.5 underestimation decreased to 10.8 ± 1.2% with a minimal RH bias. This suggests that the dry bias of the model limits its ability to simulate aerosol hygroscopic growth. Overall, our findings demonstrate that drone-mounted PM-LCS provides a valuable vertical air quality assessment tool.",
+  "year": 2026,
+  "venue": "npj Clean Air",
+  "authors": [
+   "Ajit Ahlawat",
+   "Kajal Julaha",
+   "Pravash Tiwari",
+   "Shravan Deshmukh",
+   "Samira Atabakhsh",
+   "Sherin Hassan Bran"
+  ],
+  "citations": 2,
+  "source": "openalex",
+  "source_id": "W7127174930",
+  "doi": "10.1038/s44407-025-00044-3",
+  "arxiv_id": null,
+  "paper_url": "https://www.nature.com/articles/s44407-025-00044-3.pdf",
+  "published_iso": "2026-02-02",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "ECAB-SegFormer: A Boundary-Aware and Efficient Channel Attention Network for Ulva prolifera Semantic Segmentation in Remote Sensing Imagery",
+  "title_norm": "ecab segformer a boundary aware and efficient channel attention network for ulva",
+  "abstract": "To achieve high-precision Ulva prolifera semantic segmentation from remote sensing imagery and address issues such as boundary fragmentation, contour dilation, and missed segmentation of scattered patches under complex marine backgrounds, this paper proposes an improved SegFormer-based network termed ECAB-SegFormer. The proposed method enhances near-infrared feature representation and boundary perception by embedding an Efficient Channel Attention (ECA) module into shallow features and introducing a boundary supervision branch. Experimental results on the HYU dataset demonstrate that the proposed method achieves consistent improvements over classical baseline models and further outperforms several representative modern strong segmentation baselines. Compared with advanced methods such as DeepLabV3+, Swin-Unet, and Gated-SCNN, the proposed model achieves maximum improvements of 2.77%, 5.80%, and 4.26(pixel) in mIoU, BFScore, and Hausdorff Distance (HD), respectively, while also obtaining superior Precision and F1 Scores. These results demonstrate significant advantages in both regional segmentation accuracy and boundary localization quality, validating the effectiveness, robustness, and practical potential of the proposed method for Ulva prolifera semantic segmentation in remote sensing applications.",
+  "year": 2026,
+  "venue": "Sensors",
+  "authors": [
+   "Yue Liang",
+   "Danyang Cao",
+   "Zice Ji",
+   "H. J. Yang",
+   "Maohua Guo",
+   "Xiaoya Liu"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W7147638006",
+  "doi": "10.3390/s26072166",
+  "arxiv_id": null,
+  "paper_url": "https://www.mdpi.com/1424-8220/26/7/2166/pdf?version=1774966885",
+  "published_iso": "2026-03-31",
+  "oa_field": "Computer Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "A hierarchical ensemble approach for multi-country PM10 forecasting using LightGBM and residual neural network",
+  "title_norm": "a hierarchical ensemble approach for multi country pm10 forecasting using lightg",
+  "abstract": "Accurate day-ahead forecasting of particulate matter (PM10) concentrations is critical for public health interventions, regulatory compliance, and urban air quality management. However, existing approaches suffer from temporal leakage, single-city limitations, inadequate hierarchical modeling of geographic dependencies, and reliance on single-model architectures that fail to capture complex nonlinear pollution dynamics. This study presents a novel three-stage leakage-free stacked ensemble framework for city-level PM10 prediction across 25 countries and 380 cities using the World Air Quality Index (WAQI) dataset comprising 1,798,600 records. The framework integrates Light Gradient Boosting Machine (LightGBM) as the base learner, a residual neural network to model higher-order nonlinearities, and a Ridge regression meta-learner trained exclusively on out-of-fold predictions. Rigorous leakage prevention is achieved through chronological per-city train-test splits (70:30), leakage-safe target encoding of hierarchical city and country features fitted only on training data, and expanding-window rolling-origin cross-validation. The proposed model achieves exceptional performance on the held-out test set with R 2 = 0.9983, RMSE = 1.01 µg/m 3 , MAE = 1.01 µg/m 3 , and NSE = 0.9983, representing 96.7% RMSE improvement over the persistence baseline and 76% improvement over XGBoost. Cross-validation results demonstrate consistent R 2 values exceeding 0.99 across large sample countries and above 0.98 for smaller datasets. SHAP-based feature importance analysis confirms that lag-1 PM10, rolling means, and hierarchically encoded geographic features are the primary predictors. Temporal shuffle validation confirms the absence of information leakage. The framework significantly outperforms ARIMA, SARIMA, Random Forest, MLP, and traditional baselines while maintaining computational efficiency. This research establishes a reproducible, operationally viable, and theoretically rigorous benchmark for multi-country air quality forecasting with direct applications in public health policy and environmental monitoring systems.",
+  "year": 2026,
+  "venue": "Discover Atmosphere",
+  "authors": [
+   "Syed Azeem Inam",
+   "Haider Rajput",
+   "Saddam Umer"
+  ],
+  "citations": 16,
+  "source": "openalex",
+  "source_id": "W7118202095",
+  "doi": "10.1007/s44292-025-00072-4",
+  "arxiv_id": null,
+  "paper_url": "https://link.springer.com/content/pdf/10.1007/s44292-025-00072-4.pdf",
+  "published_iso": "2026-01-05",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "The Scenario Model Intercomparison Project for CMIP7 (ScenarioMIP-CMIP7)",
+  "title_norm": "the scenario model intercomparison project for cmip7 scenariomip cmip7",
+  "abstract": "Abstract. Scenarios represent a critical tool in climate change analysis, enabling the exploration of future evolution of the climate system, climate impacts, and the human system (including mitigation and adaptation actions). This paper describes the scenario framework for ScenarioMIP as part of CMIP7. The design process, initiated in June 2023, has involved various rounds of interaction with the research community and user groups at large. The proposal covers a set of scenarios exploring high levels of climate change (to explore high-end climate risks), medium levels of climate change (anchored to current policy action), and low levels of climate change (aligned with current international agreements). These scenarios follow very different trajectories in terms of emissions, with some likely to experience peaks and subsequent declines in greenhouse gas concentrations. An important innovation is that most scenarios are intended to be run, if possible, in emission-driven mode, providing a better representation of the earth system uncertainty space. The proposal also includes plans for long-term extensions (up to 2500 AD) to study slow climate change-related processes, and (ir)reversibility. This proposal forms the basis for further implementation of the framework in terms of the derivation of climate forcing pathways for use by earth system models and additional variants for adaptation and mitigation studies.",
+  "year": 2026,
+  "venue": "Geoscientific model development",
+  "authors": [
+   "Detlef P. van Vuuren",
+   "Brian C. O’Neill",
+   "Claudia Tebaldi",
+   "Benjamin M. Sanderson",
+   "Louise Chini",
+   "Pierre Friedlingstein"
+  ],
+  "citations": 32,
+  "source": "openalex",
+  "source_id": "W4406959556",
+  "doi": "10.5194/gmd-19-2627-2026",
+  "arxiv_id": null,
+  "paper_url": "https://gmd.copernicus.org/articles/19/2627/2026/gmd-19-2627-2026.pdf",
+  "published_iso": "2026-04-07",
+  "oa_field": "Engineering",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Printing technologies for monitoring crop health",
+  "title_norm": "printing technologies for monitoring crop health",
+  "abstract": "Agricultural production requires low-cost sensors capable of delivering reliable, high-resolution data across large areas. Rising food demand, limited arable land, and severe soil degradation have accelerated the adoption of precision agriculture, which relies on real-time monitoring of soil, plant, and environmental conditions. Central to this shift is the development of scalable sensor technologies enabled by advances in materials science. Printing techniques, including inkjet, screen, aerosol jet, 3D printing, and direct laser writing, offer versatile routes to fabricate flexible, large-area, and plant-integrated sensors. This Review surveys recent progress in printable low-dimensional materials for agricultural sensing, examines their physicochemical properties in relation to sensor performance, and discusses key challenges and future opportunities requiring interdisciplinary integration.",
+  "year": 2026,
+  "venue": "Nature Communications",
+  "authors": [
+   "David Panáček",
+   "Vojtěch Kupka",
+   "Martin‐Alex Nalepa",
+   "Ivan Dědek",
+   "Ruslán Álvarez-Diduk",
+   "Selin Olenik"
+  ],
+  "citations": 5,
+  "source": "openalex",
+  "source_id": "W7125602967",
+  "doi": "10.1038/s41467-026-68778-6",
+  "arxiv_id": null,
+  "paper_url": "https://www.nature.com/articles/s41467-026-68778-6_reference.pdf",
+  "published_iso": "2026-01-24",
+  "oa_field": "Engineering",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Airborne Fungal Communities: Diversity, Health Impacts, and Potential AI Applications in Aeromycology",
+  "title_norm": "airborne fungal communities diversity health impacts and potential ai applicatio",
+  "abstract": "International interests in bioaerosols have gained an increased attention to widen the knowledge pool of their identification, distribution, and quantification. Aeromycota signify a complex and diverse group of fungi dispersed through the atmosphere. Aeromycology is an important field of research due to its important role in human health. Aeromycoflora both indoors and outdoors, are responsible for many allergies and other respiratory diseases. The present review describes the diversity of the aeromycoflora, the techniques used for sampling, identification, and taxonomic classification, and the limitations of the traditional culture-based methods as they fail to detect unculturable species. Furthermore, the spatial and temporal variability in aeromycota complicate consistent monitoring. Both indoor and outdoor environments harbor airborne fungi. The diversity in indoor environments is greatly shaped by the moisture content, building design, and ventilation, which are further taken into consideration. Further, the health impacts of the indoor and outdoor fungi have been discussed and what control measures can be taken to reduce the exposure risks and management strategies that can be adopted. Artificial intelligence (AI) can bring revolution in this field of research and can help in improving detection, monitoring, and classification of airborne fungi. The review finally outlines the emerging role of AI in aeromycology.",
+  "year": 2025,
+  "venue": "Aerobiology",
+  "authors": [
+   "Divjot Kour",
+   "Sofia Sharief Khan",
+   "Meenakshi Gusain",
+   "Akshara Bassi",
+   "Tanvir Kaur",
+   "Aman Kataria"
+  ],
+  "citations": 8,
+  "source": "openalex",
+  "source_id": "W4415718999",
+  "doi": "10.3390/aerobiology3040010",
+  "arxiv_id": null,
+  "paper_url": "https://www.mdpi.com/2813-5075/3/4/10/pdf?version=1761816557",
+  "published_iso": "2025-10-30",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Adaptive Data-Driven Framework for Unsupervised Learning of Air Pollution in Urban Micro-Environments",
+  "title_norm": "adaptive data driven framework for unsupervised learning of air pollution in urb",
+  "abstract": "(1) Background: Urban traffic micro-environments show strong spatial and temporal variability. Short and intensive campaigns remain a practical approach for understanding exposure patterns in complex environments, but they need clear and interpretable summaries that are not limited to simple site or time segmentation. (2) Methods: We carried out a multi-site campaign across five traffic-affected micro-environments, where measurements covered several pollutants, gases, and meteorological variables. A machine learning framework was introduced to learn interpretable operational regimes as recurring multivariate states using clustering with stability checks, and then we evaluated their added explanatory value and cross-site transfer using a strict site hold-out design to avoid information leakage. (3) Results: Five regimes were identified, representing combinations of emission intensity and ventilation strength. Incorporating regime information increased the explanatory power of simple NO2 models and allowed the imputation of missing H2S day using regime-aware random forest with an R2 near 0.97. Regime labels remained identifiable using reduced sensor sets, while cross-site forecasting transferred well for NO2 but was limited for PM, indicating stronger local effects for particles. (4) Conclusions: Operational-regime learning can transform short multivariate campaigns into practical and interpretable summaries of urban air pollution, while supporting data recovery and cautious model transfer.",
+  "year": 2026,
+  "venue": "Atmosphere",
+  "authors": [
+   "Abdelrahman Eid",
+   "Shehdeh Jodeh",
+   "R. Eid",
+   "Ghadir Hanbali",
+   "A. Chakir",
+   "E. Roth"
+  ],
+  "citations": 2,
+  "source": "openalex",
+  "source_id": "W7125702858",
+  "doi": "10.3390/atmos17020125",
+  "arxiv_id": null,
+  "paper_url": "https://www.mdpi.com/2073-4433/17/2/125/pdf?version=1769251444",
+  "published_iso": "2026-01-24",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Low-Cost Sensor Systems and IoT Technologies for Indoor Air Quality Monitoring: Instrumentation, Models, Implementation, and Perspectives for Validation",
+  "title_norm": "low cost sensor systems and iot technologies for indoor air quality monitoring i",
+  "abstract": "In recent decades, significant efforts have been devoted to constructing energy-efficient buildings, providing comfortable indoor environments. However, measures such as enhanced airtightness, while reducing infiltration through the building envelope, might consequently reduce natural ventilation. This reduction is a critical concern because natural ventilation is an essential factor in controlling indoor air quality (IAQ), and its diminution could therefore worsen IAQ. Sick building syndrome has emerged as a term used to describe health hazards linked to the time spent indoors but with no particular cause. Since people spend most of their time indoors, the demand for continuous and real-time IAQ management to reduce human exposure to pollutants has increased considerably. In this context, low-cost sensors (LCS) for IAQ monitoring have become popular, driven by recent technological advancements and increased awareness regarding indoor air pollution and its negative health impacts. Although LCS do not meet the performance requirements of reference and regulatory equipment, they provide informative measurements, offering high-resolution monitoring, emission source identification, exposure mitigation, real-time IAQ assessment, and energy efficiency management. This perspective article proposes a general model for LCS systems (and subsystems) implementation and presents a prospective analysis of their strengths and limitations for IAQ management, reviews the literature regarding sensor system technologies, and offers design recommendations. It provides valuable insights for researchers and practitioners in the field of IAQ and discusses future trends.",
+  "year": 2025,
+  "venue": "Sensors",
+  "authors": [
+   "Sérgio Ivan Lopes",
+   "Cezary Orłowski",
+   "Pedro T. B. S. Branco",
+   "Kostas Karatzas",
+   "Guillermo Villena",
+   "John Saffell"
+  ],
+  "citations": 6,
+  "source": "openalex",
+  "source_id": "W7114910092",
+  "doi": "10.3390/s25247567",
+  "arxiv_id": null,
+  "paper_url": "https://www.mdpi.com/1424-8220/25/24/7567/pdf?version=1765554611",
+  "published_iso": "2025-12-12",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "CMIP7 Data Request: atmosphere priorities and opportunities",
+  "title_norm": "cmip7 data request atmosphere priorities and opportunities",
+  "abstract": "Abstract. This paper presents a comprehensive overview of the Coupled Model Intercomparison Project Phase 7 (CMIP7) request for data unlocking key research avenues in atmospheric science and provides justification for the resources needed to produce this data. Topics within the CMIP7 Atmosphere Theme centre around processes and feedbacks in atmospheric science such as clouds, aerosols and atmospheric chemistry, atmospheric circulation, temperature variability and extremes, radiative forcings, and Earth system model evaluation. These topics are summarised in this paper as scientific “opportunities” which will be realised through CMIP7 experiments and Earth system model outputs. These opportunities were submitted by a thematic group of atmospheric science community representatives combined with an extended consultation process. The production of these variables will close key gaps and uncertainties identified during previous rounds of CMIP, and will be broadly used by scientific, policy, governmental, industry, and other communities that rely on climate model projections for research and decision making, including supporting the 7th Intergovernmental Panel on Climate Change Assessment Report (AR7). As an author group, we also reflect on the process used to collate this data request and make recommendations to future CMIP governance on implementing a consultation on this scale in the future.",
+  "year": 2026,
+  "venue": "Geoscientific model development",
+  "authors": [
+   "﻿Beth Dingley",
+   "James A. Anstey",
+   "Marta Ábalos",
+   "Carsten Abraham",
+   "Tommi Bergman",
+   "Lisa Bock"
+  ],
+  "citations": 3,
+  "source": "openalex",
+  "source_id": "W7154717190",
+  "doi": "10.5194/gmd-19-2945-2026",
+  "arxiv_id": null,
+  "paper_url": "https://gmd.copernicus.org/articles/19/2945/2026/gmd-19-2945-2026.pdf",
+  "published_iso": "2026-04-17",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Instrument uncertainties of network-suitable ground-based microwave radiometers: overview, quantification, and mitigation strategies",
+  "title_norm": "instrument uncertainties of network suitable ground based microwave radiometers ",
+  "abstract": "Abstract. To enhance observations of the atmospheric boundary layer (ABL), the European Meteorological Network (EUMETNET), and the Aerosol, Clouds, and Trace Gases Research Infrastructure (ACTRIS) are currently collaborating to establish networks of microwave radiometers (MWRs). MWRs can be used to derive thermodynamic profiles within the ABL. Understanding and assessing instrument uncertainties of state-of-the-art MWRs are therefore crucial for accurate observations and also data assimilation purposes. Some national weather services are currently exploring the potential of MWR networks to improve short-term weather forecasts. In this paper, we discuss uncertainties inherent to the MWR instrument itself, namely (1) radiometric noise, (2) long-term drifts and jumps, (3) calibration repeatability, (4) biases/systematic differences between instruments, and (5) radome degradation. These uncertainties are expressed in brightness temperatures. For state-of-the-art MWRs (here, the Generation 5 Humidity and Temperature Profiler, HATPRO-Gen5), radiometric noise at ambient temperatures is a maximum of 0.32 K in the V-band but usually lower, especially near cold load temperature ranges in the K-band (≤0.11 K). Long-term drifts or jumps between calibrations, which are at least 2 months apart, are usually below 0.4 K in the K-band and 1.0 K in the V-band but can also be higher. Drifts do not follow a discernable timely pattern and are therefore not easily quantifiable in a meaningful way. Calibrating at least every 6 months is thus advised. Calibration repeatability is shown to be well under 0.16 K. Mean brightness temperature differences between two HATPRO-Gen5 instruments are shown to be as high as 0.15 K in the K-band and 0.58 K in the V-band in the zenith viewing direction. The radome has significantly degraded due to weathering and needs to be replaced if, 10 min after a rain event, residual water on its surface still causes a temperature deviation of more than 2 K, compared with a dry radome.",
+  "year": 2025,
+  "venue": "Atmospheric measurement techniques",
+  "authors": [
+   "Tobias Böck",
+   "Moritz Löffler",
+   "Tobias Marke",
+   "Bernhard Pospichal",
+   "Christine Knist",
+   "Ulrich Löhnert"
+  ],
+  "citations": 2,
+  "source": "openalex",
+  "source_id": "W4415947596",
+  "doi": "10.5194/amt-18-6251-2025",
+  "arxiv_id": null,
+  "paper_url": "https://amt.copernicus.org/articles/18/6251/2025/amt-18-6251-2025.pdf",
+  "published_iso": "2025-11-06",
+  "oa_field": "Earth and Planetary Sciences",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Deep learning for sustainable development across climate, energy, agriculture and urban systems",
+  "title_norm": "deep learning for sustainable development across climate energy agriculture and ",
+  "abstract": "Deep learning (DL) has emerged as a transformative paradigm for addressing the multidimensional and data-intensive challenges of sustainable development. The purpose of this review is to examine how DL contributes to four critical domains-climate action, sustainable energy, smart agriculture, and urban development-while identifying gaps that limit large-scale deployment. Methodologically, the study synthesizes peer-reviewed research published between 2000 and 2025, covering architectures such as convolutional neural networks, recurrent networks, transformers, graph neural networks, autoencoders, and multimodal frameworks. The findings reveal key trends including the rise of physics-informed models, the integration of deep reinforcement learning in energy and transport systems, and the increasing adoption of federated and edge AI for decentralized monitoring. At the same time, recurring challenges are identified: data scarcity, limited cross-regional generalizability, deficits in explainability, and ethical concerns surrounding fairness and accountability. The review concludes that addressing these issues requires hybrid physics–AI modeling, uncertainty-aware and participatory AI frameworks, and deployment-oriented research strategies. The key contributions and implications of this work are threefold: (i) the development of a cross-domain taxonomy mapping DL methods to sustainability tasks, (ii) benchmarking insights to guide model selection and evaluation, and (iii) a forward-looking research agenda to support researchers, practitioners, and policymakers. The originality of this review lies in its cross-sectoral synthesis, which extends beyond domain-specific surveys to highlight how DL can be responsibly scaled to advance the United Nations Sustainable Development Goals (SDGs).",
+  "year": 2025,
+  "venue": "Discover Sustainability",
+  "authors": [
+   "Harshit Sharma",
+   "Simran Kaur"
+  ],
+  "citations": 6,
+  "source": "openalex",
+  "source_id": "W7116750991",
+  "doi": "10.1007/s43621-025-02186-6",
+  "arxiv_id": null,
+  "paper_url": "https://link.springer.com/content/pdf/10.1007/s43621-025-02186-6.pdf",
+  "published_iso": "2025-12-22",
+  "oa_field": "Engineering",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Global prevalence of E-cigarette use among students: Systematic review and meta-analysis",
+  "title_norm": "global prevalence of e cigarette use among students systematic review and meta a",
+  "abstract": "BACKGROUND: The growing use of e-cigarettes among students is a major public health concern. Yet, global data on its prevalence and associated risk factors remain limited. Therefore, this study aimed to estimate the global prevalence of e-cigarette use among students and identify key predictors influencing usage patterns. METHODS: A systematic review and meta-analysis were conducted using articles retrieved from databases including Science Direct, Scopus, EMBASE, Google Scholar, and PubMed, between August 15 and September 21, 2024. Data were extracted using Excel and analyzed with STATA version 14. Heterogeneity was assessed using the I2 statistic, and publication bias was evaluated through forest plots and Begg and Egger's tests. Subgroup analyses were conducted by geographic region, World Bank income classification, and level of education. A pooled odds ratio was calculated to identify predictors of e-cigarette use. RESULTS: A total of 40 studies with 654,853 student participants were included in the final analysis. The global prevalence of e-cigarette use among students was 22.65%. Usage varied significantly by region and demographic factors, with the highest rates observed in the Western Pacific (32.13%) and among high school students (33.62%). Students in high-income countries reported the highest usage (23.15%) as well. Key predictors of e-cigarette use included being male (AOR = 3.22), smoking conventional cigarettes (AOR = 5.35), and consuming alcohol (AOR = 3.14). CONCLUSION: This meta-analysis reveals a high global prevalence of e-cigarette use among students, especially among high school males in high-income and Western Pacific regions, with strong associations to conventional cigarette smoking and alcohol use. Prioritize region-specific school based interventions targeting high-risk students particularly high school males in high-income countries to curb e-cigarette use and associated behaviors like smoking conventional cigarettes and alcohol consumption.",
+  "year": 2025,
+  "venue": "PLoS ONE",
+  "authors": [
+   "Natnael Atnafu Gebeyehu",
+   "Kelemu Abebe Gelaw",
+   "Yibeltal Assefa Atalay",
+   "Belete Gelaw Walle",
+   "Molalegn Mesele Gesese",
+   "Biruk Adie Admass"
+  ],
+  "citations": 7,
+  "source": "openalex",
+  "source_id": "W4416874303",
+  "doi": "10.1371/journal.pone.0332160",
+  "arxiv_id": null,
+  "paper_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0332160&type=printable",
+  "published_iso": "2025-12-01",
+  "oa_field": "Medicine",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Air quality prediction using multi-source remote sensing data integration with hybrid deep learning framework",
+  "title_norm": "air quality prediction using multi source remote sensing data integration with h",
+  "abstract": "Growing pollution levels and associated detrimental effects on human health have made air quality monitoring and forecasting crucial issues in urban environmental management. This paper introduces a novel approach to air quality prediction by using a hybrid deep learning framework that combines Long Short-Term Memory (LSTM) and Convolutional Neural Networks (CNN) with multi-source remote sensing data. We introduce a Multi-Modal Attention-based Spatio-Temporal Network (MAST-Net) designed to jointly analyse satellite imagery, meteorological variables and ground observations for predicting concentrations of PM2.5, PM10, NO₂, and O₃. The framework leverages data from Sentinel-5P, MODIS, and Landsat-8 satellites, integrates a dynamic feature selection strategy, and incorporates uncertainty quantification to enhance reliability. When compared to conventional approaches, experimental validation over metropolitan areas demonstrates higher performance with RMSE improvements of 23-31%, reaching correlation coefficients of 0.91-0.94 for various contaminants. With its strong prediction capabilities across a range of geographic and seasonal situations, the suggested architecture has great promise for real-time air quality control systems.",
+  "year": 2025,
+  "venue": "Scientific Reports",
+  "authors": [
+   "K. Selvi",
+   "V. Anitha",
+   "V. Manimaran",
+   "T. Samraj Lawrence"
+  ],
+  "citations": 13,
+  "source": "openalex",
+  "source_id": "W4417311070",
+  "doi": "10.1038/s41598-025-32466-0",
+  "arxiv_id": null,
+  "paper_url": "https://www.nature.com/articles/s41598-025-32466-0_reference.pdf",
+  "published_iso": "2025-12-15",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Short-Term PV Power Forecasting with Temporal-Attention LSTM and Successive-Halving Hyperparameter Search",
+  "title_norm": "short term pv power forecasting with temporal attention lstm and successive halv",
+  "abstract": "Short-term photovoltaic (PV) power forecasting is crucial for secure and economical grid operation, yet remains challenging under fast and nonstationary irradiance fluctuations. This paper presents a plant-level TA–SH–LSTM framework that integrates temporal attention into an LSTM encoder to highlight informative subsegments for improved ramp tracking and peak localization and applies budget-aware Successive Halving to jointly tune window length and key hyperparameters under a fixed training budget. To enhance PV-engineering interpretability, we establish a first-order thermal inertia surrogate that explicitly links module temperature to ambient temperature and irradiance, and evaluate robustness across irradiance-tercile regimes within the observation window. Experiments on two real PV plants from the Kaggle Solar Power Generation dataset demonstrate consistent gains over a baseline LSTM and an SH-tuned LSTM. On Plant 1, MAE/RMSE decreases from 1141.1/2066.6 kW to 223.4/424.6 kW and R2 increases from 0.932 to 0.997. Without retraining, the model transfers to Plant 2 with 286.1 kW MAE, 477.1 kW RMSE, and R2 = 0.993, confirming strong cross-site generalization and practical utility under varying operating conditions.",
+  "year": 2026,
+  "venue": "Electronics",
+  "authors": [
+   "Hongyin Liu",
+   "Chong Du",
+   "Guo Ruizhu",
+   "Yaxiao Luo",
+   "Yansong Cui",
+   "Jing Zi"
+  ],
+  "citations": 2,
+  "source": "openalex",
+  "source_id": "W7133136146",
+  "doi": "10.3390/electronics15051019",
+  "arxiv_id": null,
+  "paper_url": "https://www.mdpi.com/2079-9292/15/5/1019/pdf",
+  "published_iso": "2026-02-28",
+  "oa_field": "Computer Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Satellite-driven prediction of fine particulate matter (PM <sub>2.5</sub> ) concentrations: machine learning and explainable artificial intelligence",
+  "title_norm": "satellite driven prediction of fine particulate matter pm sub 2 5 sub concentrat",
+  "abstract": "Abstract Accurate estimation of fine particulate matter (PM 2.5 ) is essential for air quality management, particularly in regions with sparse ground-monitoring networks. This study provides a systematic review of literature published between 2015 and 2025, synthesizing advancements in integrating satellite-derived data with machine learning (ML) and deep learning (DL) for PM 2.5 concentration prediction. The review evaluates different satellite products, including aerosol optical depth (AOD) from low Earth orbit and geostationary platforms, as well as top-of-atmosphere reflectance and Ångström exponent. This study also highlights the importance of auxiliary datasets, such as meteorological variables, land-use indicators, demographic, and infrastructural factors, in reducing predictive bias. Methodological developments in data fusion and data preprocessing, specifically regarding data normalization and handling missing AOD values, are identified as main factors affecting the model stability. Comparisons among the model performance reveal that conventional ML models (e.g. Random Forest) remain robust benchmarks, whereas advanced DL architectures like hybrids DL models and transformer-based frameworks achieve better accuracy by capturing complex spatiotemporal (ST) dependencies. Furthermore, this study explores the emerging role of explainable artificial intelligence (XAI) in enhancing model transparency and bridging the gap between data-driven results and physical atmospheric laws. This study concludes by identifying several challenges, such as gaps of satellite data and limited model transferability, and proposes future research directions focusing on ST XAI and physics-guided learning. This review serves as a roadmap for researchers and policymakers to develop interpretable and high-resolution monitoring systems for air quality.",
+  "year": 2026,
+  "venue": "Engineering Research Express",
+  "authors": [
+   "Tuyet Nam Thi Nguyen",
+   "Tan Dat Trinh"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W7161727638",
+  "doi": "10.1088/2631-8695/ae7028",
+  "arxiv_id": null,
+  "paper_url": "https://iopscience.iop.org/article/10.1088/2631-8695/ae7028/pdf",
+  "published_iso": "2026-05-19",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "On the foundations of Earth foundation models",
+  "title_norm": "on the foundations of earth foundation models",
+  "abstract": "Abstract Foundation models have enormous potential in advancing Earth sciences. However, current approaches may not be optimal, as they focus only on a few basic features of a desirable Earth foundation model. Crafting the ideal Earth foundation model, we define eleven features which would allow such a foundation model to be beneficial for any geoscientific downstream application in an environmental- and human-centric manner. We further shed light on the way forward to achieve the ideal model and to evaluate Earth foundation models. What comes after foundation models? Energy efficient adaptation, adversarial defenses, and interpretability are among the emerging directions.",
+  "year": 2026,
+  "venue": "Communications Earth & Environment",
+  "authors": [
+   "Xiao Xiang Zhu",
+   "Zhitong Xiong",
+   "Yi Wang",
+   "Adam J. Stewart",
+   "Konrad Heidler",
+   "Yuanyuan Wang"
+  ],
+  "citations": 17,
+  "source": "openalex",
+  "source_id": "W7119541039",
+  "doi": "10.1038/s43247-025-03127-x",
+  "arxiv_id": null,
+  "paper_url": "https://www.nature.com/articles/s43247-025-03127-x_reference.pdf",
+  "published_iso": "2026-01-08",
+  "oa_field": "Engineering",
+  "semantic_recall": false,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ }
+]

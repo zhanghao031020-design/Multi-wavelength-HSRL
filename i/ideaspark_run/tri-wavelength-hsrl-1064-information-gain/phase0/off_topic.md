@@ -1,0 +1,70 @@
+# Off-topic papers removed from the gap corpus (Phase 0.4 host partition)
+
+These were retrieved by a connector but the host judged them outside the research direction (cross-domain "memory-augmented" false positives, surveys, unrelated fields). They are archived here for transparency but do NOT feed Phase 1 or the deep-read pool.
+
+- **Surfactant effect on collective bubble bursting and aerosol emission** (`arxiv:2604.21000v1`)
+  - This laboratory study concerns bubble-bursting sea-spray aerosol emission rather than lidar remote sensing or aerosol inversion.
+- **LLandMark: A Multi-Agent Framework for Landmark-Aware Multimodal Interactive Video Retrieval** (`arxiv:2603.02888v1`)
+  - This is multimodal video information retrieval, an unrelated domain matched only by the word retrieval.
+- **Information content on Venusian aerosols in VIRTIS-M infrared data** (`arxiv:2607.22187v1`)
+  - This analyzes infrared information content for Venusian clouds and aerosols, a different planet and sensing modality from terrestrial HSRL.
+- **A framework for modeling aerosol-cloud-lightning interactions: Validation of charge structure and ae** (`arxiv:2603.14253v1`)
+  - This is forward weather modeling of aerosol-cloud-lightning interactions rather than lidar measurement or aerosol inversion.
+- **Lost in Decoding? Reproducing and Stress-Testing the Look-Ahead Prior in Generative Retrieval** (`arxiv:2604.23396v1`)
+  - The paper studies generative document retrieval and is unrelated to atmospheric lidar or aerosol inversion.
+- **Hardware-triggered Time Synchronization of Roadside Multi-lidar, Multi-camera Measurement System for** (`arxiv:2607.15889v1`)
+  - Roadside automotive LiDAR-camera synchronization is a different sensing problem with no atmospheric aerosol relevance.
+- **Parameter Estimation of Mutual Information Maximized Channels** (`arxiv:2605.11352v1`)
+  - The work concerns mutual-information-maximized communication channels, not optical lidar channels or aerosol retrieval.
+- **A Reciprocity-Based Signal Compensation Framework for Ultrasonic Backscatter Measurements in Heterog** (`arxiv:2605.22024v1`)
+  - This addresses ultrasonic backscatter in solid materials, a cross-domain false positive unrelated to atmospheric lidar.
+- **Efficient Mode Conversion at 1064 nm via Bilayer Inverse Taper on Thin-Film Lithium Niobate** (`arxiv:2608.00833v1`)
+  - The 1064 nm topic is on-chip photonic mode conversion rather than an atmospheric HSRL molecular channel.
+- **Person Detection and Tracking from an Overhead Crane LiDAR** (`arxiv:2603.04938v1`)
+  - Overhead industrial LiDAR person detection and tracking is unrelated to atmospheric aerosol remote sensing.
+- **Delay-Doppler Domain Channel Estimation: What if Sparsity is Unknown?** (`arxiv:2605.00049v1`)
+  - Delay-Doppler wireless channel estimation is a communications problem unrelated to optical aerosol inversion.
+- **ReFeed: Retrieval Feedback-Guided Dataset Construction for Style-Aware Query Rewriting** (`arxiv:2603.01417v1`)
+  - Style-aware query rewriting for document retrieval is unrelated to HSRL or atmospheric aerosols.
+- **Spike Hijacking in Late-Interaction Retrieval** (`arxiv:2604.05253v1`)
+  - Late-interaction document retrieval is an information-retrieval topic with no connection to aerosol lidar inversion.
+- **On the Information Velocity over a Tandem of Erasure Channels** (`arxiv:2604.13588v1`)
+  - Information velocity over erasure-channel networks is unrelated to lidar information content despite shared channel terminology.
+- **Chorusing Synchronization Signals for Ambient 5G Backscatter** (`arxiv:2604.25641v1`)
+  - Ambient 5G backscatter synchronization is a wireless-communications topic unrelated to aerosol optical backscatter.
+- **When to Retrieve During Reasoning: Adaptive Retrieval for Large Reasoning Models** (`arxiv:2604.26649v1`)
+  - Adaptive retrieval for large reasoning models is an RAG problem unrelated to atmospheric remote sensing.
+- **EHR-RAGp: Retrieval-Augmented Prototype-Guided Foundation Model for Electronic Health Records** (`arxiv:2605.12335v1`)
+  - Retrieval-augmented electronic-health-record modeling is an unrelated biomedical information-retrieval application.
+- **Identity-Decoupled Anonymization for Visual Evidence in Multi-modal Retrieval-Augmented Generation** (`arxiv:2604.23584v1`)
+  - Visual-evidence anonymization for multimodal RAG is unrelated to lidar sensing or aerosols.
+- **Colour changes of Jupiter's Oval BA through microphysical modelling** (`arxiv:2607.00801v1`)
+  - Microphysical modeling of Jupiter's haze is a planetary-atmosphere problem without terrestrial lidar measurements or inversion-channel analysis.
+- **How Do LLMs Cite? A Mechanistic Interpretation of Attribution in Retrieval-Augmented Generation** (`arxiv:2606.28358v1`)
+  - Mechanistic interpretation of LLM citations in RAG is unrelated to atmospheric aerosol retrieval.
+- **Controlling Authority Retrieval: A Missing Retrieval Objective for Authority-Governed Knowledge** (`arxiv:2604.14488v3`)
+  - Authority-aware document retrieval in legal, regulatory, and security corpora is an unrelated information-retrieval problem.
+- **Task-Adaptive Retrieval over Agentic Multi-Modal Web Histories via Learned Graph Memory** (`arxiv:2604.07863v1`)
+  - Graph-memory retrieval over web-agent histories is unrelated to aerosol lidar.
+- **Tensor Manifold-Based Graph-Vector Fusion for AI-Native Academic Literature Retrieval** (`arxiv:2604.16416v1`)
+  - Academic literature retrieval using graph-vector fusion is unrelated to atmospheric remote sensing.
+- **Evaluating Multi-Hop Reasoning in RAG Systems: A Comparison of LLM-Based Retriever Evaluation Strate** (`arxiv:2604.18234v1`)
+  - Evaluation of multi-hop retrievers in RAG systems is an unrelated natural-language information-retrieval topic.
+- **Developing an Intelligent Job Recommendation System Using Semantic Retrieval and Explainable AI Tech** (`arxiv:2605.27656v1`)
+  - Semantic job recommendation is an unrelated information-retrieval application.
+- **A Parametric Memory Head for Continual Generative Retrieval** (`arxiv:2604.23388v1`)
+  - Continual generative document retrieval with a memory head is unrelated to physical aerosol inversion.
+- **Guardian Crawler: Retrieval-First Knowledge Discovery with Bounded LLM Augmentation for Noisy Web In** (`arxiv:2608.08994v1`)
+  - Web evidence retrieval and grounded summarization are unrelated to HSRL measurement or aerosol microphysics.
+- **Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA** (`arxiv:2604.09019v2`)
+  - Two-hop question-answering retrieval theory is unrelated to atmospheric lidar retrieval.
+- **Temporal Decay of Co-Citation Predictability: A 20-Year Statute Retrieval Benchmark from 396M Ukrain** (`arxiv:2605.17639v1`)
+  - Legal statute co-citation retrieval is an unrelated domain.
+- **MPR-CiteG: Enhancing RAG with Multi-Portfolio Retrieval and Citation-Grounded Generation** (`arxiv:2607.22706v1`)
+  - RAG portfolio retrieval and citation-grounded text generation are unrelated to aerosol lidar.
+- **MolE-RAG: Molecular Structure-Enhanced Retrieval-Augmented Generation for Chemistry** (`arxiv:2606.05693v2`)
+  - Molecule-centric RAG for chemical-property prediction is unrelated to atmospheric molecular-channel lidar.
+- **FiRE: Enhancing MLLMs with Fine-Grained Context Learning for Complex Image Retrieval** (`arxiv:2607.27959v1`)
+  - Fine-grained image retrieval with multimodal language models is unrelated to atmospheric aerosol inversion.
+- **Hydra: Unifying Document Retrieval and Generation in a Single Vision-Language Model** (`arxiv:2603.28554v3`)
+  - Unified visual-document retrieval and generation is unrelated to lidar remote sensing or aerosols.

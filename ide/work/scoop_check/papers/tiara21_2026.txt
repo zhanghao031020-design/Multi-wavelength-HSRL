@@ -1,0 +1,5482 @@
+ 
+ 
+ 
+Remote Sens. 2026, 18, 658 
+https://doi.org/10.3390/rs18040658 
+Article 
+TiARA (Version 2.1): Simulations of Particle Microphysical  
+Parameters Retrievals Based on MERRA-2 Synthetic Organic 
+Carbon–Dust Mixtures in the Context of Multiwavelength  
+Lidar Data 
+Alexei Kolgotin 1, Detlef Müller 2,*, Lucia Mona 3 and Giuseppe D’Amico 3 
+1 A.M. Prokhorov General Physics Institute, 119991 Moscow, Russia; kolgotin@pic.troitsk.ru 
+2 School of Remote Sensing and Information Engineering, Wuhan University, 430072 Wuhan, China 
+3 Consiglio Nazionale delle Ricerche–Istituto di Metodologie per l’Analisi Ambientale (CNR-IMAA),  
+Contrada S. Loja–Zona Industriale, I-85050 Potenza, Italy; lucia.mona@cnr.it (L.M.); giuseppe.damico@cnr.it 
+(G.D.) 
+* Correspondence: dgmueller@whu.edu.cn 
+Highlights 
+What are the main findings? 
+• 
+The particle microphysical parameters (PMPs) of the fine (organic carbon) and 
+coarse (dust) modes of the mixtures can be separately estimated from lidar observa-
+tions of particle backscatter coefficients at 355, 532, and 1064 nm, and particle ex-
+tinction coefficients at 355 and 532 nm. However, the retrieval uncertainties of the 
+PMPs of these modes may considerably exceed the retrieval uncertainties of the re-
+spective PMPs of the mixtures. 
+• 
+The measurement uncertainty of the optical data is the main source of retrieval un-
+certainty of the PMPs. If the measurement uncertainty exceeds 10%, the impact of an 
+incorrect light-scattering model on the retrieval uncertainty is negligible in data in-
+version. 
+What are the implications of the main findings? 
+• 
+Particle parameters retrieved with TiARA (version 2.1) are physically meaningful 
+even (a) if the lidar measurement uncertainty is high, (b) for complex aerosol mix-
+tures that contain non-spherical particles and (c) if the particle complex refractive 
+index is spectrally dependent. 
+• 
+The results of this study will form the baseline for future work, where we plan to 
+apply TiARA (version 2.1) to optical data products obtained from real lidar obser-
+vations in the framework of the SCC (Single Calculus Chain) of EARLINET (Euro-
+pean Aerosol Research Lidar Network). 
+Abstract 
+Numerical simulations of (1) two aerosol types such as organic carbon (i.e., spherical) 
+and dust (i.e., non-spherical) particles, and (2) their mixtures are carried out. Optical and 
+microphysical parameters of these aerosols in our simulations are provided by MERRA-2 
+(Modern-Era Retrospective Analysis for Research and Applications, version 2). The in-
+version routine is performed with TiARA (Tikhonov Advanced Regularization Algo-
+rithm) using the Lorenz–Mie (i.e., spherical) light-scattering model in unsupervised and 
+automated, i.e., autonomous mode. The results of our numerical simulations show that 
+Academic Editor: Stephan Havemann 
+Received: 5 December 2025 
+Revised: 13 February 2026 
+Accepted: 15 February 2026 
+Published: 21 February 2026 
+Copyright: © 2026 by the authors. 
+Licensee MDPI, Basel, Switzerland. 
+This article is an open access article 
+distributed under the terms and 
+conditions of the Creative Commons 
+Attribution (CC BY) license. 
+
+
+Remote Sens. 2026, 18, 658 
+2 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+the accuracy of the inversion results for the aerosol mixtures from synthetic optical data 
+perturbed by ±10% random error is comparable to the accuracy observed for the inver-
+sion results of the “pure” spherical particles. In particular, the retrieval uncertainties of 
+effective radius, and number, surface-area, and volume concentrations of these mixtures 
+are ±30%, ±10%, between –50% and +100% and ±30%, respectively. However, we need to 
+apply a modified version of the gradient correlation method (GCM) to stabilize the in-
+version results. The results of this study will form the baseline for future work, where we 
+plan to apply TiARA to optical data products obtained from real lidar observations in the 
+framework of the SCC (Single Calculus Chain) of EARLINET (European Aerosol Re-
+search Lidar Network). 
+Keywords: atmospheric aerosol optical and microphysical properties; lidar inversion 
+technique; multiwavelength lidar; numerical simulation 
+ 
+1. Introduction 
+Aerosols are important in atmospheric processes, such as aerosol–cloud interaction, 
+radiative impact, and transport by wind. As such, they have profound influence on hu-
+man health, air quality and climate [1,2]. Lidar monitoring of the atmosphere has been 
+intensively applied over the past two decades. The goal of this research work has been to 
+quantify the vertical and temporal aerosol distribution and to quantify the contribution 
+of aerosol pollution to atmospheric processes [3] that influence weather and climate. One 
+of the main challenges in further improving our knowledge of aerosols is related to aer-
+osol characterization in terms of their microphysical and optical properties from lidar 
+measurements in the troposphere. Progress in solving this challenge can be achieved by 
+carrying out the following computational stages. 
+The first stage is the range-resolved optical remote sensing of the atmosphere with 
+lidar. Raman [4] and high-spectral-resolution [5] lidars (RLs and HSRLs, respectively) 
+allow for remote measurements and are thus denoted as aerosol lidar in the following 
+text. These aerosol lidars, in particular multiwavelength aerosol lidars, now use Nd:YAG 
+lasers that allow for measurements of the backscatter signals at wavelengths of 355, 532 
+and 1064 nm, and in the case of Raman lidar, backscatter signals are obtained at Ra-
+man-shifted wavelengths of nitrogen molecules at 387 and 607 nm. 
+The next stage is the computation of the optical properties from the lidar signals. The 
+results of this computation step are particle backscatter coefficients at 355, 532 and 1064 
+nm, particle extinction coefficients at 355 and 532 nm and particle linear depolarization 
+ratios at 355, 532 and 1064 nm [6–9]. Recent progress in instrument hardware shows that 
+measurements of particle extinction coefficients at 1064 nm are also possible [10,11]. 
+In the final stage, inversion of the optical coefficients to microphysical properties is 
+carried out. The data products of this computation step are particle size distributions and 
+their complex refractive indices [12–16]. The microphysical properties allow us to calcu-
+late parameters such as particle effective radius, number, surface-area and volume con-
+centrations, and single scattering albedo (the ratio of light scattering to light extinction of 
+the investigated particles), and thus the light-absorption coefficient at given wavelengths. 
+One of the advantages of global monitoring of aerosols on a vertically resolved scale 
+under ambient atmospheric conditions over a long-term timescale is that it allows for 
+obtaining improved insight into the impact of aerosol pollution on atmospheric process-
+es. To meet these observation requirements, state-of-the-art air- and spaceborne lidars 
+have been developed [3,17]. Another approach to meet the requirements is the operation 
+of coordinated ground-based lidar networks [18–22]. 
+
+
+Remote Sens. 2026, 18, 658 
+3 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+The most advanced, representative and sustainable network among these activities 
+is EARLINET (European Aerosol Research Lidar Network; www.earlinet.eu), which has 
+been operational in Europe since 2000. EARLINET, as part of ACTRIS (Aerosol, Clouds 
+and Trace Gases Research Infrastructure; www.actris.eu), aims for continuously moni-
+toring the four-dimensional distribution of aerosols (3-d space and time) in the atmos-
+phere [23–31]. 
+The inversion of the optical coefficients to microphysical properties has proven to 
+have its own special challenges. Eventually, after approximately 25 years of algorithm 
+and software development, TiARA emerged as software that is applicable, also from a 
+practical point of view, to microphysical property retrievals [32]. Müller et al. in 1999 
+marked the start of this work and showed the first results of inversion with regulariza-
+tion of multiwavelength aerosol lidar data [33]. In view of the complexity of the under-
+lying inversion problem, the first results required in-depth analysis of the solution space 
+by expert data analysts to retrieve the physically reasonable microphysical parameters. 
+The analysis was effortful and took a long time even when only single datasets (i.e., data 
+pixels) were considered. Therefore, the automated and unsupervised retrieval of micro-
+physical particle properties marked a milestone achievement in what we denote as the 
+autonomous data-processing mode. This data-analysis mode does not require an expert 
+decision, and computations are reduced to a near-real-time data-processing problem. A 
+comparative analysis of the results retrieved with the different data-inversion approaches 
+developed in EARLINET (including the mathematical approach based on the TiARA 
+algorithm) can be found in [31]. 
+In view of the results obtained in previous studies [12–16,31,32] the following chal-
+lenges need to be solved if we want to apply the developed methodologies in numerical 
+simulations and real lidar data in future work: 
+A. 
+Aerosols in most cases are represented by particles in the fine and coarse modes of 
+particle size distributions (PSDs), respectively. A typical example of such a PSD is 
+the mixture of organic carbon and dust particles. The optical and microphysical pa-
+rameters of both modes need to be estimated separately. 
+B. 
+Particle shape is not known in most cases. The particle depolarization ratio, which 
+can be measured with lidar, only shows if particles are spherical or not. We do not 
+have light-scattering models that strictly describe the optical properties of 
+non-spherical atmospheric aerosols from the mathematical point of view. We use the 
+Lorenz–Mie light-scattering model [34] to describe the light-scattering behavior of 
+spherical particles. However, in the case of aspherical particles, e.g., dust, we still 
+lack suitable light-scattering models. Accordingly, an estimation of the retrieval 
+uncertainties of microphysical properties due to the asphericity of the particles is 
+needed. In the present work, we provide an assessment of such uncertainties on the 
+basis of numerical simulations. 
+C. 
+Even in the case of spherical particles their light-scattering properties cannot be as-
+sessed without information on the complex refractive index (CRI). Moreover, the 
+CRI of atmospheric particles is spectrally dependent on the wavelength range [355 
+to 1064] nm of the lidar observations. In addition, the CRI will most likely also de-
+pend on particle size [35]. In summary, the unknown CRI and its dependence on 
+wavelength and particle radius (size) induce an extra layer of uncertainty in data 
+inversion. 
+D. 
+Optical data are inverted from signals of backscattered light (lidar signals) which are 
+always affected by measurement uncertainty. The uncertainty can be 10% or more 
+depending on many factors, such as the efficiency of the signal receiver system (op-
+tics and detectors), emitted laser power, optical depth of aerosol layers, duration of 
+the observation time, vertical range resolution, etc. Simultaneously, if the magnitude 
+
+
+Remote Sens. 2026, 18, 658 
+4 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+of uncertainty of the optical data exceeds 10–15%, we obtain retrieval uncertainties 
+of particle microphysical parameters that may permit arbitrary solutions, and thus 
+the inversion results lose their physical meaning [36]. Therefore, some sort of 
+pre-filter analysis of optical data is necessary to assess the optical data quality before 
+the inversion to microphysical properties starts. Reference [37] shows a practical 
+solution to this pre-filter analysis. 
+In our study we investigate if the challenges A–D can be resolved with TiARA ver-
+sion 2.1. This version is an upgrade of versions 1.0 [32] and 2.0 [38]. We consider aerosol 
+pollution in terms of a curtain (i.e., time-altitude) plot that contains 150 data pixels. These 
+data pixels were generated by the MERRA-2 model. The MERRA-2 model is suitable for 
+this work because it contains various aerosol components such as sulfate, black and or-
+ganic carbon, sea salt and dust particles, which can be combined into complex aerosol 
+mixtures (CAMs). Such mixtures can be characterized as aerosol types. Aerosol types are 
+part of elaborate aerosol characterization schemes that are used in present-day aero-
+sol-lidar network observations [39]. 
+The retrieval schemes based on the concept of aerosol typing use extra information 
+about CAMs: the number of aerosol types in the CAM, aerosol types in the CAM and 
+their optical intensive parameters. This extra information is significant and allows for 
+deriving more accurate results on PMPs compared to the results retrieved with classical 
+inversion (with regularization) like TiARA. In this study we show how this information 
+about aerosol types improves the results retrieved with TiARA2.1. This version of TiARA 
+uses the extra constraints for the identification of the final solution space (see Appendix D 
+for details). 
+We focus on a mixture of organic carbon (OC) and mineral dust (D). MERRA-2 
+provides optical and microphysical parameters for both OC and D particles as tabular 
+data. Mixtures of OC and D are interesting for at least three reasons. 
+First, OC-D mixtures are frequently observed in the troposphere. Sources of OC and 
+D particles are products of biomass burning and desert regions, respectively. In particu-
+lar, deserts cover approximately one-third of Earth’s landmass. Second, OC-D mixtures 
+provide a particular challenge in data inversion with TiARA because of the bimodal na-
+ture of the particle size distributions. These PSDs consist of fine-mode OC particles that 
+are spherical and relatively small and of dust particles that are larger and non-spherical. 
+Finally, the CRIs of both aerosol types are spectrally dependent. Numerical simulations 
+with such mixtures allow us to analyze the uncertainty of the inversion results for cases 
+where the initial (true) CRI depends on both wavelength and particle radius. 
+The numerical simulations methodology is described in Section 2. In Section 3 we 
+analyze the quality of the optical data we used for the inversion into PMPs with TiARA. 
+The results of the PMP retrievals from these synthetic optical data are presented in Sec-
+tion 4. In Section 5 we discuss the results obtained in our simulations. Section 6 presents 
+the conclusion of this research work. 
+2. Methodology 
+We consider two aerosol types, i.e., “organic carbon” (OC) and “dust” (D) particles. 
+These pure aerosol types are used to generate mixtures characterized by varying pro-
+portions of OC and D. The optical and microphysical properties of OC and D, i.e., the 
+pure aerosol types, can be described by the MERRA-2 model [40]. 
+Figure 1 shows the volume PSDs (dv/dr in μm2cm−3) of the mixtures used in the 
+numerical simulations [see Equation (2) in the following text]. We emphasize that the 
+choice of model for the numerical simulations in this work is not of crucial importance. 
+For example, equivalent data products are available from Copernicus Atmosphere Mon-
+itoring Service, CAMS (https://atmosphere.copernicus.eu, accessed on 14 September 
+
+
+Remote Sens. 2026, 18, 658 
+5 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+2025), and Goddard Chemistry Aerosol Radiation and Transport, GOCART 
+(https://tropo.gsfc.nasa.gov/gocart, accessed on 14 September 2025). These two models 
+are suitable and can also be considered in future numerical simulations. 
+MERRA-2 itself contains uncertainties. However, we do not study PMPs of the real 
+organic carbon and dust. We study the PMP retrieval uncertainties that TiARA delivers. 
+In this sense it is not important what model we use (MERRA-2, CAMS, GOCART or any 
+other) in a numerical simulation. The estimation of the disagreements between the re-
+trieved and the model (initial, “true”) values (i.e., uncertainties) is the most important 
+aspect of our study in this research work (see Section 5). 
+0.00
+0.01
+0.02
+0.03
+0.00
+0.01
+0.02
+0.03
+0.00
+0.01
+0.02
+0.03
+0.00
+0.02
+0.04
+0.06
+0.08
+0.1
+1
+0.01
+0.1
+1
+10
+0.00
+0.01
+0.02
+0.1
+1
+0.000
+0.002
+0.004
+0.006
+0.00
+0.02
+0.04
+0.06
+0.1
+1
+0.00
+0.02
+0.04
+0.1
+1
+0.00
+0.02
+0.04
+0.1
+1
+0.01
+0.1
+1
+10
+0.00
+0.01
+0.02
+0.03
+0.1
+1
+b
+dv/dr, m
+2/cm
+3 
+ 1  
+ 1.3  
+ 1.6  
+ 1.9  
+ 2.1  
+ 2.4  
+ 2.7  
+ 3.0  
+ 3.3  
+ 3.6  
+ 3.9  
+ 4.1  
+ 4.4  
+ 4.7  
+ 5.0
+Profile #1
+c
+d
+i
+j
+e
+f
+g
+h
+Profile #3
+Profile #2
+Profile #4
+a
+D
+OC
+Profile #5
+r, m
+Profile #6
+Profile #7
+Profile #8
+Profile #9
+Profile #10
+r, m
+ 
+Figure 1. (a–j) Initial (true) PSDs of all 10 profiles (see subpanel caption) and all height bins in the 
+numerical simulation (dv/dr in μm2cm−3). The legend refers to height (in [km]). 
+Each aerosol type in the model is represented by its own PSD and CRI versus rela-
+tive humidity (RH) conditions, respectively. The PSDs, in terms of number concentration 
+(dn/dr in μm−1cm−3), are described by lognormal functions with Gaussian parameters, i.e., 
+mean radius μ and standard deviation σ. Effective radius (reff), surface-area (s) and vol-
+ume (v) concentration can be estimated from the PSDs of number concentrations and the 
+pairs of (μ, σ), respectively. The total number concentration (n) has been fixed to 1 cm−3 in 
+this work. We note that this value is not known in the routine retrieval of experimental 
+data. In turn, the quality of the retrieval results of the numerical simulation does not 
+depend on that value, as it merely acts as a scaling factor. The CRI m = mR−imI (R stands 
+
+
+Remote Sens. 2026, 18, 658 
+6 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+for the real part and I for the imaginary part) depends on the wavelength λ for each aer-
+osol type. The parameters describing OC and D particles vs. RH are shown in Tables 1 
+and 2, respectively. 
+The optical parameters such as backscatter (β) and extinction (α) coefficients, and 
+single scattering albedo (SSA) are provided for the PSDs, CRIs and the respective 
+cross-sections of backscatter and extinction at the given wavelengths λ = 355, 532 and 
+1064 nm for each aerosol type by the MERRA-2 model. Lorenz–Mie scattering theory has 
+been used for the calculations of the OC cross-sections [34], whereas the D cross-sections 
+have been mimicked by a model of randomly oriented spheroids [41]. The particle linear 
+depolarization ratio (PLDR) at 532 nm is set to δ = 0.05 for OC and to δ = 0.35 for D parti-
+cles. More details about the OC and D optical intensive parameters (IP) we used in this 
+study are presented in Tables 1 and 2, respectively. We use the following definitions for 
+the lidar ratios, extinction- and backscatter-related Ångström exponents, respectively: 
+Λ(λ) = α(λ)/β(λ) 
+𝛼̇ = 𝛼̇(355/532) = ln[α(532)/α(355)]ln−1(355/532) 
+𝛽̇(355/532) = ln[β(532)/β(355)]ln−1(355/532) 
+𝛽̇(532/1064) = ln[β(1064)/β(532)]ln−1(532/1064) 
+(1)
+We note that OC particles are described by small mean radii, i.e., μ ≤ 0.054 μm. The 
+retrieval algorithm works by construction of PSDs in the radius domain r ∈ [0.03; 10] μm. 
+This particle radius range covers the optically most active particles, given the remote 
+sounding wavelength range [355; 1064] nm. Further investigations will show whether a 
+larger radius range can be considered in the retrievals for the same wavelength range. 
+The domain [0.03; 10] μm means, however, that a portion of the OC particles, i.e., the 
+ones with radii below the mean radius of the OC PSDs, are not considered. This fact cre-
+ates a challenge in regard to the accurate estimation of the microphysical parameters of 
+the investigated PSDs. 
+Therefore, for estimating the retrieval uncertainty, we take into account the true mi-
+crophysical parameters of representative CCN (cloud condensation nuclei) particles, i.e., 
+effective radius reff,CCN,mo, number nCCN,mo, surface-area sCCN,mo and volume vCCN,mo concen-
+trations (subscript mo stands for particle mode, which, in this study, denotes OC or D 
+particles). These parameters (reff,CCN,mo, nCCN,mo, sCCN,mo and vCCN,mo) are calculated in addi-
+tion to the respective total parameters of the lognormal distributions, but only for particles 
+whose radius exceeds 0.05 μm [42]. 
+In this contribution we use the terminology CCN for particles with a radius larger 
+than 0.05 μm. We note that the use of the term CCN, strictly speaking, needs to be based 
+on thermodynamic mechanisms rather than particle size. Thus, our use of CCN includes 
+inaccuracies regarding the important physical processes that lead to declaring a particle 
+as a potential candidate for CCN. However, for the sake of explaining the usefulness of 
+this novelty in TiARA, i.e., the use of a non-spherical light-scattering model in the context 
+of future research work on mineral dust, including dust-cloud interactions, we will use 
+CCN based on a radius threshold throughout this research paper. 
+In the worst case, the set of true CCN parameters, which include particles with radii 
+above 0.05 μm, underestimates the respective set of total parameters of OC particles by 
+− 
+2% for the respective optical data, 
+− 
+50% for surface-area concentration (sCCN,OC), 
+− 
+10% for volume concentration (vCCN,OC), 
+− 
+7 times for number concentration (nCCN,OC). 
+In view of the definition of the CCN particle domain (i.e., r > 0.05 μm) the dust CCN 
+and the dust total parameters almost coincide in MERRA-2. 
+
+
+Remote Sens. 2026, 18, 658 
+7 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+The particle optical and microphysical properties of the external mixtures are esti-
+mated from the respective OC and D parameters. In this study we consider OC-D mix-
+tures that describe different fractions (contributions) of OC and D. The value of the frac-
+tion of OC particles, in terms of the extinction coefficient at 355 nm, ranges from φα(355) = 0 
+to 1 with a stepsize of 0.04–0.07 (depending on the profile number). Simultaneously, we 
+keep the total number concentration of these external mixtures fixed at n = 1 cm−3. Be-
+sides, we varied the RH between 0 and 0.99 with a stepsize between 0.05 and 0.10; for 
+further details see Table 1. 
+Table 1. Organic carbon properties used in the MERRA-2 model versus relative humidity condi-
+tions. CRI, RH, λ, μ, LR, EAE and BAE denote the complex refractive index, relative humidity, 
+wavelength, mean radius, lidar ratio, and extinction- and backscatter-related Ångström exponents, 
+respectively. LR is defined at the wavelength 532 nm (LR532). EAE and BAE355/532 are defined for 
+the wavelength pair 355/532 nm. BAE532/1064 is defined for the wavelength pair 532/1064. Stand-
+ard deviation and particle linear depolarization ratio are equal to σ = 2.2 and δ(532) = 0.05, respec-
+tively, in all cases. 
+RH  μ, μm 
+CRI 
+EAE 
+BAE 
+355/532 
+BAE 
+532/1064 
+LR532,  
+sr 
+λ = 355 nm 
+λ = 532 nm 
+λ = 1064 nm 
+0.00 
+0.021 
+1.530 
+−i0.0477 
+1.530 
+−i0.0089 
+1.517 
+−i0.0164 
+1.73 
+0.25 
+1.54 
+54 
+0.10 
+0.022 
+1.505 
+−i0.0412 
+1.503 
+−i0.0077 
+1.491 
+−i0.0142 
+1.71 
+0.34 
+1.53 
+56 
+0.20 
+0.023 
+1.487 
+−i0.0368 
+1.485 
+−i0.0068 
+1.474 
+−i0.0127 
+1.68 
+0.36 
+1.52 
+58 
+0.30 
+0.024 
+1.469 
+−i0.0322 
+1.466 
+−i0.0060 
+1.455 
+−i0.0111 
+1.66 
+0.42 
+1.50 
+60 
+0.40 
+0.025 
+1.454 
+−i0.0283 
+1.450 
+−i0.0053 
+1.440 
+−i0.0097 
+1.62 
+0.45 
+1.49 
+61 
+0.50 
+0.026 
+1.441 
+−i0.0250 
+1.437 
+−i0.0046 
+1.426 
+−i0.0086 
+1.58 
+0.48 
+1.48 
+62 
+0.60 
+0.027 
+1.430 
+−i0.0222 
+1.425 
+−i0.0041 
+1.415 
+−i0.0076 
+1.58 
+0.46 
+1.46 
+64 
+0.65 
+0.028 
+1.424 
+−i0.0207 
+1.419 
+−i0.0039 
+1.409 
+−i0.0071 
+1.52 
+0.43 
+1.45 
+64 
+0.70 
+0.028 
+1.421 
+−i0.0198 
+1.415 
+−i0.0037 
+1.406 
+−i0.0068 
+1.52 
+0.48 
+1.43 
+65 
+0.75 
+0.030 
+1.413 
+−i0.0178 
+1.407 
+−i0.0033 
+1.397 
+−i0.0061 
+1.48 
+0.48 
+1.40 
+67 
+0.80 
+0.031 
+1.406 
+−i0.0160 
+1.399 
+−i0.0030 
+1.390 
+−i0.0055 
+1.46 
+0.52 
+1.38 
+69 
+0.85 
+0.032 
+1.396 
+−i0.0136 
+1.390 
+−i0.0025 
+1.381 
+−i0.0047 
+1.41 
+0.53 
+1.35 
+71 
+0.90 
+0.035 
+1.386 
+−i0.0108 
+1.378 
+−i0.0020 
+1.369 
+−i0.0037 
+1.30 
+0.50 
+1.35 
+74 
+0.95 
+0.040 
+1.371 
+−i0.0072 
+1.363 
+−i0.0013 
+1.355 
+−i0.0025 
+1.18 
+0.51 
+1.30 
+81 
+0.99 
+0.054 
+1.355 
+−i0.0030 
+1.346 
+−i0.0006 
+1.338 
+−i0.0010 
+0.82 
+0.80 
+1.05 
+96 
+Table 2. Dust properties used in the MERRA-2 model versus relative humidity conditions. The 
+meaning of the parameters is the same as in Table 1. 
+RH  
+μ, μm 
+σ 
+CRI 
+δ(532) EAE 
+BAE 
+355/532 
+BAE 
+532/1064 
+LR532, 
+sr 
+355 nm 
+532 nm 
+1064 nm 
+0.00–0.99 
+0.788 
+1.822 1.530 −i0.0070 1.530 −i0.0026 1.517 −i0.0022 
+0.35 
+−0.12 
+−1.69 
+−0.61 
+51 
+Figure 2 shows the interdependencies between RH and the OC-fraction φα(355) used 
+for the creation of the 10 synthetic profiles. 
+These 10 synthetic profiles include 
+− 
+profiles #1–#3 described by the fractions φα(355) fixed at 1, 0.9 and 0.8, respectively, 
+and RH growing from 0 to 0.99 with height (shown in red in Figure 2); 
+− 
+profiles #4–#6 described by the fractions φα(355) and RH (green). These two parame-
+ters increase from 0 to 0.55 and from 0.75 to 1 in profile #4, from 0 to 1 and from 0 to 1 
+in profile #5, and from 0.4 to 1 and from 0 to 0.6 in profile #6; 
+
+
+Remote Sens. 2026, 18, 658 
+8 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+− 
+profiles #7–#10 described by the fractions φα(355) that grow from 0 to 1 with height 
+and with the aforementioned stepsize 0.07 (blue). RH was set to 0.85, 0.7, 0.5, and 0.3, 
+respectively. 
+Each profile contains 15 height bins that are equidistantly distributed from 1 to 5 km 
+above ground, i.e., we consider the case (scene) of 15 × 10 = 150 pixels and a vertical res-
+olution of approximately 0.3 km, which is a realistic value for lidar measurements. It is 
+necessary to stress once more that the total number concentration is assumed to be 1 cm−3 
+for each pixel. 
+ 
+Figure 2. Interdependencies between relative humidity RH and OC fraction φα(355) that were used 
+to generate the initial (true) information for the 10 different profiles, i.e., profiles #1–#3 (red), #4–#6 
+(green) and #7–#10 (blue). The symbols correspond to the values for which the optical data have 
+been computed (150 optical data sets in total). 
+We note that these 150 data pixels represent optical data sets of 150 different external 
+mixtures (in terms of different OC-D proportions and RH conditions). The optical and 
+microphysical properties and the retrieval results of each of these 150 mixtures need to be 
+separately studied. However, we have adopted a methodology to highlight the important 
+features of this large dataset in a convenient way. Firstly, we visualize the results of all 
+150 mixtures in a compact form using curtain plots. Secondly, the results obtained for 
+these 150 pixels can be generalized to any MERRA-2 OC-D mixture, since all other mix-
+tures are merely intermediate values of the 150 combinations considered in this study. In 
+the second part of our numerical simulation study, we will use this methodology for the 
+analysis of other external mixtures like black carbon–dust, sulfate–dust, organic carbon–
+sea salt particles, etc. 
+Figure 3 summarizes the initial (true) information about RH and the optical proper-
+ties of the OC–D mixtures. Figure 4 shows the initial (true) effective radii, number con-
+centrations, surface-area concentrations and volume concentrations of OC (fine mode; 1st 
+row) and of D (coarse mode; 2nd row). The 3rd row of Figure 4 reports the parameters 
+corresponding to the external mixtures. These parameters are analytically calculated 
+based on the fine (fi) and coarse (co) mode parameters: 
+vCCN = φn vfi + (1 − φn) vco 
+ 
+sCCN = φn sfi + (1 − φn) sco 
+nCCN = φn nfi + (1 − φn) nco 
+ 
+reff,CCN = 3vCCN/sCCN 
+(2)
+where the OC fraction φn in terms of number concentration is found from φα(355) (see 
+details in Ref. [37]) and 
+vfi = vCCN,OC 
+sfi = sCCN,OC   nfi = nCCN,OC   vco = vCCN,D  sco = sCCN,D   nco = nCCN,D 
+(3)
+In Figure 4, the 4th row shows the true values of the OC fractions in terms of the 
+extinction coefficient at 355 nm and the SSA at the available wavelengths. SSA is defined 
+as 
+0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+0.7
+0.8
+0.9
+1.0
+10
+9
+8
+7
+6
+5
+4
+3
+2
+RH
+()
+1
+
+
+Remote Sens. 2026, 18, 658 
+9 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+SSAtrue(λ) = φα(λ)SSAOC(λ) + (1 − φα(λ))SSAD(λ) 
+(4)
+This 150-pixel case can be treated as a merging of two aerosol types. The 1st aerosol 
+type, i.e., OC, enters the plots from the left. The 2nd aerosol type, i.e., D, enters the plots 
+from the right and “visually submerges” under the first aerosol type. In addition, the OC 
+properties change according to the changes in RH because of hygroscopic effects. 
+The 150-pixel case provides us with most of the different combinations of OC and D 
+fractions that can possibly be obtained from a theoretical point of view. However, the 
+relationships between RH and the OC fraction can be chosen so that RH and OC condi-
+tions and the respective profiles become more representative for different geographical 
+locations, seasons, water-vapor saturation heights, data continuity, etc. (see Figure 2). We 
+note that any other combinations of OC fractions and RH will not influence the statistics 
+that describe the relationships between the specific retrieved parameters and the optical 
+data (see Section 4 for details) in this study. 
+Numerical simulations of true lidar measurements need to take measurement un-
+certainties into account. This was done by adding random numbers to the initial (true 
+and exact) three backscatter coefficients at 355, 532 and 1064 nm and the two extinction 
+coefficients at 355 and 532 nm, denoted as 3β + 2α optical data. An in-depth analysis of 
+the retrieval results versus the magnitude of the random errors (i.e., 0, ±5, ±10, ±15, ±20%) 
+was carried out in many studies before [31,32, 43,44]. In the present work we focus on 
+±10% random error, which is an uncertainty that can be achieved with a well-calibrated 
+aerosol lidar system under moderate to strong pollution levels, e.g., optical depths above 
+about 0.15 at 532 nm [45]. More details about the errors and perturbed optical data used 
+in our simulation can be found in Appendix A. 
+ 
+Figure 3. Initial, i.e., true (a) RH, (b) particle extinction coefficient at 355 nm, LRs at (c) 355 and (d) 
+532 nm, (e) PLDR at 532 nm, (f) EAE at the wavelength pairs 355 and 532 nm, BAEs at the wave-
+length pairs (g) 355 and 532 nm, and (h) 532 and 1064 nm used for the numerical simulation. 
+
+
+Remote Sens. 2026, 18, 658 
+10 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+ 
+Figure 4. Results of the numerical simulations. Shown are the initial (true) particle (a,e,i) effective 
+radius, (b,f,j) surface-area, (c,g,k) number and (d,h,l) volume concentrations for the fine, coarse 
+and bimodal (fine and coarse) distributions, respectively; (m) OC fractions in terms of the extinc-
+tion coefficient at 355 nm and the single-scattering albedo at (n) 355, (o) 532 and (p) 1064 nm. 
+A distinguished feature of the bimodal PSDs is that they contain a considerable 
+fraction of coarse mode particles (see profiles #3, #4 and the lower parts of profiles #5–#10 
+in Figures 1 and 3). These PSDs are characterized by low values of the BAE532/1064 
+(backscatter-related Ångström exponent at the wavelength pair 532/1064 nm), which are 
+less than 0.5. Apart from bimodal PSDs, only highly light-absorbing particles with a CRI 
+imaginary part larger than 0.03 may produce such low BAE532/1064 values. Our inter-
+
+
+Remote Sens. 2026, 18, 658 
+11 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+pretation of this feature is that highly light-absorbing particles appear “optically large” 
+when 180-degree backscatter geometry is considered. 
+There is a high variability of the extinction-related Ångström exponents at the 
+wavelength pair 355/532 nm (EAE) in the interval (0; 1.7). This variability covers almost 
+the full theoretically possible domain for this IP [46]. However, this variability in a profile 
+is only possible if particles of the fine mode are fully transformed into coarse-mode par-
+ticles (or vice versa), e.g., in the case of particle coalescence (particle sedimentation). The 
+changes of the EAE between 0.7 and 1.7 (i.e., by 1.0) can be considered an extreme situa-
+tion, too, because in this case RH varies across the full domain from 0 to 1 (see profiles #1–
+#3 in Figures 1 and 3). 
+However, negligible variations of some IPs are possible even if the aerosol types, i.e., 
+the mixing ratio of OC and D, change in a profile. In our numerical simulation the lidar 
+ratio (LR) at 355 nm slightly varies around 100 sr in all 10 profiles. All these features may 
+be useful in practical work in future. 
+3. Optical Data Analysis 
+A qualitative analysis of the synthetic 3β + 2α data sets based on the approach de-
+scribed in [37] has been carried out. Our analysis considers interdependencies between 
+the IPs of each profile #1, #2, …, #10. For this analysis we use intensive parameters, i.e., 
+BAE and EAE at the available wavelength pairs (532/1064 and/or 355/532), and LRs at 355 
+and 532 nm. The results for all 10 profiles are shown in Figure 5 for the true (black and 
+gray) and the perturbed (colored) data. 
+One of the main features of the interdependencies of the IPs is smoothness (see black 
+and grey curves in Figure 5). Any distortion of the 3β + 2α optical data violates this 
+property of smoothness. As a result, some variations (or rather oscillations) exist for the 
+interdependencies (see colored curves in Figure 5). The magnitude of the variations al-
+lows us to apply the condition of smoothness to the quantitative analysis of the uncertainty 
+of the perturbed optical data; see [37] for a detailed explanation of this condition. In par-
+ticular, the EAE can vary by up to 0.5 between neighboring height bins (see the 1st, 2nd, 
+and 5th rows in Figure 5). If the height resolution of the profile is sufficiently high and the 
+particle properties do not significantly change between neighboring height bins, the 
+variation of 0.5 in the EAE can be caused by measurement errors. The error can be as high 
+as εα ≈ 10%, see [37]. A similar error magnitude corresponds to LR variations of 20% 
+between neighboring height bins (see the 3rd row in Figure 5). We used a distortion of 
+10% (uniformly distributed) of the optical data in our numerical simulations. Such a 
+measurement uncertainty of the simulated optical data produces the following retrieval 
+uncertainties of effective radius, volume, surface-area, and number concentrations, re-
+spectively [36]: 
+|𝜀𝑟eff| ≈ |εv| ≈ 30% εn ≈ −50…100% |εs| ≈ 10%. 
+(5)
+ 
+ 
+
+
+Remote Sens. 2026, 18, 658 
+12 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+Profile #1, 2          Profile #3, 4           Profile #5, 6           Profile #7, 8           Profile #9, 10 
+ 
+Figure 5. Initial, or true (black and gray), and perturbed (colored) interdependencies between (a1–
+a5) EAE at the wavelength pair 355 and 532 nm and BAE at the wavelength pair 355 and 532 nm, 
+(b1–b5) EAE at the wavelength pair 355 and 532 nm and BAE at the wavelength pair 532 and 1064 
+nm, (c1–c5) LR at 532 nm and LR at 355 nm, (d1–d5) LR at 532 nm and BAE at the wavelength pair 
+355 and 532 nm, (e1–e5) BAE at the wavelength pair 532 and 1064 nm and BAE the at wavelength 
+pair 355 and 532 nm, and (f1–f5) LR at 532 nm and EAE for all 10 profiles used in the numerical 
+simulations. The black and red curves correspond to odd-numbered profiles, while the gray and 
+blue curves correspond to even-numbered profiles. 
+-2
+-1
+0
+1
+2
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+-2
+-1
+0
+1
+2
+-2
+-1
+0
+1
+2
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+0
+50
+100
+150
+200
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+-0.5 0.0 0.5 1.0 1.5 2.0 2.5
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+-2
+-1
+0
+1
+2
+-2
+-1
+0
+1
+2
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+0
+50
+100
+150
+200
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+-0.5 0.0 0.5 1.0 1.5 2.0 2.5
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+-2
+-1
+0
+1
+2
+-2
+-1
+0
+1
+2
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+0
+50
+100
+150
+200
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+-0.5 0.0 0.5 1.0 1.5 2.0 2.5
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+-2
+-1
+0
+1
+2
+-2
+-1
+0
+1
+2
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+0
+50
+100
+150
+200
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+-0.5 0.0 0.5 1.0 1.5 2.0 2.5
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+-2
+-1
+0
+1
+2
+-2
+-1
+0
+1
+2
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+0
+50
+100
+150
+200
+0
+50
+100
+150
+200
+-2
+-1
+0
+1
+2
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+-0.5 0.0 0.5 1.0 1.5 2.0 2.5
+0
+50
+100
+150
+200
+(532), sr
+(532), sr
+(532), sr
+(355/532)
+
+(355/532)
+
+(532/1064)
+
+(355), sr
+(355/532)
+
+
+
+a1 
+a2 
+a3 
+a4 
+b1 
+b2 
+b3 
+b4 
+c1
+c2 
+c3 
+c4 
+d1 
+d2 
+d3 
+d4 
+e1 
+e2 
+e3 
+e4 
+f1 
+f2 
+f3 
+f4 
+a5 
+b5
+c5 
+d5 
+e5 
+f5 
+
+
+Remote Sens. 2026, 18, 658 
+13 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+4. Retrieval of Particle Microphysical Parameters from 3β + 2α Optical 
+Data with TiARA Version 2.1 
+We use the perturbed optical data (see Figure A1 in Appendix A) as input for the 
+PMP retrieval with TiARA v. 2.1. This version is an upgrade from versions 1.0 [32] and 
+2.0 [38]. The retrieval process used in TiARA2.1 consists of two stages: 
+A. 
+A data processor that converts, in this example, the 150 3β + 2α optical data sets into 
+PMPs. The full solution space is saved to a separate master solution set file for each 
+optical data set. In contrast to the numerical simulations carried out in [32], we use a 
+wider inversion domain (see (6)) in the present study. 
+B. 
+A data post-processor that carries out the following tasks: the previously saved so-
+lution set files are uploaded to the working memory, the final solutions are com-
+puted, and the results are saved as ASCII and NetCDF files for each optical dataset, 
+respectively. If the results do not meet the pre-set requirements of retrieval quality 
+(see Appendixes C and D), 
+− 
+the stage post-processor will be restarted and 
+− 
+constraints regarding the solution space will be applied. 
+In this case the option GCM (gradient correlation method) will be activated [38]. 
+We note that in our simulation (for details see Ref. [32]: 
+− 
+the retrieval process uses the optimized databank that contains the weighted 
+backscatter and extinction efficiency functions. These functions have been computed 
+for spherical particles by Lorenz-Mie theory of light scattering [32]. The spherical 
+databank covers the following radius and CRI domains: 
+r ∈ [0.03; 10] µm 
+mR ∈ [1.325; 1.8] mI ∈ [0; 0.1], 
+(6)
+− 
+the retrieval process uses as input a wavelength-independent CRI, 
+− 
+the constraints on the magnitudes of the maximal discrepancy (δmax) and the 
+threshold uncertainties of effective radius (δr) and number concentration (δn) are not 
+used for the identification of the final solution space, 
+− 
+the final solution space is the result of averaging the 100 individual solutions out of 
+103,600 solutions we obtain for each pixel. 
+We classify the TiARA2.1 results as follows: 
+− 
+solutions that do not depend on wavelength: μ, σ, reff, n, s, v, i.e., “pure” microphys-
+ical parameters; 
+− 
+solutions that depend on wavelength: backcalculated values of β, α, Λ, 𝛼̇, 𝛽̇ and 
+SSA, i.e., “pure” optical parameters; 
+− 
+solutions that may depend on wavelength: mR, mI, i.e., both microphysical and op-
+tical parameters. 
+Commonly, all three classes of the solutions are PMPs. However, in view of the 
+specific properties of the retrieved parameters of the underlying problem [36] we dis-
+tinguish CRI and SSA as separate elements of the solution spaces and uncertainties. 
+Figures 6 and 7 show the results retrieved with TiARA2.1 from the 3β + 2α perturbed 
+optical data of the profiles #1–#10 (see Appendix A, 3rd and 4th rows of Figure A1) 
+without the use of GCM. The retrieved PMPs of the fine mode, i.e., OC (1st row) and the 
+coarse mode, i.e., D (2nd row) are shown in Figure 6. We also show the respective PMPs 
+of the external mixture (3rd row in Figure 6) which consists of the fine (OC) and coarse 
+(D) mode. The SSAs at 355 and 532 nm and the CRI of the external mixture (4th row) are 
+shown in Figure 6, too. Figure 7 shows the true PSDs (columns 1 and 2) and the results 
+(columns 3 and 4) of the retrieved PSD (dv/dr in μm2cm−3) for all 10 profiles and all height 
+bins. The retrieval results of the individual profiles can be found in Appendix B. 
+
+
+Remote Sens. 2026, 18, 658 
+14 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+ 
+2
+4
+6
+8
+10
+Y Axis Title
+1E-04
+3E-04
+1E-03
+4E-03
+1E-02
+4E-02
+2E-01
+5E-01
+2E+00
+6E+00
+2E+01
+sco , m
+2/cm
+3
+2
+4
+6
+8
+10
+1E-04
+3E-04
+8E-04
+2E-03
+7E-03
+2E-02
+6E-02
+2E-01
+5E-01
+1E+00
+4E+00
+1E+01
+vfi ,  m
+3/cm
+3
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+0.50
+0.62
+0.76
+0.93
+1.15
+1.41
+1.74
+2.14
+2.64
+3.25
+4.00
+reff, co , m
+2
+4
+6
+8
+10
+1E-05
+4E-05
+2E-04
+7E-04
+3E-03
+1E-02
+4E-02
+2E-01
+7E-01
+3E+00
+1E+01
+vco , m
+3/cm
+3
+2
+4
+6
+8
+10
+1E-05
+3E-05
+1E-04
+3E-04
+1E-03
+3E-03
+1E-02
+3E-02
+1E-01
+3E-01
+1E+00
+nco,1/cm
+3
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+0.14
+0.23
+0.31
+0.40
+0.48
+0.57
+0.66
+0.74
+0.83
+0.91
+1.00
+reff, fi , m
+2
+4
+6
+8
+10
+SSA532
+mI
+Profile #
+0.60
+0.64
+0.68
+0.72
+0.76
+0.80
+0.84
+0.88
+0.92
+0.96
+1.00
+SSA355
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Profile #
+Height, km
+1.37
+1.41
+1.44
+1.48
+1.51
+1.55
+1.59
+1.62
+1.66
+1.69
+1.73
+mR
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+0.15
+0.20
+0.27
+0.37
+0.49
+0.66
+0.89
+1.20
+1.62
+2.18
+2.94
+reff,CCN , m
+2
+4
+6
+8
+10
+1E-03
+3E-03
+7E-03
+2E-02
+5E-02
+1E-01
+3E-01
+8E-01
+2E+00
+6E+00
+1E+01
+2
+4
+6
+8
+10
+1E-01
+2E-01
+3E-01
+4E-01
+7E-01
+1E+00
+2E+00
+3E+00
+4E+00
+7E+00
+1E+01
+2
+4
+6
+8
+10
+sCCN , m
+2/cm
+3
+nCCN , 1/cm
+3
+vCCN , m
+3/cm
+3
+nfi , 1/cm
+3
+sfi , m
+2/cm
+3
+2E-02
+3E-02
+6E-02
+1E-01
+3E-01
+5E-01
+1E+00
+2E+00
+5E+00
+1E+01
+2E+01
+2
+4
+6
+8
+10
+2E-02
+3E-02
+6E-02
+1E-01
+3E-01
+5E-01
+1E+00
+2E+00
+5E+00
+1E+01
+2E+01
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Profile #
+0.0050
+0.012
+0.019
+0.026
+0.033
+0.039
+0.046
+0.053
+0.060
+0.067
+0.074
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Profile #
+0.60
+0.64
+0.68
+0.72
+0.76
+0.80
+0.84
+0.88
+0.92
+0.96
+1.0
+2
+4
+6
+8
+10
+0.10
+0.16
+0.26
+0.41
+0.66
+1.05
+1.68
+2.69
+4.30
+6.87
+11.00
+ 
+Figure 6. Particle microphysical parameters retrieved from the perturbed 3β + 2α data (see Figure 
+A1) without the use of GCM in profiles #1–#10. Shown are the retrieved particle (a,e,i) effective ra-
+dius, (b,f,j) surface-area, (c,g,k) number and (d,h,l) volume concentrations for the fine, coarse and 
+bimodal (fine and coarse) distributions, respectively; CRI (m) real and (n) imaginary parts; and the 
+single-scattering albedo at (o) 355 and (p) 532 nm. 
+a 
+b 
+c 
+d 
+e 
+f 
+g 
+h 
+i 
+j 
+k 
+l 
+m 
+n 
+o 
+p 
+
+
+Remote Sens. 2026, 18, 658 
+15 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+ 
+Figure 7. (a1–e1, a2–e2) Initial, i.e., true PSDs and (a3–e3, a4–e4) PSDs retrieved without the use of 
+GCM from the perturbed 3β + 2α data shown in Figure A1 for all 10 simulated profiles (see sub-
+panel caption) and all height bins (dv/dr in μm2cm−3). See also Figure 1 for details. 
+We use extra criteria (for example, the ones described above, i.e., δmax, δr, δn, or 
+number of the averaged solutions, respectively) for the analysis of the large amount of 
+the retrieval results. The criteria are to look for specific characteristics of the solution 
+space, which allow us to achieve the necessary quality of the results obtained by the au-
+tomated unsupervised (autonomous) retrieval mode of TiARA. 
+One of the criteria that can be used to check the quality of the retrieval results is the 
+magnitude of maximal discrepancy between the input and the back-calculated optical 
+data. In our simulation the maximal value of the discrepancy does not exceed 9% in any 
+of the 150 retrieval cases. The mean value of all 150 discrepancies is 1%. These magni-
+tudes are typical for 10% measurement error [44]. 
+Another more sophisticated way to check the quality of the retrieval results is to 
+analyze the correlation relationships between the retrieved parameters and the input op-
+tical data. Theoretical estimations [46] and numerical simulations [47] as well as the case 
+studies presented in [15,38] reveal that the interdependencies between the specific pa-
+rameters and the underlying optical data are smooth, linearly correlated and described 
+by the restricted regression coefficients of the respective regression equations. 
+ 
+ 
+ 
+Radius, μm 
+Radius, μm 
+Radius, μm 
+Radius, μm 
+0 1
+1
+10
+1
+2
+3
+4
+5
+Height, km
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+1
+2
+3
+4
+5
+Height, km
+2.0E-04
+3.5E-04
+6.2E-04
+1.1E-03
+1.9E-03
+3.4E-03
+5.9E-03
+1.0E-02
+1.8E-02
+3.0E-02
+0.1
+1
+10
+1
+2
+3
+4
+5
+Height, km
+2.0E-04
+3.5E-04
+6.2E-04
+1.1E-03
+1.9E-03
+3.4E-03
+5.9E-03
+1.0E-02
+1.8E-02
+3.0E-02
+0.1
+1
+10
+1
+2
+3
+4
+5
+Height, km
+2.0E-04
+3.5E-04
+6.2E-04
+1.1E-03
+1.9E-03
+3.4E-03
+5.9E-03
+1.0E-02
+1.8E-02
+3.0E-02
+0.1
+1
+10
+1
+2
+3
+4
+5
+Height, km
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+0.1
+1
+10
+0.1
+1
+10
+0.1
+1
+10
+0.1
+1
+10
+0.1
+1
+10
+0.1
+1
+10
+0.1
+1
+10
+0.1
+1
+10
+0.1
+1
+10
+
+
+Remote Sens. 2026, 18, 658 
+16 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+Figure 8 shows the following statistics, which belong to the most obvious set of 
+correlations we found in previous research works: 
+1. 
+surface-area concentration (in [μm2cm−3 = Mm−1]) of the mixture of OC with D versus 
+the extinction coefficient (in [Mm−1]) at 355 nm (1st row), 
+2. 
+effective radius (in [μm]) of the mixture versus EAE (2nd row), and 
+3. 
+SSA at 532 nm versus BAE355/532 (3rd row). 
+Note: The length unit Mm−1 is important in the context of Equations (7) and (8). 
+We collected these statistics for all 10 true (left panel) and retrieved (right panel) 
+profiles. We also determined the regression equations that describe the statistics for each 
+profile (see legend). 
+We find the highest linear correlation for the statistical relationship that describes “s 
+vs. α(355)”. The correlation coefficient of the retrieved and true results is R2 ≈ 1. The sta-
+tistics of all 10 true (input) profiles, denoted as total true statistics, are described by the 
+regression equation 
+y = 1.5875x + 0.0108, 
+(7)
+where x and y correspond to the α(355)- and s-axis, respectively. Some cases of the OC-D 
+mixture are described by regression equations that are quite different from this general 
+regression Equation (7). For example, profile #1 is described by y = 1.8945x + 0.0066 
+(green) and profile #6 is described by y = −0.3189x + 0.0316 (orange). However, all indi-
+vidual regression equations are covered by the “total” trend; see Equation (7) and the 
+previous description. 
+The statistics of all 10 retrieved profiles, denoted as total retrieved statistics, are de-
+scribed by the regression equation 
+y = 1.758x  
+(8)
+This regression equation differs a bit from the true one (7) [see the 1st row in Figure 
+8]. Some data that describe the total trend are outliers [see profile #1 with y = 2.2021x + 
+0.0069 (green)]. The slope that is described by the regression equation of profile #1 is 
+overestimated. This overestimation is a warning signal in the sense that the retrieval 
+quality of profile #1 is poor from a theoretical point of view, and this result shows that the 
+solution can be improved if GCM is used (see Appendix C of this study and discussions 
+in reference [38]). 
+We also find a high linear correlation for the statistics that describe the total “reff vs. 
+EAE”. The correlation coefficients of the retrieved and the true results are R2 = 0.81 and 
+0.92, respectively. The statistics are described by the regression equations 
+y = −0.9692x + 1.5092  
+(9)
+and 
+y = −0.6266x + 1.0331 
+(10)
+for the true and the retrieved results, respectively (see the 2nd row in Figure 8). Unfor-
+tunately, our experience with experimental data shows that the EAE is the parameter 
+with the poorest quality. Hence the use of the regression Equation (9) as an extra con-
+straint in GCM may reduce the quality of the final solution. However, we hope that lidar 
+extinction measurements will become more accurate in the foreseeable future, thanks to 
+the development of new detectors with significantly higher signal-detection efficiency. 
+
+
+Remote Sens. 2026, 18, 658 
+17 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+ 
+Figure 8. Initial (true) statistics (left column) and statistics retrieved without the use of GCM (right 
+column) for all 10 profiles: (a,b) surface-area concentration versus extinction coefficient at 355 nm, 
+(c,d) effective radius versus EAE, and (e,f) SSA at 532 nm versus BAE at the wavelength pair 355 
+and 532 nm. The legend presents the regression equations for all 10 profiles. 
+From the measurement point of view, the BAE355/532 is the most stable and accu-
+rate parameter. The use of BAE355/532 could significantly improve the retrieval results. 
+Our analysis of the data shows that the parameter total true statistics (i.e., the statistical 
+relationship among all 10 input profiles) of “SSA at 532 nm vs. BAE355/532” can be de-
+scribed by the linear regression equation 
+y = 0.028x + 0.956 
+(11)
+We find a high correlation coefficient of R2 = 0.89. We observed a similar pattern in 
+one of our previous OC-D case studies (see Ref. [15]). Simultaneously, the parameter total 
+retrieved statistics (i.e., the statistical relationship among all 10 retrieved profiles) is de-
+scribed by the regression equation 
+y = 0.059x + 0.708 
+(12)
+Initial (true) 
+Retrieved 
+(a) 
+(b) 
+0.01
+0.1
+1
+10
+0.01
+0.1
+1
+10
+ 1: y=1.89x+0.01
+              R² = 0.99
+ 2: y=1.86x+0.01
+              R² = 0.99
+ 3: y=1.83x+0.01
+              R² = 0.99
+ 4: y=1.59x+0.01
+              R² = 1
+ 5: y=1.59x+0.01
+              R² = 1
+ 6:  y=-0.32x+0.03 
+               R² = 0.02
+ 7:  y=1.59x+0.02
+               R² = 1
+ 8:  y=1.59x+0.02
+ 9:  y=1.59x+0.01
+10: y=1.59x+0.01
+               R² = 1
+ y=1.59x+0.01
+          R² =1
+sccn, m
+2cm
+-3
+() m
+-1
+0.01
+0.1
+1
+10
+0.01
+0.1
+1
+10
+ 1: y=2.2x+0.01
+              R² = 0.94
+ 2: y=1.57x R² = 1
+ 3: y=1.59x R² = 1
+ 4: y=1.70x  R² =1
+ 5: y=1.92x-0.01
+              R² = 1
+ 6:  y=0.67x+0.01
+               R² = 0.13
+ 7:  y=1.60x  R² = 1
+ 8:  y=1.70x  R² = 1
+ 9:  y=1.74x  R² = 1
+10: y=1.88x  R² = 1
+ Total: y=1.76x R² =1
+sccn, m
+2cm
+-3
+() m
+-1
+ 
+(c) 
+(d) 
+0.0
+0.5
+1.0
+1.5
+2.0
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+
+
+ Total
+y=-0.97x+1.5
+      R² =0.83
+1:y=-0.13x+0.35
+               R² = 0.99
+2:y =-0.17x+0.45
+               R² = 0.96
+ 5:y=-1.35x+1.66
+              R² = 0.96
+ 6: y=-0.86x+1.39
+               R² = 0.9839
+ 7: y=-1.12x+1.56
+               R² = 0.95
+ 8: y=-1.06x+1.58
+               R² = 0.95
+ 9: y=-1.03x+1.58
+               R² = 0.95
+10:y=-0.99x+1.58
+               R² = 0.95
+3:y=-0.22x+0.64
+             R² = 0.90
+ 4: y=-1.89x+1.69
+              R² = 0.99
+reff,ccn, m
+ 
+0.0
+0.5
+1.0
+1.5
+2.0
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+
+
+ y=-0.63x+1
+          R² =0.83
+1:y=-0.14x+0.35
+             R² = 0.68
+2:y =-0.54x+0.94
+             R² = 0.96
+3:y=-0.63x+1.03
+             R² = 0.92
+ 5:y=-0.87x+1.21
+              R² = 0.75
+ 6: y=-0.39x+0.75
+               R² = 0.91
+ 7: y=-0.54x+0.93
+               R² = 0.81
+ 8: y=-0.64x+1.08
+               R² = 0.78
+ 9: y=-0.54x+0.89
+               R² = 0.95
+10:y=-0.69x+1.06
+               R² = 0.80
+ 4: y=-0.88x+1.14
+              R² = 0.61
+reff,ccn, m
+ 
+(e) 
+(f) 
+-2.0
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+0.5
+0.6
+0.7
+0.8
+0.9
+1.0
+(355/532)
+
+ Total: y=0.028x+0.96 R² =0.89
+1:y=0.106x+0.92
+            R² = 0.77
+2:y=0.116x+0.94
+            R² = 0.74
+3:y=0.122x+0.97
+            R² = 0.69
+ 4:y=0.037x+0.97
+            R² = 0.97
+ 5:y=0.035x+0.97
+            R² = 0.98
+ 6: y=0.035x+0.96
+              R² = 0.99
+ 7: y=0.031x+0.96
+              R² = 1
+ 8: y=0.028x+0.96
+              R² =1
+ 9: y=0.025x+0.95
+              R² = 1
+10:y=0.022x+0.95
+              R² = 0.99
+SSA(532)
+-2.0
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+0.5
+0.6
+0.7
+0.8
+0.9
+1.0
+ 5:y=0.08x+0.73  R² =0.9
+ 6:y=0.04x+0.69  R² =0.47
+(355/532)
+
+
+ 9: y=0.05x+0.70
+              R² = 0.70
+10:y=0.04x+0.69
+              R² = 0.50
+ Total: y=0.06x+0.71 R² =0.71
+1:y=0.17x+0.65
+            R² = 0.32
+2:y=0.08x+0.71
+            R² = 0.38
+3:y=0.03x+0.71
+            R² = 0.11
+ 4:y=0.04x+0.68
+            R² = 0.76
+ 7: y=0.05x+0.70
+              R² = 0.87
+ 8: y=0.08x+0.74
+              R² =0.90
+SSA(532)
+
+
+Remote Sens. 2026, 18, 658 
+18 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+We find a correlation coefficient of R2 = 0.71 (see the 3rd row in Figure 8). The re-
+gression coefficients of Equations (11) and (12) differ considerably from each other. Ob-
+viously, it would be useful if we updated GCM with the extra constraint described by 
+Equation (11) as this step could help with deriving more precise retrieval results for SSA 
+and hence the CRI (see Appendix D). 
+We find high correlation coefficients of R2 ≈ 1 and 0.81 for the parameters s and reff 
+versus α(355) and α̇, respectively, for the statistical relationships shown in points 1–2 of 
+this section; see above. We emphasize that this combination of high correlation coefficients 
+and the regression coefficient 1.758 [see Equation (8) and more details are given in Appen-
+dix C] is an indication that the quality of the retrieval results is good. In practice, it may be 
+unnecessary to restart the stage post-processor with the use of GCM if the correlation coef-
+ficients are that high and if simultaneously the regression coefficient [see Equations (8) and 
+(A1)] is restricted, i.e., belongs to the limited interval [1.3; 1.9] [46]. Results retrieved by 
+applying 
+− 
+only one constraint, i.e., GCM1 uses the constraint on concentrations (n, s and v), and 
+− 
+both constraints, i.e., GCM2 uses the constraints on concentrations (n, s, and v) and 
+SSA at 532 nm,  
+are described in Appendices C and D, respectively. 
+5. Discussion 
+In this section we analyze the retrieval results obtained from using NoGCM (see 
+Sections 2–4 and Appendix B) and the two methodologies denoted as GCM1 (Appendix 
+C) and GCM2 (Appendix D). We investigated the accuracy of the approaches and de-
+termined the uncertainties of the PMP retrievals. 
+For our estimation of the retrieval uncertainties, we use the relative deviation of the 
+retrieved PMPs from the true values for each data pixel, i.e., 
+εp = (pretrieved/ptrue − 1) × 100% 
+(13)
+where p stands for the different PMPs, i.e., fine mode, coarse mode and total effective 
+radius, and number, surface-area, and volume concentrations, respectively. For the frac-
+tion of the extinction coefficient φα(355) (at 355 nm wavelength) of the fine mode particles 
+and for SSA at 355, 532 and 1064 nm, we use the absolute deviations of the retrieved op-
+tical parameters from the true (input) values: 
+Δp = pretrieved − ptrue 
+(14)
+Figure 9 shows the relative/absolute deviations of the parameters retrieved with 
+NoGCM from the true values in %/dimensionless. The fine-mode PMPs are systemati-
+cally overestimated, whereas the coarse-mode PMPs are systematically underestimated; 
+see the 1st and 2nd rows of Figures 9 and A2 (shown in the Appendix B). The overesti-
+mation and underestimation are as high as 500% and 90%, respectively. We can explain 
+these considerably large values by several reasons. 
+Firstly, we deal with a significantly underdetermined inverse problem. This inverse 
+problem permits a high degree of freedom in the solution space, which may allow for an 
+infinite number of bimodal PSDs (as solutions). The results fully corroborate theoretical 
+estimations [36,48]. Therefore, a higher retrieval accuracy simultaneously for both fine 
+and coarse mode particles from 3β + 2α optical data would be speculative and too opti-
+mistic in view of the current stage of algorithm development. 
+Secondly, we define the particle radius of 0.5 μm as the separation point between the 
+fine mode and coarse part of the retrieved PSDs for all 150 pixels. In the case of a strong 
+coarse mode (or even only a coarse mode) in a PSD, a considerable share of particles falls in 
+the interval that corresponds to the fine mode particles, i.e., r < 0.5 μm (see the lower parts 
+
+
+Remote Sens. 2026, 18, 658 
+19 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+of profiles #4/#5 and #7–#10). As a result, the (intensive and extensive) parameters of the 
+fine mode particles are overestimated, whereas the (extensive) parameters of the coarse 
+mode particles are underestimated. 
+ 
+Figure 9. Relative/absolute deviations (from the true values in %/dimensionless) of the results re-
+trieved without the use of GCM in profiles #1–#10 in the numerical simulation. Shown are the rel-
+ative deviations of (a,e,i) effective radius, (b,f,j) surface-area, (c,g,k) number and (d,h,l) volume 
+concentrations for the fine, coarse and bimodal (fine and coarse) distributions, respectively; abso-
+lute deviations of (m) OC fractions in terms of the extinction coefficient at 355 nm, and the sin-
+gle-scattering albedo at (n) 355, (o) 532 nm and (p) 1064 nm. 
+2
+4
+6
+8
+10
+Y Axis Title
+-90.0
+-73.6
+-57.1
+-40.7
+-24.2
+-7.8
+8.7
+25.1
+41.6
+58.0
+74.5
+sco, % 
+2
+4
+6
+8
+10
+-30
+18
+66
+115
+163
+211
+259
+307
+355
+404
+452
+500
+vfi , %
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+-90
+-75
+-61
+-46
+-31
+-16
+-2
+13
+28
+43
+58
+reff, co, %
+2
+4
+6
+8
+10
+-90
+-71
+-53
+-34
+-15
+4
+22
+41
+60
+78
+97
+vco , %
+2
+4
+6
+8
+10
+-90
+-80
+-70
+-61
+-51
+-41
+-31
+-21
+-12
+-2
+8
+nco , %
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+-36
+18
+71
+125
+178
+232
+286
+339
+393
+446
+500
+reff, fi, %
+2
+4
+6
+8
+10
+SSA1064
+SSA355
+Profile #
+-0.30
+-0.27
+-0.25
+-0.22
+-0.20
+-0.18
+-0.15
+-0.12
+-0.10
+-0.07
+-0.05
+SSA532
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Profile #
+Height, km
+-0.05
+0.05
+0.14
+0.24
+0.33
+0.43
+0.52
+0.62
+0.71
+0.81
+0.90
+(355)
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+-55
+-40
+-24
+-9
+7
+23
+38
+54
+69
+85
+100
+reff, CCN , 
+2
+4
+6
+8
+10
+-55
+-40
+-24
+-9
+7
+23
+38
+54
+69
+85
+100
+2
+4
+6
+8
+10
+-80
+-51
+-22
+7
+36
+65
+93
+122
+151
+180
+209
+2
+4
+6
+8
+10
+sCCN , 
+nCCN , %
+vCCN , 
+nfi , %
+sfi , %
+-25
+18
+60
+103
+145
+188
+230
+273
+315
+358
+400
+2
+4
+6
+8
+10
+-30
+-21
+-12
+-3
+6
+15
+24
+33
+42
+51
+61
+2
+4
+6
+8
+10
+Profile #
+-0.20
+-0.17
+-0.14
+-0.11
+-0.08
+-0.05
+-0.02
+0.01
+0.04
+0.07
+0.10
+2
+4
+6
+8
+10
+Profile #
+-0.40
+-0.36
+-0.32
+-0.28
+-0.24
+-0.20
+-0.16
+-0.12
+-0.08
+-0.04
+0.00
+2
+4
+6
+8
+10
+-80
+-62
+-44
+-26
+-8
+10
+28
+46
+64
+82
+100
+a 
+b 
+c 
+d 
+e 
+f 
+g 
+h 
+i 
+j 
+k 
+l 
+m 
+n 
+o 
+p 
+
+
+Remote Sens. 2026, 18, 658 
+20 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+The relative deviations of the external mixture PMPs (retrieved with NoGCM) from the 
+true values are much less than the relative deviations of the respective retrieval results for the 
+fine and coarse mode particles. The relative deviations do not exceed 100% for the effective 
+radius, and for volume and surface-area concentrations (see the 3rd row in Figures 9 and A2). 
+In the case of number concentration, the relative deviation can be as large as 900% at the 
+lowest height level of profiles #7–#10, i.e., in the height layer that contains only coarse mode 
+(dust) particles. The SSA of the external mixture retrieved with NoGCM underestimates, in 
+the worst case, the true values by 0.2, 0.3, and 0.4 at 355, 532 and 1064 nm, respectively. 
+We note one specific feature of the retrieval results. The retrieved PSDs reproduce 
+both the fine and the coarse modes (if available) of the input (theoretical) PSDs that were 
+used for this simulation study. This point is particularly noteworthy because 
+− 
+the initial (true) PSDs are superpositions of spherical particles (OC) and 
+non-spherical particles (D), and 
+− 
+TiARA2.1 uses the light-scattering kernels of spherical particles also for 
+non-spherical particle geometry. 
+The implications of this approximation will be discussed later in the text. The iden-
+tification of a suitable light-scattering model for non-spherical particles is a work in pro-
+gress, and we plan to include such a light-scattering model in one of the next TiARA 
+versions. 
+For an in-depth analysis of the accuracy of the solution space, we consider the 
+mean/minimal/maximal absolute values of the relative and absolute deviations of the 
+PMPs and the values of the optical parameters, all of which can be estimated as 
+𝑒̅𝑝=
+1
+150 ∑
+|𝑒𝑝
+(𝑖)|
+150
+𝑖=1
+;    𝑒𝑝
+min =
+min
+𝑖=1…150 |𝑒𝑝
+(𝑖)|;   𝑒𝑝
+max =
+max
+𝑖=1…150 |𝑒𝑝
+(𝑖)|; e = ε or Δ 
+(15)
+We use this computation step for each of the 150-pixel curtain plots (i = 1…150). 
+The mean deviations of effective radius, number, surface-area, and volume concentra-
+tions of the external OC-D mixture are 𝜀̅𝑟eff = 31%, 𝜀̅𝑛= 46%, 𝜀̅𝑠= 17%, and 𝜀̅𝑣 = 36%, 
+respectively (see Table 3 and the 3rd row in Figure 9). The deviations are similar in size to 
+the theoretical estimations of the error (5) we derived for the majority of optically active 
+monomodal spherical PSDs. 
+Table 3. Mean/minimal/maximal retrieval uncertainties (15). These values have been obtained us-
+ing three approaches, i.e., NoGCM (as described in Section 4 and Appendix B), GCM1 (see Ap-
+pendix C) and GCM2 (see Appendix D), for all 150 pixels of the numerical simulations. 
+Parameter 
+NoGCM 
+GCM1 
+GCM2 
+Mean 
+Min. 
+Max. 
+Mean 
+Min. Max. Mean Min. 
+Max. 
+SSA(355) 
+0.13 
+0.0 
+0.23 
+0.11 
+0.0 
+0.28 
+0.03 
+0.0 
+0.10 
+reff,fi, % 
+164 
+3 
+667 
+164 
+0 
+416 
+152 
+2 
+445 
+reff,co, % 
+29 
+0 
+100 
+39 
+0 
+162 
+31 
+1 
+77 
+reff, % 
+31 
+0 
+127 
+45 
+0 
+211 
+38 
+0 
+185 
+nfi, % 
+34 
+0 
+209 
+26 
+0 
+93 
+66 
+6 
+97 
+nco, % 
+68 
+8 
+92 
+67 
+19 
+91 
+63 
+4 
+99 
+n, % 
+46 
+0 
+993 
+50 
+0 
+869 
+71 
+5 
+312 
+sfi, % 
+72 
+0 
+982 
+67 
+0 
+1099 
+41 
+2 
+363 
+sco, % 
+73 
+8 
+95 
+47 
+2 
+137 
+39 
+0 
+99 
+s, % 
+17 
+0 
+81 
+16 
+0 
+35 
+21 
+0 
+40 
+vfi, % 
+463 
+1 
+6765 
+395 
+2 
+5558 
+235 
+1 
+2676 
+vco, % 
+77 
+9 
+97 
+55 
+1 
+306 
+46 
+0 
+131 
+v, % 
+36 
+0 
+86 
+32 
+0 
+146 
+32 
+0 
+120 
+Sum of errors, % 
+1123 
+29 
+10,317 
+1014 
+24 
+9151 
+838 
+21 
+4654 
+
+
+Remote Sens. 2026, 18, 658 
+21 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+As mentioned before, the deviations we separately find for the fine and coarse mode 
+particles considerably exceed the respective (total) values of the PSDs (i.e., mixtures of 
+fine and coarse modes). 
+The definition of the CRI of an external mixture of different components, i.e., different 
+aerosol types, is a complicated task. Moreover, aerosol types in a mixture can be character-
+ized by spectrally dependent CRIs. The algorithm development in its present status, i.e., Ti-
+ARA version 2.1, allows us to find mean values of CRIs that are independent of particle ra-
+dius and wavelength. These CRI values are determined for each data pixel and allow us to 
+compute the SSA at the three available wavelengths we are interested in, i.e., 355, 532, and 
+1064 nm. We see that the SSA systematically underestimates the true values (see the 4th row 
+in Figure 9). This means TiARA2.1 overestimates the CRIs (both real and imaginary parts 
+and hence its absolute values) that are shown in Figure 6. Even if we are aware of this re-
+trieval problem, from a practical point of view it cannot be solved without the use of extra 
+constraints/information, like knowledge of aerosol types and/or relative humidity. 
+The results obtained with NoGCM show that the PMPs of the non-spherical PSDs, or 
+the PMPs of the mixtures of the non-spherical with spherical PSDs, can be estimated with 
+a spherical light-scattering model within the uncertainties given by (5), but at the cost of 
+an overestimation of the CRI. Similar results on that topic were obtained in previous 
+studies [41]. 
+We deal with three major factors that influence the magnitude of the retrieval un-
+certainty in our numerical simulations, i.e., 
+a. 
+optical data measurement uncertainty, 
+b. 
+dependence of the CRI on wavelength and particle size, and 
+c. 
+an incorrectly given (Lorenz–Mie) light-scattering model that accurately works only 
+for spherical particles. 
+The mean retrieval uncertainties of the mixtures of the PMPs such as 𝜀̅𝑟eff, 𝜀̅𝑛, 𝜀̅𝑠, and 
+𝜀̅𝑣 in Equation (15) are in agreement with results of respective estimations (5), in which we 
+considered only measurement errors. This result means that the measurement error (point 
+a.) mainly contributes to the retrieval uncertainty. The other two factors (points b. and c.) 
+can be neglected in our simulation for the case of the sphere–spheroid mixture. 
+This result can become important in future work as it allows us to decide if we need 
+to develop a robust and fully validated light-scattering model for irregularly shaped 
+particles. For example, if the measurement error exceeds 10%, the development of such a 
+model may be unnecessary and we can use the available (Lorenz–Mie) light-scattering 
+model for dust particles, too. 
+We continue with our analysis of the results retrieved with GCM1. We find extra 
+stabilization of the results, in particular for the fine mode particles. This stabilization de-
+creases the mean retrieval uncertainties of the fine mode parameters (15) from 𝜀̅𝑛fi= 34% 
+to 26% for number concentration, from 𝜀̅𝑠fi= 72% to 67% for surface-area concentration 
+and from 𝜀̅𝑣fi= 463% to 395% for volume concentration (see Table 3). 
+The retrieval results are described by a multiparametric solution space that includes 
+13 output parameters simultaneously (see Table 3). Therefore, we use a specific measure 
+that considers the sums of the mean/minimal/maximal errors of all 13 parameters sim-
+ultaneously (SSA, nfi, nco, etc.) for the comparison of the different multiparametric solu-
+tion spaces. The sums of the mean/minimal/maximal errors of all parameters shown in 
+Table 3 decrease from 1123%/29%/10,317% for NoGCM to 1014%/24%/9151% for GCM1 
+as well. 
+We finalize our discussion by analyzing the results retrieved with GCM2. GCM2 
+produces the lowest sums of the mean/minimal/maximal errors among the 3 approaches 
+we use in this simulation study. We find 838%/21%/4654% (see Table 3) which means the 
+
+
+Remote Sens. 2026, 18, 658 
+22 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+extra constraints on all three concentrations (n, s, v) and SSA at 532 nm (i.e., on the CRI) 
+improve the retrieval accuracy. The results also allow us to modify the error analysis 
+(EA) we developed in [36] for the cases when we use the spherical (Lorenz–Mie) light 
+scattering model for the inversion of the optical data of irregularly shaped particles. Our 
+EA is based on the principle of polydisperse particle optical invariance (PPPOI). This 
+principle can be formulated as follows: the same 3β + 2α dataset can be simultaneously 
+reproduced by 
+− 
+smaller particles, and larger number concentration and CRI, as well as 
+− 
+larger particles, and smaller number concentration and CRI. 
+Accordingly, the PPPOI allows us to construct on the (mR, mI) plane a CRI solution 
+trajectory that crosses the plane from (mRmin, mImin) to (mRmax, mImax). An important prop-
+erty of the trajectory is that it always crosses the point that describes the true solution, i.e., 
+the true set of PMPs and CRI. 
+The results retrieved with GCM2 show that the solution space is distributed along a 
+similar trajectory on the (mR, mI) plane but the true PMPs and the true CRI can lie on 
+different parts of the trajectory. However, we always can collect a set of true solutions 
+(PMPs and CRI) on this trajectory if we simultaneously consider both NoGCM and GCM 
+results. 
+We thus developed the modified EA scheme and briefly describe it. Table 4 shows the 
+PMPs, CRI, and SSA at 532 nm retrieved with NoGCM, GCM1 and GCM2 for profile #4 
+(at 4.7 km height). We also show the true solutions. 
+Table 4. PMP, CRI and SSA at 355 and 532 nm retrieved with NoGCM, GCM1 and GCM2 together 
+with the true values for profile #4 at 4.7 km height. 
+Parameter 
+True 
+NoGCM 
+GCM1 
+GCM2 
+SSA(355) 
+0.884 
+0.684 
+0.698 
+0.855 
+SSA(532) 
+0.951 
+0.663 
+0.674 
+0.863 
+mfi(355) 
+1.355 − i0.003 
+- 
+ 
+- 
+mco(355) 
+1.530 − i0.007 
+- 
+ 
+- 
+m  
+- 
+1.688 − i0.048 
+1.642 – i0.037 
+1.370 − i0.005 
+reff, μm 
+0.910 
+1.011 
+1.412 
+1.776 
+n, cm−3 
+0.537 
+0.803 
+0.494 
+0.163 
+s, μm2cm−3 
+0.194 
+0.179 
+0.176 
+0.173 
+v, μm3cm−3 
+0.060 
+0.062 
+0.083 
+0.103 
+The solution retrieved with NoGCM corresponds to (mRmax, mImax) = (1.688, i0.048) of 
+the (mR, mI) plane. The CRI overestimates the true values, whereas the PMPs are close to the 
+true values within the uncertainties (5). In contrast, the solutions retrieved with GCM2 
+correspond to (mRmin, mImin) = (1.37, i0.005) of the (mR, mI) plane, which means we obtain a 
+CRI close to the minimal value in domain (6). Simultaneously, in view of the aforemen-
+tioned PPPOI, the effective radius increases and overestimates the true value, whereas 
+number concentration decreases and underestimates the true value. Therefore, the results 
+retrieved with both approaches, i.e., NoGCM and GCM2, allow us to define the space of 
+the PMPs and CRI (spread) that contains the true solution. We note that the GCM1 solution 
+is intermediate between the NoGCM and GCM2 solutions and lies on the CRI solution 
+trajectory. 
+We can conclude that the use of extra constraints for SSA at 532 nm (i.e., CRI) and for 
+the three concentrations is useful and in fact essential for improving the retrieval routine 
+in TiARA’s autonomous (automated and unsupervised) mode. 
+
+
+Remote Sens. 2026, 18, 658 
+23 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+6. Conclusions 
+We carried out a comprehensive simulation study with TiARA. We considered 150 
+different bimodal PSDs and their respective optical datasets 3β + 2α, i.e., backscatter 
+coefficients at 355, 532, and 1064 nm, and extinction coefficients at 355 and 532 nm. These 
+bimodal PSDs consisted of organic carbon (OC) and dust (D) particles. The goal of this 
+study included testing how automated and unsupervised, i.e., autonomous retrievals of 3 
+backscatter + 2 extinction lidar observations could be carried out if TiARA is included in 
+the Single Calculus Chain (SCC) of ACTRIS/EARLINET lidars. 
+We grouped these 150 data pixels into 10 individual vertical profiles of 15 data pixels 
+each. The profiles extended from 1 to 5 km in height. In this way we mimicked lidar ob-
+servations of aerosol pollution without explicitly referring to any specific aerosol distri-
+butions under atmospheric conditions. One of the main goals of this study could thus be 
+fulfilled, i.e., to show that autonomous data processing of time series of vertically re-
+solved lidar data is feasible. 
+In our simulation study the contributions of the fine (OC) and coarse (D) modes of 
+these bimodal PSDs varied from 0 to 1 in terms of the extinction coefficient at 355 nm. 
+Based on these extinction coefficients (fine-mode and coarse-mode contributions), we 
+could determine the different combinations of the peak values of the fine mode (for OC) 
+and the coarse mode (for D) of the volume PSDs. Hence, the initial (true) PSDs are su-
+perpositions of spherical (OC) and non-spherical (D) particles. We used the MERRA-2 
+model and the information on the microphysical and optical properties of these two 
+aerosol types given therein. Both aerosol types are characterized by CRIs that are de-
+pendent on wavelength. The CRIs of the mixtures depend on particle size, too. 
+The 150 optical datasets were perturbed with a 10% random error and subsequently 
+inverted into PSDs and PMPs by TiARA version 2.1, which uses light-scattering kernels 
+of spherical particles only. Consequently, we used the assumption of spherical particles 
+for dust particles, too. 
+The performed numerical simulations of the OC–D mixtures (covering also the case 
+of OC-only and D-only PSDs) provide the following main results (see also challenges A–
+D in the introduction): 
+1. 
+The retrieved PSDs reproduce both the fine and the coarse modes of the mixtures. 
+2. 
+The PMPs of the fine and coarse modes of the mixtures can be separately estimated. 
+3. 
+The retrieval uncertainties of the PMPs of these mixtures, i.e., effective radius, and 
+number, surface-area, and volume concentrations, agree with theoretical estimations 
+that follow from the use of Equation (5). 
+4. 
+We find that the CRI is overestimated, and SSA accordingly is underestimated, in 
+cases where the retrieved values of effective radius, and number, surface-area, and 
+volume concentrations are in agreement with the true values. 
+5. 
+The retrieval uncertainties of the fine and coarse modes of the PMPs may consider-
+ably exceed the retrieval uncertainties of the PMPs that describe the total PSDs. 
+6. 
+If the measurement uncertainty exceeds 10%, the impact of an incorrect 
+light-scattering model in data inversion is negligible for the particle size ranges that 
+have been investigated in this study. 
+The 150 3β + 2α datasets we used in this study cannot cover “all possible combina-
+tions” in the sense of a continuum distribution between OC and D concentrations. 
+However, all remaining combinations would be intermediate to these 150 datasets. 
+Therefore, we expect that the retrieval results for the intermediate combinations will also 
+be intermediate to the results we retrieved for these 150 datasets. 
+We also applied GCM using the same constraints on number, surface-area, and 
+volume concentrations (denoted as GCM1) to retrieve the PMPs, CRI, and SSA in the 
+
+
+Remote Sens. 2026, 18, 658 
+24 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+numerical simulations. We found extra stabilization of the results for the parameters of 
+the fine mode particles. We obtained solution spaces for the PMPs (except for CRI and 
+SSA) that include the true values. 
+Furthermore, we investigated the results retrieved with GCM by using two con-
+straint types (denoted as GCM2), i.e., constraints on the concentrations of number, sur-
+face-area, and volume, and constraints on SSA at 532 nm. We found additional stabiliza-
+tion of the retrieval results compared to the results we obtained with GCM1 and 
+NoGCM. Moreover, we showed that the use of TiARA without constraints (NoGCM) and 
+the one with constraints (GCM2) allows us to identify a solution space that contains all 
+true PMPs, CRIs and SSAs at 532 nm investigated in this study. 
+In summary, the results obtained in this study show that TiARA version 2.1 can be 
+used for the inversion of a large (arbitrary) volume of optical data sets into microphysical 
+particle characteristics in the unsupervised and automatic, i.e., autonomous mode, even 
+in the case of high PLDRs (i.e., irregularly shaped particles). Simultaneously, we can 
+achieve an accuracy of the inversion results that is equal in quality to the accuracy we 
+observe for spherical particles. In the next part of our research work, we will (1) continue 
+the numerical simulations with external mixtures for other aerosol types and (2) carry out 
+organic carbon–dust case studies in the framework of ACTRIS/EARLINET, where we 
+will apply TiARA inversions to real EARLINET lidar data. 
+Author Contributions: Conceptualization, G.D., D.M., L.M. and A.K.; methodology, A.K.; software, 
+A.K.; writing—original draft preparation, A.K.; writing—review and editing, G.D., D.M. and A.K.; 
+supervision, L.M. All authors have read and agreed to the published version of the manuscript. 
+Funding: This research was funded by (a) ATMO-ACCESS (Access to Atmospheric Research Fa-
+cilities)  in the frame of the program H2020-EU.1.4.1.2 – Grant Agreement n. 101008004 – (1 April 
+2021 – 30 September 2025); (b) ITINERIS (Italian Integrated Environmental Research Infrastructures 
+System). PIANO NAZIONALE DI RIPRESA E RESILIENZA (PNRR) MISSIONE 4, COMPO-
+NENTE 2, INVESTIMENTO 3.1 “Fondo per la realizzazione di un sistema integrato di infra-
+strutture di ricerca e innovazione”, Project code IR0000032 (1 November 2022 – 30 April 2026). 
+Data Availability Statement: Data is unavailable due to privacy restrictions. 
+Conflicts of Interest: The authors declare no conflicts of interest. 
+Abbreviations 
+The following abbreviations are used in this manuscript: 
+ACTRIS 
+Aerosol, Clouds and Trace Gases Research Infrastructure 
+BAE 
+Backscatter-related Ångström Exponent 
+CAM 
+Complex Aerosol Mixture 
+CCN 
+Cloud Condensation Nuclei 
+CRI 
+Complex Refractive Index 
+D 
+Dust 
+EA 
+Error Analysis 
+EAE 
+Extinction-related Ångström Exponent 
+EARLINET 
+European Aerosol Research Lidar Network 
+GCM 
+Gradient Correlation Method 
+HSRL 
+High-Spectral-Resolution Lidar 
+IP 
+Intensive Parameter 
+LR 
+Lidar Ratio 
+MERRA 
+Modern-Era Retrospective Analysis for Research and Applications 
+OC 
+Organic Carbon 
+PLDR 
+Particle Linear Depolarization Ratio 
+PMP 
+Particle Microphysical Parameter 
+
+
+Remote Sens. 2026, 18, 658 
+25 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+PPPOI 
+Principle of Polydisperse Particle Optical Invariance 
+PSD 
+Particle Size Distribution 
+RH 
+Relative Humidity 
+RL 
+Raman Lidar 
+SCC 
+Single Calculus Chain 
+SSA 
+Single Scattering Albedo 
+TiARA 
+Tikhonov Advanced Regularization Algorithm 
+Appendix A. Errors and Perturbed Optical Data Used in the  
+Numerical Simulations 
+The 10 initial synthetic optical data profiles of OC–D mixtures (see Figure 3) are 
+perturbed by ±10% random error to mimic the lidar measurements. Figure A1 shows the 
+curtain plots that describe the uncertainties (1st and 2nd rows) and the perturbed optical 
+data (3rd and 4th rows) in profiles #1–#10. Moreover, the interdependencies between the 
+perturbed IPs of profiles #1–#10 we used for qualitative analysis are shown in Figure 5. 
+The perturbed 3β + 2α optical data are input for TiARA to obtain the PSDs and the PMPs 
+in our numerical simulations without the use of GCM (see Section 4), with the use of 
+GCM1 (see Appendix C) and with the use of GCM2 (see Appendix D). 
+ 
+Figure A1. Relative (in %) and absolute (dimensionless) errors used for the input (true) information 
+(1st and 2nd rows) and respective perturbed information (3rd and 4th rows) used as input for the 
+Profile # 
+Profile # 
+Profile # 
+Profile # 
+2
+4
+6
+8
+10
+
+
+Y Axis Title
+-0.4
+-0.3
+-0.2
+-0.1
+-0.0
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+2
+4
+6
+8
+10
+-15
+-12
+-8.5
+-5.2
+-1.9
+1.3
+4.6
+7.8
+11
+14
+18
+21
+(532), %
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+-9
+-7
+-5
+-3
+-1
+1
+2
+4
+6
+8
+10
+(532), %
+2
+4
+6
+8
+10
+(532/1064)
+
+-0.22
+-0.17
+-0.12
+-0.07
+-0.03
+0.02
+0.07
+0.12
+0.17
+0.22
+0.26
+2
+4
+6
+8
+10
+(355/532)
+
+-0.40
+-0.31
+-0.23
+-0.14
+-0.05
+0.04
+0.12
+0.21
+0.30
+0.39
+0.48
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+-9
+-7
+-5
+-3
+-1
+1
+2
+4
+6
+8
+10
+(355), %
+2
+4
+6
+8
+10
+-15
+-11
+-8
+-4
+-1
+3
+7
+10
+14
+17
+21
+2
+4
+6
+8
+10
+(355), %
+(355), %
+-9
+-7
+-5
+-3
+-2
+0
+2
+4
+6
+8
+10
+2
+4
+6
+8
+10
+(532/1064)
+
+(355/532)
+
+Y Axis Title
+-0.1
+0.1
+0.3
+0.5
+0.7
+0.8
+1.0
+1.2
+1.4
+1.6
+1.7
+
+
+2
+4
+6
+8
+10
+52
+56
+61
+65
+69
+74
+78
+83
+87
+91
+96
+100
+(532), sr
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+1E-10
+2E-10
+5E-10
+1E-09
+2E-09
+5E-09
+1E-08
+2E-08
+5E-08
+1E-07
+2E-07
+(532), sr
+-1m
+-1
+2
+4
+6
+8
+10
+-0.6
+-0.3
+-0.1
+0.1
+0.4
+0.6
+0.8
+1.0
+1.3
+1.5
+1.7
+2
+4
+6
+8
+10
+-1.6
+-1.4
+-1.1
+-0.9
+-0.6
+-0.4
+-0.2
+0.1
+0.3
+0.6
+0.8
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+1E-10
+2E-10
+4E-10
+8E-10
+2E-09
+3E-09
+7E-09
+1E-08
+3E-08
+6E-08
+1E-07
+(355), sr
+-1m
+-1
+2
+4
+6
+8
+10
+52
+59
+66
+72
+79
+86
+93
+100
+106
+113
+120
+2
+4
+6
+8
+10
+(355), sr
+(355), m
+-1
+9E-09
+2E-08
+4E-08
+9E-08
+2E-07
+4E-07
+9E-07
+2E-06
+4E-06
+9E-06
+2E-05
+
+
+Remote Sens. 2026, 18, 658 
+26 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+microphysical retrievals in the numerical simulations. Shown are the relative errors of the 
+backscatter coefficients at (a) 355 and (e) 532 nm, (b) extinction coefficient at 355 nm, and LRs at (c) 
+355 and (d) 532 nm. Also shown are the absolute errors of (f) EAE and BAE at the wavelength pairs 
+(g) 355 and 532 nm and (h) 532 and 1064 nm. Furthermore, the plots show the perturbed values of 
+the backscatter coefficients at (i) 355 and (m) 532 nm, (j) extinction coefficient at 355 nm, LRs at (k) 
+355 and (l) 532 nm, (n) EAE and BAE at the wavelength pairs (o) 355 and 532 nm, and BAE at the 
+wavelength pair (p) 532 and 1064 nm. 
+Appendix B. Retrieval Results of Separate Profiles 
+Figure A2 shows the retrieved PMPs for the fine mode, i.e., OC (1st row) and the 
+coarse mode, i.e., D (2nd row) of profile #3 (red curves). We show for profile #3 the re-
+spective PMPs of the external mixture (3rd row), which consists of the fine (OC) and 
+coarse (D) modes (red). SSA at 355 and 532 nm and the CRI of the external mixture (4th 
+row) are shown, too (red). 
+Figure A3 shows the true PSDs (black) and the results of the retrieved PSDs (dv/dr in 
+μm2cm−3) for profile #3 for height levels 1 (left panel), 2 (middle panel) and 5 (right panel) 
+km. 
+The results were obtained without the use of GCM (red, see Section 4), with the use 
+of GCM1 (green, see Appendix C) and with the use of GCM2 (blue, see Appendix D). 
+ 
+Figure A2. Particle microphysical parameters retrieved without the use of GCM (red, see Appendix 
+B), with the use of constraints on number, surface-area, and volume concentrations (green, see 
+
+
+Remote Sens. 2026, 18, 658 
+27 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+Appendix C), and with the use of constraints on number, surface-area, and volume concentrations 
+and SSA at 532 nm (blue, see Appendix D). 3β + 2α perturbed data of profile #3 were used as input. 
+Black and gray thick curves describe the true values. Thin black curves show the perturbed EAE. 
+Shown are the particle (a,e,i) effective radius, (b,f,j) surface-area, (c,g,k) number and (d,h,l) volume 
+concentrations for the fine, coarse and bimodal (fine and coarse) distributions respectively, CRI (m) 
+real and (n) imaginary parts, and the single-scattering albedo at (o) 355 and (p) 532 nm. 
+ 
+Figure A3. Particle size distributions retrieved without the use of GCM (red, see Appendix B), with 
+the use of constraints on number, surface-area, and volume concentrations (green, see Appendix 
+C), and with the use of constraints on number, surface-area, and volume concentrations and SSA at 
+532 nm (blue, see Appendix D). 3β + 2α perturbed data of profile #3 at three height levels (a) 1, (b) 3 
+and (c) 5 km were used as input. The black curves describe the true solution. 
+Appendix C. GCM1: Use of GCM, Only with the Constraint on  
+Number, Surface-Area, and Volume Concentrations 
+We consider the results retrieved with the use of GCM. TiARA version 2.1 allows us 
+to simultaneously activate the constraints for the following statistics [38]: 
+− 
+“p = s vs. α(355)”, 
+− 
+“p = 3v/reff vs. α(355)”, 
+− 
+“p = 4πn(μ2 + σ2) vs. α(355)”. 
+The statistics of the retrieval results are described by the following regression equa-
+tion if we apply post-processing with GCM: 
+p = asα(355) ± εp  
+ 
+ 
+p = s, 3v/reff, 4πn(μ2 + σ2) 
+(A1)
+The regression coefficient belongs to the interval [1.3; 1.9]. The parameter εp defines 
+the limit up to which the data points are allowed to scatter, i.e., are different from the 
+trend line p = asα(355). More details on GCM can be found in Ref. [46]. 
+Figures A4, A5 (columns 1 and 2), A6 (column 1) and A7 present the results for as = 
+1.6, i.e., the center of the interval [1.3; 1.9], εp = 0.5% and the use of GCM. The presentation 
+style is the same as in Figures 6–9, respectively, which show the results obtained without 
+the use of GCM. 
+We see that the deviations of the retrieved PMPs from the corresponding true values 
+are similar, regardless of whether we use GCM or not. The same holds true for the re-
+trieved and the true PSDs. Despite this result, GCM allows us to find an extra stabiliza-
+tion of the PSDs that describe the PMPs of the fine mode. This additional stabilization 
+effect is more obvious for profile #1 than for the other profiles. 
+Our analysis of the quality of the results (obtained from using GCM) shows that the 
+discrepancy between the input and back-calculated optical data does not exceed 30% for 
+any of the 150 cases. The mean value of the discrepancy across all cases is 10%. 
+0.01
+0.1
+1
+10
+0.000
+0.001
+0.002
+0.003
+0.004
+dv/dr, m
+2/cm
+3 
+r, m
+1 km
+ 
+ 
+ 
+(a) 
+(b) 
+(c) 
+0.01
+0.1
+1
+10
+0.000
+0.002
+0.004
+0.006
+0.008
+ True
+ NoGCM
+ GCM1
+ GCM2
+r, m
+3 km
+0.01
+0.1
+1
+10
+0.000
+0.005
+0.010
+0.015
+0.020
+0.025
+
+r, m
+5 km
+
+
+Remote Sens. 2026, 18, 658 
+28 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+The correlation coefficient for s (R2 = 1) is larger than the respective coefficient de-
+rived without the use of GCM. The regression (ap) and correlation (R) coefficients of the 
+retrieval results are quite similar for all three statistics (see Equation (A1)). We find a 
+larger correlation coefficient for SSA at 532 nm (R2= 0.83). 
+In contrast, the correlation coefficient for reff is equal to R2 =0.55, which is lower 
+compared to the correlation we obtain without the use of GCM. The reason for this be-
+havior can be found from the results retrieved for the lowest EAEs (see Figure A6c), 
+which describe the lowest height layer of profiles #8–#10. This low EAE corresponds to a 
+significantly smaller effective radius compared to the true value. Accordingly, this “out-
+lier” leads to a lower value of R2. 
+As we have mentioned a few times before, the EAE is the most error-prone param-
+eter that can be measured by lidar. Hence the use of EAE can also destabilize a solution if 
+the quality of the EAE is not sufficiently high. Our simulation results show that the in-
+stability of the solution profiles of effective radius and CRI occurs even in the case of 
+small oscillations of ±0.25 of the EAE (see Figure A2). In Appendix D we investigate 
+whether the use of an extra constraint in GCM, such as the strong correlation described 
+by Equation (11), could improve the quality of the retrieval results. 
+ 
+
+
+Remote Sens. 2026, 18, 658 
+29 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+Figure A4. Same as Figure 6, but GCM is used with constraints on number, surface-area, and 
+volume concentrations [see Equation (A1)]. Shown are the retrieved particle (a,e,i) effective radius, 
+(b,f,j) surface-area, (c,g,k) number and (d,h,l) volume concentrations for the fine, coarse and bi-
+modal (fine and coarse) distributions, respectively; CRI (m) real and (n) imaginary parts; and the 
+single-scattering albedo at (o) 355 and (p) 532 nm. 
+ 
+Figure A5. Same as the right panels in Figure 7, but (a1–e1, a2–e2) GCM is used with the constraint 
+on number, surface-area, and volume concentrations [see Equation (A1)] and (a3–e3, a4–e4) GCM 
+is used with both constraints, i.e., for the concentrations of number, surface-area, and volume [see 
+Equation (A1)] and SSA at 532 nm [see Equation (A2)]. 
+ 
+ 
+0.1
+1
+10
+1
+2
+3
+4
+5
+Radius, m
+Height, km
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+1
+2
+3
+4
+5
+Height, km
+2.0E-04
+3.5E-04
+6.2E-04
+1.1E-03
+1.9E-03
+3.4E-03
+5.9E-03
+1.0E-02
+1.8E-02
+3.0E-02
+0.1
+1
+10
+1
+2
+3
+4
+5
+Height, km
+2.0E-04
+3.5E-04
+6.2E-04
+1.1E-03
+1.9E-03
+3.4E-03
+5.9E-03
+1.0E-02
+1.8E-02
+3.0E-02
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+Radius, m
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+1
+2
+3
+4
+5
+Height, km
+2.0E-04
+3.5E-04
+6.2E-04
+1.1E-03
+1.9E-03
+3.4E-03
+5.9E-03
+1.0E-02
+1.8E-02
+3.0E-02
+0.1
+1
+10
+1
+2
+3
+4
+5
+Height, km
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+1
+2
+3
+4
+5
+Radius, m
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+1
+2
+3
+4
+5
+2.0E-04
+3.5E-04
+6.2E-04
+1.1E-03
+1.9E-03
+3.4E-03
+5.9E-03
+1.0E-02
+1.8E-02
+3.0E-02
+0.1
+1
+10
+1
+2
+3
+4
+5
+2.0E-04
+3.5E-04
+6.2E-04
+1.1E-03
+1.9E-03
+3.4E-03
+5.9E-03
+1.0E-02
+1.8E-02
+3.0E-02
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+Radius, m
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+0.1
+1
+10
+1
+2
+3
+4
+5
+2.0E-04
+3.5E-04
+6.2E-04
+1.1E-03
+1.9E-03
+3.4E-03
+5.9E-03
+1.0E-02
+1.8E-02
+3.0E-02
+0.1
+1
+10
+1
+2
+3
+4
+5
+2.0E-04
+5.9E-04
+1.7E-03
+5.1E-03
+1.5E-02
+4.5E-02
+1.3E-01
+3.9E-01
+1.1E+00
+3.0E+00
+Profile #1 
+Profile #2 
+Profile #3 
+Profile #4 
+Profile#5 
+Profile #6 
+Profile #7 
+Profile #8 
+Profile #9 
+Profile#10 
+Profile #1 
+Profile #2 
+Profile #3 
+Profile #4 
+Profile#5 
+Profile #6 
+Profile #7 
+Profile #8 
+Profile #9 
+Profile#10 
+
+
+Remote Sens. 2026, 18, 658 
+30 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+ 
+Figure A6. Same as the right panel in Figure 8, but (left column) GCM is used with the constraint 
+on number, surface-area, and volume concentrations [see Equation (A1)] and (right column) GCM 
+is used with both constraints on the concentrations [see Equation (A1)] and SSA at 532 nm [see 
+Equation (A2)]. Shown are (a,b) surface-area concentration versus extinction coefficient at 355 nm, 
+(c,d) effective radius versus EAE, and (e,f) SSA at 532 nm versus BAE at the wavelength pair 355 
+and 532 nm. 
+0.01
+0.1
+1
+10
+0.01
+0.1
+1
+10
+        y=1.60x
+         R² =1
+sccn, m
+2/cm
+3
+() m
+-1
+ 
+0.01
+0.1
+1
+10
+0.01
+0.1
+1
+10
+        y=1.70x
+         R² =1
+sccn, m
+2/cm
+3
+() m
+-1
+ 
+(a) 
+(b) 
+0.0
+0.5
+1.0
+1.5
+2.0
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+
+
+y=-0.58x+1.2
+     R² =0.55
+1:y=-0.35x+0.72
+             R² = 0.95
+2:y =-0.89x+1.52
+             R² = 0.97
+ 5:y=-0.40x+1.11
+              R² = 0.26
+ 6: y=-0.98x+1.65
+               R² = 0.96
+ 7: y=-0.61x+1.29
+               R² = 0.48
+ 8: y=-0.64x+1.32
+               R² = 0.56
+ 9: y=-0.60x+1.26
+               R² = 0.47
+10:y=-0.48x+1.18
+               R² = 0.32
+3:y=-1.23x+1.92 R²=0.97
+4:y=-0.51x+1.05 R²=0.23
+reff,ccn, m
+0.0
+0.5
+1.0
+1.5
+2.0
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+
+
+ y=-1.15x+1.9
+     R² =0.78
+1:y=-0.15x+0.39
+             R² = 0.90
+3:y=-0.81x+1.4 R² = 0.99
+4:y=-0.43x+2.0 R² = 0.08
+5:y=-1.0x+1.7   R² = 0.59
+6: y=-1.0x+1.7  R² = 0.91
+7: y=-1.4x+2.1  R² = 0.81
+8: y=-1.3x+2.2  R² = 0.89
+9: y=-1.2x+1.9  R² = 0.80
+10:y=-1.0x+1.8 R² = 0.63
+2:y=-0.4x+0.82
+             R² = 0.96
+reff,ccn, m
+(c) 
+(d) 
+-2.0
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+0.5
+0.6
+0.7
+0.8
+0.9
+1.0
+(355/532)
+
+ 8: y=0.08x+0.74 R² =0.90
+ 9: y=0.05x+0.70 R² =0.70
+10:y=0.04x+0.69 R² =0.50
+ Total:y=0.08x+0.74
+          R² =0.83
+1:y=0.17x+0.65
+            R² = 0.32
+2:y=0.08x+0.71
+            R² = 0.38
+3:y=0.03x+0.71
+            R² = 0.11
+ 4:y=0.04x+0.68
+            R² = 0.76
+ 5:y=0.08x+0.73
+            R² = 0.90
+ 6: y=0.04x+0.69 R² = 0.47
+ 7: y=0.05x+0.70 R² = 0.87
+SSA(532)
+-2.0
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+0.5
+0.6
+0.7
+0.8
+0.9
+1.0
+(355/532)
+
+3:  y=0.05x+0.85 R² = 0.17
+4:  y=0.04x+0.88 R² = 0.70
+5:  y=0.04x+0.85 R² = 0.62
+6:  y=0.03x+0.85 R² = 0.51
+7:  y=0.03x+0.85 R² = 0.59
+8:  y=0.02x+0.85 R² =0.40
+9:  y=0.03x+0.85 R² = 0.36
+10:y=0.02x+0.85 R² = 0.33
+ Total: 
+y=0.024x+0.85 R² =0.39
+1:y=0.02x+0.87
+            R² = 0.02
+2:y=0.07x+0.84
+             R² = 0.23
+SSA(532)
+(e) 
+(f) 
+
+
+Remote Sens. 2026, 18, 658 
+31 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+ 
+Figure A7. Same as Figure 9, but GCM is used with the constraint on number, surface-area, and 
+volume concentrations [see Equation (A1)]. Shown are the relative deviations of (a,e,i) effective 
+radius, (b,f,j) surface-area, (c,g,k) number and (d,h,l) volume concentrations for the fine, coarse 
+and bimodal (fine and coarse) distributions, respectively; absolute deviations of (m) OC fractions in 
+terms of the extinction coefficient at 355 nm, and the single-scattering albedo at (n) 355, (o) 532 nm 
+and (p) 1064 nm. 
+ 
+ 
+2
+4
+6
+8
+10
+Y Axis Title
+-90.0
+-73.6
+-57.1
+-40.7
+-24.2
+-7.8
+8.7
+25.1
+41.6
+58.0
+74.5
+sco, % 
+2
+4
+6
+8
+10
+-30
+18
+66
+115
+163
+211
+259
+307
+355
+404
+452
+500
+vfi , %
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+-90
+-75
+-61
+-46
+-31
+-16
+-2
+13
+28
+43
+58
+reff, co, %
+2
+4
+6
+8
+10
+-90
+-71
+-53
+-34
+-15
+4
+22
+41
+60
+78
+97
+vco , %
+2
+4
+6
+8
+10
+-90
+-80
+-70
+-61
+-51
+-41
+-31
+-21
+-12
+-2
+8
+nco , %
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+-36
+18
+71
+125
+178
+232
+286
+339
+393
+446
+500
+reff, fi, %
+2
+4
+6
+8
+10
+SSA1064
+SSA355
+Profile #
+-0.30
+-0.27
+-0.25
+-0.22
+-0.20
+-0.18
+-0.15
+-0.12
+-0.10
+-0.07
+-0.05
+SSA532
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Profile #
+Height, km
+-0.05
+0.05
+0.14
+0.24
+0.33
+0.43
+0.52
+0.62
+0.71
+0.81
+0.90
+(355)
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+-55
+-40
+-24
+-9
+7
+23
+38
+54
+69
+85
+100
+reff, CCN , 
+2
+4
+6
+8
+10
+-55
+-40
+-24
+-9
+7
+23
+38
+54
+69
+85
+100
+2
+4
+6
+8
+10
+-80
+-51
+-22
+7
+36
+65
+93
+122
+151
+180
+209
+2
+4
+6
+8
+10
+sCCN , 
+nCCN , %
+vCCN , 
+nfi , %
+sfi , %
+-25
+18
+60
+103
+145
+188
+230
+273
+315
+358
+400
+2
+4
+6
+8
+10
+-30
+-21
+-12
+-3
+6
+15
+24
+33
+42
+51
+61
+2
+4
+6
+8
+10
+Profile #
+-0.20
+-0.17
+-0.14
+-0.11
+-0.08
+-0.05
+-0.02
+0.01
+0.04
+0.07
+0.10
+2
+4
+6
+8
+10
+Profile #
+-0.40
+-0.36
+-0.32
+-0.28
+-0.24
+-0.20
+-0.16
+-0.12
+-0.08
+-0.04
+0.00
+2
+4
+6
+8
+10
+-80
+-62
+-44
+-26
+-8
+10
+28
+46
+64
+82
+100
+a 
+b 
+c 
+d 
+e 
+f 
+g 
+h 
+i 
+j 
+k 
+l 
+m 
+n 
+o 
+p 
+
+
+Remote Sens. 2026, 18, 658 
+32 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+Appendix D. GCM2: Use of GCM with Both Constraints, i.e., on the 
+Concentrations of Number, Surface-Area and Volume and on SSA at 
+532 nm 
+We consider the results retrieved with the use of GCM in which both constraints are 
+applied, as described by Equations (A1) and (A2). We denote this situation as GCM2, and 
+in view of Equation (11) we also use the equation 
+SSA(532) = 0.028 𝛽̇(355/532) + 0.956 ± εSSA 
+(A2)
+as a constraint. The constraint is applied to retrieve SSA at 532 nm more accurately. When 
+both constraints (A1) and (A2) are simultaneously activated, we must increase the 
+spreads εp and εSSA to ensure that the retrieval results remain consistent. Reducing the 
+allowed spreads too much may result in an empty solution space. Figures A5 (columns 3 
+and 4), A6 (column 2), A8 and A9 present the results for as =1.6, εp = 10%, εSSA =0.15 and 
+the use of GCM2. The presentation style is the same as in Figures 6–9, respectively, which 
+show the results obtained without the use of GCM. 
+The results retrieved with GCM and constraints (A1) and (A2), i.e., GCM2, show a 
+new structure of the solution space that we did not see when GCM was not used. On the 
+one hand, the SSAs retrieved at 355 and 532 nm became larger. Moreover, the true and 
+retrieved values of SSA(355) almost coincide. On the other hand, the particle effective 
+radius (number concentration) is much higher (lower) than what we obtain without the 
+use of GCM. Simultaneously, surface-area and volume concentrations retrieved with 
+both approaches are similar. 
+Our analysis of the quality of the results obtained with GCM2 shows that the dis-
+crepancy between input and back-calculated optical data (3β + 2α) does not exceed 25% 
+for any of the 150 cases. The mean value of the discrepancy of all cases is 5%. 
+The correlation coefficients for the retrieved parameters s, 3v/reff, and 4πn(μ2 + σ2) are 
+equal to R2 = 1. However, the regression coefficient as for the retrieved statistics increases 
+to 1.7 because of the larger spread of εp. Among all 3 approaches used in this study, i.e., 
+NoGCM, GCM1 and GCM2, SSA at 532 nm shows the lowest correlation coefficient, i.e., 
+R2 = 0.39 for the GCM2 results. The reason for this behavior is the relatively large spread 
+of εSSA. However, the correlation coefficient retrieved with GCM2 increases for reff to R2 = 
+0.78. 
+The results retrieved by using GCMs agree with our theoretical studies (see Refs. 
+[36,46]). Our studies show that in view of the PPPOI, a decreasing CRI imaginary part 
+(i.e., higher value of SSA) in the solution space causes a higher (lower) value of effective 
+radius (number concentration) in the retrieved solution space for a fixed 3β + 2α dataset. 
+The opposite behavior holds true, too, i.e., effective radius (number concentration) de-
+creases (increases) and simultaneously the imaginary part of the CRI increases (i.e., lower 
+value of SSA). 
+
+
+Remote Sens. 2026, 18, 658 
+33 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+2
+4
+6
+8
+10
+Y Axis Title
+1E-04
+3E-04
+1E-03
+4E-03
+1E-02
+4E-02
+2E-01
+5E-01
+2E+00
+6E+00
+2E+01
+sco , m
+2/cm
+3
+2
+4
+6
+8
+10
+1E-04
+3E-04
+8E-04
+2E-03
+7E-03
+2E-02
+6E-02
+2E-01
+5E-01
+1E+00
+4E+00
+1E+01
+vfi ,  m
+3/cm
+3
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+0.50
+0.62
+0.76
+0.93
+1.15
+1.41
+1.74
+2.14
+2.64
+3.25
+4.00
+reff, co , m
+2
+4
+6
+8
+10
+1E-05
+4E-05
+2E-04
+7E-04
+3E-03
+1E-02
+4E-02
+2E-01
+7E-01
+3E+00
+1E+01
+vco , m
+3/cm
+3
+2
+4
+6
+8
+10
+1E-05
+3E-05
+1E-04
+3E-04
+1E-03
+3E-03
+1E-02
+3E-02
+1E-01
+3E-01
+1E+00
+nco , 1/cm
+3
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+0.14
+0.23
+0.31
+0.40
+0.48
+0.57
+0.66
+0.74
+0.83
+0.91
+1.00
+reff, fi , m
+2
+4
+6
+8
+10
+SSA532
+mI
+Profile #
+0.60
+0.64
+0.68
+0.72
+0.76
+0.80
+0.84
+0.88
+0.92
+0.96
+1.00
+SSA355
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Profile #
+Height, km
+1.37
+1.41
+1.44
+1.48
+1.51
+1.55
+1.59
+1.62
+1.66
+1.69
+1.73
+mR
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+0.15
+0.20
+0.27
+0.37
+0.49
+0.66
+0.89
+1.20
+1.62
+2.18
+2.94
+reff,CCN , m
+2
+4
+6
+8
+10
+1E-03
+3E-03
+7E-03
+2E-02
+5E-02
+1E-01
+3E-01
+8E-01
+2E+00
+6E+00
+1E+01
+2
+4
+6
+8
+10
+1E-01
+2E-01
+3E-01
+4E-01
+7E-01
+1E+00
+2E+00
+3E+00
+4E+00
+7E+00
+1E+01
+2
+4
+6
+8
+10
+sCCN , m
+2/cm
+3
+nCCN , 1/cm
+3
+vCCN , m
+3/cm
+3
+nfi , 1/cm
+3
+sfi , m
+2/cm
+3
+2E-02
+3E-02
+6E-02
+1E-01
+3E-01
+5E-01
+1E+00
+2E+00
+5E+00
+1E+01
+2E+01
+2
+4
+6
+8
+10
+2E-02
+3E-02
+6E-02
+1E-01
+3E-01
+5E-01
+1E+00
+2E+00
+5E+00
+1E+01
+2E+01
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Profile #
+0.0050
+0.012
+0.019
+0.026
+0.033
+0.039
+0.046
+0.053
+0.060
+0.067
+0.074
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Profile #
+0.60
+0.64
+0.68
+0.72
+0.76
+0.80
+0.84
+0.88
+0.92
+0.96
+1.0
+2
+4
+6
+8
+10
+0.11
+0.17
+0.28
+0.44
+0.69
+1.10
+1.74
+2.76
+4.38
+6.94
+11.00
+ 
+Figure A8. Same as Figure 6, but GCM is used with both constraints, i.e., for the concentrations of 
+number, surface-area, and volume [see Equation (A1)] and SSA at 532 nm [see Equation (A2)]. 
+Shown are the retrieved particle (a,e,i) effective radius, (b,f,j) surface-area, (c,g,k) number and 
+(d,h,l) volume concentrations for the fine, coarse and bimodal (fine and coarse) distributions, re-
+spectively; CRI (m) real and (n) imaginary parts; and the single-scattering albedo at (o) 355 and (p) 
+532 nm. 
+a 
+b 
+c 
+d 
+e 
+f 
+g 
+h 
+i 
+j 
+k 
+l 
+m 
+n 
+o 
+p 
+
+
+Remote Sens. 2026, 18, 658 
+34 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+ 
+Figure A9. Same as Figure 9, but GCM is used with both constraints (i.e., GCM2) applied to the 
+concentrations [see Equation (A1)] and SSA at 532 nm [see Equation (A2)]. Shown are the relative 
+deviations of (a,e,i) effective radius, (b,f,j) surface-area, (c,g,k) number and (d,h,l) volume concen-
+trations for the fine, coarse and bimodal (fine and coarse) distributions, respectively; absolute de-
+viations of (m) OC fractions in terms of the extinction coefficient at 355 nm, and the sin-
+gle-scattering albedo at (n) 355, (o) 532 nm and (p) 1064 nm. 
+ 
+ 
+2
+4
+6
+8
+10
+Y Axis Title
+-90.0
+-73.6
+-57.1
+-40.7
+-24.2
+-7.8
+8.7
+25.1
+41.6
+58.0
+74.5
+sco, % 
+2
+4
+6
+8
+10
+-30
+18
+66
+115
+163
+211
+259
+307
+355
+404
+452
+500
+vfi , %
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+-90
+-75
+-61
+-46
+-31
+-16
+-2
+13
+28
+43
+58
+reff, co, %
+2
+4
+6
+8
+10
+-90
+-71
+-53
+-34
+-15
+4
+22
+41
+60
+78
+97
+vco , %
+2
+4
+6
+8
+10
+-90
+-80
+-70
+-61
+-51
+-41
+-31
+-21
+-12
+-2
+8
+nco , %
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+-36
+18
+71
+125
+178
+232
+286
+339
+393
+446
+500
+reff, fi, %
+2
+4
+6
+8
+10
+SSA1064
+SSA355
+Profile #
+-0.30
+-0.27
+-0.25
+-0.22
+-0.20
+-0.18
+-0.15
+-0.12
+-0.10
+-0.07
+-0.05
+SSA532
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Profile #
+Height, km
+-0.05
+0.05
+0.14
+0.24
+0.33
+0.43
+0.52
+0.62
+0.71
+0.81
+0.90
+(355)
+2
+4
+6
+8
+10
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+Height, km
+-55
+-40
+-24
+-9
+7
+23
+38
+54
+69
+85
+100
+reff, CCN , 
+2
+4
+6
+8
+10
+-55
+-40
+-24
+-9
+7
+23
+38
+54
+69
+85
+100
+2
+4
+6
+8
+10
+-80
+-51
+-22
+7
+36
+65
+93
+122
+151
+180
+209
+2
+4
+6
+8
+10
+sCCN , 
+nCCN , %
+vCCN , 
+nfi , %
+sfi , %
+-25
+18
+60
+103
+145
+188
+230
+273
+315
+358
+400
+2
+4
+6
+8
+10
+-30
+-21
+-12
+-3
+6
+15
+24
+33
+42
+51
+61
+2
+4
+6
+8
+10
+Profile #
+-0.20
+-0.17
+-0.14
+-0.11
+-0.08
+-0.05
+-0.02
+0.01
+0.04
+0.07
+0.10
+2
+4
+6
+8
+10
+Profile #
+-0.40
+-0.36
+-0.32
+-0.28
+-0.24
+-0.20
+-0.16
+-0.12
+-0.08
+-0.04
+0.00
+2
+4
+6
+8
+10
+-80
+-62
+-44
+-26
+-8
+10
+28
+46
+64
+82
+100
+a 
+b 
+c 
+d 
+e 
+f 
+g 
+h 
+i 
+j 
+k 
+l 
+m 
+n 
+o 
+p 
+
+
+Remote Sens. 2026, 18, 658 
+35 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+References 
+1. 
+IPCC. Sections. In Climate Change 2023: Synthesis Report. Contribution of Working Groups I, II and III to the Sixth Assessment Report of 
+the Intergovernmental Panel on Climate Change; Core Writing Team, Lee, H., Romero, J., Eds.; IPCC: Geneva, Switzerland, 2023; 
+pp. 35–115. 
+2. 
+Dusek, U.; Frank, G.P.; Hildebrandt, L.; Curtius, J.; Schneider, J.; Walter, S.; Chand, D.; Drewnick, F.; Hings, S.; Jung, D.; et al. 
+Size matters more than chemistry for cloud-nucleating ability of aerosol particles. Science 2006, 312, 1375–1378. 
+3. 
+Illingworth, A.J.; Barker, H.W.; Beljaars, A.; Ceccaldi, M.; Chepfer, H.; Clerbaux, N.; Cole, J.; Delanoë, J.; Domenech, C.; Do-
+novan, D.P.; et al. The EARTHCARE satellite: The next step forward in global measurements of clouds, aerosols, precipitation, 
+and radiation. Bullet. Amer. Meteor. Soc. 2015, 96, 1311–1332. 
+4. 
+Ansmann, A.; Müller, D. Lidar and atmospheric aerosol particles. In Lidar: Range-Resolved Optical Remote Sensing of the Atmos-
+phere; Weitkamp, C., Ed.; Springer: New York, NY, USA, 2005; pp. 105–142. 
+5. 
+Hair, J.W.; Hostetler, C.A.; Cook, A.L.; Harper, D.B.; Ferrare, R.A.; Mack, T.L.; Welch, W.; Izquierdo, L.R.; Hovis, F.E. Airborne 
+High Spectral Resolution Lidar for profiling aerosol optical properties. Appl. Opt. 2008, 47, 6734–6752. 
+6. 
+Esselborn, M.; Wirth, M.; Fix, A.; Tesche, M.; Ehret, G. Airborne high spectral resolution lidar for measuring aerosol extinction 
+and backscatter coefficients. Appl. Opt. 2008, 47, 346–358. 
+7. 
+Ansmann, A.; Riebesell, M.; Wandinger, U.; Weitkamp, C.; Voss, E.; Lahmann, W.; Michaelis, W. Combined Raman elas-
+tic-backscatter lidar for vertical profiling of moisture, aerosols extinction, backscatter, and lidar ratio. Appl. Phys. B 1992, 55, 18–
+28. 
+8. 
+Groß, S.; Tesche, M.; Freudenthaler, V.; Toledano, C.; Wiegner, M.; Ansmann, A.; Althausen, D.; Seefeldner, M. Characteriza-
+tion of Saharan dust, marine aerosols and mixtures of biomass-burning aerosols and dust by means of multi-wavelength de-
+polarization and Raman lidar measurements during SAMUM 2. Tellus Ser. B Chem. Phys. Meteorol. 2011, 63, 706–724. 
+9. 
+Yin, 
+Z.; 
+Baars, 
+H. 
+PollyNET/Pollynet_Processing_Chain: 
+Version 
+3.0; 
+Zenodo: 
+Geneva, 
+Switzerland, 
+2021. 
+https://doi.org/10.5281/zenodo.5571289. 
+10. 
+Wang, A.; Yin, Z.; Mao, S.; Wang, L.; Yi, Y.; Chen, Q.; Müller, D.; Wang, X. Measurements of particle extinction coefficients at 
+1064 nm with lidar: Temperature dependence of rotational Raman channels. Opt. Express 2024, 32, 4650–4667. 
+11. 
+Haarig, M.; Engelmann, R.; Ansmann, A.; Althausen, D.; Veselovskii, I.; Whiteman, D.N. 1064 nm rotational Raman lidar for 
+particle extinction and lidar-ratio profiling: Cirrus case study. Atmos. Meas. Tech. 2016, 9, 4269–4278. 
+12. 
+Böckmann, C.; Miranova, I.; Müller, D.; Scheidenbach, L.; Nessler, R. Microphysical aerosol parameters from multiwavelength 
+lidar. J. Opt. Soc. Am. A 2005, 22, 518–528. 
+13. 
+Chang, Y.; Hu, Q.; Goloub, P.; Veselovskii, I.; Podvin, T. Retrieval of aerosol microphysical properties from multi-wavelength 
+Mie–Raman lidar using maximum likelihood estimation: Algorithm, performance, and application. Remote Sens. 2022, 14, 6208. 
+14. 
+de Graaf, M.; Apituley, A.; Donovan, D. Feasibility study of integral property retrieval for tropospheric aerosol from Raman 
+lidar data using principal component analysis. Appl. Opt. 2013, 52, 2173–2186. 
+15. 
+Kolgotin, A.; Müller, D.; Korenskiy, M.; Veselovskii, I. ORACLES campaign, September 2016: Inversion of HSRL-2 observa-
+tions with regularization algorithm into particle microphysical parameters and comparison to airborne in situ data. Atmosphere 
+2023, 14, 1661. 
+16. 
+Samaras, S.; Nicolae, D.; Böckmann, C.; Vasilescu, J.; Binietoglou, I.; Labzovskii, L.; Toanca, F.; Papayannis, A. Using Ra-
+man-lidar-based regularized microphysical retrievals and aerosol mass spectrometer measurements for the characterization of 
+biomass burning aerosols. J. Comput. Phys. 2015, 299, 156–174. 
+17. 
+Winker, D.M.; Vaughan, M.A.; Omar, A.H.; Hu, Y.; Powell, K.A.; Liu, Z.; Hunt, W.H.; Young, S.A. Overview of the CALIPSO 
+mission and CALIOP data processing algorithms. J. Atmos. Ocean. Tech. 2009, 26, 2310–2323. 
+18. 
+Papagiannopoulos, N.; Mona, L.; Amodeo, A.; D’Amico, G.; Gumà Claramunt, P.; Pappalardo, G.; Alados-Arboledas, L.; 
+Guerrero-Rascado, J.L.; Amiridis, V.; Kokkalis, P.; et al. An automatic observation-based aerosol typing method for EAR-
+LINET. Atmos. Chem. Phys. 2018, 18, 15879–15901. 
+19. 
+Nishizawa, T.; Sugimoto, N.; Matsui, I.; Shimizu, A.; Higurashi, A.; Jin, Y. The Asian dust and aerosol lidar observation net-
+work (AD-net): Strategy and progress. EPJ Web Conf. 2016, 119, 19001. 
+20. 
+Guerrero-Rascado, J.L.; Landulfo, E.; Antuña, J.C.; Barbosa, H.D.M.J.; Barja, B.; Bastidas, Á.E.; Bedoya, A.E.; da Costa, R.F.; 
+Estevan, R.; Forno, R.; et al. Latin American Lidar Network (LALINET) for aerosol research: Diagnosis on network instru-
+mentation. J. Atmos. Sol.-Terr. Phys. 2016, 138, 112–120. 
+21. 
+Huang, Z.; Huang, J.; Bi, J.; Wang, T.; Zhou, T.; Dong, Q.; Shi, J.; Liu, Q.; Li, W.; Li, Z.; et al. Dust observation by a ground-based 
+lidar network along the global dust belt. E3S Web Conf. 2024, 575, 02006. 
+
+
+Remote Sens. 2026, 18, 658 
+36 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+22. 
+Moshary, F.; Han, Z.; Wu, Y.; Gross, B.; Wesloh, D.; Hoff, R.M.; Delgado, R.; Su, J.; Lei, L.; Lee III, R.B.; et al. New results from 
+the NOAA CREST lidar network (CLN) observations in the US Eastcoast. EPJ Web Conf. 2016, 119, 19005. 
+23. 
+Pappalardo, G.; Amodeo, A.; Apituley, A.; Comeron, A.; Freudenthaler, V.; Linné, H.; Ansmann, A.; Bösenberg, J.; D’Amico, 
+G.; Mattis, I.; et al. EARLINET: Towards an advanced sustainable European aerosol lidar network. Atmos. Meas. Tech. 2014, 7, 
+2389–2409. 
+24. 
+Wandinger, U.; Freudenthaler, V.; Baars, H.; Amodeo, A.; Engelmann, R.; Mattis, I.; Gross, S.; Pappalardo, G.; Giunta, A.; 
+D’Amico, G.; et al. EARLINET instrument intercomparison campaigns: Overview on strategy and results. Atmos. Meas. Tech. 
+2016, 9, 1001–1023. 
+25. 
+Janicka, L.; Stachlewska, I.S.; Veselovskii, I.; Baars, H. Temporal variations in optical and microphysical properties of mineral 
+dust and biomass burning aerosol derived from daytime Raman lidar observations over Warsaw, Poland. Atmos. Environ. 2017, 
+169, 162–174. 
+26. 
+Preißler, J.; Wagner, F.; Guerrero-Rascado, J.L.; Silva, A.M. Two years of free-tropospheric aerosol layers observed over Por-
+tugal by lidar. J. Geophys. Res.-Atmos. 2013, 118, 3676–3686. 
+27. 
+Sicard, M.; Guerrero-Rascado, J.L.; Navas-Guzmán, F.; Preißler, J.; Molero, F.; Tomás, S.; Bravo-Aranda, J.A.; Comerón, A.; 
+Rocadenbosch, F.; Wagner, F.; et al. Monitoring of the Eyjafjallajökull volcanic aerosol plume over the Iberian Peninsula by 
+means of four EARLINET lidar stations. Atmos. Chem. Phys. 2012, 12, 3115–3130. 
+28. 
+Soupiona, O.; Samaras, S.; Ortiz-Amezcua, P.; Böckmann, C.; Papayannis, A.; Moreira, G.A.; Benavent-Oltra, J.A.; Guerre-
+ro-Rascado, J.L.; Bedoya-Velásquez, A.E.; Olmo, F.J.; et al. Retrieval of optical and microphysical properties of transported 
+Saharan dust over Athens and Granada based on multi-wavelength Raman lidar measurements: Study of the mixing process-
+es. Atmos. Environ. 2019, 214, 116824. 
+29. 
+D’Amico, G.; Amodeo, A.; Mattis, I.; Freudenthaler, V.; Pappalardo, G. EARLINET Single Calculus Chain—Technical—Part 1: 
+Pre-processing of raw lidar data. Atmos. Meas. Tech. 2016, 9, 491–507. 
+30. 
+Mattis, I.; D’Amico, G.; Baars, H.; Amodeo, A.; Madonna, F.; Iarlori, M. EARLINET Single Calculus Chain—Technical—Part 2: 
+Calculation of optical products. Atmos. Meas. Tech. 2016, 9, 3009–3029. 
+31. 
+Müller, D.; Böckmann, C.; Kolgotin, A.; Schneidenbach, L.; Chemyakin, E.; Rosemann, J.; Znak, P.; Romanov, A. Microphysical 
+particle properties derived from inversion algorithms developed in the framework of EARLINET. Atmos. Meas. Tech. 2016, 9, 
+5007–5035. 
+32. 
+Müller, D.; Chemyakin, E.; Kolgotin, A.; Ferrare, R.A.; Hostetler, C.A.; Romanov, A. Automated, unsupervised inversion of 
+multiwavelength lidar data with TiARA: Assessment of retrieval performance of microphysical parameters using simulated 
+data. Appl. Opt. 2019, 58, 4981–5008. 
+33. 
+Müller, D.; Wandinger, U.; Ansmann, A. Microphysical particle parameters from extinction and backscatter lidar data by in-
+version with regularization: Theory. Appl. Opt. 1999, 38, 2346–2357. 
+34. 
+Bohren, C.F.; Huffman, D.R. (Eds.). Absorption and Scattering of Light by Small Particles; Wiley: New York, NY, USA, 1983. 
+35. 
+Miffre, A.; Cholleton, D.; Rairoux, P. On the use of light polarization to investigate the size, shape, and refractive index de-
+pendence of backscattering Ångström exponents. Opt. Lett. 2020, 45, 1084–1087. 
+36. 
+Kolgotin, A.; Müller, D.; Romanov, A. Particle microphysical parameters and the complex refractive index from 3β + 2α 
+HSRL/Raman lidar measurements: Conditions of accurate retrieval, retrieval uncertainties and constraints to suppress the 
+uncertainties. Atmosphere 2023, 14, 1159. 
+37. 
+Kolgotin, A.; Müller, D.; Veselovskii, I.; Korenskiy, M.; Wang, X. Pre-filter analysis for retrieval of microphysical particle pa-
+rameters: A quality-assurance method applied to 3 backscatter (β) +2 extinction (α) optical data taken with HSRL/Raman lidar. 
+Appl. Opt. 2023, 62, 5203–5223. 
+38. 
+Kolgotin, A.; Müller, D.; Chemyakin, E.; Romanov, A.; Alehnovich, V. Improved identification of the solution space of aerosol 
+microphysical properties derived from the inversion of profiles of lidar optical data, part 3: Case studies. Appl. Opt. 2018, 57, 
+2499–2513. 
+39. 
+Floutsi, A.; Baars, H.; Wandinger, U. HETEAC-Flex: An optimal estimation method for aerosol typing based on lidar-derived 
+intensive optical properties. Atmos. Meas. Tech. 2024, 17, 693–714. 
+40. 
+Veselovskii, I.; Goloub, P.; Podvin, T.; Tanré, D.; da Silva, A.; Colarco, P.; Castellanos, P.; Korenskiy, M.; Hu, Q.; Whiteman, 
+D.N.; et al. Characterization of smoke/dust episode over West Africa: Comparison of MERRA-2 modeling with multiwave-
+length Mie-Raman lidar observations. Atmos. Meas. Tech. 2018, 11, 949–969. 
+
+
+Remote Sens. 2026, 18, 658 
+37 of 37 
+ 
+https://doi.org/10.3390/rs18040658 
+41. 
+Veselovskii, I.; Dubovik, O.; Kolgotin, A.; Lapyonok, T.; Di Girolamo, P.; Summa, D.; Whiteman, D.N.; Mishchenko, M.; Tanré, 
+D. Application of randomly oriented spheroids for retrieval of dust particle parameters from multiwavelength lidar meas-
+urements. J. Geophys. Res. 2010, 115, D21203. 
+42. 
+Mamouri, R.-E.; Ansmann, A. Potential of polarization lidar to provide profiles of CCN- and INP-relevant aerosol parameters. 
+Atmos. Chem. Phys. 2016, 16, 5905–5931. 
+43. 
+Müller, D.; Wandinger, U.; Ansmann, A. Microphysical particle parameters from extinction and backscatter lidar data by in-
+version with regularization: Simulation. Appl. Opt. 1999, 38, 2358–2368. 
+44. 
+Veselovskii, I.; Kolgotin, A.; Griaznov, V.; Müller, D.; Franke, K.; Whiteman, D.N. Inversion of multiwavelength Raman lidar 
+data for retrieval of bimodal aerosol size distribution. Appl. Opt. 2004, 43, 1180–1195. 
+45. 
+Baars, H.; Kanitz, T.; Engelmann, R.; Althausen, D.; Heese, B.; Komppula, M.; Preißler, J.; Tesche, M.; Ansmann, A.; Wandinger, 
+U.; et al. An overview of the first decade of PollyNET: An emerging network of automated Raman-polarization lidars for con-
+tinuous aerosol profiling. Atmos. Chem. Phys. 2016, 16, 5111–5137. 
+46. 
+Kolgotin, A.; Müller, D.; Chemyakin, E.; Romanov, A. Improved identification of the solution space of aerosol microphysical 
+properties derived from the inversion of profiles of lidar optical data, part 1: Theory. Appl. Opt. 2016, 55, 9839–9849. 
+47. 
+Kolgotin, A.; Müller, D.; Chemyakin, E.; Romanov, A. Improved identification of the solution space of aerosol microphysical 
+properties derived from the inversion of profiles of lidar optical data, part 2: Simulations with synthetic optical data. Appl. Opt. 
+2016, 55, 9850–9865. 
+48. 
+Kolgotin, A.; Müller, D. Aerosol Typing from Linear-estimations for the Analytical Separation (ATLAS) of complex aerosol 
+mixtures and improved identification of microphysical parameters from multiwavelength lidar data, part 1: Theory and nu-
+merical simulations. JOSA A 2025, 42, 221–232. 
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual 
+author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury 
+to people or property resulting from any ideas, methods, instructions or products referred to in the content. 

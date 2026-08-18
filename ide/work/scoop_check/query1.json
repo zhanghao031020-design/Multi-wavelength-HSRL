@@ -1,0 +1,180 @@
+{
+  "arxiv": [
+    {
+      "title": "Expanded flow rate range of high-resolution nanoDMAs via improved sample flow injection at the aerosol inlet slit",
+      "authors": [
+        "Juan Fernandez de la Mora"
+      ],
+      "year": 2019,
+      "abstract": "High-resolution DMAs requiring hundreds of liters per minute of sheath gas flow Q to classify 1 nm particles have not been previously examined and optimized under the modest Q values (tens of liters per minute) needed to classify particles well above 10 nm. Here we study the resolving power R (based on the relative width of the transfer function) of the Halfmini DMA, at sample flow rates q beyond 1 l/min. The charge-reduced electrosprayed ovalbumin protein used as test aerosol has an accurately determinable Gaussian mobility distribution, which limits the measurable R to at most 25 to 30. Non-ideal DMA response can however be precisely probed by comparing measured peak widths with the convolution of the protein's mobility distribution with the triangular Knutson-Whitby distribution associated to the finite qi/Q ratio. For the unmodified Halfmini DMA, R departs considerably from ideal at qi/Q values as modest as 2%, revealing a problem with the aerosol inlet flow. This imperfection is not removed by either increasing or decreasing the slit width, nor by reorienting axially the sample flow jet as it merges with the sheath gas. By introducing a ring with many perforations upstream of the inlet slit, which favors a more symmetric distribution of the sample flow over the slit perimeter, R values close to ideal are approached with qi/Q ratios as large as 6 to 12%. This improvement enables (in principle) classification of particles larger than 30 nm.",
+      "url": "http://arxiv.org/abs/1904.11339v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2019-04-25",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "1904.11339"
+    },
+    {
+      "title": "Simulation Studies of the Backscattering Signal in HSRL Technique",
+      "authors": [
+        "Angelika Georgakopoulou"
+      ],
+      "year": 2012,
+      "abstract": "The technique of High Spectral Resolution Lidar (HSRL) for atmospheric monitoring allows the determination of the aerosol to molecular ratio and can be used in UHECR Observatories using air fluorescence telescopes. By this technique a more accurate estimate of the Cherenkov radiation superimposed to the fluorescence signal can be achieved. A laboratory setup was developed to determine the backscattering coefficients using microparticles diluted in water and diffusion interfaces. In this setup we used a CW SLM laser at 532 nm and a 250 mm Newtonian telescope. Simulations of the above experimental configuration have been made using Scatlab\\c{opyright}, FINESSE\\c{opyright} 0.99.8 and MATLAB\\c{opyright} and are presented in this work. We compare the simulated 2-dimensional Fabry-Perot fringe images of the backscattering signal recorded in the CCD sensor with that of experimental ones. Additionally, we simulated the backscattering of the laser beam by the atmosphere at a height of 2000 m and we have studied the influence of the beam and its diameter on the fringe image.",
+      "url": "http://arxiv.org/abs/1204.1089v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2012-04-04",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "1204.1089"
+    },
+    {
+      "title": "Stratospheric Aerosol Particles Size Distribution Based on Multi-Color Polarization Measurements of the Twilight Sky",
+      "authors": [
+        "Oleg S. Ugolnikov",
+        "Igor A. Maslov"
+      ],
+      "year": 2017,
+      "abstract": "Polarization measurements of the twilight background with Wide-Angle Polarization Camera (WAPC) are used to detect the depolarization effect caused by stratospheric aerosol near the altitude of 20 km. Based on a number of observations in central Russia in spring and summer 2016, we found the parameters of lognormal size distribution of aerosol particles. This confirmed the previously published results of the colorimetric method as applied to the same twilights. The mean particle radius (about 0.1 micrometers) and size distribution are also in agreement with the recent data of in situ and space-based remote sensing of stratospheric aerosol. Methods considered here provide two independent techniques of the stratospheric aerosol study based on the twilight sky analysis.",
+      "url": "http://arxiv.org/abs/1705.04290v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2017-05-11",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "1705.04290"
+    },
+    {
+      "title": "Overcoming low-utility facets for complex answer retrieval",
+      "authors": [
+        "Sean MacAvaney",
+        "Andrew Yates",
+        "Arman Cohan",
+        "Luca Soldaini",
+        "Kai Hui",
+        "Nazli Goharian",
+        "Ophir Frieder"
+      ],
+      "year": 2018,
+      "abstract": "Many questions cannot be answered simply; their answers must include numerous nuanced details and additional context. Complex Answer Retrieval (CAR) is the retrieval of answers to such questions. In their simplest form, these questions are constructed from a topic entity (e.g., `cheese') and a facet (e.g., `health effects'). While topic matching has been thoroughly explored, we observe that some facets use general language that is unlikely to appear verbatim in answers. We call these low-utility facets. In this work, we present an approach to CAR that identifies and addresses low-utility facets. We propose two estimators of facet utility. These include exploiting the hierarchical structure of CAR queries and using facet frequency information from training data. To improve the retrieval performance on low-utility headings, we also include entity similarity scores using knowledge graph embeddings. We apply our approaches to a leading neural ranking technique, and evaluate using the TREC CAR dataset. We find that our approach perform significantly better than the unmodified neural ranker and other leading CAR techniques. We also provide a detailed analysis of our results, and verify that low-utility facets are indeed more difficult to match, and that our approach improves the performance for these difficult queries.",
+      "url": "http://arxiv.org/abs/1811.08772v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2018-11-21",
+      "source": "arxiv",
+      "doi": "10.1007/s10791-018-9343-0",
+      "arxiv_id": "1811.08772"
+    },
+    {
+      "title": "Chemical Characterization of Aerosol Particles Using On-chip Photonic Cavity Enhanced Spectroscopy",
+      "authors": [
+        "Robin Singh",
+        "Danhao Ma",
+        "Lionel Kimerling",
+        "Anu Agarwal",
+        "Brian W. Anthony"
+      ],
+      "year": 2018,
+      "abstract": "We demonstrate the chemical characterization of aerosol particles with on-chip spectroscopy using a photonic cavity enhanced silicon nitride (Si3N4) racetrack resonator-based sensor. The sensor operates over a broad and continuous wavelength range, showing cavity enhanced sensitivity at specific resonant wavelengths. Analysis of the relative change in the quality factor of the cavity resonances successfully yields the absorption spectrum of the aerosol particles deposited on the resonators. Detection of N-methyl aniline-based aerosol detection in the Near InfraRed (NIR) range of 1500 nm to 1600 nm is demonstrated. Our aerosol sensor spectral data compares favorably with that from a commercial spectrometer, indicating good accuracy. The small size of the device is advantageous in remote, environmental, medical and body-wearable sensing applications.",
+      "url": "http://arxiv.org/abs/1806.06669v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2018-05-30",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "1806.06669"
+    }
+  ],
+  "dblp": [],
+  "open_alex": [],
+  "openreview": [],
+  "semantic_scholar": [],
+  "crossref": [
+    {
+      "title": "Review of `Retrieval of Intensive Aerosol Microphysical Parameters from Multiwavelength Raman/HSRL Lidar: Feasibility Study with Artificial Neural Networks'",
+      "authors": [],
+      "year": 2016,
+      "abstract": "",
+      "url": "https://doi.org/10.5194/amt-2016-7-rc2",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2016-03-30",
+      "source": "crossref",
+      "doi": "10.5194/amt-2016-7-rc2",
+      "arxiv_id": null
+    },
+    {
+      "title": "Retrieval of Intensive Aerosol Microphysical Parameters from  Multiwavelength Raman/HSRL Lidar: Feasibility Study with  Artificial Neural Networks",
+      "authors": [
+        "M. Mustafa Mamun",
+        "Detlef Müller"
+      ],
+      "year": null,
+      "abstract": "<jats:p>Abstract. We present results of a feasibility study that uses Artificial Neural Networks (ANN) for the retrieval of intensive microphysical parameters of atmospheric pollution from combinations of backscatter (β) and extinction coefficients (α) that can be measured with multiwavelength Raman and high-spectral resolution lidar at 355, 532, and 1064 nm. We investigated particle effective radius, and the real and imaginary part of the complex refractive index. ANN could be a useful alternative or supplementary method over the traditional approach of retrieving microphysical particle properties with classical inversion algorithms because data analysis with ANN is significantly faster and allows for investigating the information content of the optical input data. We investigated the data combinations 3β+2α, 3β+1α (355 and or 532 nm), 2β (532, 1064 nm) +1α (532 nm), and 3β with Feedforward Backpropagation Multilayer Perceptron Neural Networks. The synthetic optical data were computed with a Mie-scattering algorithm for monomodal particle size distributions. Mean radii of the size distributions ranged between 0.01 and 0.5 µm, and mode widths ranged between 1.4 and 2.5 resulting in effective radii between 0.13 and 4.1 µm. We tested real parts between 1.2 and 2, and imaginary parts between 0.0i and 0.1i. The complexity of developing the networks did not allow us to test the influence of measurement errors of the optical data but the error produced by the ANN can be quantified. From the five basic data combinations, our current network design allows us to derive effective radius with an accuracy of approximately ±16 to ±35 %, and ±17 to ±39 % if the true mean radii is in the range from 110−250 nm, and 260−500 nm, respectively. The real part can be derived with an accuracy of approximately ±7 to ±10 %. We find retrieval errors of approximately ±31 to ±38 % for the imaginary part. We show that ANN can potentially estimate some particle parameters with various levels of uncertainty not only from what we denote as 3β+2α information but also from data combinations of 3β+1α (355 or 532), 2β (532, 1064) +1α (532), and 3β. We hypothesize that the ANN carries out first a pre-selections of various values of extinction-based Ångström exponents with regard to effective radius and then uses this information to create the strong correlation between particle effective radius and lidar ratios in all particle size distributions (PSDs) we investigated.</jats:p>",
+      "url": "https://doi.org/10.5194/amt-2016-7",
+      "venue": "",
+      "citation_count": 4,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.5194/amt-2016-7",
+      "arxiv_id": null
+    },
+    {
+      "title": "Using Combined 532 NM HSRL and 1064 NM Elastic-Scatter Lidar Observations to Verify and Update CRAM Dual-Wavelength Aerosol Retrieval Models",
+      "authors": [
+        "John A. Reagan",
+        "Christopher J. McPherson",
+        "Richard Ferrare",
+        "Chris Hostetler",
+        "Johnathan Hair"
+      ],
+      "year": 2008,
+      "abstract": "",
+      "url": "https://doi.org/10.1109/igarss.2008.4779055",
+      "venue": "IGARSS 2008 - 2008 IEEE International Geoscience and Remote Sensing Symposium",
+      "citation_count": 5,
+      "publication_date": "2008",
+      "source": "crossref",
+      "doi": "10.1109/igarss.2008.4779055",
+      "arxiv_id": null
+    },
+    {
+      "title": "THE ADVANTAGES OF AN ADDITIONAL RAMAN CHANNEL IN MULTI-WAVELENGTH LIDAR WITHIN 355-1064 NM FOR RETRIEVAL OF THE AEROSOL MICROPHYSICAL CHARACTERISTICS",
+      "authors": [
+        "С.В. САМОЙЛОВА",
+        "Г.П. КОХАНЕНКО",
+        "Ю.С. БАЛИН"
+      ],
+      "year": 2023,
+      "abstract": "<jats:p>Исследуются возможности и преимущества дополнительного канала комбинационного рассеяния в ИК-области спектра при определении микрофизических параметров аэрозоля. Рассмотрены особенности совместного восстановления комплексного показателя преломления m = mreal + i × mimage и бимодальной функции распределения сферических частиц по размерам U ( r ) по лидарным данным. Возможность оценки m + U ( r ) исследуется для слабопоглощающих частиц с mimage ≤ 0,010 при mfine ≠ mcoarse. Тестирование алгоритмов проводится для одного mfine = 1,50 + i × 0,01 и девяти mcoarse ( mreal = 1,40; 1,50; 1,60, mimage = 0,0001; 0; mreal = 1,40; 1,50; 1,60, mimage = 0,0001; 0,001; 0,01). Для учета влияния вклада частиц различных фракций в их суммарную концентрацию используются 462 эмпирические модели U ( r ).</jats:p>\n                                                                                            <jats:p>In the present work, we have studied the potentials of an additional Raman channel in the IR region of spectrum for the determination of the aerosol microphysical parameters. A procedure is suggested for simultaneous retrieving the characteristics of a spherical particle, the complex refractivity index m = mreal + i × mimage and the bimodal size distribution function U ( r ), using laser sensing data. A possibility of a separate fraction-wise estimation of m + U ( r ) is studied for weakly absorbing particles for mimage ≤ 0.010, when mfine ≠ mcoarse. The algorithms are tested for one mfine = 1.50 + i × 0.01 and nine mcoarse( mreal = 1.40, 1.50, and 1.60, mimage = 0.0001 and 0; mreal = 1.40, 1.50, and 1.60; mimage = 0.0001, 0.001, and 0.01). In order to take into account the influence of the contribution from the modal particles into the total concentration, 462 empirical models of U ( r ) are used.</jats:p>",
+      "url": "https://doi.org/10.15372/aoo20230803",
+      "venue": "Optika atmosfery i okeana",
+      "citation_count": 0,
+      "publication_date": "2023-08-25",
+      "source": "crossref",
+      "doi": "10.15372/aoo20230803",
+      "arxiv_id": null
+    },
+    {
+      "title": "Pre-filter analysis for retrieval of microphysical particle parameters: a quality-assurance method applied to 3 backscatter (β) +2 extinction (α) optical data taken with HSRL/Raman lidar",
+      "authors": [
+        "Alexei Kolgotin",
+        "Detlef Müller",
+        "Igor Veselovskii",
+        "Mikhail Korenskiy",
+        "Xuan Wang"
+      ],
+      "year": 2023,
+      "abstract": "<jats:p>\n                    We analyze the solution space of 3\n                    <jats:italic>β</jats:italic>\n                    +2\n                    <jats:italic>α</jats:italic>\n                    optical data inferred from lidar measurements, i.e., backscatter coefficients at three wavelengths and extinction coefficients at two wavelengths. These optical data are governed by microphysical parameters that can be expressed in terms of particle size distribution, effective radius, and complex refractive index (CRI). In our analysis, we consider two scenarios of the solution space. First, it can be expressed in terms of monomodal particle size distributions represented either by fine modes or by coarse modes. Secondly, the particle size distributions contain a fine mode as well as a coarse mode. Consideration of both scenarios and different values of the effective radius and CRI allows us to find synthetic 3\n                    <jats:italic>β</jats:italic>\n                    +2\n                    <jats:italic>α</jats:italic>\n                    optical data and corresponding intensive parameters (IPs) such as lidar ratios, backscatter- and extinction-related Ångström exponents at the available measurement wavelengths. Based on interdependencies between synthetic IPs and various microphysical properties, the\n                    <jats:italic toggle=\"yes\">qualitative</jats:italic>\n                    and\n                    <jats:italic toggle=\"yes\">quantitative</jats:italic>\n                    criteria for the optical data quality-assurance tool are developed. We derive the conditions of\n                    <jats:italic toggle=\"yes\">smoothness</jats:italic>\n                    ,\n                    <jats:italic toggle=\"yes\">closeness</jats:italic>\n                    ,\n                    <jats:italic toggle=\"yes\">convergence,</jats:italic>\n                    and\n                    <jats:italic toggle=\"yes\">stability</jats:italic>\n                    of the solution space for the\n                    <jats:italic toggle=\"yes\">quantitative</jats:italic>\n                    criteria to test the quality of the 3\n                    <jats:italic>β</jats:italic>\n                    +2\n                    <jats:italic>α</jats:italic>\n                    optical data. Our novel methodology, to the best of our knowledge, can be used not only for particles of spherical shape, but also for cases in which particles are irregularly shaped. Another strength of our methodology is that it also works for the case of a size-dependent and wavelength-dependent CRI. We show the potential of this methodology for a measurement case from the ORACLES campaign. Data were taken with NASA Langley’s airborne HSRL-2 instrument on September 24, 2016.\n                  </jats:p>",
+      "url": "https://doi.org/10.1364/ao.483151",
+      "venue": "Applied Optics",
+      "citation_count": 7,
+      "publication_date": "2023-07-01",
+      "source": "crossref",
+      "doi": "10.1364/ao.483151",
+      "arxiv_id": null
+    }
+  ]
+}

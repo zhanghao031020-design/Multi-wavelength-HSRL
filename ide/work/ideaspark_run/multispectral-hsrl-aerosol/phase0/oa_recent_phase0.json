@@ -1,0 +1,555 @@
+[
+ {
+  "title": "China Aerosol Raman Lidar Network (CARLNET)—Part II: Quality Assessment of Lidar Raw Data",
+  "title_norm": "china aerosol raman lidar network carlnet part ii quality assessment of lidar ra",
+  "abstract": "The China Aerosol Raman Lidar Network (CARLNET), developed by the China Meteorological Administration, currently comprises 49 multiwavelength polarization Raman lidars used for meteorological and atmospheric-environment monitoring. Timely and automatic quality assessment of the lidar raw signal is vital for a large atmospheric lidar network. This study proposes a quality assessment method of lidar raw data for the CARLNET. By scoring three factors, signal saturation at near-range, Rayleigh fit and effective detection range, and weighting each influence factor according to its importance, each lidar raw data is tagged by a composite score. These scores reflect the quality of lidar raw data, as well as potential issues of lidar systems. Three lidars under three typical weather scenarios are used to analyze the impact of observation scenarios on lidar raw data, and the results show that the proposed method can effectively distinguish the lidar raw data quality under different scenarios. By analyzing the scores of lidar raw data, two potential hardware issues (optical-axis misalignment and signal-receiving issues) are identified, which provide guidance for equipment maintenance. In addition, we applied the method to one-year CARLNET measurement data. Temporally, five representative sites were selected for analysis of their annual data, revealing the seasonal and overall scores of the raw data. Spatially, the signals at the 355 nm, 532 nm, and 1064 nm channels of 49 nationwide distributed lidars were evaluated and categorized into six groups based on their scores, which provides support for lidar network data quality monitoring, operational applications, and scientific research.",
+  "year": 2026,
+  "venue": "Remote Sensing",
+  "authors": [
+   "Zhichao Bu",
+   "Yaru Dai",
+   "Song Mao",
+   "Qin Wang",
+   "Zhenping Yin",
+   "Yubin Wei"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W7130988361",
+  "doi": "10.3390/rs18040663",
+  "arxiv_id": null,
+  "paper_url": "https://www.mdpi.com/2072-4292/18/4/663/pdf?version=1771751839",
+  "published_iso": "2026-02-22",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "multiwavelength high spectral resolution lidar aerosol"
+  ]
+ },
+ {
+  "title": "TiARA (Version 2.1): Simulations of Particle Microphysical Parameters Retrievals Based on MERRA-2 Synthetic Organic Carbon–Dust Mixtures in the Context of Multiwavelength Lidar Data",
+  "title_norm": "tiara version 2 1 simulations of particle microphysical parameters retrievals ba",
+  "abstract": "Numerical simulations of (1) two aerosol types such as organic carbon (i.e., spherical) and dust (i.e., non-spherical) particles, and (2) their mixtures are carried out. Optical and microphysical parameters of these aerosols in our simulations are provided by MERRA-2 (Modern-Era Retrospective Analysis for Research and Applications, version 2). The inversion routine is performed with TiARA (Tikhonov Advanced Regularization Algorithm) using the Lorenz–Mie (i.e., spherical) light-scattering model in unsupervised and automated, i.e., autonomous mode. The results of our numerical simulations show that the accuracy of the inversion results for the aerosol mixtures from synthetic optical data perturbed by ±10% random error is comparable to the accuracy observed for the inversion results of the “pure” spherical particles. In particular, the retrieval uncertainties of effective radius, and number, surface-area, and volume concentrations of these mixtures are ±30%, ±10%, between −50% and +100% and ±30%, respectively. However, we need to apply a modified version of the gradient correlation method (GCM) to stabilize the inversion results. The results of this study will form the baseline for future work, where we plan to apply TiARA to optical data products obtained from real lidar observations in the framework of the SCC (Single Calculus Chain) of EARLINET (European Aerosol Research Lidar Network).",
+  "year": 2026,
+  "venue": "Remote Sensing",
+  "authors": [
+   "Alexei Kolgotin",
+   "Detlef Müller",
+   "Lucia Mona",
+   "Giuseppe D’Amico"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W7130943340",
+  "doi": "10.3390/rs18040658",
+  "arxiv_id": null,
+  "paper_url": "https://www.mdpi.com/2072-4292/18/4/658/pdf",
+  "published_iso": "2026-02-21",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "HSRL extinction backscatter aerosol microphysics inversion",
+   "multiwavelength high spectral resolution lidar aerosol"
+  ]
+ },
+ {
+  "title": "Vertical Aerosol Structure Matters: Improving the AOD–PM <sub>2.5</sub> Link for Air Quality and Exposure",
+  "title_norm": "vertical aerosol structure matters improving the aod pm sub 2 5 sub link for air",
+  "abstract": "High Resolution Image Download MS PowerPoint Slide Relating satellite-derived aerosol optical depth (AOD) to surface PM 2.5 is a primary challenge in global air quality assessment, hindered by variable vertical conditions and aerosol physicochemical properties. By conditioning five years of observational data on 10 distinct layering types, we demonstrate that the AOD-PM 2.5 relationship is strongly regime-dependent. We identified specific conditions, such as deep dust with overlying anthropogenic layers, where column-to-surface coupling is robust (up to R 2 ≈ 0.7 under optimal configurations). Conversely, mixed-layer regimes exhibit physical decoupling, rendering the satellite signal nonrepresentative ( R 2 ≈ 0). For elevated transport layers, the satellite signal often acts as a temporal precursor; “previous-day” lag variance outperforms concurrent data due to downward dust mixing. Lidar-derived relative humidity profiles further differentiate the boundary layer from the free troposphere, highlighting the effect of vertical humidity gradients. Testing these findings via machine learning (Gradient Boosting, LightGBM, Random Forest) showed that incorporating lidar-derived vertical features reduces PM 2.5 prediction error. While MAIAC AOD remains a critical predictor, model performance degrades in mixed-layer regimes compared with deep-dust environments. We conclude that reliable satellite-based monitoring requires transitioning from bulk column-integrated assumptions to frameworks incorporating vertical aerosol layering and atmospheric residence time.",
+  "year": 2026,
+  "venue": "Environmental Science & Technology",
+  "authors": [
+   "Irina Rogozovsky",
+   "Albert Ansmann",
+   "Alexandra Chudnovsky"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W7160637612",
+  "doi": "10.1021/acs.est.6c00095",
+  "arxiv_id": null,
+  "paper_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.est.6c00095?ref=article_openPDF",
+  "published_iso": "2026-05-08",
+  "oa_field": "Earth and Planetary Sciences",
+  "semantic_recall": false,
+  "from_query": [
+   "multiwavelength Raman lidar aerosol composition retrieval"
+  ]
+ },
+ {
+  "title": "A physics-based AI algorithm integrating radiative transfer and machine learning for joint retrieval of aerosol layer height and optical thickness from hyperspectral satellite observations over the ocean",
+  "title_norm": "a physics based ai algorithm integrating radiative transfer and machine learning",
+  "abstract": "",
+  "year": 2026,
+  "venue": "Remote Sensing of Environment",
+  "authors": [
+   "Ruijie Yao",
+   "Chong Shi",
+   "Husi Letu",
+   "Shuai Yin",
+   "Teruyuki Nakajima",
+   "Miho Sekiguchi"
+  ],
+  "citations": 2,
+  "source": "openalex",
+  "source_id": "W7138892005",
+  "doi": "10.1016/j.rse.2026.115379",
+  "arxiv_id": null,
+  "paper_url": "https://openalex.org/W7138892005",
+  "published_iso": "2026-03-20",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "spectrally constrained aerosol lidar optimal estimation"
+  ]
+ },
+ {
+  "title": "A novel laboratory methodology to evaluate the particle extinction-to-backscatter ratio or particle lidar ratio of aerosols",
+  "title_norm": "a novel laboratory methodology to evaluate the particle extinction to backscatte",
+  "abstract": "While atmospheric particles are ubiquitous in nature and contribute to the Earth’s radiative budget, their backscattering and extinction remain insufficiently quantified due to their complexity in size, shape and chemical composition. In this paper, a novel laboratory methodology is proposed to evaluate the particle extinction-to-backscatter ratio or lidar ratio of aerosols. This methodology, called LR-lab, is based on a robust light backscatter experiment at 180.0° angle, enhanced with a cavity ring down experiment to evaluate the particle extinction. No assumption is required on the particle size, shape, nor complex refractive index. Our methodology is validated on homogeneous spherical water droplets, which follow the analytical Mie theory, for different water droplets sizes and number concentrations. The particle extinction-to-backscatter ratio of mineral dust, a heterogeneous mixture of non-spherical particles, is then evaluated at 532 nm wavelength in laboratory. The dust lidar ratio is found to be equal to (47 ± 2) sr while the dust depolarization ratio is equal to (33.6 ± 0.4) %. By proposing a combined laboratory evaluation of the particle lidar and depolarization ratios, we believe our methodology can meet the growing need for lidar-based aerosol typing and for validation of light scattering numerical models on complex-shaped particles.",
+  "year": 2026,
+  "venue": "Scientific Reports",
+  "authors": [
+   "Alain Miffre",
+   "Clément PACORET-BERENGER",
+   "Adrien P. Genoud",
+   "Patrick Rairoux"
+  ],
+  "citations": 0,
+  "source": "openalex",
+  "source_id": "W7170145528",
+  "doi": "10.1038/s41598-026-61997-3",
+  "arxiv_id": null,
+  "paper_url": "https://www.nature.com/articles/s41598-026-61997-3_reference.pdf",
+  "published_iso": "2026-07-23",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "HSRL extinction backscatter aerosol microphysics inversion"
+  ]
+ },
+ {
+  "title": "Machine learning-driven characterization and prescription of aerosol optical properties for atmospheric models",
+  "title_norm": "machine learning driven characterization and prescription of aerosol optical pro",
+  "abstract": "Abstract. Accurate modeling of aerosol optical properties is critical to simulate aerosol radiative effects. However, uncertainties regarding the simulation of aerosol-intensive optical properties are still significant. Therefore, the use of observations to constrain aerosol optical properties in models has been indicated as an option. Also, explicit computations of optical properties are still too costly for operational models, which makes observation-based prescriptions a convenient solution. We developed an observation-based prescription of aerosol optical properties driven by machine-learning techniques that can be applied in models. The Iberian Peninsula (IP) was taken as the reference domain, and the aerosol products from the AERONET sites across the IP were the main dataset. First, clustering was applied to define the typical aerosol optical regimes affecting the IP atmosphere. Five typical regimes were identified. Two of them were dominated by coarse mode, which was associated with Saharan dust. One was found to be close to pure dust, while the other indicated a mixed scenario of dust and pollution. Two of the non-dust regimes, strongly and moderately absorbing, were found to be associated with smoke. The remaining non-dust regime, with no clear association, occurs mostly in the eastern portion of the IP. Afterward, using aerosol-type columnar mass density from MERRA-2, a model was trained as a predictor of the optical regimes using the Random Forest method. The model was tested under distinct aerosol scenarios. Predictions' accuracy ranged from 60 % to 75 %, depending on the regime, while presenting an average accuracy of 70 %.",
+  "year": 2026,
+  "venue": "Geoscientific model development",
+  "authors": [
+   "Nilton E. Rosário",
+   "K. Longo",
+   "Pedro H. Toso",
+   "Saulo R. Freitas",
+   "Márcia Akemi Yamasoe",
+   "Luiz Flávio Rodrigues"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W4409516239",
+  "doi": "10.5194/gmd-19-2691-2026",
+  "arxiv_id": null,
+  "paper_url": "https://gmd.copernicus.org/articles/19/2691/2026/gmd-19-2691-2026.pdf",
+  "published_iso": "2026-04-10",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "multiwavelength Raman lidar aerosol composition retrieval",
+   "multiwavelength high spectral resolution lidar aerosol"
+  ]
+ },
+ {
+  "title": "Two Decades of Aerosol Optical Depth evolution from CAMS Reanalysis",
+  "title_norm": "two decades of aerosol optical depth evolution from cams reanalysis",
+  "abstract": "Abstract. Aerosol optical depth (AOD) is a key indicator for evaluating global climate change, and its long-term trends provide critical insights into the evolving climatic impact of atmospheric aerosols. In this study, we analyse the long-term (2003–2024) AOD record from the fourth-generation ECMWF Atmospheric Composition Reanalysis (EAC4) to investigate global and regional variability and long-term trends over the past two decades. EAC4 is evaluated against independent AERONET observations from 178 stations selected using strict data-availability criteria. The impact of satellite assimilation is explicitly quantified through comparison with a free-running control simulation (CTRL). EAC4 reproduces observed global AOD variability with high skill (R = 0.84, RMSE = 0.12, IOA = 0.90; &gt;1.6 million collocations) and shows strong agreement with AERONET-derived trends at stations exhibiting statistically significant changes (R = 0.89), correctly capturing the trend sign at 96.7 % of sites. Negative trends are generally well represented, while positive trends are more frequently underestimated. Trend analyses across 18 regions of interest reveal significant AOD declines over eastern China, North Africa, Central Europe, and the eastern United States, alongside persistent increases over South Asia and the Middle East. Decadal analyses identify pronounced transitions, including a reversal from increasing to decreasing trends over eastern China and shifts in several dust- and biomass-burning-dominated regions. Sliding-window trend diagnostics further highlight temporal variability and regime changes. By integrating long-term reanalysis data, independent validation, and component-resolved diagnostics, this study provides a consistent assessment of recent global AOD evolution.",
+  "year": 2026,
+  "venue": "",
+  "authors": [
+   "Anna Moustaka",
+   "Antonis Gkikas",
+   "Stavros-Andreas Logothetis",
+   "Johannes Flemming",
+   "Samuel Rémy",
+   "Melanie Ades"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W7134045552",
+  "doi": "10.5194/egusphere-2026-1107",
+  "arxiv_id": null,
+  "paper_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-1107/egusphere-2026-1107.pdf",
+  "published_iso": "2026-03-06",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "spectrally constrained aerosol lidar optimal estimation"
+  ]
+ },
+ {
+  "title": "Stratospheric aerosol forcing for CMIP7 – Part 1: optical properties for pre-industrial, historical, and scenario simulations",
+  "title_norm": "stratospheric aerosol forcing for cmip7 part 1 optical properties for pre indust",
+  "abstract": "Abstract. Stratospheric aerosols, most of which originate from explosive volcanic sulfur emissions into the stratosphere, are a key natural driver of climate variability. They are thus a forcing provided by the Coupled Model Intercomparison Project (CMIP) Climate Forcings Task Team to climate modelling groups participating in phase 7 of CMIP. For the historical period, we provide two datasets covering 1750–2023: (i) a volcanic upper tropospheric-stratospheric sulfur emission dataset, documented in a companion paper; and (ii) a stratospheric sulfate aerosol optical property dataset, documented in this paper. For the satellite era (from 1979 onwards), stratospheric aerosol optical properties are derived from the Global Space-based Stratospheric Aerosol Climatology (GloSSAC) dataset. For the pre-satellite era (1750–1978), optical properties are derived from our volcanic SO2 emission dataset using a new version of the reduced-complexity volcanic aerosol model Easy Volcanic Aerosol (Height) (EVA_H v2). A background, non-volcanic stratospheric aerosol climatology is derived from the 1998–2001 period with a trend over 1850–1978 accounting for increasing anthropogenic aerosols. A monthly stratospheric aerosol climatology is derived from the 1850–2021 average for both pre-industrial and scenario (future) simulations, with a 9-year ramp over 2022–2030 for scenario simulations to ensure a smooth transition from the historical period. CMIP7 simulations should use version 2.2.1 of our pre-industrial and historical datasets, and version 2.2.2 of our scenario dataset. Our methodology to produce historical aerosol optical properties significantly differs from CMIP6 for the pre-satellite era, and the resulting forcings in turn largely differ. In particular, the CMIP6 dataset was mostly based on the sparse and uncertain pyrheliometer record, which resulted in strongly underrepresented emissions from small-to-moderate magnitude eruptions. The resulting bias is addressed in CMIP7, which is entirely emission-derived in the pre-satellite era and uses more recent ice-core-based volcanic sulfur emission inventories than CMIP6. Our approach results in an overall larger volcanic aerosol forcing for CMIP7, with the 1850–2014 mean mid-visible global mean stratospheric aerosol optical depth (SAOD) in CMIP7 (0.0138) being 29 % higher than in CMIP6 (0.0107). The pre-industrial mean of the same variable is 26 % higher in CMIP7 (0.0135, derived from the historical 1850–2021) than CMIP6 (0.0107, derived from the historical 1850–2014 mean). Using a reduced-complexity climate model, we simulate a global mean surface temperature that is 0.07 °C colder for 1850–1900 when using the CMIP7 dataset instead of CMIP6, whereas 2000–2014 is 0.03 °C warmer in CMIP7. Our dataset also exhibits lower forcing for 1960–1980, resulting in temperatures 0.06 °C warmer when averaged over 1960–1990, a period for which CMIP6 climate models exhibit a cold bias. Given the large uncertainties characterizing the dataset, in particular for the pre-satellite era, we advise against treating the CMIP7 or CMIP6 dataset as uniquely superior for any specific year and highlight the need for further evaluation. We conclude the study by discussing sources of uncertainty for the dataset, future research avenues to improve it, as well as requirements to operationalize the production of the dataset, i.e. extend it and update it on an annual basis instead of every 5–7 years following CMIP cycles.",
+  "year": 2026,
+  "venue": "Geoscientific model development",
+  "authors": [
+   "Thomas J. Aubry",
+   "Matthew Toohey",
+   "Sujan Khanal",
+   "Man Mei Chim",
+   "Magali Verkerk",
+   "Ben Johnson"
+  ],
+  "citations": 2,
+  "source": "openalex",
+  "source_id": "W7160658758",
+  "doi": "10.5194/gmd-19-3725-2026",
+  "arxiv_id": null,
+  "paper_url": "https://gmd.copernicus.org/articles/19/3725/2026/gmd-19-3725-2026.pdf",
+  "published_iso": "2026-05-08",
+  "oa_field": "Earth and Planetary Sciences",
+  "semantic_recall": false,
+  "from_query": [
+   "multiwavelength high spectral resolution lidar aerosol"
+  ]
+ },
+ {
+  "title": "Global retrieval dataset of UV-VIS extinction and absorption of above-cloud aerosols from synergy of A-train active-passive measurements: part I—Above-cloud aerosol optical depth from CALIOP depolarization ratio method",
+  "title_norm": "global retrieval dataset of uv vis extinction and absorption of above cloud aero",
+  "abstract": "We present the global above-cloud aerosol optical depth (ACAOD) retrieval dataset derived using the Depolarization Ratio (DR) method applied to CALIOP cloudy-sky measurements. The DR method was among the first lidar-based remote sensing technique to quantify the aerosol loading over clouds without involving any specific assumptions about detailed vertical profiles of aerosols and their optical-microphysical properties, except for the lidar ratio of the cloud layer. Physically based on the two-way transmission of lidar signal, the DR method uses 1) layer-integrated attenuated backscatter at 532 nm, γ′ 532 , and 2) layer-integrated attenuated depolarization ratio at 532 nm, δ′ 532 , to deduce the optical depth of aerosols above opaque water clouds (OWCs) at 532 nm. First, we derived a global climatology of calibration constant, γ′ water, unobstructed , which represents the layer-integrated attenuated backscatter of the unobstructed water clouds. Second, we applied the DR method with an optimal configuration using the CALIOP Level 2 cloud and aerosol layer products to derive ACAOD dataset globally. Third, we validate the retrieved ACAOD against the direct airborne measurements acquired from HSRL-2 lidar and 4STAR sun photometer operated during the ORACLES field campaign in 2016–2018 over the southeastern Atlantic Ocean. DR ACAOD correlates well (R 2 ∼0.95 for HSRL-2 and R 2 ∼0.75 for 4STAR) against airborne measurements, however, with an overall positive bias of ∼0.088. An inter-satellite comparison of CALIOP-retrieved ACAOD against the research dataset derived from Aqua-MODIS over the southeastern Atlantic Ocean show a good-level of agreement, whereas the operational retrievals from OMI were found to show a negative bias of ∼0.13. The Extinction Ångström Exponent derived from the combination of DR method ACAOD and color ratio of 1064–532 nm provided the known regional distribution of fine-mode carbonaceous smoke and coarse-mode mineral dust aerosols. We also calculated the above-cloud aerosol lidar ratio from the derived extinction optical depth and backscatter measurements. The global dataset of reliable ACAOD from CALIOP paves the way for a potential synergy with NASA’s A-train sensors, such as OMI and MODIS, for constraining the UV-VIS observations to derive spectral aerosol absorption properties over clouds, which are essential for estimating direct and semi-direct radiative effects of aerosols in cloudy atmospheres.",
+  "year": 2026,
+  "venue": "Frontiers in Environmental Science",
+  "authors": [
+   "Hiren Jethva",
+   "Vinay Kayetha",
+   "Omar Torres",
+   "Yongxiang Hu"
+  ],
+  "citations": 0,
+  "source": "openalex",
+  "source_id": "W7162782979",
+  "doi": "10.3389/fenvs.2026.1796667",
+  "arxiv_id": null,
+  "paper_url": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1796667/pdf",
+  "published_iso": "2026-05-29",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "HSRL extinction backscatter aerosol microphysics inversion"
+  ]
+ },
+ {
+  "title": "Range-resolved retrieval of aerosol particle size distribution during Saharan dust intrusions over the Bavarian Alps using multiwavelength lidar observations",
+  "title_norm": "range resolved retrieval of aerosol particle size distribution during saharan du",
+  "abstract": "Abstract. We present ground-based remote sensing observations of Saharan dust over the Bavarian Alps during three events on 29 February, 29 March, and 29 April 2024, with emphasis on aerosol particle size distribution (APSD) retrieval from multiwavelength lidar measurements. Raman–depolarization lidar observations from Garmisch-Partenkirchen were combined with sun-photometer data from the summit of Zugspitze. Long-range transport from North Africa was confirmed using back-trajectory analysis and aerosol forecasts. Elevated dust layers extending up to 6–7 km a.s.l. were observed, frequently structured into multiple layers. APSDs were retrieved by applying an inversion method that directly substitutes predefined (bi-modal log-normal) size distributions into the lidar equations, reducing the inversion to the estimation of a limited set of microphysical parameters. This approach enables range-resolved retrievals of effective particle radius, yielding values up to 3–4 µm within dust layers and decreasing with altitude. Comparison with column-integrated sun-photometer retrievals shows consistent coarse-mode effective radii (1.2–1.4 µm). The results highlight both the strengths and limitations of APSD retrieval from lidar, particularly regarding assumptions on particle shape and refractive index.",
+  "year": 2026,
+  "venue": "",
+  "authors": [
+   "Michał Posyniak",
+   "S. Sitarek",
+   "Johannes Speidel",
+   "T. Stacewicz",
+   "Hannes Vogelmann"
+  ],
+  "citations": 0,
+  "source": "openalex",
+  "source_id": "W7165732846",
+  "doi": "10.5194/egusphere-2026-1060",
+  "arxiv_id": null,
+  "paper_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-1060/egusphere-2026-1060.pdf",
+  "published_iso": "2026-06-24",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "multiwavelength Raman lidar aerosol composition retrieval"
+  ]
+ },
+ {
+  "title": "A review of remote sensing-based crop yield estimation: machine learning techniques and environmental, algorithmic, and hardware limitations",
+  "title_norm": "a review of remote sensing based crop yield estimation machine learning techniqu",
+  "abstract": "Advancements in agricultural technologies have increasingly emphasized technical innovations aimed at improving the predictability and reliability of agricultural outputs. These aspects encompass developments in agricultural machinery, automation technologies, biotechnology, and controlled environment farming systems. This article focuses on Remote Sensing (RS)-based approaches applied to agricultural yield estimation for both crops and plants. RS technologies offer enhanced precision and scalability, making them particularly effective for large-scale agricultural monitoring and analysis. A systematic classification of RS-based methodologies employed for crop yield estimation is presented in this study. These methodologies are categorized into: (i) Sensor-Based approaches, (ii) Platform-Based approaches, (iii) Analytical and Modeling-based methods, and (iv) Machine Learning (ML)-driven models. Based on findings reported across multiple studies, it is observed that Deep Learning (DL)-based architectures consistently achieve superior performance across key evaluation metrics, including accuracy, precision, recall, and F1-score. This performance advantage stems from their capacity to learn hierarchical representations, capture complex non-linear relationships, scale efficiently with large datasets, and reduce reliance on manual feature engineering. Following this classification, our article presents a comprehensive discussion of the limitations associated with these methodologies. These challenges are organized into four major categories: (i) Environmental, (ii) Algorithmic, (iii) Hardware and Operational, and (iv) Wireless Sensor Networks (WSNs) related limitations. The adopted classification framework helps readers identify and address the key challenges associated with effective yield estimation in crops and plants. Moreover, the article concludes by outlining several future research directions intended to support and guide both early-career and experienced researchers in this domain.",
+  "year": 2026,
+  "venue": "Frontiers in Plant Science",
+  "authors": [
+   "Aman Muhammad",
+   "Abdul Sattar Mashori",
+   "Mansoor Jan",
+   "Ziqi Han",
+   "Fuzhong Li",
+   "Sanaullah Jan"
+  ],
+  "citations": 4,
+  "source": "openalex",
+  "source_id": "W7138944254",
+  "doi": "10.3389/fpls.2026.1742689",
+  "arxiv_id": null,
+  "paper_url": "https://public-pages-files-2025.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1742689/pdf",
+  "published_iso": "2026-03-19",
+  "oa_field": "Agricultural and Biological Sciences",
+  "semantic_recall": false,
+  "from_query": [
+   "spectrally constrained aerosol lidar optimal estimation"
+  ]
+ },
+ {
+  "title": "Aerosol optical-to-microphysical conversion factors for lidars and ceilometers from extended AERONET data analyses: POLIPHON update",
+  "title_norm": "aerosol optical to microphysical conversion factors for lidars and ceilometers f",
+  "abstract": "Abstract. Updated POLIPHON (Polarization Lidar Photometer Networking) conversion factors for the laser wavelengths of 355, 532, 911, and 1064 nm are presented. The conversion factors allow us to transfer profiles of aerosol-type-dependent optical properties measured with lidars and ceilometers into profiles of microphysical particle properties, and to estimate cloud condensation nucleus (CCN) and ice-nucleating particle (INP) concentrations at observed cloud levels. These updates were necessary to permit a coherent and harmonized data analysis of different long-term spaceborne lidar observations at 355 and 532 nm and to support ground-based lidar and ceilometer network measurements and research on aerosol–cloud interaction. The POLIPHON conversion factors are obtained by analyzing long-term sun photometer observations conducted at 62 AERONET (Aerosol Robotic Network) stations. Conversion factors are now available for mineral dust, marine aerosol, urban and rural anthropogenic particles, tropospheric and stratospheric wildfire smoke and volcanic sulfate aerosol.",
+  "year": 2026,
+  "venue": "Atmospheric measurement techniques",
+  "authors": [
+   "Albert Ansmann",
+   "Julian Hofer",
+   "Rodanthi‐Elisavet Mamouri",
+   "Moritz Haarig",
+   "Holger Baars",
+   "Ulla Wandinger"
+  ],
+  "citations": 0,
+  "source": "openalex",
+  "source_id": "W7164559395",
+  "doi": "10.5194/amt-19-3801-2026",
+  "arxiv_id": null,
+  "paper_url": "https://amt.copernicus.org/articles/19/3801/2026/amt-19-3801-2026.pdf",
+  "published_iso": "2026-06-12",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "HSRL extinction backscatter aerosol microphysics inversion"
+  ]
+ },
+ {
+  "title": "Vertical profiling and aerosol typing using fluorescence Raman and depolarization lidar measurements over Thessaloniki, Greece",
+  "title_norm": "vertical profiling and aerosol typing using fluorescence raman and depolarizatio",
+  "abstract": "Abstract. In this study, we present the first fluorescence lidar observations over Thessaloniki, Greece, (40.63° N, 22.96° E; 60 m a.s.l.) using a multiwavelength Raman and depolarization lidar with fluorescence capabilities. For the first time in the Eastern Mediterranean fluorescence backscattering coefficient and the spectral fluorescence capacity parameter are retrieved and combined with particle depolarization ratio, lidar ratios, and Ångström exponents to characterize the aerosol load over Thessaloniki, a region influenced by diverse aerosol sources. Representative case studies of biomass-burning smoke, Saharan dust, and mixed pollen event showing distinct fluorescence properties are discussed in detail, while an extended dataset covering the period April 2024 – December 2025 is further analysed, comprising 108 aerosol layers from 50 measurement cases. A sub-dataset is also compared with the EARLINET Mahalanobis distance–based typing algorithm, highlighting the importance and complementarity of fluorescence lidar observations on the aerosol characterization in complex environments. Based on the spectral fluorescence capacity and the particle depolarization ratio, the identified layers are classified into smoke, dust, polluted continental, clean continental and mixed pollen. THELISYS retrievals show that the spectral fluorescence capacity depends on aerosol type, with smoke showing the highest values (3.5 × 10−6 − 12.7 × 10−6 𝑛𝑚−1), followed by mixed pollen (2.3 × 10−6 − 4.8 × 10−6 𝑛𝑚−1), polluted continental (1.0 × 10−6 − 3.3 × 10−6 𝑛𝑚−1), clean continental (0.3 × 10−6 − 1.2 × 10−6 𝑛𝑚−1) and dust (0.6 × 10−6 − 1.3 × 10−6 𝑛𝑚−1). The fluorescence capacity values observed for all aerosol types are comparable with other studies across central and northern Europe, however the linear particle depolarization ratio measurements attributed to pollen differ from those reported at more northern latitudes, possibly reflecting differences in pollen type.",
+  "year": 2026,
+  "venue": "",
+  "authors": [
+   "Georgia Peletidou",
+   "Kalliopi Artemis Voudouri",
+   "Konstantinos Michailidis",
+   "Peristera Paschou",
+   "Νικόλαος Σιώμος",
+   "Jens Reichardt"
+  ],
+  "citations": 0,
+  "source": "openalex",
+  "source_id": "W7167737967",
+  "doi": "10.5194/egusphere-2026-3856",
+  "arxiv_id": null,
+  "paper_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3856/egusphere-2026-3856.pdf",
+  "published_iso": "2026-07-08",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "multiwavelength Raman lidar aerosol composition retrieval"
+  ]
+ },
+ {
+  "title": "Microphysical evolution and column loading drive nonlinear regional contrast in black carbon top-of-atmosphere forcing",
+  "title_norm": "microphysical evolution and column loading drive nonlinear regional contrast in ",
+  "abstract": "Abstract. Black carbon (BC) aerosols remain among the most uncertain contributors to anthropogenic climate forcing, as their radiative impact depends sensitively on microphysical evolution and atmospheric loading. This study presents a physics-informed, machine learning (ML) approach to estimate clear-sky BC top-of-atmosphere direct radiative forcing (BCTOA) at high spatial-temporal resolution while retaining physical interpretability. The study derives necessary optical properties for radiative transfer modeling (RTM), by constraining them with multi-platform, multi-waveband observations and their associated uncertainties. The RTM outputs are then used to train the ML surrogates and applied over two contrasting urban agglomerates-Xuzhou, China, and Dhaka, Bangladesh. The ML framework closely reproduces physics-based regional climatological mean (–17.6 ± 2.2 W m-2 versus –17.4 ± 2.6 W m-2 over Xuzhou; –14.9 ± 1.1 W m-2 versus –15.0 ± 1.2 W m-2 for Dhaka), while achieving high predictive fidelity R2 &gt; 0.95; RMSE ~1.5–1.8 W m-2 and strong cross-regional consistency (r &gt; 0.9). Predictor decomposition reveals BCTOA is primarily modulated by BC aerosol optical depth (BCAOD), column number density, and mixing state, with their relative importance and influence varying non-linearly across cooling-to-warming regimes. Crucially, similar BC loading can yield contrasting absorption-scattering dynamics across region, which are not captured by simplfied forcing parameterization. Together, the physics-informed ML framework and the multi-domain evaluation provide an efficient and transferable tool for constraining BC radiative impacts across real-world heterogeneity. The analysis also offers new mechanistic insight into how regional properties reshape BC regional radiative forcing.",
+  "year": 2026,
+  "venue": "",
+  "authors": [
+   "Pravash Tiwari",
+   "Jason Blake Cohen",
+   "Hongrui Gao",
+   "Lingxiao Lu",
+   "Jun Wang",
+   "Oleg Dubovik"
+  ],
+  "citations": 2,
+  "source": "openalex",
+  "source_id": "W7131223278",
+  "doi": "10.5194/egusphere-2026-363",
+  "arxiv_id": null,
+  "paper_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-363/egusphere-2026-363.pdf",
+  "published_iso": "2026-02-24",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "spectrally constrained aerosol lidar optimal estimation"
+  ]
+ },
+ {
+  "title": "Cross-hemispheric transport of the Hunga aerosol plume: in situ evidence and radiative effects from the northern hemisphere",
+  "title_norm": "cross hemispheric transport of the hunga aerosol plume in situ evidence and radi",
+  "abstract": "Abstract. The Hunga Tonga–Hunga Ha’apai eruption (20° S) in January 2022 injected a substantial amount of water vapor and aerosols into the stratosphere, primarily impacting the Southern Hemisphere and tropics. Using a combination of satellite observations and in situ measurements with optical particle counters, we show that a significant portion of the aerosol plume was transported into the Northern Hemisphere (NH) mid-latitudes. This cross-hemispheric transport occurred within the tropically controlled transition zone, within the shallow branch of the Brewer–Dobson circulation. By October 2022, enhanced aerosol concentrations were observed up to 50° N, at altitudes between 17–23 km with some dense plumes at around 21–22 km. In situ observations reveal an effective radius of around 330 nm, comparable to what was observed in the Southern Hemisphere (SH). Aerosol extinction coefficients in the mid-latitudes (30–50° N) increased by ∼50 % over background levels, corresponding to an aerosol optical depth (AOD) increase of (1–2) × 10−3. These enhancements led to a modest, but not negligible, shortwave top-of-atmosphere (TOA) radiative forcing of −0.05 ± 0.01 W m−2 between October 2022 and April 2023. Our results show that the moderate aerosol impact of the Hunga eruption in the SH produced non-negligible radiative impacts in the NH, emphasizing the importance of considering both hemispheres when analysing the total impact.",
+  "year": 2026,
+  "venue": "Atmospheric chemistry and physics",
+  "authors": [
+   "Corinna Kloss",
+   "Gwenaël Berthet",
+   "Pasquale Sellitto",
+   "Irene Bartolomé García",
+   "Emmanuel Briaud",
+   "Rubel Chandra Das"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W4412583192",
+  "doi": "10.5194/acp-26-8981-2026",
+  "arxiv_id": null,
+  "paper_url": "https://acp.copernicus.org/articles/26/8981/2026/acp-26-8981-2026.pdf",
+  "published_iso": "2026-06-25",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "multiwavelength high spectral resolution lidar aerosol"
+  ]
+ },
+ {
+  "title": "Model of Randomly Oriented Spheroids for the Retrieval of Non-Spherical Particle Microphysical Parameters from 3β + 2α + 3δ Lidar Measurements, Part 3: Case Studies",
+  "title_norm": "model of randomly oriented spheroids for the retrieval of non spherical particle",
+  "abstract": "We present the results of applications of ATLAS2.0 to experimental data in this final part of our series of publications. ATLAS2.0 retrieves particle microphysical parameters from multiwavelength Raman and high-spectral-resolution lidar measurements of backscatter (β) coefficients at three wavelengths, i.e., λ = 355, 532, and 1064 nm, extinction (α) coefficients at two wavelengths, i.e., 355 and 532 nm, and particle linear depolarization ratios (PLDR, δ) at three wavelengths, i.e., 355, 532, and 1064 nm, so-called 3β + 2α + 3δ datasets. The explicit use of PLDRs is a novel feature compared to all previously developed lidar data retrieval algorithms. For the tests of ATLAS2.0, we use data that were taken with NASA Langley Research Center’s airborne high-spectral-resolution lidar 2 (HSRL-2). We show the results of two case studies. We compare the particle microphysical parameters and single-scattering albedo (SSA) retrieved with ATLAS2.0 to results obtained with the first version of ATLAS, our Tikhonov regularization algorithm (TiARA), and in situ observations carried out aboard an aircraft that followed the airborne HSRL-2 instrument. The solutions converge within the retrieval uncertainties of these techniques. The discrepancy between the measured and backcalculated, i.e., retrieved 3β + 2α + 3δ data on average stays below 10%. The difference between the retrieved and measured PLDRs is, on average, even less. This comparably good convergence of the optical datasets (experimental versus backcalculated) of both measurement cases can only be achieved if the investigated aerosol particles are analyzed on the basis of a sphere-spheroid mixture.",
+  "year": 2026,
+  "venue": "Remote Sensing",
+  "authors": [
+   "Alexei Kolgotin",
+   "D. Mueller"
+  ],
+  "citations": 0,
+  "source": "openalex",
+  "source_id": "W7165025018",
+  "doi": "10.3390/rs18122012",
+  "arxiv_id": null,
+  "paper_url": "https://www.mdpi.com/2072-4292/18/12/2012/pdf?version=1781677505",
+  "published_iso": "2026-06-17",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "HSRL extinction backscatter aerosol microphysics inversion"
+  ]
+ },
+ {
+  "title": "Volcanic plume height during the 2021 Tajogaite eruption (La Palma) from two complementary monitoring methods – implications for satellite-based products",
+  "title_norm": "volcanic plume height during the 2021 tajogaite eruption la palma from two compl",
+  "abstract": "Abstract. Volcanic emissions from the Tajogaite volcano, located on the Cumbre Vieja edifice on the island of La Palma (Canary Islands, Spain), caused significant public health and aviation disruptions throughout the eruption (19 September–13 December 2021, officially declared over on 25 December). Nonetheless, it is considered the most significant volcanic event in Europe over the past 75 years due to the substantial amount of SO2 released into the atmosphere. The Instituto Geográfico Nacional (IGN), the authority responsible for volcano surveillance in Spain, implemented extensive operational monitoring to track volcanic activity and to provide a robust estimation of the volcanic plume height using a video-surveillance network. In parallel, the State Meteorological Agency of Spain (AEMET), in partnership with other Spanish ACTRIS (Aerosol, Clouds, and Trace Gases Research Infrastructure) members and collaborating institutions, conducted an unprecedented instrumental deployment to evaluate the impacts of this volcanic event on atmospheric composition. This effort included a network of aerosol profilers surrounding the volcano. A total of four profiling instruments were installed on La Palma: one MPL-4B lidar and three ceilometers. Additionally, a pre-existing Raman lidar on the island contributed valuable data to this study. These efforts are undertaken due to the importance of monitoring volcanic plume height in terms of air quality (necessary for the implementation of effective civil protection policies), volcanic activity surveillance (for tracking and forecasting eruptive behaviour), and, from a scientific perspective, for improving our understanding of the climatic and radiative impacts of this type of aerosol. In this study, the eruptive process was characterised in terms of the altitude of the dispersive volcanic plume (hd), measured by both IGN and AEMET-ACTRIS, and the altitude of the eruptive column (hec), measured by IGN. Modulating factors such as seismicity and meteorological conditions were also analysed. The consistency between the two independent and complementary datasets (hd,IGN and hd,AEMET) was assessed throughout the eruption (mean difference of 258.6 m). Our results confirmed the existence of three distinct eruptive phases, encompassing a range of styles from Strombolian explosive to effusive activity. While these phases have been characterised in previous studies, the results of the present work provide complementary information and novel insights from an alternative observational approach, which may be of use in future volcanic crises and will be applied to operational surveillance during such events. A subsequent comparison of hd,AEMET with the Cloud-Aerosol Lidar with Orthogonal Polarization (CALIOP) aerosol layer height product (ALHCALIOP) revealed a systematic underestimation by the satellite product, with a mean difference of 392.2 m. Finally, the impact of using hec in estimating SO2 emissions from the NASA MSVOLSO2L4 satellite-based product was evaluated. When a fixed (standard) plume altitude of 8 km was used instead of the observed hec, the total SO2 emission was significantly underestimated by an average of 56.2 %, and by up to 84.7 %. These findings underscore the importance of accurately determining the volcanic plume height when deriving SO2 emissions from satellite data.",
+  "year": 2026,
+  "venue": "Atmospheric measurement techniques",
+  "authors": [
+   "África Barreto",
+   "Francisco Javier Quirós",
+   "Omaira García",
+   "Jorge Pereda-de-Pablo",
+   "Daniel González-Fernández",
+   "Andrés Esteban Bedoya-Velásquez"
+  ],
+  "citations": 1,
+  "source": "openalex",
+  "source_id": "W7130654343",
+  "doi": "10.5194/amt-19-1385-2026",
+  "arxiv_id": null,
+  "paper_url": "https://amt.copernicus.org/articles/19/1385/2026/amt-19-1385-2026.pdf",
+  "published_iso": "2026-02-20",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "multiwavelength Raman lidar aerosol composition retrieval"
+  ]
+ },
+ {
+  "title": "Vertical Profiles of Aerosol Chemical Species Concentration retrieved through Synergy of Spaceborne Lidar and Polarimeter Observations",
+  "title_norm": "vertical profiles of aerosol chemical species concentration retrieved through sy",
+  "abstract": "Abstract. We present a novel methodology, AEROCHEMPro/GRASP (AEROsol CHEMical PROfiling), for retrieving vertical concentration profiles of aerosol chemical species by synergistically combining co-located measurements from a multiwavelength lidar and a multi-angular polarimeter. AEROCHEMPro represents the first retrieval framework for remote sensing of the vertically-resolved aerosol chemical composition, and it is based on an improved, vertical profiling version of the GRASP (Generalized Retrieval of Aerosol and Surface Properties) chemical component framework. The methodology is developed within the context of the Atmosphere Observing System (AOS) international initiative, which proposes a spaceborne observing system to advance our knowledge of aerosols, clouds, convection, and precipitation. Moreover, the retrieval strategy remains broadly applicable to future satellite missions and observing systems involving combined lidar and multi-angular polarimeter aerosol remote sensing. Based on a statistically optimized and physically-constrained inversion, AEROCHEMPro/GRASP delivers three distinct aerosol vertical profiles: (i) a fine mode composed of black carbon, brown carbon, inorganic salts, and associated water uptake; (ii) a coarse mode representing mineral dust, decomposed into iron oxide and quartz species; and (iii) a hydrophilic coarse mode consisting of sea salt particles and their associated water content. The approach explicitly retrieves these three aerosol profiles, along with the fractional abundance of each of the six mentioned aerosol chemical species and their water content. This retrieval of aerosol chemical composition vertical profiles offers, for the first time, a direct observational link between aerosol optical measurements and their speciation resolved in altitude. We demonstrate the feasibility and performance of this technique through an innovative retrieval experiment, where synthetic lidar and polarimeter observations are generated using the MOCAGE chemical transport model and a comprehensive radiative transfer simulator. These pseudo-observations include multi-wavelength attenuated backscatter and depolarization ratios, along with polarized radiances across multiple viewing angles and spectral bands. Results from global-scale transects spanning marine, urban, dust, and complex mixture-dominated regions show that the retrieval captures with good fidelity the main features of vertical aerosol composition and their bulk optical properties. Fine-mode species are well retrieved, particularly in the boundary layer, even for atmospheres with complex mixtures of multiple aerosol species. Dust is accurately retrieved and well defined in terms of vertical extent, load, and composition, and sea salt concentrations are very well reproduced. Some limitations for deriving water content in the upper atmospheric layers are remarked. AEROCHEMPro/GRASP reliably derives optical properties such as aerosol optical depth (AOD), single scattering albedo (SSA), and lidar ratio (LR), demonstrating the approach's robustness. This new retrieval approach represents a significant advancement in spaceborne aerosol remote sensing, as it provides vertically resolved chemical speciation that is directly related to chemical transport model results. It offers new opportunities to improve our understanding of aerosol processes and their effects on climate and air quality.",
+  "year": 2026,
+  "venue": "",
+  "authors": [
+   "Abou Bakr Merdji",
+   "Juan Cuesta",
+   "Fazzal Qayyum",
+   "Anton Lopatin",
+   "Oleg Dubovik",
+   "Durgesh Nandan Piyush"
+  ],
+  "citations": 0,
+  "source": "openalex",
+  "source_id": "W7134891322",
+  "doi": "10.5194/egusphere-2026-767",
+  "arxiv_id": null,
+  "paper_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-767/egusphere-2026-767.pdf",
+  "published_iso": "2026-03-11",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "spectrally constrained aerosol lidar optimal estimation"
+  ]
+ },
+ {
+  "title": "Synergistic Retrieval of Aerosol Chemical Composition Profiles from Airborne Multiwavelength Lidar and Polarimeter Observations ",
+  "title_norm": "synergistic retrieval of aerosol chemical composition profiles from airborne mul",
+  "abstract": "Understanding the vertical distribution of aerosol chemical species is vital for assessing their impact on climate, air quality, and human health. Airborne measurements, providing high-resolution vertical profiles, capture local and regional variability, which is often missed by ground-based or satellite observations. Such measurements are essential for validating retrieval methodologies and improving chemistry–transport models. Specifically, airborne campaigns equipped with lidars and polarimeters offer unique observational constraints on aerosol optical, microphysical, and chemical properties, supporting the refinement of advanced retrieval algorithms.In this context, we have developed a new synergistic approach for retrieving vertically resolved aerosol chemical species simultaneously present in the atmospheric column by jointly exploiting lidar and polarimeter measurements. This method, termed Aerosol Chemical Profiling (AEROCHEMPro) is implemented within the GRASP (Generalized Retrieval of Atmosphere and Surface Properties) inversion framework. While AEROCHEMPro has previously been evaluated using synthetic lidar–polarimeter observations, the present study reports its first application to real airborne measurements. The AEROCHEMPro retrieval exploits multispectral lidar capabilities to discriminate aerosol modes and their associated chemical composition: a fine mode containing black carbon, brown carbon, inorganic salts, and aerosol water content; a coarse desert dust mode composed of iron oxide and quartz; and a second coarse mode consisting of sea salt and aerosol water content. By providing a statistically optimized estimate within a continuous solution space, the method delivers detailed vertical distributions of aerosol species, strengthening the link between remote sensing observations and aerosol chemical composition. This capability is critical for understanding aerosol chemical evolution and for evaluating numerical simulations produced by chemistry–transport models.In this work, the AEROCHEMPro methodology is applied to airborne measurements acquired by two advanced instruments operated onboard the same aircraft: the second-generation High Spectral Resolution Lidar-2 (HSRL-2) and the Research Scanning Polarimeter (RSP). HSRL-2 provides high-accuracy active remote sensing of aerosol at 3 wavelengths, with high-spectral and depolarization capabilities, while RSP, a passive multi-angular polarimeter, measures radiance and linear polarization across nine spectral bands from the visible/near-infrared to the shortwave infrared. The combined use of these complementary datasets demonstrates the capability of AEROCHEMPro to retrieve vertically resolved concentrations of multiple aerosol chemical species, as well as type-specific aerosol chemical, optical, and microphysical properties from airborne observations, highlighting its potential for broader application to future multi-sensor remote-sensing studies.",
+  "year": 2026,
+  "venue": "",
+  "authors": [
+   "Abou Bakr Merdji",
+   "Juan Cuesta",
+   "Fazzal Qayyum",
+   "Anton Lopatin",
+   "Oleg Dubovik",
+   "Alaa Mhawish"
+  ],
+  "citations": 0,
+  "source": "openalex",
+  "source_id": "W7135230961",
+  "doi": "10.5194/egusphere-egu26-8032",
+  "arxiv_id": null,
+  "paper_url": "https://openalex.org/W7135230961",
+  "published_iso": "2026-03-13",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "multiwavelength high spectral resolution lidar aerosol"
+  ]
+ },
+ {
+  "title": "Quantifying Discrepancies Between Spaceborne and Ground-Based Lidar Aerosol Vertical Profiles over Coastal Sea–Land Transition Zones",
+  "title_norm": "quantifying discrepancies between spaceborne and ground based lidar aerosol vert",
+  "abstract": "Accurate validation of spaceborne lidar data is fundamental for reliable quantification of aerosol vertical distributions, which strongly influence air quality and climate effects. This study presents a comparative analysis of aerosol profiles from the 532 nm High-Spectral-Resolution Lidar (HSRL) onboard China’s DQ-1 satellite (ACDL) and ground-based observations from the Asian Dust and Aerosol Lidar Observation Network (AD-Net). Using one year of measurements under minimized spatiotemporal mismatches at three representative coastal stations (Matsue, Tokyo, Hedo), we quantify the sources of observational differences. Results show that discrepancies in detection targets (aerosols/clouds) dominate the total variance (&gt;75%), while instrumental differences contribute 10–25%. Horizontal wind speed, particularly its north–south component, correlates more strongly with discrepancies than vertical wind speed, except in high-concentration aerosol layers where vertical motions become influential. Furthermore, larger differences are associated with increased aerosol extinction coefficients (α) and particle depolarization ratios (δ). This work demonstrates that integrated applications of multi-platform lidar data must account for both meteorological controls on aerosol transport and particle microphysical properties. These findings provide a quantitative validation framework for current and future spaceborne HSRL missions and support the integrated application of multi-platform lidar observations in regional aerosol monitoring, air quality assessment, and climate effect research.",
+  "year": 2026,
+  "venue": "Remote Sensing",
+  "authors": [
+   "Xicheng Zhang",
+   "Detlef Müller",
+   "Atsushi Shimizu",
+   "Tomoaki Nishizawa",
+   "Yoshitaka Jin",
+   "Fa Zhang"
+  ],
+  "citations": 0,
+  "source": "openalex",
+  "source_id": "W7160867105",
+  "doi": "10.3390/rs18101491",
+  "arxiv_id": null,
+  "paper_url": "https://www.mdpi.com/2072-4292/18/10/1491/pdf?version=1778336164",
+  "published_iso": "2026-05-09",
+  "oa_field": "Environmental Science",
+  "semantic_recall": false,
+  "from_query": [
+   "HSRL extinction backscatter aerosol microphysics inversion"
+  ]
+ },
+ {
+  "title": "Extension of interferometric particle imaging to small ice-crystal sizes using the discrete dipole approximation",
+  "title_norm": "extension of interferometric particle imaging to small ice crystal sizes using t",
+  "abstract": "Interferometric Particle Imaging (IPI) is a powerful technique to characterize aerosol particles, which so far has been applied only to irregular rough particles larger than about 100 wavelengths. We extend its applicability to smaller ice crystals, combining rigorous modelling of particle shapes with the Phase-Field Modelling and light-scattering simulations with the Discrete Dipole Approximation (DDA). Even for particles with the largest dimension of 11.5 wavelengths (and the smallest one comparable to the wavelength), the 2D Fourier transform of the interferometric image remains linked to the 2D autocorrelation of the particle shape at various viewing angles, validating the general measurement principle. However, the sensor must necessarily have wide viewing angle, which complicates interpretation of apparent particle shape, when such particles are observed from the edge. IPI is thus shown to be a powerful optical technology for characterizing ice particles down to a few micrometers in the atmosphere. Meanwhile, DDA is a versatile method for such synthetic experiments and can further supply large datasets for development of various inversion methods.",
+  "year": 2026,
+  "venue": "Optics & Laser Technology",
+  "authors": [
+   "Marc Brunel",
+   "Gilles Demange",
+   "Renaud Patte",
+   "Maxim A. Yurkin"
+  ],
+  "citations": 0,
+  "source": "openalex",
+  "source_id": "W4416960144",
+  "doi": "10.1016/j.optlastec.2026.115132",
+  "arxiv_id": null,
+  "paper_url": "https://openalex.org/W4416960144",
+  "published_iso": "2026-03-20",
+  "oa_field": "Earth and Planetary Sciences",
+  "semantic_recall": true,
+  "from_query": [
+   "HSRL extinction backscatter aerosol microphysics inversion"
+  ]
+ }
+]

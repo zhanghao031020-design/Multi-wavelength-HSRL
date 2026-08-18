@@ -1,0 +1,176 @@
+{
+  "arxiv": [
+    {
+      "title": "Expanded flow rate range of high-resolution nanoDMAs via improved sample flow injection at the aerosol inlet slit",
+      "authors": [
+        "Juan Fernandez de la Mora"
+      ],
+      "year": 2019,
+      "abstract": "High-resolution DMAs requiring hundreds of liters per minute of sheath gas flow Q to classify 1 nm particles have not been previously examined and optimized under the modest Q values (tens of liters per minute) needed to classify particles well above 10 nm. Here we study the resolving power R (based on the relative width of the transfer function) of the Halfmini DMA, at sample flow rates q beyond 1 l/min. The charge-reduced electrosprayed ovalbumin protein used as test aerosol has an accurately determinable Gaussian mobility distribution, which limits the measurable R to at most 25 to 30. Non-ideal DMA response can however be precisely probed by comparing measured peak widths with the convolution of the protein's mobility distribution with the triangular Knutson-Whitby distribution associated to the finite qi/Q ratio. For the unmodified Halfmini DMA, R departs considerably from ideal at qi/Q values as modest as 2%, revealing a problem with the aerosol inlet flow. This imperfection is not removed by either increasing or decreasing the slit width, nor by reorienting axially the sample flow jet as it merges with the sheath gas. By introducing a ring with many perforations upstream of the inlet slit, which favors a more symmetric distribution of the sample flow over the slit perimeter, R values close to ideal are approached with qi/Q ratios as large as 6 to 12%. This improvement enables (in principle) classification of particles larger than 30 nm.",
+      "url": "http://arxiv.org/abs/1904.11339v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2019-04-25",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "1904.11339"
+    },
+    {
+      "title": "Averages of b-hadron properties at the end of 2006",
+      "authors": [
+        "Heavy Flavor Averaging Group"
+      ],
+      "year": 2007,
+      "abstract": "This article reports the world averages for measurements on b-hadron properties obtained by the Heavy Flavor Averaging Group (HFAG) using the available results at the end of 2006. In the averaging, the input parameters used in the various analyses are adjusted (rescaled) to common values, and all known correlations are taken into account. The averages include lifetimes, neutral meson mixing parameters, parameters of semileptonic decays, branching fractions of B decays to final states with open charm, charmonium and no charm, and measurements related to CP asymmetries.",
+      "url": "http://arxiv.org/abs/0704.3575v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2007-04-26",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "0704.3575"
+    },
+    {
+      "title": "Averages of b-hadron Properties as of Winter 2005",
+      "authors": [
+        "Heavy Flavor Averaging Group"
+      ],
+      "year": 2005,
+      "abstract": "This article reports world averages for measurements on b-hadron properties obtained by the Heavy Flavor Averaging Group (HFAG) using the available results as of winter 2005 conferences. In the averaging, the input parameters used in the various analyses are adjusted (rescaled) to common values, and all known correlations are taken into account. The averages include lifetimes, neutral meson mixing parameters, semileptonic decay parameters, rare decay branching fractions, and CP violation measurements.",
+      "url": "http://arxiv.org/abs/hep-ex/0505100v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2005-05-31",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "hep-ex/0505100"
+    },
+    {
+      "title": "Averages of b-hadron Properties as of Summer 2004",
+      "authors": [
+        "Heavy Flavor Averaging Group"
+      ],
+      "year": 2004,
+      "abstract": "This article reports world averages for measurements on b-hadron properties obtained by the Heavy Flavor Averaging Group (HFAG) using the available results as of summer 2004 conferences. In the averaging, the input parameters used in the various analyses are adjusted (rescaled) to common values, and all known correlations are taken into account. The averages include b-hadron lifetimes, B-oscillation (mixing) parameters, semileptonic decay parameters, rare decay branching fractions, and CP violation measurements.",
+      "url": "http://arxiv.org/abs/hep-ex/0412073v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2004-12-28",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "hep-ex/0412073"
+    },
+    {
+      "title": "Overcoming low-utility facets for complex answer retrieval",
+      "authors": [
+        "Sean MacAvaney",
+        "Andrew Yates",
+        "Arman Cohan",
+        "Luca Soldaini",
+        "Kai Hui",
+        "Nazli Goharian",
+        "Ophir Frieder"
+      ],
+      "year": 2018,
+      "abstract": "Many questions cannot be answered simply; their answers must include numerous nuanced details and additional context. Complex Answer Retrieval (CAR) is the retrieval of answers to such questions. In their simplest form, these questions are constructed from a topic entity (e.g., `cheese') and a facet (e.g., `health effects'). While topic matching has been thoroughly explored, we observe that some facets use general language that is unlikely to appear verbatim in answers. We call these low-utility facets. In this work, we present an approach to CAR that identifies and addresses low-utility facets. We propose two estimators of facet utility. These include exploiting the hierarchical structure of CAR queries and using facet frequency information from training data. To improve the retrieval performance on low-utility headings, we also include entity similarity scores using knowledge graph embeddings. We apply our approaches to a leading neural ranking technique, and evaluate using the TREC CAR dataset. We find that our approach perform significantly better than the unmodified neural ranker and other leading CAR techniques. We also provide a detailed analysis of our results, and verify that low-utility facets are indeed more difficult to match, and that our approach improves the performance for these difficult queries.",
+      "url": "http://arxiv.org/abs/1811.08772v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2018-11-21",
+      "source": "arxiv",
+      "doi": "10.1007/s10791-018-9343-0",
+      "arxiv_id": "1811.08772"
+    }
+  ],
+  "dblp": [],
+  "open_alex": [],
+  "openreview": [],
+  "semantic_scholar": [],
+  "crossref": [
+    {
+      "title": "Review of `Retrieval of Intensive Aerosol Microphysical Parameters from Multiwavelength Raman/HSRL Lidar: Feasibility Study with Artificial Neural Networks'",
+      "authors": [],
+      "year": 2016,
+      "abstract": "",
+      "url": "https://doi.org/10.5194/amt-2016-7-rc2",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2016-03-30",
+      "source": "crossref",
+      "doi": "10.5194/amt-2016-7-rc2",
+      "arxiv_id": null
+    },
+    {
+      "title": "Retrieval of Intensive Aerosol Microphysical Parameters from  Multiwavelength Raman/HSRL Lidar: Feasibility Study with  Artificial Neural Networks",
+      "authors": [
+        "M. Mustafa Mamun",
+        "Detlef Müller"
+      ],
+      "year": null,
+      "abstract": "<jats:p>Abstract. We present results of a feasibility study that uses Artificial Neural Networks (ANN) for the retrieval of intensive microphysical parameters of atmospheric pollution from combinations of backscatter (β) and extinction coefficients (α) that can be measured with multiwavelength Raman and high-spectral resolution lidar at 355, 532, and 1064 nm. We investigated particle effective radius, and the real and imaginary part of the complex refractive index. ANN could be a useful alternative or supplementary method over the traditional approach of retrieving microphysical particle properties with classical inversion algorithms because data analysis with ANN is significantly faster and allows for investigating the information content of the optical input data. We investigated the data combinations 3β+2α, 3β+1α (355 and or 532 nm), 2β (532, 1064 nm) +1α (532 nm), and 3β with Feedforward Backpropagation Multilayer Perceptron Neural Networks. The synthetic optical data were computed with a Mie-scattering algorithm for monomodal particle size distributions. Mean radii of the size distributions ranged between 0.01 and 0.5 µm, and mode widths ranged between 1.4 and 2.5 resulting in effective radii between 0.13 and 4.1 µm. We tested real parts between 1.2 and 2, and imaginary parts between 0.0i and 0.1i. The complexity of developing the networks did not allow us to test the influence of measurement errors of the optical data but the error produced by the ANN can be quantified. From the five basic data combinations, our current network design allows us to derive effective radius with an accuracy of approximately ±16 to ±35 %, and ±17 to ±39 % if the true mean radii is in the range from 110−250 nm, and 260−500 nm, respectively. The real part can be derived with an accuracy of approximately ±7 to ±10 %. We find retrieval errors of approximately ±31 to ±38 % for the imaginary part. We show that ANN can potentially estimate some particle parameters with various levels of uncertainty not only from what we denote as 3β+2α information but also from data combinations of 3β+1α (355 or 532), 2β (532, 1064) +1α (532), and 3β. We hypothesize that the ANN carries out first a pre-selections of various values of extinction-based Ångström exponents with regard to effective radius and then uses this information to create the strong correlation between particle effective radius and lidar ratios in all particle size distributions (PSDs) we investigated.</jats:p>",
+      "url": "https://doi.org/10.5194/amt-2016-7",
+      "venue": "",
+      "citation_count": 4,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.5194/amt-2016-7",
+      "arxiv_id": null
+    },
+    {
+      "title": "Dynamic Lidar Ratio Calculation and Aerosol Vertical Extinction Coefficient Retrieval Based on Observed Visibility",
+      "authors": [
+        "Chuanli Du",
+        "Ziyan Guo",
+        "Shuyan Liu",
+        "Xingmin Li",
+        "Zipeng Dong",
+        "Yan Dong",
+        "Yan Peng",
+        "Ying Xi"
+      ],
+      "year": 2021,
+      "abstract": "",
+      "url": "https://doi.org/10.4209/aaqr.200659",
+      "venue": "Aerosol and Air Quality Research",
+      "citation_count": 1,
+      "publication_date": "2021",
+      "source": "crossref",
+      "doi": "10.4209/aaqr.200659",
+      "arxiv_id": null
+    },
+    {
+      "title": "Model studies on the retrieval of aerosol properties beneath cirrus clouds for a spaceborne HSRL",
+      "authors": [
+        "Florian Filipitsch",
+        "Robert Buras",
+        "Martin Fuchs"
+      ],
+      "year": 2013,
+      "abstract": "",
+      "url": "https://doi.org/10.1063/1.4804804",
+      "venue": "AIP Conference Proceedings",
+      "citation_count": 2,
+      "publication_date": "2013",
+      "source": "crossref",
+      "doi": "10.1063/1.4804804",
+      "arxiv_id": null
+    },
+    {
+      "title": "Retrieval method of near ground aerosol extinction coefficient based on remote sensing",
+      "authors": [
+        "Suwen Li",
+        "Fuqi Si",
+        "Xin Zhao"
+      ],
+      "year": 2009,
+      "abstract": "",
+      "url": "https://doi.org/10.3724/sp.j.1187.2009.09069",
+      "venue": "JOURNAL OF ELECTRONIC MEASUREMENT AND INSTRUMENT",
+      "citation_count": 0,
+      "publication_date": "2009-12-17",
+      "source": "crossref",
+      "doi": "10.3724/sp.j.1187.2009.09069",
+      "arxiv_id": null
+    }
+  ]
+}

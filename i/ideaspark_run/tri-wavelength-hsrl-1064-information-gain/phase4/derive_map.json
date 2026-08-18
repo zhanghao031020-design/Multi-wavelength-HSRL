@@ -1,0 +1,153 @@
+{
+  "title_zh": "面向可识别气溶胶反演的零空间门控 1064 nm HSRL",
+  "plain_motivation_en": "Aerosol retrieval from HSRL (High Spectral Resolution Lidar) is difficult for a deeper reason than numerical instability. Several different particle-size distributions, refractive indices, and shape assumptions can fit the same small set of optical measurements. A regularizer may return a smooth answer even when the measurements did not actually identify that answer. The usual 355/532/1064 nm system already measures backscatter at all three wavelengths but normally has direct extinction only at 355 and 532 nm.\n\nThe new 1064-nm molecular channel adds direct α1064, while β1064, the wavelengths, the prior, and the inversion code can remain unchanged. This makes a controlled channel test possible. Recent ACDL work used β and α at 532, 1064, and 1572 nm and found strong longwave sensitivity to coarse particles, but it did not isolate the value of α1064 in the standard wavelength triplet. Other recent studies analyze 3β+2α+3δ information, scattering-model disagreement, or Bayesian uncertainty, but do not ask whether one installed channel lowers real product error under several plausible instrument and particle models.\n\nRCCV-HSRL (Robust Conditional Channel Value HSRL) first removes the part of α1064 noise that is correlated with the baseline channels. It then freezes the operational inversion and tests the same α1064 update under every declared calibration state and spherical or nonspherical scattering model. For product q at height z, `DeltaR_1064(q,z)` is the smallest risk improvement across that model set. A positive value allows α1064 to update that product; a non-positive value keeps the original result.\n\nIf this works, the extra receiver receives a product- and height-specific justification instead of an average signal-to-noise argument. It may improve coarse-mode volume, effective radius, or fine/coarse mixture in some smoke-dust or marine layers while being honestly marked redundant or unsafe elsewhere. Direct α1064 also supports the 1064-nm lidar ratio and longwave extinction Angstrom curvature, with stronger downstream claims limited by the available independent validation.",
+  "plain_motivation_zh": "气溶胶 HSRL（高光谱分辨率激光雷达）反演的困难不只是数值不稳定。不同的粒径分布、复折射率和粒子形状假设，可能同时拟合同一组有限的光学观测。正则化可以给出平滑且重复的答案，但这不等于观测本身真正识别了该答案。常规 355/532/1064 nm 系统已经具有三波长后向散射，直接消光通常只有 355 和 532 nm。\n\n新增 1064 nm 分子通道提供直接 α1064，而 β1064、激光波长、先验和反演代码都可以保持不变，因此能够进行严格的通道对照。近期 ACDL 工作使用 532/1064/1572 nm 的三组后向散射和消光，并显示长波对粗粒子较敏感，但没有隔离标准三波长配置中 α1064 的独立价值。其他研究分析了 3β+2α+3δ 的信息量、散射模型差异或 Bayesian 后验不确定度，也没有回答一个已安装通道在多种合理仪器与粒子模型下是否真正降低产品误差。\n\nRCCV-HSRL（Robust Conditional Channel Value HSRL）先去除 α1064 与基线通道共享的相关噪声，再冻结实际运行的反演器，在所有声明的标定状态及球形/非球形散射模型下重放同一个 α1064 更新。对高度 z 的产品 q，`DeltaR_1064(q,z)` 是声明模型集合中的最小风险改善。它为正时，α1064 才能更新该产品；非正时保留原始结果。\n\n如果假设成立，新增接收通道将获得按产品、按高度给出的科学论证，而不是平均信噪比意义上的笼统论证。它可能在烟尘混合层或海洋气溶胶层中改善粗模态体积、有效半径和细粗模态比例，同时在其他高度被诚实标记为冗余或不可靠。直接 α1064 还可形成 1064 nm 激光雷达比和长波消光 Angstrom 曲率，但更强的微物理结论仍受独立验证数据约束。",
+  "plain_method_steps_en": [
+    {
+      "step_id": "S1",
+      "what_to_do": "Estimate the full covariance between the baseline channels and α1064 from raw molecular and combined counts, overlap and filter calibration, repeated clear-air profiles, native range bins, and count level. Keep every calibration state that passes the instrument's quality control.",
+      "why_this_makes_sense": "α1064 shares noise and calibration effects with y0, so those shared parts must be removed before the channel can be called independent."
+    },
+    {
+      "step_id": "S2",
+      "what_to_do": "Build the operational forward models F0 and Fs, then create an outer model set from miepython, GRASP, and T-matrix calculations over OPAC and AERONET particle states. Fix this set before looking at retrieval outcomes.",
+      "why_this_makes_sense": "The outer set represents plausible particle and calibration mismatch that the deployed nominal inversion may not contain."
+    },
+    {
+      "step_id": "S3",
+      "what_to_do": "Run the existing inversion on y0 only. Keep its prior, vertical coupling, code, and swept acceptance rules identical for all later comparisons, and record the baseline estimator a0 and posterior products q_z.",
+      "why_this_makes_sense": "An unchanged baseline ensures that any arm difference comes from revealing α1064 rather than from a new regularizer or model architecture."
+    },
+    {
+      "step_id": "S4",
+      "what_to_do": "For each baseline-compatible state, compute the α1064 prediction conditioned on y0 and the Schur-complement random-error variance using the joint covariance blocks.",
+      "why_this_makes_sense": "This prevents the same correlated observation information from being counted once in y0 and again in α1064."
+    },
+    {
+      "step_id": "S5",
+      "what_to_do": "Under each outer model m, generate conditional α1064, replay the fixed nominal update, and average the paired change in squared product loss. Set `DeltaR_1064(q,z)` to the smallest model-specific improvement.",
+      "why_this_makes_sense": "A positive minimum means the channel helps the declared product under every calibration and scattering model being defended."
+    },
+    {
+      "step_id": "S6",
+      "what_to_do": "Also compute classical goal-oriented posterior-variance reduction and the local covariance variance-minus-bias score, but use them only as comparison diagnostics.",
+      "why_this_makes_sense": "These established scores show whether the robust risk certificate adds information beyond ordinary GO-OED or a local sensitivity proxy."
+    },
+    {
+      "step_id": "S7",
+      "what_to_do": "When `DeltaR_1064(q,z)` is positive, update that product with measured α1064 through p(s|x,y0). Otherwise keep the y0 posterior and attach an uncertified-channel flag.",
+      "why_this_makes_sense": "The method converts the diagnostic into a product-specific release rule without forcing a weak or biased channel into every result."
+    },
+    {
+      "step_id": "S8",
+      "what_to_do": "On OPAC/AERONET-derived synthetic truth, compare y0-only, unconditional α1064, GO-OED gating, and RCCV-HSRL under every declared noise, calibration, and scattering-model arm.",
+      "why_this_makes_sense": "Known truth separates real error and coverage from a posterior that merely becomes narrower."
+    },
+    {
+      "step_id": "S9",
+      "what_to_do": "Validate column products or isolated single layers with AERONET Version 3 Level 2, and make height-resolved claims only where collocated vertical in-situ measurements exist.",
+      "why_this_makes_sense": "This preserves the same estimand between lidar and reference data and tests whether the controlled result transfers to field observations."
+    },
+    {
+      "step_id": "S10",
+      "what_to_do": "If δ355 and δ1064 become available, add them to y0 and repeat the entire certificate calculation.",
+      "why_this_makes_sense": "This directly tests whether spectral depolarization already removes the ambiguity that α1064 was intended to resolve."
+    }
+  ],
+  "plain_method_steps_zh": [
+    {
+      "step_id": "S1",
+      "what_to_do": "利用分子/混合通道原始计数、重叠因子与滤波器标定、重复晴空廓线、原生距离门和计数水平，估计基线通道与 α1064 的完整联合协方差，并保留所有通过仪器质量控制的标定状态。",
+      "why_this_makes_sense": "α1064 与 y0 共享噪声和标定误差，必须先扣除共享部分，才能讨论它的独立信息。"
+    },
+    {
+      "step_id": "S2",
+      "what_to_do": "建立实际运行的 F0 和 Fs，再用 miepython、GRASP、T-matrix 以及 OPAC/AERONET 粒子状态构成外层模型集合；在查看反演结果前固定该集合。",
+      "why_this_makes_sense": "外层集合表示部署时可能存在、但标称反演器未充分包含的粒子与标定失配。"
+    },
+    {
+      "step_id": "S3",
+      "what_to_do": "只用 y0 运行现有反演，所有比较分支保持同一先验、垂直耦合、代码和接受规则扫描，记录基线估计 a0 与后验产品 q_z。",
+      "why_this_makes_sense": "冻结基线后，分支差异才能归因于 α1064，而不是新的正则化或网络结构。"
+    },
+    {
+      "step_id": "S4",
+      "what_to_do": "对每个与基线一致的状态，利用联合协方差计算给定 y0 后的条件 α1064 预测及 Schur 补随机误差方差。",
+      "why_this_makes_sense": "这样可避免相关观测信息在 y0 和 α1064 中被重复计算。"
+    },
+    {
+      "step_id": "S5",
+      "what_to_do": "在每个外层模型 m 下生成条件 α1064，用冻结的标称反演器重放更新，并计算成对平方产品损失的平均变化；将最小改善定义为 `DeltaR_1064(q,z)`。",
+      "why_this_makes_sense": "最小改善为正，表示该通道对正在论证的产品在所有声明模型下都有帮助。"
+    },
+    {
+      "step_id": "S6",
+      "what_to_do": "同时计算经典目标导向后验方差缩减和局部协方差的方差减偏差分数，但仅把它们作为对照诊断。",
+      "why_this_makes_sense": "这些已知分数可检验稳健风险证书是否超越普通 GO-OED 或局部敏感度代理。"
+    },
+    {
+      "step_id": "S7",
+      "what_to_do": "当 `DeltaR_1064(q,z)` 为正时，通过 p(s|x,y0) 用实测 α1064 更新该产品；否则保留 y0 后验并附加通道未认证标志。",
+      "why_this_makes_sense": "该步骤把科学诊断变成按产品执行的发布规则，避免把弱信号或有偏通道强行用于所有结果。"
+    },
+    {
+      "step_id": "S8",
+      "what_to_do": "在由 OPAC/AERONET 构造的合成真值上，对比仅 y0、无条件 α1064、GO-OED 门控和 RCCV-HSRL，并覆盖所有声明的噪声、标定与散射模型分支。",
+      "why_this_makes_sense": "已知真值可区分真实误差/覆盖率改善与仅仅变窄的后验区间。"
+    },
+    {
+      "step_id": "S9",
+      "what_to_do": "使用 AERONET Version 3 Level 2 验证列积分产品或单一主导层；只有存在协同垂直原位观测时，才提出高度分辨产品结论。",
+      "why_this_makes_sense": "这样可保证激光雷达与参考数据验证的是同一个量，并检验受控结果能否迁移到真实场景。"
+    },
+    {
+      "step_id": "S10",
+      "what_to_do": "如果未来获得 δ355 和 δ1064，将它们加入 y0，并完整重复通道价值证书计算。",
+      "why_this_makes_sense": "这能直接判断光谱退偏是否已经消除了原本需要 α1064 解决的歧义。"
+    }
+  ],
+  "plain_method_modules_en": [
+    {
+      "module_id": "M0_background",
+      "purpose_oneline": "Build the fixed instrument, physics, and y0 inversion that every comparison shares.",
+      "step_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "module_id": "M1_conditional_channel",
+      "purpose_oneline": "Extract the part of α1064 that is genuinely new after conditioning on y0.",
+      "step_ids": ["S4"]
+    },
+    {
+      "module_id": "M2_robust_release",
+      "purpose_oneline": "Estimate worst-model product risk, compare occupied utility baselines, and release only certified products.",
+      "step_ids": ["S5", "S6", "S7"]
+    },
+    {
+      "module_id": "M3_validation",
+      "purpose_oneline": "Falsify the risk certificate on synthetic truth, independent field products, and optional spectral depolarization.",
+      "step_ids": ["S8", "S9", "S10"]
+    }
+  ],
+  "plain_method_modules_zh": [
+    {
+      "module_id": "M0_background",
+      "purpose_oneline": "建立所有比较分支共享且保持冻结的仪器、物理模型和 y0 基线反演。",
+      "step_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "module_id": "M1_conditional_channel",
+      "purpose_oneline": "在给定 y0 后提取 α1064 真正新增的信息。",
+      "step_ids": ["S4"]
+    },
+    {
+      "module_id": "M2_robust_release",
+      "purpose_oneline": "估计最差模型产品风险、对比已有信息量基线，并只发布通过认证的增强产品。",
+      "step_ids": ["S5", "S6", "S7"]
+    },
+    {
+      "module_id": "M3_validation",
+      "purpose_oneline": "利用合成真值、独立现场产品和可选光谱退偏否证风险证书。",
+      "step_ids": ["S8", "S9", "S10"]
+    }
+  ]
+}

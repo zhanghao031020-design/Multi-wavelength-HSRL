@@ -1,0 +1,51 @@
+{
+  "selected_gaps": [
+    {
+      "gap": "No retrieved frontier work reports the conditional, target-specific information contributed by one held-out lidar channel relative to the exact same data vector, forward model, prior, and inversion code, so algorithmic regularization gains and sensor gains remain experimentally confounded — stakes: an apparent accuracy improvement can be credited to new hardware even when it comes from a changed prior or wavelength basis, undermining both instrument design and published conclusions.",
+      "chosen_pattern_id": "controlled_diagnostic_design",
+      "anchor_alternates": [],
+      "companion_pattern": null,
+      "companion_rationale": "",
+      "selection_rationale": "This is the most load-bearing method gap because it directly determines whether the added molecular receiver, rather than a changed inversion or prior, contributes information. A confound-isolating diagnostic withholds alpha1064 from an otherwise identical inversion and turns its posterior-predictive disagreement into a runnable channel-value instrument."
+    },
+    {
+      "gap": "All closest frontier leaves assume that every available optical coefficient should be assimilated once calibrated; none tests whether a low-SNR or biased coefficient must be trusted for a given layer at all — stakes: unconditional assimilation can narrow posterior intervals while increasing real retrieval bias, especially aloft where the 1064 nm molecular signal is weak.",
+      "chosen_pattern_id": "heterogeneous_decomposition",
+      "anchor_alternates": [],
+      "companion_pattern": null,
+      "companion_rationale": "",
+      "selection_rationale": "This is a sequential-pipeline sibling: the anchor diagnostic outputs a product-specific expected-risk contribution for alpha1064, which this leg consumes to separate informative layers from bias-dominated or redundant layers. Without this leg, the diagnostic can justify hardware scientifically but cannot answer the user's request for an operational inversion algorithm that avoids harm when the molecular channel is weak."
+    }
+  ],
+  "coherence_thread_type": "sequential_pipeline",
+  "deliverable_coverage": "method — the anchor controlled_diagnostic_design produces the runnable held-out-channel value instrument, and the sequential heterogeneous_decomposition leg turns its output into a product-specific assimilation policy.",
+  "user_direction_disposition": {
+    "verdict": "adopted",
+    "user_wanted": "论证新增1064 nm分子通道是否能提升气溶胶反演精度，或在一定条件下缓解反演病态性，并提出可验证算法与应用。",
+    "chosen": "A counterfactual alpha1064 channel-value test followed by risk-gated aerosol-product retrieval in the regimes where the channel attacks a standard-channel ambiguity.",
+    "why_departed": ""
+  },
+  "composition_note": "",
+  "pattern_saturation": {
+    "controlled_diagnostic_design": {
+      "share": 0.35,
+      "saturation_band": "mid_frequency",
+      "selection_note": ""
+    },
+    "heterogeneous_decomposition": {
+      "share": 0.20,
+      "saturation_band": "mid_frequency",
+      "selection_note": ""
+    }
+  },
+  "deferred_gaps": [
+    {
+      "gap": "When distinct fine-coarse mixtures fit 3beta+2alpha(+delta) within realistic correlated noise, no retrieved frontier work determines whether the remaining ambiguity is removable by an actually measured observable or merely hidden by the prior; this is a class-level identifiability failure, with the ACDL and nonspherical-dust settings as primary instances — stakes: hardware teams cannot defend the cost of a 1064 nm molecular receiver, and users can receive overconfident coarse-mode radius, volume, or mass profiles.",
+      "reason": "fails removal test — the anchor's product-specific posterior challenge already measures this ambiguity, so a separate identifiability module would duplicate the same machinery"
+    },
+    {
+      "gap": "For mixed smoke-dust, marine-pollution, and other bimodal layers, size distribution, refractive index, and nonspherical-shape errors can produce similar residuals under the classical optical vector, and the retrieved studies do not establish which atmospheric regimes make that ambiguity structurally distinguishable — stakes: aerosol typing, coarse-mode loading, PM10, and radiative-effect products remain regime-dependent without an honest validity map.",
+      "reason": "fails removal test — mixed-aerosol scenes are the falsification regime for the anchor, but a separate mixture-decomposition mechanism is not required for the channel-value claim"
+    }
+  ]
+}

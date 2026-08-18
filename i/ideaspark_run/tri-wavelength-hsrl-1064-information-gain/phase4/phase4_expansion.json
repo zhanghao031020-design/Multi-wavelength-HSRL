@@ -1,0 +1,1497 @@
+{
+  "title": "Null-Space-Gated 1064-nm HSRL for Identifiable Aerosol Retrieval",
+  "title_zh": "面向可识别气溶胶反演的零空间门控 1064 nm HSRL",
+  "method_name": "Robust Conditional Channel Value HSRL (RCCV-HSRL)",
+  "hook": "A 1064-nm molecular channel is not uniformly useful: it helps only when standard-channel-equivalent aerosol solutions make measurably different alpha1064 predictions. A product-specific risk map can identify those layers before the new channel is allowed to change the reported retrieval.",
+  "abstract_draft": "Multiwavelength aerosol inversion is ill posed because multiple size distributions, refractive indices, and shape models can reproduce the same compact optical vector. The classical 355/532/1064 nm lidar configuration supplies three backscatter and two extinction coefficients, so a new 1064-nm molecular channel is scientifically valuable only if its direct alpha1064 measurement constrains a product that the baseline cannot identify. Recent 3beta+3alpha ACDL retrievals report longwave sensitivity to coarse particles but do not isolate the marginal value of one extinction channel or its failure under model discrepancy (semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7). We propose Robust Conditional Channel Value HSRL (RCCV-HSRL), which first conditions alpha1064 on the correlated baseline-channel noise, then holds the operational inversion fixed while stress-testing its alpha1064 update across measured calibration states and spherical/nonspherical scattering models. For each product and altitude, RCCV-HSRL estimates the worst-declared-model squared-risk change `DeltaR_1064`; only a positive value permits alpha1064 to alter the released product. The proposal is falsified if `DeltaR_1064` fails to rank realized RMSE or proper-score improvement, if permuting the gate preserves the gain, or if narrower intervals lose empirical coverage. A successful result yields a defensible regime map showing where the molecular channel improves coarse-mode volume, effective radius, and mixture retrievals, and where it is redundant or unsafe.",
+  "motivation": {
+    "problem_framing": "The structural problem is not merely that aerosol inversion is numerically unstable. A regularizer can return a smooth, repeatable size distribution even when the measurements do not distinguish it from another physically different distribution. In the classical 3beta+2alpha configuration, fine/coarse mixture, effective radius, refractive index, and particle shape can occupy the same weak directions of the optical-to-microphysical map; posterior narrowing can therefore reflect a prior or lookup-table restriction rather than new sensor information.\n\nThe user's instrument creates an unusually clean scientific test because beta1064 already belongs to the baseline while the new molecular separation adds direct alpha1064. The comparison can hold wavelengths, beta1064, forward kernels, prior, vertical coupling, and code fixed, revealing only alpha1064. The closest ACDL work instead changed the optical basis to 532/1064/1572 nm 3beta+3alpha, while the 2026 spheroid information-content study analyzes 3beta+2alpha+3delta without direct longwave extinction (semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7; semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d).\n\nThe remaining difficulty is that an installed channel can be informative under the nominal scattering model yet harmful when calibration drift, cross-talk, or particle-shape mismatch shifts its likelihood. RCCV-HSRL asks a stronger product-level question: after conditioning correlated channel noise, does revealing alpha1064 reduce squared retrieval risk for every declared calibration and particle model, or is its apparent gain a model-specific artifact?",
+    "why_now": "The gap is timely because three recent strands have nearly met: ACDL now demonstrates operational 3beta+3alpha regularized retrieval, a 2026 spheroid lookup table explicitly analyzes the information in 3beta+2alpha+3delta, and 2025 dust and Bayesian studies expose shape-model disagreement and posterior non-uniqueness (semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7; semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d; semanticscholar:4da7612bdd6f94e88cd0dced93dbf12e730994b0; openalex:W4412463310). The user's co-registered molecular and combined channels now make a true held-out alpha1064 experiment possible, while measured raw-count covariance and existing miepython, GRASP, T-matrix, OPAC, and AERONET resources make the cross-model stress test implementable without another wavelength or Raman receiver.",
+    "why_prior_stopped": [
+      {
+        "paper_id": "semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+        "venue_year": "Atmospheric Measurement Techniques 2025",
+        "what_they_did": "The ACDL study regularized aerosol size and integral-product retrieval from beta and alpha at 532, 1064, and 1572 nm and found enhanced coarse-particle sensitivity from the longest wavelength.",
+        "what_they_did_not_do": "It did not keep the classical 355/532/1064 3beta+2alpha vector fixed, hold out alpha1064, or estimate whether one installed channel reduces product risk under calibration and particle-model misspecification.",
+        "structural_reason_they_stopped": "Its objective was full-vector retrieval under a selected forward model, not causal attribution of one channel under an independently fixed deployment uncertainty set."
+      },
+      {
+        "paper_id": "semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d",
+        "venue_year": "Remote Sensing 2026",
+        "what_they_did": "The spheroid study built and analyzed an information-rich lookup table for nonspherical aerosol retrieval from 3beta+2alpha+3delta observations.",
+        "what_they_did_not_do": "It did not observe alpha1064, compare matched with-channel and without-channel products, or validate a channel-value prediction on field retrievals.",
+        "structural_reason_they_stopped": "The measurement vector lacked the longwave extinction observation needed for a direct counterfactual test, and the retrieved evidence remains abstract-level for this audit."
+      },
+      {
+        "paper_id": "semanticscholar:4da7612bdd6f94e88cd0dced93dbf12e730994b0",
+        "venue_year": "Atmospheric Chemistry and Physics 2025",
+        "what_they_did": "The dust study compared multiple nonspherical scattering models using extinction, backscatter, and depolarization and documented persistent disagreement for larger particles.",
+        "what_they_did_not_do": "It did not turn cross-model disagreement into an outer stress-test set that decides whether alpha1064 may alter an operational product.",
+        "structural_reason_they_stopped": "Model choice was treated as a retrieval sensitivity result rather than as the adversarial deployment condition in a channel-value decision."
+      },
+      {
+        "paper_id": "openalex:W4412463310",
+        "venue_year": "Inverse Problems 2025",
+        "what_they_did": "The Bayesian inverse-problem study represented multiple particle properties compatible with noisy lidar observations and propagated posterior uncertainty.",
+        "what_they_did_not_do": "It did not withhold one physical channel under identical inference machinery or estimate a worst-model risk change that can reject an apparently informative update.",
+        "structural_reason_they_stopped": "Posterior uncertainty within one specified observation model does not by itself separate sensor contribution from model misspecification or prior-driven contraction."
+      }
+    ],
+    "what_changes_when_gap_closes": "The extra receiver gains a product- and altitude-resolved justification rather than an average signal-to-noise argument: alpha1064 can be certified for coarse-mode volume or effective radius in some mixed or marine layers and explicitly rejected in redundant or bias-dominated layers. This also converts direct optical outputs such as the 1064-nm lidar ratio and longwave extinction Angstrom curvature into defensible constraints on downstream fine/coarse mixture, aerosol typing, coarse loading, and eventually PM10, while exposing the assumptions required for each product. The result directly extends the retrieval regimes left unresolved by the ACDL, spheroid, and multi-model dust studies."
+  },
+  "core_claim": "After conditioning shared HSRL noise, alpha1064 should alter a released aerosol product only when its worst-declared-calibration-and-scattering-model risk improvement `DeltaR_1064(q,z)` is positive.",
+  "sub_claims": [
+    {
+      "id": "c1",
+      "statement": "A Schur-complement conditional likelihood isolates alpha1064 information from noise and calibration components already present in the 3beta+2alpha baseline.",
+      "supports_which_aspect": "separates the molecular channel's contribution from beta1064 and shared-channel covariance"
+    },
+    {
+      "id": "c2",
+      "statement": "Cross-model product risk can be negative even when nominal goal-oriented information gain is positive, because the operational inversion is fixed while calibration and particle physics vary outside it.",
+      "supports_which_aspect": "distinguishes harmful model-specific contraction from genuine inverse-problem conditioning"
+    },
+    {
+      "id": "c3",
+      "statement": "The sign of `DeltaR_1064(q,z)` yields a falsifiable height-by-product release policy that preserves the baseline when the channel is uncertified.",
+      "supports_which_aspect": "turns hardware value into an operational algorithm and explicit validity map"
+    }
+  ],
+  "key_equations": [
+    {
+      "id": "eq1",
+      "linked_step_id": "S4",
+      "latex": "\\mu_{s\\mid 0}^{(m)}(x)=F_s^{(m)}(x)+R_{s0}R_{00}^{-1}\\left(y_0-F_0^{(m)}(x)\\right)",
+      "description": "Conditional alpha1064 prediction after accounting for the baseline-channel residual carried by correlated noise.",
+      "description_zh": "在扣除与基线通道相关的噪声信息后，得到条件 alpha1064 预测。"
+    },
+    {
+      "id": "eq2",
+      "linked_step_id": "S4",
+      "latex": "S_{s\\mid 0}=R_{ss}-R_{s0}R_{00}^{-1}R_{0s}",
+      "description": "Schur-complement variance of the genuinely new random information in alpha1064.",
+      "description_zh": "Schur 补给出 alpha1064 相对已有通道真正新增的随机信息方差。"
+    },
+    {
+      "id": "eq3",
+      "linked_step_id": "S5",
+      "latex": "\\Delta R_m(q,z)=\\mathbb{E}_m\\!\\left[(q-a_0(y_0))^2-(q-a_1(y_0,s_m))^2\\mid y_0\\right]",
+      "description": "Paired product-risk improvement under one independently declared calibration and scattering model.",
+      "description_zh": "在一个独立指定的标定与散射模型下，比较加入 alpha1064 前后的成对产品风险。"
+    },
+    {
+      "id": "eq4",
+      "linked_step_id": "S5",
+      "latex": "\\Delta R_{1064}(q,z)=\\min_{m\\in\\mathcal{M}}\\Delta R_m(q,z)",
+      "description": "Worst-declared-model channel-value certificate used for product release.",
+      "description_zh": "取声明模型集合中的最差风险改善，作为产品是否采用 alpha1064 的证书。"
+    },
+    {
+      "id": "eq5",
+      "linked_step_id": "S7",
+      "latex": "p_{\\mathrm{out}}(q)=\\mathbb{1}[\\Delta R_{1064}>0]p(q\\mid y_0,s)+\\mathbb{1}[\\Delta R_{1064}\\leq0]p(q\\mid y_0)",
+      "description": "Product-specific release rule: update only when robust channel value is positive.",
+      "description_zh": "按产品执行发布门控：稳健通道价值为正才采用增强后验，否则保留基线后验。"
+    }
+  ],
+  "method_flow": {
+    "high_level_pipeline": "RCCV-HSRL begins with the exact operational 3beta+2alpha retrieval and treats measured alpha1064 as a held-out observation rather than an automatic input. It estimates the joint channel covariance, conditions away information correlated with y0, and then replays the fixed operational update under an outer set of measured calibration states and spherical/nonspherical scattering models. Paired baseline and updated losses produce `DeltaR_1064(q,z)`, whose worst-model sign decides whether alpha1064 may alter each released product. Synthetic truth and independent field products test whether this certificate predicts realized error and coverage rather than merely posterior narrowing.",
+    "steps": [
+      {
+        "step_id": "S1",
+        "title": "Calibrate the joint observation model",
+        "what_changes": "Estimate R00, R0s, Rs0, and Rss from raw molecular/combined counts, overlap and filter calibration, clear-air repeats, native range bins, and observed count level; retain all quality-controlled calibration states.",
+        "why_this_step": "Shared noise must be conditionally removed before alpha1064 can be credited with independent information.",
+        "linked_component": "engineering",
+        "linked_falsification": "metric_specification",
+        "input": "raw HSRL counts and calibration records",
+        "output": "joint covariance blocks and calibration-state set"
+      },
+      {
+        "step_id": "S2",
+        "title": "Declare nominal and outer physics models",
+        "what_changes": "Build operational F0 and Fs, then construct an independently fixed outer set from miepython, GRASP, and T-matrix kernels over OPAC and AERONET particle states.",
+        "why_this_step": "The value certificate must expose particle-model mismatch rather than silently marginalizing it away with the same model used for inference.",
+        "linked_component": "engineering",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "scattering codes, aerosol components, and measured calibration states",
+        "output": "nominal forward model and declared outer model set M"
+      },
+      {
+        "step_id": "S3",
+        "title": "Run the unchanged baseline inversion",
+        "what_changes": "Infer the baseline posterior and estimator a0 from y0 only while holding prior, vertical coupling, acceptance-window rules, and code fixed across every arm.",
+        "why_this_step": "An identical baseline is the controlled object that separates hardware value from changes in regularization or architecture.",
+        "linked_component": "engineering",
+        "linked_falsification": "both",
+        "input": "y0, R00, nominal F0, and the operational prior",
+        "output": "baseline posterior samples, a0, and products q_z"
+      },
+      {
+        "step_id": "S4",
+        "title": "Form the conditional alpha1064 channel",
+        "what_changes": "Compute the conditional alpha1064 mean and Schur-complement variance for each baseline-compatible state and each outer model.",
+        "why_this_step": "This is the mathematical correction that prevents correlated y0 information from being counted twice.",
+        "linked_component": "theory",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "baseline samples, y0 residuals, Fs, and all covariance blocks",
+        "output": "conditional alpha1064 predictive distributions"
+      },
+      {
+        "step_id": "S5",
+        "title": "Estimate robust product risk",
+        "what_changes": "For each m, replay hypothetical alpha1064 updates with the fixed nominal inversion, average paired squared-loss differences, and take their minimum as `DeltaR_1064(q,z)`.",
+        "why_this_step": "The worst-model paired loss is the load-bearing artifact that can identify a nominally informative but deployment-harmful channel.",
+        "linked_component": "theory",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "conditional channel draws, q truth states, a0, and nominal updated estimator a1",
+        "output": "per-model risk changes and robust certificate `DeltaR_1064`"
+      },
+      {
+        "step_id": "S6",
+        "title": "Compute occupied-method baselines",
+        "what_changes": "Compute classical goal-oriented posterior-variance reduction and the local covariance variance-minus-bias approximation without allowing either to control product release.",
+        "why_this_step": "The comparison proves whether robust cross-model risk adds anything beyond known GO-OED or a sensitivity proxy.",
+        "linked_component": "theory",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "baseline posterior covariances and nominal likelihood",
+        "output": "GO-OED and local diagnostic scores"
+      },
+      {
+        "step_id": "S7",
+        "title": "Release products conditionally",
+        "what_changes": "Use measured alpha1064 in p(s|x,y0) only for products with positive `DeltaR_1064`; otherwise release the unchanged y0 posterior with an uncertified-channel flag.",
+        "why_this_step": "Differentiated treatment converts the scientific diagnostic into an operational algorithm while preserving a safe baseline.",
+        "linked_component": "engineering",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "measured alpha1064, baseline samples, and robust certificate",
+        "output": "paired baseline/augmented posteriors and provenance flags"
+      },
+      {
+        "step_id": "S8",
+        "title": "Test on controlled aerosol truth",
+        "what_changes": "Compare y0-only, unconditional-alpha1064, GO-OED gating, and RCCV-HSRL under every declared synthetic noise, calibration, and scattering-model arm.",
+        "why_this_step": "Known truth isolates realized product risk from posterior confidence and directly exercises the negative-control prediction.",
+        "linked_component": "engineering",
+        "linked_falsification": "metric_specification",
+        "input": "OPAC/AERONET-derived scenes and measured instrument error model",
+        "output": "RMSE, proper scores, coverage, and conditioning diagnostics"
+      },
+      {
+        "step_id": "S9",
+        "title": "Transfer to independent field products",
+        "what_changes": "Validate column or isolated-layer products with AERONET Version 3 Level 2 and use vertical in-situ data only for height-resolved claims.",
+        "why_this_step": "Real transfer prevents the held-out diagnostic from remaining a synthetic-only result or mismatching column and layer estimands.",
+        "linked_component": "engineering",
+        "linked_falsification": "metric_specification",
+        "input": "coincident HSRL, AERONET, and available vertical in-situ observations",
+        "output": "field error, coverage, and aerosol/SNR regime map"
+      },
+      {
+        "step_id": "S10",
+        "title": "Condition on optional spectral depolarization",
+        "what_changes": "Repeat the full certificate with delta355 and delta1064 included in y0 when those channels become available.",
+        "why_this_step": "This establishes whether alpha1064 remains independently valuable after the final hardware configuration already constrains particle shape.",
+        "linked_component": "engineering",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "optional depolarization channels and all prior artifacts",
+        "output": "incremental alpha1064 value conditional on 1delta versus 3delta configurations"
+      }
+    ],
+    "design_reasoning_echo": "The design treats sensor value as a controlled causal comparison rather than another regularizer: beta1064, the prior, vertical coupling, and code stay fixed while alpha1064 is conditionally revealed. Ordinary Fisher information and goal-oriented OED were rejected as the headline because their value is nonnegative under the same assumed model and collision retrieval already contains Gq-optimality; they cannot diagnose an installed channel that harms products under misspecification. Fully integrating the outer discrepancy set into the inner likelihood was also rejected because a correctly specified Bayesian update cannot have negative expected value. RCCV-HSRL instead freezes the operational inversion and uses independently declared calibration and physics alternatives as an outer deployment test, yielding a scoped worst-model certificate rather than a universal optimality claim."
+  },
+  "plain_motivation_en": "Aerosol retrieval from HSRL (High Spectral Resolution Lidar) is difficult for a deeper reason than numerical instability. Several different particle-size distributions, refractive indices, and shape assumptions can fit the same small set of optical measurements. A regularizer may return a smooth answer even when the measurements did not actually identify that answer. The usual 355/532/1064 nm system already measures backscatter at all three wavelengths but normally has direct extinction only at 355 and 532 nm.\n\nThe new 1064-nm molecular channel adds direct α1064, while β1064, the wavelengths, the prior, and the inversion code can remain unchanged. This makes a controlled channel test possible. Recent ACDL work used β and α at 532, 1064, and 1572 nm and found strong longwave sensitivity to coarse particles, but it did not isolate the value of α1064 in the standard wavelength triplet. Other recent studies analyze 3β+2α+3δ information, scattering-model disagreement, or Bayesian uncertainty, but do not ask whether one installed channel lowers real product error under several plausible instrument and particle models.\n\nRCCV-HSRL (Robust Conditional Channel Value HSRL) first removes the part of α1064 noise that is correlated with the baseline channels. It then freezes the operational inversion and tests the same α1064 update under every declared calibration state and spherical or nonspherical scattering model. For product q at height z, `DeltaR_1064(q,z)` is the smallest risk improvement across that model set. A positive value allows α1064 to update that product; a non-positive value keeps the original result.\n\nIf this works, the extra receiver receives a product- and height-specific justification instead of an average signal-to-noise argument. It may improve coarse-mode volume, effective radius, or fine/coarse mixture in some smoke-dust or marine layers while being honestly marked redundant or unsafe elsewhere. Direct α1064 also supports the 1064-nm lidar ratio and longwave extinction Angstrom curvature, with stronger downstream claims limited by the available independent validation.",
+  "plain_motivation_zh": "气溶胶 HSRL（高光谱分辨率激光雷达）反演的困难不只是数值不稳定。不同的粒径分布、复折射率和粒子形状假设，可能同时拟合同一组有限的光学观测。正则化可以给出平滑且重复的答案，但这不等于观测本身真正识别了该答案。常规 355/532/1064 nm 系统已经具有三波长后向散射，直接消光通常只有 355 和 532 nm。\n\n新增 1064 nm 分子通道提供直接 α1064，而 β1064、激光波长、先验和反演代码都可以保持不变，因此能够进行严格的通道对照。近期 ACDL 工作使用 532/1064/1572 nm 的三组后向散射和消光，并显示长波对粗粒子较敏感，但没有隔离标准三波长配置中 α1064 的独立价值。其他研究分析了 3β+2α+3δ 的信息量、散射模型差异或 Bayesian 后验不确定度，也没有回答一个已安装通道在多种合理仪器与粒子模型下是否真正降低产品误差。\n\nRCCV-HSRL（Robust Conditional Channel Value HSRL）先去除 α1064 与基线通道共享的相关噪声，再冻结实际运行的反演器，在所有声明的标定状态及球形/非球形散射模型下重放同一个 α1064 更新。对高度 z 的产品 q，`DeltaR_1064(q,z)` 是声明模型集合中的最小风险改善。它为正时，α1064 才能更新该产品；非正时保留原始结果。\n\n如果假设成立，新增接收通道将获得按产品、按高度给出的科学论证，而不是平均信噪比意义上的笼统论证。它可能在烟尘混合层或海洋气溶胶层中改善粗模态体积、有效半径和细粗模态比例，同时在其他高度被诚实标记为冗余或不可靠。直接 α1064 还可形成 1064 nm 激光雷达比和长波消光 Angstrom 曲率，但更强的微物理结论仍受独立验证数据约束。",
+  "plain_method_steps_en": [
+    {
+      "step_id": "S1",
+      "what_to_do": "Estimate the full covariance between the baseline channels and α1064 from raw molecular and combined counts, overlap and filter calibration, repeated clear-air profiles, native range bins, and count level. Keep every calibration state that passes the instrument's quality control.",
+      "why_this_makes_sense": "α1064 shares noise and calibration effects with y0, so those shared parts must be removed before the channel can be called independent."
+    },
+    {
+      "step_id": "S2",
+      "what_to_do": "Build the operational forward models F0 and Fs, then create an outer model set from miepython, GRASP, and T-matrix calculations over OPAC and AERONET particle states. Fix this set before looking at retrieval outcomes.",
+      "why_this_makes_sense": "The outer set represents plausible particle and calibration mismatch that the deployed nominal inversion may not contain."
+    },
+    {
+      "step_id": "S3",
+      "what_to_do": "Run the existing inversion on y0 only. Keep its prior, vertical coupling, code, and swept acceptance rules identical for all later comparisons, and record the baseline estimator a0 and posterior products q_z.",
+      "why_this_makes_sense": "An unchanged baseline ensures that any arm difference comes from revealing α1064 rather than from a new regularizer or model architecture."
+    },
+    {
+      "step_id": "S4",
+      "what_to_do": "For each baseline-compatible state, compute the α1064 prediction conditioned on y0 and the Schur-complement random-error variance using the joint covariance blocks.",
+      "why_this_makes_sense": "This prevents the same correlated observation information from being counted once in y0 and again in α1064."
+    },
+    {
+      "step_id": "S5",
+      "what_to_do": "Under each outer model m, generate conditional α1064, replay the fixed nominal update, and average the paired change in squared product loss. Set `DeltaR_1064(q,z)` to the smallest model-specific improvement.",
+      "why_this_makes_sense": "A positive minimum means the channel helps the declared product under every calibration and scattering model being defended."
+    },
+    {
+      "step_id": "S6",
+      "what_to_do": "Also compute classical goal-oriented posterior-variance reduction and the local covariance variance-minus-bias score, but use them only as comparison diagnostics.",
+      "why_this_makes_sense": "These established scores show whether the robust risk certificate adds information beyond ordinary GO-OED or a local sensitivity proxy."
+    },
+    {
+      "step_id": "S7",
+      "what_to_do": "When `DeltaR_1064(q,z)` is positive, update that product with measured α1064 through p(s|x,y0). Otherwise keep the y0 posterior and attach an uncertified-channel flag.",
+      "why_this_makes_sense": "The method converts the diagnostic into a product-specific release rule without forcing a weak or biased channel into every result."
+    },
+    {
+      "step_id": "S8",
+      "what_to_do": "On OPAC/AERONET-derived synthetic truth, compare y0-only, unconditional α1064, GO-OED gating, and RCCV-HSRL under every declared noise, calibration, and scattering-model arm.",
+      "why_this_makes_sense": "Known truth separates real error and coverage from a posterior that merely becomes narrower."
+    },
+    {
+      "step_id": "S9",
+      "what_to_do": "Validate column products or isolated single layers with AERONET Version 3 Level 2, and make height-resolved claims only where collocated vertical in-situ measurements exist.",
+      "why_this_makes_sense": "This preserves the same estimand between lidar and reference data and tests whether the controlled result transfers to field observations."
+    },
+    {
+      "step_id": "S10",
+      "what_to_do": "If δ355 and δ1064 become available, add them to y0 and repeat the entire certificate calculation.",
+      "why_this_makes_sense": "This directly tests whether spectral depolarization already removes the ambiguity that α1064 was intended to resolve."
+    }
+  ],
+  "plain_method_steps_zh": [
+    {
+      "step_id": "S1",
+      "what_to_do": "利用分子/混合通道原始计数、重叠因子与滤波器标定、重复晴空廓线、原生距离门和计数水平，估计基线通道与 α1064 的完整联合协方差，并保留所有通过仪器质量控制的标定状态。",
+      "why_this_makes_sense": "α1064 与 y0 共享噪声和标定误差，必须先扣除共享部分，才能讨论它的独立信息。"
+    },
+    {
+      "step_id": "S2",
+      "what_to_do": "建立实际运行的 F0 和 Fs，再用 miepython、GRASP、T-matrix 以及 OPAC/AERONET 粒子状态构成外层模型集合；在查看反演结果前固定该集合。",
+      "why_this_makes_sense": "外层集合表示部署时可能存在、但标称反演器未充分包含的粒子与标定失配。"
+    },
+    {
+      "step_id": "S3",
+      "what_to_do": "只用 y0 运行现有反演，所有比较分支保持同一先验、垂直耦合、代码和接受规则扫描，记录基线估计 a0 与后验产品 q_z。",
+      "why_this_makes_sense": "冻结基线后，分支差异才能归因于 α1064，而不是新的正则化或网络结构。"
+    },
+    {
+      "step_id": "S4",
+      "what_to_do": "对每个与基线一致的状态，利用联合协方差计算给定 y0 后的条件 α1064 预测及 Schur 补随机误差方差。",
+      "why_this_makes_sense": "这样可避免相关观测信息在 y0 和 α1064 中被重复计算。"
+    },
+    {
+      "step_id": "S5",
+      "what_to_do": "在每个外层模型 m 下生成条件 α1064，用冻结的标称反演器重放更新，并计算成对平方产品损失的平均变化；将最小改善定义为 `DeltaR_1064(q,z)`。",
+      "why_this_makes_sense": "最小改善为正，表示该通道对正在论证的产品在所有声明模型下都有帮助。"
+    },
+    {
+      "step_id": "S6",
+      "what_to_do": "同时计算经典目标导向后验方差缩减和局部协方差的方差减偏差分数，但仅把它们作为对照诊断。",
+      "why_this_makes_sense": "这些已知分数可检验稳健风险证书是否超越普通 GO-OED 或局部敏感度代理。"
+    },
+    {
+      "step_id": "S7",
+      "what_to_do": "当 `DeltaR_1064(q,z)` 为正时，通过 p(s|x,y0) 用实测 α1064 更新该产品；否则保留 y0 后验并附加通道未认证标志。",
+      "why_this_makes_sense": "该步骤把科学诊断变成按产品执行的发布规则，避免把弱信号或有偏通道强行用于所有结果。"
+    },
+    {
+      "step_id": "S8",
+      "what_to_do": "在由 OPAC/AERONET 构造的合成真值上，对比仅 y0、无条件 α1064、GO-OED 门控和 RCCV-HSRL，并覆盖所有声明的噪声、标定与散射模型分支。",
+      "why_this_makes_sense": "已知真值可区分真实误差/覆盖率改善与仅仅变窄的后验区间。"
+    },
+    {
+      "step_id": "S9",
+      "what_to_do": "使用 AERONET Version 3 Level 2 验证列积分产品或单一主导层；只有存在协同垂直原位观测时，才提出高度分辨产品结论。",
+      "why_this_makes_sense": "这样可保证激光雷达与参考数据验证的是同一个量，并检验受控结果能否迁移到真实场景。"
+    },
+    {
+      "step_id": "S10",
+      "what_to_do": "如果未来获得 δ355 和 δ1064，将它们加入 y0，并完整重复通道价值证书计算。",
+      "why_this_makes_sense": "这能直接判断光谱退偏是否已经消除了原本需要 α1064 解决的歧义。"
+    }
+  ],
+  "plain_method_modules_en": [
+    {
+      "module_id": "M0_background",
+      "purpose_oneline": "Build the fixed instrument, physics, and y0 inversion that every comparison shares.",
+      "step_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "module_id": "M1_conditional_channel",
+      "purpose_oneline": "Extract the part of α1064 that is genuinely new after conditioning on y0.",
+      "step_ids": [
+        "S4"
+      ]
+    },
+    {
+      "module_id": "M2_robust_release",
+      "purpose_oneline": "Estimate worst-model product risk, compare occupied utility baselines, and release only certified products.",
+      "step_ids": [
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    {
+      "module_id": "M3_validation",
+      "purpose_oneline": "Falsify the risk certificate on synthetic truth, independent field products, and optional spectral depolarization.",
+      "step_ids": [
+        "S8",
+        "S9",
+        "S10"
+      ]
+    }
+  ],
+  "plain_method_modules_zh": [
+    {
+      "module_id": "M0_background",
+      "purpose_oneline": "建立所有比较分支共享且保持冻结的仪器、物理模型和 y0 基线反演。",
+      "step_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "module_id": "M1_conditional_channel",
+      "purpose_oneline": "在给定 y0 后提取 α1064 真正新增的信息。",
+      "step_ids": [
+        "S4"
+      ]
+    },
+    {
+      "module_id": "M2_robust_release",
+      "purpose_oneline": "估计最差模型产品风险、对比已有信息量基线，并只发布通过认证的增强产品。",
+      "step_ids": [
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    {
+      "module_id": "M3_validation",
+      "purpose_oneline": "利用合成真值、独立现场产品和可选光谱退偏否证风险证书。",
+      "step_ids": [
+        "S8",
+        "S9",
+        "S10"
+      ]
+    }
+  ],
+  "falsification_prediction": "The minimal experiment uses OPAC/AERONET-derived unimodal and mixed fine-coarse scenes passed through the measured HSRL noise/cross-talk model, followed by held-out field profiles with AERONET Version 3 Level 2 or collocated in-situ products: run identical y0-only, unconditional-alpha1064, and Gq-gated inversions and compare coarse-mode-volume/effective-radius RMSE, CRPS or log predictive density, and interval coverage. If the mechanism is correct, positive-Gq layers improve the downstream product errors and proper scores relative to y0 while non-positive-Gq layers show no reliable gain, and gating avoids the coverage loss that unconditional assimilation produces under injected calibration or particle-model bias. The single load-bearing variable is Gq; as a negative control, permute Gq assignments across layers while leaving y0 and alpha1064 unchanged, which should erase the stratified downstream RMSE/proper-score advantage, and replace measured alpha1064 by its y0 posterior-predictive mean, which should return downstream performance to the y0 baseline. The idea is falsified if Gq does not rank realized product improvement on synthetic truth and independent field validation, if the permuted gate performs equally well, or if posterior intervals narrow without maintaining empirical coverage.",
+  "compute_budget": "Approximately 8 GPU-days on an 80GB-class GPU for forward-emulator fitting, posterior ensembles, and the full synthetic/field ablation campaign; $0 paid-API cost. CPU-only execution is possible with precomputed Mie/T-matrix lookup tables but will take longer.",
+  "almost_prior_paper_id": "semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+  "almost_prior_venue_year": "Atmospheric Measurement Techniques 2025",
+  "what_step_was_missed": "The ACDL study would have needed to retain the classical 355/532/1064 3beta+2alpha vector as an identical control, predict held-out alpha1064 from its baseline-equivalent solution ensemble, and subtract a calibrated alpha1064 bias penalty from target-specific variance reduction before deciding whether to publish the augmented product.",
+  "feasibility_validation": {
+    "compute": {
+      "verdict": "feasible",
+      "rationale": "GPU line ≈ 8 vs 150 GPU-day (5%) → feasible; API line ≈ $0 vs $10000 (0%) → feasible. Overall (worse line) → feasible."
+    },
+    "data": {
+      "verdict": "tight",
+      "rationale": "The instrument profiles, calibration repeats, OPAC, and AERONET Version 3 Level 2 are accessible, but height-resolved field validation is tight unless collocated aircraft or ground in-situ particle profiles exist; otherwise claims must remain synthetic plus column-integrated."
+    },
+    "theoretical": {
+      "verdict": "feasible",
+      "rationale": "The conditional Gaussian identities and paired-risk estimator are standard to derive, provided the claim is explicitly limited to the declared outer model set rather than completeness over all aerosol physics."
+    },
+    "engineering": {
+      "verdict": "tight",
+      "rationale": "The binding work is estimating stable cross-channel covariance and replaying nested outer-model updates, but existing lookup tables and the estimated 8 GPU-day budget keep it implementable."
+    },
+    "falsification": {
+      "verdict": "feasible",
+      "rationale": "Synthetic truth, a permuted-certificate control, a posterior-predictive-mean alpha1064 control, and independently scored field products make the downstream RMSE/proper-score and coverage predictions directly testable."
+    },
+    "overall": "tight"
+  },
+  "differentiation_from_lit": [
+    {
+      "paper_id": "semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+      "venue_year": "Atmospheric Measurement Techniques 2025",
+      "delta": "That work jointly assimilates 532/1064/1572 nm 3beta+3alpha and attributes coarse sensitivity to 1572 nm, whereas this candidate withholds alpha1064 against the exact classical 355/532/1064 3beta+2alpha baseline, estimates its target-specific bias-adjusted risk contribution, and conditionally releases the augmented product."
+    },
+    {
+      "paper_id": "semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d",
+      "venue_year": "Remote Sensing 2026",
+      "delta": "That abstract-level study analyzes a 3beta+2alpha+3delta spheroid table, whereas this candidate constructs a measured-alpha1064 posterior challenge and tests whether it separates baseline-equivalent states after channel covariance and model discrepancy are included."
+    },
+    {
+      "paper_id": "semanticscholar:4da7612bdd6f94e88cd0dced93dbf12e730994b0",
+      "venue_year": "Atmospheric Chemistry and Physics 2025",
+      "delta": "That work compares dust scattering models and observes retrieval disagreement, whereas this candidate converts cross-model spread into an explicit squared-bias penalty that can reverse the decision to assimilate alpha1064 for a particular product and layer."
+    },
+    {
+      "paper_id": "openalex:W4412463310",
+      "venue_year": "Inverse Problems 2025",
+      "delta": "That abstract-level Bayesian work quantifies posterior uncertainty from lidar data, whereas this candidate measures the counterfactual change caused by one held-out physical channel under an otherwise identical posterior and validates that change against downstream truth."
+    },
+    {
+      "paper_id": "arxiv:2411.07532v1",
+      "venue_year": "",
+      "delta": "That work derives Gq-optimal sensor design by reducing posterior variance of a goal quantity under a specified Gaussian inverse model, whereas this candidate holds the deployed HSRL inversion fixed and estimates the worst-declared-model conditional product-risk change, which may be negative and therefore controls whether alpha1064 is allowed to alter a released product."
+    }
+  ],
+  "reviewer_concerns_and_responses": [
+    {
+      "attack": "Paper-pointed threat: arxiv:2411.07532v1 (collision_hits). Goal oriented optimal design of infinite-dimensional Bayesian inverse problems using quadratic approximations already minimizes posterior variance of a nonlinear quantity of interest under Gaussian inverse-problem assumptions and names a Gq-optimality criterion. It therefore subsumes the candidate's product-specific cqs-squared-over-vs variance-reduction term and makes that term, its Gq name, and generic sensor-value framing unavailable as novelty; the candidate stands only on the conditional HSRL held-out experiment plus a model-misspecification risk term that can make channel value negative and alter product release.",
+      "severity": "non_blocking",
+      "response": "The Phase 3 revision removes generic goal-oriented information gain from the novelty claim: `core_mechanism` makes arxiv:2411.07532v1 an explicit baseline and defines `DeltaR_1064` as worst-declared-model paired deployment risk with a fixed operational inversion. `core_mechanism_steps` also prevents the local Gq-style expression from controlling product release, so the candidate survives only if negative cross-model channel value is empirically real.",
+      "fields_changed_to_address": [
+        "core_mechanism",
+        "core_mechanism_steps",
+        "core_mechanism_reasoning",
+        "differentiation_from_lit"
+      ]
+    },
+    {
+      "attack": "Un-retrieved mechanism family flagged by the audit (parametric knowledge, not in the retrieved pool): Atmospheric data-assimilation observation-impact diagnostics and degrees-of-freedom-for-signal; scoop-check vocabulary: forecast sensitivity to observations, observation impact diagnostic, degrees of freedom for signal. — novelty vs this family is UNVERIFIED; run a targeted scoop-check on that vocabulary before investing.",
+      "severity": "non_blocking",
+      "response": "A targeted scoop-check must determine whether observation-impact or degrees-of-freedom-for-signal methods already condition a correlated held-out observation, evaluate an independently fixed model-misspecification set, and use worst-model product risk to suppress a released retrieval. If that full combination exists, the transferable delta collapses and the work should be framed as an HSRL application rather than a new method.",
+      "fields_changed_to_address": [
+        "core_mechanism",
+        "core_mechanism_steps",
+        "core_mechanism_reasoning",
+        "differentiation_from_lit"
+      ]
+    },
+    {
+      "attack": "Gap-closure reject-check borderline on gap 1 (C02 (Design a Confound-Isolating Diagnostic)): A diagnostic that only re-confirms a shortcut already known in advance, surfacing no previously unmeasurable failure, is read as confirmatory rather than as a contribution.",
+      "severity": "non_blocking",
+      "response": "The defense is the controlled artifact in `core_mechanism`: identical y0 inference, beta1064, prior, and code, with alpha1064 alone revealed through p(s|x,y0), plus independent truth and field transfer. The headline must be a previously unmeasurable sign reversal between nominal GO-OED value and cross-model realized product risk; merely showing that more extinction information helps would trigger the confirmatory-diagnostic concern.",
+      "fields_changed_to_address": [
+        "core_mechanism",
+        "core_mechanism_steps",
+        "core_mechanism_reasoning",
+        "differentiation_from_lit"
+      ]
+    },
+    {
+      "attack": "Gap-closure reject-check borderline on gap 2 (C04 (Decompose for Differentiated Treatment)): Presenting a sensitivity or redundancy proxy as the novelty invites the verdict that it rediscovers known mixed-precision or low-rank results unless it is sharply differentiated from the obvious prior; Bolting together established components (distillation plus pruning plus calibration) without an error bound or artifact specific to the new setting reads as incremental even when the target applicatio",
+      "severity": "non_blocking",
+      "response": "The partition is not a sensitivity proxy: `core_mechanism_steps` estimates paired squared-product losses for each declared calibration/physics model and uses their minimum, while GO-OED and the local covariance score are non-gating baselines. The uniform y0-only and unconditional-alpha1064 arms independently identify whether differentiated release adds value, satisfying the C04 requirement that the decomposition and treatment be tested rather than asserted together.",
+      "fields_changed_to_address": [
+        "core_mechanism",
+        "core_mechanism_steps",
+        "core_mechanism_reasoning",
+        "differentiation_from_lit"
+      ]
+    }
+  ],
+  "domain_landscape": {
+    "n_papers": 20,
+    "pattern_distribution": [
+      {
+        "pattern_id": "reframe_as_solvable_object",
+        "count": 8,
+        "share": 0.4,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "controlled_diagnostic_design",
+        "count": 7,
+        "share": 0.35,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "structural_prior_encoding",
+        "count": 7,
+        "share": 0.35,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "architectural_operator_substitution",
+        "count": 5,
+        "share": 0.25,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "heterogeneous_decomposition",
+        "count": 4,
+        "share": 0.2,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "decompose_and_delegate",
+        "count": 2,
+        "share": 0.1,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "unify_into_shared_representation",
+        "count": 2,
+        "share": 0.1,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "algebraic_equivalence_unification",
+        "count": 1,
+        "share": 0.05,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "assumption_audit_and_pivot",
+        "count": 1,
+        "share": 0.05,
+        "saturation_band": "untested"
+      }
+    ],
+    "candidate_uses": [
+      {
+        "pattern_id": "controlled_diagnostic_design",
+        "role": "closes Gap 1",
+        "sub_pattern_id": "C02 (Design a Confound-Isolating Diagnostic)",
+        "saturation_in_domain": "mid_frequency"
+      },
+      {
+        "pattern_id": "heterogeneous_decomposition",
+        "role": "closes Gap 2",
+        "sub_pattern_id": "C04 (Decompose for Differentiated Treatment)",
+        "saturation_in_domain": "mid_frequency"
+      }
+    ],
+    "position_note": "RCCV-HSRL combines two mid-frequency patterns in this literature — a controlled diagnostic (35% of on-topic papers) followed by heterogeneous treatment (20%) — but applies them to causal channel attribution and robust product release rather than another constrained inverse solver."
+  },
+  "literature_breakdown": {
+    "summary": {
+      "n_phase0_total": 24,
+      "n_phase0_on_topic": 20,
+      "n_phase0_outside_taxonomy": 4,
+      "n_phase3_collision": 141
+    },
+    "phase0_by_pattern": [
+      {
+        "pattern_id": "architectural_operator_substitution, controlled_diagnostic_design",
+        "pattern_name": "architectural_operator_substitution, controlled_diagnostic_design",
+        "papers": [
+          {
+            "paper_id": "arxiv:2604.21233v1",
+            "title": "Assessing Emulator Design and Training for Modal Aerosol Microphysics Parameterizations in E3SMv2",
+            "venue_year": "arXiv 2026-04",
+            "bottleneck_targeted": "Aerosol microphysics parameterizations are costly to simulate, while neural emulators are sensitive to scaling, convergence, and architecture."
+          }
+        ]
+      },
+      {
+        "pattern_id": "architectural_operator_substitution, reframe_as_solvable_object",
+        "pattern_name": "architectural_operator_substitution, reframe_as_solvable_object",
+        "papers": [
+          {
+            "paper_id": "semanticscholar:7918ded4b9280f32139b682ca1967b3c11157ca9",
+            "title": "A Modified Look-Up Table Based Algorithm with a Self-Posed Scheme for Fine-Mode Aerosol Microphysical Properties Inversion by Multi-Wavelength Lidar",
+            "venue_year": "Remote Sensing 2024",
+            "bottleneck_targeted": "Ill-posed, noise-sensitive HSRL inversion is too unstable and slow for large datasets and reduced-channel configurations."
+          },
+          {
+            "paper_id": "semanticscholar:3611a2822c18e742e0523b019a5f98b39579d210",
+            "title": "AecroFormer: First Noise-Robust Aerosol Microphysical Retrieval With Transformer Framework for Multiwavelength Raman Lidar Data",
+            "venue_year": "IEEE Transactions on Geoscience and Remote Sensing 2025",
+            "bottleneck_targeted": "Conventional Mie-based retrieval is noise-sensitive, inaccurate, and too slow for operational multiwavelength lidar processing."
+          },
+          {
+            "paper_id": "openalex:W4412526521",
+            "title": "The Profiles of Aerosol Microphysical Properties and PM2.5 Mass Concentration Retrieve Based on HSRL",
+            "venue_year": "Journal of Physics Conference Series 2025",
+            "bottleneck_targeted": "Ill-posed HSRL inversion limits stable microphysical and vertically resolved PM2.5 retrieval."
+          }
+        ]
+      },
+      {
+        "pattern_id": "assumption_audit_and_pivot, unify_into_shared_representation",
+        "pattern_name": "assumption_audit_and_pivot, unify_into_shared_representation",
+        "papers": [
+          {
+            "paper_id": "semanticscholar:1f0cd526c2487d3b8c53caa1cb9b99c38215e9d8",
+            "title": "Retrieving UV–Vis spectral single-scattering albedo of absorbing aerosols above clouds from synergy of ORACLES airborne and A-train sensors",
+            "venue_year": "Atmospheric Measurement Techniques 2024",
+            "bottleneck_targeted": "Assumed aerosol single-scattering albedo dominates uncertainty in passive above-cloud aerosol optical-depth retrieval."
+          }
+        ]
+      },
+      {
+        "pattern_id": "controlled_diagnostic_design",
+        "pattern_name": "Design a Confound-Isolating Diagnostic",
+        "papers": [
+          {
+            "paper_id": "semanticscholar:d4ca225ecd7d47c5cb0af4259d646748faf67e2d",
+            "title": "Upgraded Three-Wavelength Lidar for Real-Time Observations of Volcanic Aerosol Optical and Microphysical Properties at Etna (Italy): Calibration Procedures and Measurement Tests",
+            "venue_year": "Italian National Conference on Sensors 2024",
+            "bottleneck_targeted": "Calibration and near-field overlap errors limit accurate three-wavelength volcanic-aerosol optical and microphysical retrievals."
+          },
+          {
+            "paper_id": "semanticscholar:ba6caec69f0a84be3f29bc91738a6e34f79c1f46",
+            "title": "Characterization of Fresh and Aged Smoke Particles Simultaneously Observed with an ACTRIS Multi-Wavelength Raman Lidar in Potenza, Italy",
+            "venue_year": "Remote Sensing 2025",
+            "bottleneck_targeted": "Separating aging, transport, and humidity effects on smoke optical and microphysical properties is observationally difficult."
+          },
+          {
+            "paper_id": "arxiv:2603.09196v1",
+            "title": "Joint Diagnostics of Circumsolar Sky Brightness Using Coronagraphic Measurements and Aerosol Optical Inversions at Mauna Loa",
+            "venue_year": "arXiv 2026-03",
+            "bottleneck_targeted": "Near-Sun coronagraphic brightness lacks direct validation against aerosol-constrained radiance estimates at matched angular separation."
+          }
+        ]
+      },
+      {
+        "pattern_id": "controlled_diagnostic_design, structural_prior_encoding",
+        "pattern_name": "controlled_diagnostic_design, structural_prior_encoding",
+        "papers": [
+          {
+            "paper_id": "semanticscholar:4da7612bdd6f94e88cd0dced93dbf12e730994b0",
+            "title": "Retrieval of microphysical properties of dust aerosols from extinction, backscattering and depolarization lidar measurements using various particle scattering models",
+            "venue_year": "Atmospheric Chemistry and Physics 2025",
+            "bottleneck_targeted": "Particle-shape mismatch and omitted spectral depolarization obscure accurate dust microphysical retrieval."
+          }
+        ]
+      },
+      {
+        "pattern_id": "heterogeneous_decomposition, controlled_diagnostic_design",
+        "pattern_name": "heterogeneous_decomposition, controlled_diagnostic_design",
+        "papers": [
+          {
+            "paper_id": "semanticscholar:4e91106326f1fc061dd59fd76bc4c41c9a66b170",
+            "title": "Research on the Correction Algorithm for Ozone Inversion in Differential Absorption Lidar",
+            "venue_year": "Photonics 2024",
+            "bottleneck_targeted": "Ozone inversion errors vary with aerosol loading, atmospheric terms, noise, and range-dependent signal-to-noise ratio."
+          }
+        ]
+      },
+      {
+        "pattern_id": "heterogeneous_decomposition, decompose_and_delegate",
+        "pattern_name": "heterogeneous_decomposition, decompose_and_delegate",
+        "papers": [
+          {
+            "paper_id": "semanticscholar:5e1fd8eec7462d69ab603e69d2d06b66843ffe07",
+            "title": "Aerosol Typing from Linear estimations for the Analytical Separation (ATLAS) of complex aerosol mixtures and improved identification of microphysical parameters from multiwavelength lidar data, part 2: case studies.",
+            "venue_year": "Journal of The Optical Society of America A-optics Image Science and Vision 2024",
+            "bottleneck_targeted": "Mixed aerosol optical signals make component-specific microphysical inversion underdetermined."
+          },
+          {
+            "paper_id": "semanticscholar:867020622e5e84aface21d90af0d0e34abe20372",
+            "title": "Optical and Microphysical Properties of the Aerosols during a Rare Event of Biomass-Burning Mixed with Polluted Dust",
+            "venue_year": "Atmosphere 2024",
+            "bottleneck_targeted": "Mixed smoke and polluted-dust layers confound source attribution and component-specific mass and microphysical estimates."
+          }
+        ]
+      },
+      {
+        "pattern_id": "heterogeneous_decomposition, unify_into_shared_representation, structural_prior_encoding",
+        "pattern_name": "heterogeneous_decomposition, unify_into_shared_representation, structural_prior_encoding",
+        "papers": [
+          {
+            "paper_id": "semanticscholar:011108702197f2e8880bdf9889eb3743501969c5",
+            "title": "Vertical profiles of aerosol chemical species concentration retrieved through synergy of spaceborne lidar and polarimeter observations",
+            "venue_year": "Atmospheric Measurement Techniques 2026",
+            "bottleneck_targeted": "Optical remote sensing has not directly recovered altitude-resolved concentrations of individual aerosol chemical species."
+          }
+        ]
+      },
+      {
+        "pattern_id": "reframe_as_solvable_object",
+        "pattern_name": "Reframe as a Solvable Object",
+        "papers": [
+          {
+            "paper_id": "openalex:W4412463310",
+            "title": "A Bayesian approach for the retrieval of atmospheric particle properties from lidar data with uncertainty quantification",
+            "venue_year": "Inverse Problems 2025",
+            "bottleneck_targeted": "Three-wavelength lidar inversion admits multiple particle-size distributions consistent with the same noisy optical data."
+          },
+          {
+            "paper_id": "arxiv:2603.27699v1",
+            "title": "Calibrated Conformal Prediction Intervals for Microphysical Process Rates",
+            "venue_year": "arXiv 2026-03",
+            "bottleneck_targeted": "Machine-learning microphysics emulators need calibrated, sharp uncertainty intervals across process rates spanning several orders of magnitude."
+          }
+        ]
+      },
+      {
+        "pattern_id": "reframe_as_solvable_object, structural_prior_encoding",
+        "pattern_name": "reframe_as_solvable_object, structural_prior_encoding",
+        "papers": [
+          {
+            "paper_id": "semanticscholar:c184935082d3cc266e06d3facdfbbdd4e95813b6",
+            "title": "Simultaneous Inversion of the Complex Refraction Index and the Particle Size Distribution of Nonspherical Aerosol Particles Using Latin Hypercube Sampling Method",
+            "venue_year": "IEEE Transactions on Geoscience and Remote Sensing 2025",
+            "bottleneck_targeted": "Coupling between nonspherical-particle refractive index and size distribution obstructs fast simultaneous inversion."
+          },
+          {
+            "paper_id": "semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+            "title": "Retrievals of vertically resolved aerosol microphysical particle parameters with regularization from spaceborne Aerosol and Carbon dioxide Detection Lidar (ACDL)",
+            "venue_year": "Atmospheric Measurement Techniques 2025",
+            "bottleneck_targeted": "Spaceborne multiwavelength HSRL measurements yield an ill-posed inversion of vertically resolved particle-size parameters."
+          }
+        ]
+      },
+      {
+        "pattern_id": "structural_prior_encoding, architectural_operator_substitution, algebraic_equivalence_unification",
+        "pattern_name": "structural_prior_encoding, architectural_operator_substitution, algebraic_equivalence_unification",
+        "papers": [
+          {
+            "paper_id": "arxiv:2607.11073v1",
+            "title": "AeroMELD: A Linear Embedding of Aerosol Populations for Diagnostics and Latent Dynamics",
+            "venue_year": "arXiv 2026-07",
+            "bottleneck_targeted": "Reduced aerosol representations lose composition diversity, while standard autoencoders break linear population structure needed by physical operators."
+          }
+        ]
+      },
+      {
+        "pattern_id": "structural_prior_encoding, controlled_diagnostic_design",
+        "pattern_name": "structural_prior_encoding, controlled_diagnostic_design",
+        "papers": [
+          {
+            "paper_id": "semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d",
+            "title": "Model of Randomly Oriented Spheroids for the Retrieval of Non-Spherical Particle Microphysical Parameters from 3β + 2α + 3δ Lidar Measurements, Part 1: Structure and Analysis of the Information Content of a Central Spheroid Look-Up Table",
+            "venue_year": "Remote Sensing 2026",
+            "bottleneck_targeted": "Existing lookup tables inadequately represent nonspherical particles and the size information encoded by spectral depolarization."
+          }
+        ]
+      },
+      {
+        "pattern_id": "structural_prior_encoding, reframe_as_solvable_object",
+        "pattern_name": "structural_prior_encoding, reframe_as_solvable_object",
+        "papers": [
+          {
+            "paper_id": "semanticscholar:0861110f1c90050071456b0f996d18c6894d2461",
+            "title": "The algorithm of microphysical-parameter profiles of aerosol and small cloud droplets based on the dual-wavelength lidar data",
+            "venue_year": "Atmospheric Measurement Techniques 2024",
+            "bottleneck_targeted": "Dual-wavelength optical ratios underdetermine aerosol or cloud effective radius and number concentration."
+          }
+        ]
+      }
+    ],
+    "phase0_outside_taxonomy": [
+      {
+        "paper_id": "semanticscholar:5a2ed0d97f8d77bfad28663e39e48445c41cfeb4",
+        "title": "Results of Lidar Observations of Long-Range Transport of Dust Aerosol from the Gobi and Taklamakan Deserts to the Troposphere of Vladivostok",
+        "venue_year": "Bulletin of the Russian Academy of Sciences: Physics 2024",
+        "bottleneck_targeted": "Characterizing long-range Asian dust transport over Vladivostok from lidar observations."
+      },
+      {
+        "paper_id": "semanticscholar:7cab315817151cca5a12e6840263e5fe036d5d05",
+        "title": "Vertical Distribution of Water Vapor During Haze Processes in Northeast China Based on Raman Lidar Measurements",
+        "venue_year": "Remote Sensing 2024",
+        "bottleneck_targeted": "Quantifying the vertical association between water vapor, boundary-layer stability, aerosols, and haze development."
+      },
+      {
+        "paper_id": "openalex:W4409106213",
+        "title": "Direct Inversion for Bidimensional Distributions of Aerosol Characteristics",
+        "venue_year": "SSRN Electronic Journal 2025",
+        "bottleneck_targeted": "Directly recovering bidimensional distributions of aerosol characteristics from observations."
+      },
+      {
+        "paper_id": "openalex:W4415447993",
+        "title": "Accurate retrieval of blue-band aerosol optical parameters by a combined Scheimpflug lidar and Raman-Mie lidar system",
+        "venue_year": "Optics & Laser Technology 2025",
+        "bottleneck_targeted": "Combining two lidar systems to improve blue-band aerosol optical-parameter retrieval."
+      }
+    ],
+    "phase3_collision": [
+      {
+        "paper_id": "semanticscholar:76eacc66c15c7d9fb0d63314dfdc2d15945fdb70",
+        "title": "Bayesian Orchestration of Multi-LLM Agents for Cost-Aware Sequential Decision-Making",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "semanticscholar:d7efd260340db6eee00352d96f2f413ba852c383",
+        "title": "Scenario-Aware Framework for DL-Based CSI Feedback With Unified Training, Monitoring, and Updating",
+        "venue_year": "IEEE Internet of Things Journal 2025"
+      },
+      {
+        "paper_id": "semanticscholar:747448ba58f698ee17967dca0439db3d770f4366",
+        "title": "Stragglers Can Contribute More: Uncertainty-Aware Distillation for Asynchronous Federated Learning",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "semanticscholar:82971d8a290bd26f40c361b349812459e2bdad0b",
+        "title": "Bridging the Tokenizer Gap: Semantics and Distribution-aware Knowledge Transfer for Unbiased Cross-Tokenizer Distillation",
+        "venue_year": "AAAI Conference on Artificial Intelligence 2026"
+      },
+      {
+        "paper_id": "semanticscholar:96f7e2c27c85af2ad3b2a43f1612929b51ede9ea",
+        "title": "FragBERTa: a fragment-aware molecular representation model with sequential attachment-based fragment embeddings",
+        "venue_year": "Machine Learning: Science and Technology 2026"
+      },
+      {
+        "paper_id": "semanticscholar:91250df2aac64321c92d887934d8da8b0065baba",
+        "title": "Hi-SAM: A Hierarchical Structure-Aware Multi-modal Framework for Large-Scale Recommendation",
+        "venue_year": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2 2026"
+      },
+      {
+        "paper_id": "semanticscholar:a2c28a1fb77690bad9d9049f23da5f247bc89ca6",
+        "title": "Subaquatic neural view synthesis with depth-guided refinement and multi-scale information fusion",
+        "venue_year": "Neural Networks 2026"
+      },
+      {
+        "paper_id": "arxiv:2606.22038v1",
+        "title": "Full-Domain Coupler: A Wireless Native Neural Backbone for Channel Representation and Deduction",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "semanticscholar:ae92b77f79b2a770ed02eba05da2f08b632f4090",
+        "title": "DGPE: A Dual-Stream Geometric-Aware Positional Encoding for Transformer-Based Object Detection",
+        "venue_year": "IEEE Access 2025"
+      },
+      {
+        "paper_id": "semanticscholar:06d9d56fb6ee5cdfb2f2b7c1034373a9c2daf35d",
+        "title": "Federated N-Gram-BERT Framework for Context-Aware Next Word Prediction and Sentence Completion in Privacy-Preserving Intelligent NLP Systems",
+        "venue_year": "International Conference on Computing, Communication and Automation 2025"
+      },
+      {
+        "paper_id": "semanticscholar:41cde8e1424488a1341c6f629b481c3623cdb64f",
+        "title": "RESFL: An Uncertainty-Aware Framework for Responsible Federated Learning by Balancing Privacy, Fairness and Utility in Autonomous Vehicles",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "semanticscholar:b3b1694f5ef4b36088c569d0d119457b20d540c7",
+        "title": "Fairness-Aware Classification over Incomplete Data",
+        "venue_year": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval 2025"
+      },
+      {
+        "paper_id": "semanticscholar:727749cc71c8e52108355bfebfe270e663f4d71f",
+        "title": "SalientFusion: Context-Aware Compositional Zero-Shot Food Recognition",
+        "venue_year": "International Conference on Artificial Neural Networks 2025"
+      },
+      {
+        "paper_id": "semanticscholar:20ad43f99cce3908fcc06fe3673b7f54180b1967",
+        "title": "Semantic-aware hybrid graph-based extractive summarization for arabic texts",
+        "venue_year": "Journal of King Saud University: Computer and Information Sciences 2025"
+      },
+      {
+        "paper_id": "semanticscholar:175992940de275fc2356cfab9581ea28e2d02762",
+        "title": "Cost-Aware Diffusion Active Search",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "semanticscholar:d0c22a369ab6e798619562f0b42fb7b9227a6055",
+        "title": "LA-EDPO: Length-Aware Effect-Enhanced Direct Preference Optimization",
+        "venue_year": "2026 9th International Conference on Advanced Algorithms and Control Engineering (ICAACE) 2026"
+      },
+      {
+        "paper_id": "semanticscholar:ce317548ab852df0bd7fda91f25c52f029df740f",
+        "title": "NUA-FedBeam: Noisy-Uplink-Aware Federated Downlink Beamforming for Distributed MIMO",
+        "venue_year": "IEEE Conference on Computer Communications 2026"
+      },
+      {
+        "paper_id": "semanticscholar:71ab57c60b213df28d7f964fd3454c50f251190f",
+        "title": "Tuning-Free Efficient Estimation for Multi-Source Data via Covariance-Aware Shrinkage",
+        "venue_year": "2026"
+      },
+      {
+        "paper_id": "semanticscholar:a6d3b279315dd5b64467cef39cd2d07b816ef5fd",
+        "title": "Entity-Aware Sequence Transduction for Player-Centric Ball Action Spotting",
+        "venue_year": "2026"
+      },
+      {
+        "paper_id": "semanticscholar:c1662cfb295df903c2d1e94c020deebe85783ac8",
+        "title": "Uncertainty-Aware Cross-Training for Semi-Supervised Medical Image Segmentation",
+        "venue_year": "IEEE Transactions on Image Processing 2025"
+      },
+      {
+        "paper_id": "semanticscholar:2cd4ee6def16c224ef0bd46d0071456cb1b9c82c",
+        "title": "Booking Funnel and Substitution-Aware User Behavior Modeling for Demand Prediction and Joint Room Pricing",
+        "venue_year": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval 2026"
+      },
+      {
+        "paper_id": "semanticscholar:16242a7fe2ab8e77ce55e139a2fe0b284f411c6c",
+        "title": "RAIN: Redundancy-Aware Latent Injection for Quality-Preserving Image Watermarking",
+        "venue_year": "AAAI Conference on Artificial Intelligence 2026"
+      },
+      {
+        "paper_id": "semanticscholar:e1b61680de07a5d2baedab88177de2741754f35b",
+        "title": "Weighted Confidence Scoring for Context-Aware Emotion Recognition using Fine-Tuned DeBERTa",
+        "venue_year": "2025 IEEE International Conference on Blockchain and Distributed Systems Security (ICBDS) 2025"
+      },
+      {
+        "paper_id": "semanticscholar:f3aeb3b4b940a384b686c2b4a721ab361d80599e",
+        "title": "Multi-Similarity Preserving Semantic-Aware Hashing for Cross-Modal Retrieval",
+        "venue_year": "IEEE transactions on circuits and systems for video technology (Print) 2026"
+      },
+      {
+        "paper_id": "semanticscholar:0b6a7c1bfd8676ed115cf3df170d655276dd4d42",
+        "title": "Dataset-aware entropy-maximized active learning for machine-learned interatomic potentials",
+        "venue_year": "2026"
+      },
+      {
+        "paper_id": "semanticscholar:764e1689269446f6f7aaaaa256c0102426f6d288",
+        "title": "Fusion Matters: Length-Aware Analysis of Positional-Encoding Fusion in Transformers",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "semanticscholar:4c8c1e12fa5f0508c9162255012b49187b4fcd65",
+        "title": "PRoID: Predicted Rate of Information Delivery in Multi-Robot Exploration and Relaying",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "semanticscholar:59514c2dc1a40ed0bef71d8bbf9756e25675eff0",
+        "title": "Exposure Bias as Epistemic Underidentification in Recursive Forecasting",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "semanticscholar:8357df9fcaa062b5f0a17b9604588db9016752a7",
+        "title": "Bias-Corrected Feature Selection for Short-Horizon FX Trading: Evidence from Liquid Currency Pairs",
+        "venue_year": "IEEE International Software Metrics Symposium 2026"
+      },
+      {
+        "paper_id": "arxiv:2601.11863v1",
+        "title": "Utilizing Metadata for Better Retrieval-Augmented Generation",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2512.15233v2",
+        "title": "Null-LoRA: Low-Rank Adaptation on Null Space",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "openalex:W7119505911",
+        "title": "Pollutant-Specific Deep Learning Architectures for Multi-Species Air Quality Bias Correction: Application to NO2 and PM10 in California",
+        "venue_year": "Forecasting 2026"
+      },
+      {
+        "paper_id": "openalex:W4415789022",
+        "title": "Electronic cigarettes for smoking cessation",
+        "venue_year": "Cochrane Database of Systematic Reviews 2025"
+      },
+      {
+        "paper_id": "openalex:W7161727638",
+        "title": "Satellite-driven prediction of fine particulate matter (PM <sub>2.5</sub> ) concentrations: machine learning and explainable artificial intelligence",
+        "venue_year": "Engineering Research Express 2026"
+      },
+      {
+        "paper_id": "semanticscholar:25b129322fb58b4f3ac65726a771f8b0bfaba3e3",
+        "title": "AttentionScore: A Target-Specific, Bias-Aware Scoring Function for Structure-Based Virtual Screening: A Case Study on METTL3",
+        "venue_year": "Journal of Chemical Information and Modeling 2025"
+      },
+      {
+        "paper_id": "semanticscholar:b59a95cb0f26d8a1e577f9c483a0225aec364110",
+        "title": "Hierarchical Augmentation and Region-Aware Contrastive Learning for Semi-Supervised Semantic Segmentation of Remote Sensing Images",
+        "venue_year": "IEEE Transactions on Geoscience and Remote Sensing 2025"
+      },
+      {
+        "paper_id": "semanticscholar:bd9856d94a95c4c66c676cd18e3b341f0362227b",
+        "title": "DAGR: State-Conditioned Goal Representations via Difference-Aware Goal Cross-Attention",
+        "venue_year": "2026"
+      },
+      {
+        "paper_id": "semanticscholar:c25a7662decc2c06ac20e41d01ea84ee9c8b0ecf",
+        "title": "Context-Aware Information Transfer via Digital Semantic Communication in UAV-Based Networks",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "semanticscholar:1f9e21734b85dee255b4f038ea3f87fc1941a4f5",
+        "title": "FAST: Topology-Aware Frequency-Domain Distribution Matching for Coreset Selection",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "semanticscholar:2cb1bba01d23b08525c78a776c3bd3f2e75fd3ff",
+        "title": "Adaptive Beamforming Based Anti-Jamming for Frequency Hopping GNSS Signals: A Beam-Squint-Aware Approach",
+        "venue_year": "IEEE Transactions on Aerospace and Electronic Systems 2026"
+      },
+      {
+        "paper_id": "semanticscholar:f8027a5543ec4d9d52a4af0ac48608d392c3d9ab",
+        "title": "Leveraging Cross-Modal Information to Reduce Gender Bias in Facial Analysis Systems",
+        "venue_year": "Conference on Algebraic Informatics 2026"
+      },
+      {
+        "paper_id": "semanticscholar:6c66a3dfae4cfcdda6776232fd224a2111b729f3",
+        "title": "Investigating Personality-Aware Calibration Across Domains and Recommendation Approaches",
+        "venue_year": "ACM SIGAPP Applied Computing Review 2026"
+      },
+      {
+        "paper_id": "semanticscholar:9f224d717abd8ccb02d04b3dbf605f6f9b6a18bb",
+        "title": "Learn to Think: Improving Multimodal Reasoning through Vision-Aware Self-Improvement Training",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "semanticscholar:13d475d18d7e4c44a0f04e2ff932217c62af2ade",
+        "title": "Interpretable, Expert-Aligned Composite Metric with Domain-Aware Calibration for Evaluating Natural Language Generation",
+        "venue_year": "International journal of research and scientific innovation 2026"
+      },
+      {
+        "paper_id": "semanticscholar:614ae644afd1b71d61d37f21b3b1f0c4b6472199",
+        "title": "FocuSFT: Bilevel Optimization for Dilution-Aware Long-Context Fine-Tuning",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "semanticscholar:22c61d4eca481fca297836aa8bf801201cb9bded",
+        "title": "Residual Decomposition for Lithotype-Aware Characterization of Rock Mechanical Parameters from Well Logs Under Lithological Heterogeneity",
+        "venue_year": "Applied Sciences 2026"
+      },
+      {
+        "paper_id": "semanticscholar:566d32c481a1c3f41b3c67d2a08b82f5923fabf4",
+        "title": "Robust censored Poisson ptychography with joint framewise gain estimation for severe measurement mismatch.",
+        "venue_year": "Optics Express 2026"
+      },
+      {
+        "paper_id": "semanticscholar:db3d9f73d46a7a3834f6c03ed9b2bd89ee3df5a0",
+        "title": "LBR: Towards Mitigating Length Bias in Large Language Models for Recommendation",
+        "venue_year": "2026"
+      },
+      {
+        "paper_id": "arxiv:2606.04752v3",
+        "title": "An Empirical Audit of Input Encoders for Multi-Channel Signal Transformers",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2608.03620v2",
+        "title": "A Theory of Conditional Collapse under Low-Rank Weight-Space Ablations: I. The Single-Block Theory and Synthetic Validation",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2605.09285v1",
+        "title": "BetaEdit: Null-Space Constrained Sequential Model Editing",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2603.01417v1",
+        "title": "ReFeed: Retrieval Feedback-Guided Dataset Construction for Style-Aware Query Rewriting",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "openalex:W7124911798",
+        "title": "A large-scale, multitask, multisensory dataset for climate-aware crop monitoring in the US from 2018–2022",
+        "venue_year": "Scientific Data 2026"
+      },
+      {
+        "paper_id": "openalex:W7127174930",
+        "title": "Drone measurements reveal high near-surface urban haze",
+        "venue_year": "npj Clean Air 2026"
+      },
+      {
+        "paper_id": "openalex:W7125702858",
+        "title": "Adaptive Data-Driven Framework for Unsupervised Learning of Air Pollution in Urban Micro-Environments",
+        "venue_year": "Atmosphere 2026"
+      },
+      {
+        "paper_id": "semanticscholar:026fe2b1af864e971f85709269cf0397e9f7d4a1",
+        "title": "BSM-DND: Bias and Sensitivity-Aware Multilingual Deepfake News Detection Using Bloom Filters and Recurrent Feature Elimination",
+        "venue_year": "IEEE Access 2025"
+      },
+      {
+        "paper_id": "semanticscholar:392b7267441c369def05bc59a9115975e76505ba",
+        "title": "Fairness-Aware Graph Neural Networks for ICU Length of Stay Prediction in IoT-Enabled Environments",
+        "venue_year": "IEEE Access 2025"
+      },
+      {
+        "paper_id": "semanticscholar:ba60ef33bf3149fabcd1fe13105473f595aa3ae4",
+        "title": "Emotion-aware dual cross-attentive neural network with label fusion for stance detection in misinformative social media content",
+        "venue_year": "Engineering applications of artificial intelligence 2025"
+      },
+      {
+        "paper_id": "semanticscholar:c780a35688d9a9b30f1c7b08aa197661ef620d8c",
+        "title": "Seek and You Shall Find: Design & Evaluation of a Context-Aware Interactive Search Companion",
+        "venue_year": "Conference on Human Information Interaction and Retrieval 2026"
+      },
+      {
+        "paper_id": "semanticscholar:806e4d6d39c9ceaa5d22d0461f6862f056528f62",
+        "title": "Regularized Entropy Information Adaptation with Temporal-Awareness Networks for Simultaneous Speech Translation",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "semanticscholar:d288aabfa07e9345215c235d4071f2791fb7497d",
+        "title": "Improving Debugging in Verification-Aware Languages Through Automated Fault Localization: A Case Study in Dafny",
+        "venue_year": "2026"
+      },
+      {
+        "paper_id": "arxiv:2602.04736v1",
+        "title": "Conditional Counterfactual Mean Embeddings: Doubly Robust Estimation and Learning Rates",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2512.24102v1",
+        "title": "Autoregressivity in the Latent Space of a GP-VAE Language Model: An Empirical Ablation Study",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "arxiv:2603.02888v1",
+        "title": "LLandMark: A Multi-Agent Framework for Landmark-Aware Multimodal Interactive Video Retrieval",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2602.18176v3",
+        "title": "Improving Sampling for Masked Diffusion Models via Information Gain",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2604.23396v1",
+        "title": "Lost in Decoding? Reproducing and Stress-Testing the Look-Ahead Prior in Generative Retrieval",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2603.15674v2",
+        "title": "Theoretical Foundations of Latent Posterior Factors: Formal Guarantees for Multi-Evidence Reasoning",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2512.24268v1",
+        "title": "RAGPart & RAGMask: Retrieval-Stage Defenses Against Corpus Poisoning in Retrieval-Augmented Generation",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "arxiv:2605.00049v1",
+        "title": "Delay-Doppler Domain Channel Estimation: What if Sparsity is Unknown?",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2512.10071v3",
+        "title": "Openpi Comet: Competition Solution For 2025 BEHAVIOR Challenge",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "arxiv:2601.15518v2",
+        "title": "DS@GT at TREC TOT 2025: Bridging Vague Recollection with Fusion Retrieval and Learned Reranking",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2604.05253v1",
+        "title": "Spike Hijacking in Late-Interaction Retrieval",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "openalex:W4416673082",
+        "title": "AerChemMIP2 – unraveling the role of reactive gases, aerosol particles, and land use for air quality and climate change in CMIP7",
+        "venue_year": "Geoscientific model development 2026"
+      },
+      {
+        "paper_id": "openalex:W4417236478",
+        "title": "Effectiveness of digital storytelling comics based on a deep learning approach in enhancing environmental awareness among elementary school students",
+        "venue_year": "Journal of Environment and Sustainability Education 2025"
+      },
+      {
+        "paper_id": "openalex:W7147638006",
+        "title": "ECAB-SegFormer: A Boundary-Aware and Efficient Channel Attention Network for Ulva prolifera Semantic Segmentation in Remote Sensing Imagery",
+        "venue_year": "Sensors 2026"
+      },
+      {
+        "paper_id": "openalex:W7118202095",
+        "title": "A hierarchical ensemble approach for multi-country PM10 forecasting using LightGBM and residual neural network",
+        "venue_year": "Discover Atmosphere 2026"
+      },
+      {
+        "paper_id": "openalex:W4406959556",
+        "title": "The Scenario Model Intercomparison Project for CMIP7 (ScenarioMIP-CMIP7)",
+        "venue_year": "Geoscientific model development 2026"
+      },
+      {
+        "paper_id": "openalex:W7116750991",
+        "title": "Deep learning for sustainable development across climate, energy, agriculture and urban systems",
+        "venue_year": "Discover Sustainability 2025"
+      },
+      {
+        "paper_id": "openalex:W7133136146",
+        "title": "Short-Term PV Power Forecasting with Temporal-Attention LSTM and Successive-Halving Hyperparameter Search",
+        "venue_year": "Electronics 2026"
+      },
+      {
+        "paper_id": "arxiv:2403.18072v2",
+        "title": "Goal-Oriented Bayesian Optimal Experimental Design for Nonlinear Models using Markov Chain Monte Carlo",
+        "venue_year": "arXiv 2024"
+      },
+      {
+        "paper_id": "arxiv:2408.09582v1",
+        "title": "A Likelihood-Free Approach to Goal-Oriented Bayesian Optimal Experimental Design",
+        "venue_year": "arXiv 2024"
+      },
+      {
+        "paper_id": "arxiv:2305.04083v2",
+        "title": "Goal-oriented Tensor: Beyond AoI Towards Semantics-Empowered Goal-oriented Communications",
+        "venue_year": "arXiv 2023"
+      },
+      {
+        "paper_id": "semanticscholar:bb22aa3c6edcde50a2ce969ba4b11a6513562e03",
+        "title": "A value-of-information-based optimal sensor placement design framework for cost-effective structural health monitoring (with application to miter gate monitoring)",
+        "venue_year": "Structural Health Monitoring 2024"
+      },
+      {
+        "paper_id": "arxiv:2411.07532v1",
+        "title": "Goal oriented optimal design of infinite-dimensional Bayesian inverse problems using quadratic approximations",
+        "venue_year": "arXiv 2024"
+      },
+      {
+        "paper_id": "arxiv:2307.00535v1",
+        "title": "Goal-oriented Tensor: Beyond Age of Information Towards Semantics-Empowered Goal-Oriented Communications",
+        "venue_year": "arXiv 2023"
+      },
+      {
+        "paper_id": "arxiv:2503.13873v1",
+        "title": "Joint Transmission and Control in a Goal-oriented NOMA Network",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "arxiv:2507.07359v1",
+        "title": "Goal-Oriented Sequential Bayesian Experimental Design for Causal Learning",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "arxiv:2602.10492v1",
+        "title": "End-to-End LiDAR optimization for 3D point cloud registration",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2404.06806v3",
+        "title": "Ice-Filling: Near-Optimal Channel Estimation for Dense Array Systems",
+        "venue_year": "arXiv 2024"
+      },
+      {
+        "paper_id": "arxiv:2212.01763v1",
+        "title": "Learning Bifunctional Push-grasping Synergistic Strategy for Goal-agnostic and Goal-oriented Tasks",
+        "venue_year": "arXiv 2022"
+      },
+      {
+        "paper_id": "semanticscholar:740c508250be5d7ca1167505609da82d80b8c99f",
+        "title": "Testing the limits of past-adapted explanations by post-endpoint randomisation: anticipatory EEG as a worked case",
+        "venue_year": "2026"
+      },
+      {
+        "paper_id": "arxiv:2302.07025v5",
+        "title": "Optimal Transport for Change Detection on LiDAR Point Clouds",
+        "venue_year": "arXiv 2023"
+      },
+      {
+        "paper_id": "arxiv:2512.23538v1",
+        "title": "Fisher Information as an Operational Metric for Structured Optical Beams",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "arxiv:2211.05552v1",
+        "title": "Information-Theoretic Foundations of DNA Data Storage",
+        "venue_year": "arXiv 2022"
+      },
+      {
+        "paper_id": "arxiv:2212.11083v2",
+        "title": "Adapting the Exploration Rate for Value-of-Information-Based Reinforcement Learning",
+        "venue_year": "arXiv 2022"
+      },
+      {
+        "paper_id": "arxiv:2310.13948v1",
+        "title": "Goal-oriented Communications for the IoT: System Design and Adaptive Resource Optimization",
+        "venue_year": "arXiv 2023"
+      },
+      {
+        "paper_id": "arxiv:2509.17266v1",
+        "title": "Privacy-Preserving State Estimation with Crowd Sensors: An Information-Theoretic Respective",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "arxiv:2508.10398v2",
+        "title": "Super LiDAR Intensity for Robotic Perception",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "arxiv:2607.15889v1",
+        "title": "Hardware-triggered Time Synchronization of Roadside Multi-lidar, Multi-camera Measurement System for Accurate Data Alignment",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2307.00741v1",
+        "title": "UnLoc: A Universal Localization Method for Autonomous Vehicles using LiDAR, Radar and/or Camera Input",
+        "venue_year": "arXiv 2023"
+      },
+      {
+        "paper_id": "arxiv:2604.17228v1",
+        "title": "Revisiting Auxiliary Losses for Conditional Depth Routing: An Empirical Study",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2303.10867v2",
+        "title": "Making Sense of Meaning: A Survey on Metrics for Semantic and Goal-Oriented Communication",
+        "venue_year": "arXiv 2023"
+      },
+      {
+        "paper_id": "arxiv:2502.17842v2",
+        "title": "Task-Driven Semantic Quantization and Imitation Learning for Goal-Oriented Communications",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "arxiv:2408.03646v1",
+        "title": "Goal-oriented Semantic Communication for the Metaverse Application",
+        "venue_year": "arXiv 2024"
+      },
+      {
+        "paper_id": "arxiv:2308.01913v1",
+        "title": "Tutorial-Cum-Survey on Semantic and Goal- Oriented Communication: Research Landscape, Challenges, and Future Directions",
+        "venue_year": "arXiv 2023"
+      },
+      {
+        "paper_id": "arxiv:2309.14587v2",
+        "title": "Distortion Resilience for Goal-Oriented Semantic Communication",
+        "venue_year": "arXiv 2023"
+      },
+      {
+        "paper_id": "semanticscholar:49201a7a3137ed9499044b5579d638774c13a2f9",
+        "title": "Risk Estimation in Differential Fuzzing via Extreme Value Theory",
+        "venue_year": "International Conference on Automated Software Engineering 2025"
+      },
+      {
+        "paper_id": "semanticscholar:a13605f6903597dac382c0083740dc8c55b32919",
+        "title": "Secondary Prevention of AFAIS: Deploying Traditional Regression, Machine Learning, and Deep Learning Models to Validate and Update CHA2DS2-VASc for 90-Day Recurrence",
+        "venue_year": "Journal of Clinical Medicine 2025"
+      },
+      {
+        "paper_id": "semanticscholar:3739517dbc0d8841978d42612b6d2d691d0960e7",
+        "title": "High Accuracy Pulmonary Vessel Segmentation for Contrast and Non-contrast CT Images and Clinical Evaluation",
+        "venue_year": "2025"
+      },
+      {
+        "paper_id": "semanticscholar:7ff4d264702501cd594837c9c7733718402a9686",
+        "title": "Edge Computing for Agricultural Monitoring: A Bandwidth-Efficient IoT Approach for Real-Time Sensor Data Analysis",
+        "venue_year": "International Conference Computing Methodologies and Communication 2025"
+      },
+      {
+        "paper_id": "semanticscholar:271502ad178e6bd375f6a1e6d959ee697f8368a3",
+        "title": "Open database for GPD analyses",
+        "venue_year": "The European Physical Journal C 2025"
+      },
+      {
+        "paper_id": "arxiv:2401.14043v3",
+        "title": "Towards Goal-oriented Prompt Engineering for Large Language Models: A Survey",
+        "venue_year": "arXiv 2024"
+      },
+      {
+        "paper_id": "arxiv:2304.10406v2",
+        "title": "LiDAR-NeRF: Novel LiDAR View Synthesis via Neural Radiance Fields",
+        "venue_year": "arXiv 2023"
+      },
+      {
+        "paper_id": "arxiv:2501.17842v1",
+        "title": "From Sparse to Dense: Toddler-inspired Reward Transition in Goal-Oriented Reinforcement Learning",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "arxiv:2412.15199v1",
+        "title": "LiDAR-RT: Gaussian-based Ray Tracing for Dynamic LiDAR Re-simulation",
+        "venue_year": "arXiv 2024"
+      },
+      {
+        "paper_id": "arxiv:2607.22667v1",
+        "title": "Reinforcement Learning for Heterogeneous Sensor Selection in Maritime Surveillance",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2404.00815v2",
+        "title": "Towards Realistic Scene Generation with LiDAR Diffusion Models",
+        "venue_year": "arXiv 2024"
+      },
+      {
+        "paper_id": "arxiv:2311.11971v2",
+        "title": "LiDAR-HMR: 3D Human Mesh Recovery from LiDAR",
+        "venue_year": "arXiv 2023"
+      },
+      {
+        "paper_id": "arxiv:2210.03118v1",
+        "title": "Unsupervised confidence for LiDAR depth maps and applications",
+        "venue_year": "arXiv 2022"
+      },
+      {
+        "paper_id": "arxiv:2306.12525v2",
+        "title": "LPFormer: LiDAR Pose Estimation Transformer with Multi-Task Network",
+        "venue_year": "arXiv 2023"
+      },
+      {
+        "paper_id": "arxiv:2606.21779v1",
+        "title": "FrogBard-512: Design and Experimental Evaluation of a Four-Voice Permutation-Based Hash Function",
+        "venue_year": "arXiv 2026"
+      },
+      {
+        "paper_id": "arxiv:2212.11349v1",
+        "title": "Lattice vibrational modes in changchengite from Raman spectroscopy and first principles electronic structure",
+        "venue_year": "arXiv 2022"
+      },
+      {
+        "paper_id": "arxiv:2209.13916v1",
+        "title": "DTact: A Vision-Based Tactile Sensor that Measures High-Resolution 3D Geometry Directly from Darkness",
+        "venue_year": "arXiv 2022"
+      },
+      {
+        "paper_id": "arxiv:2409.19389v1",
+        "title": "Co-design of a novel CMOS highly parallel, low-power, multi-chip neural network accelerator",
+        "venue_year": "arXiv 2024"
+      },
+      {
+        "paper_id": "arxiv:2508.19141v1",
+        "title": "A Theory of Goal-Oriented Medium Access: Protocol Design and Distributed Bandit Learning",
+        "venue_year": "arXiv 2025"
+      },
+      {
+        "paper_id": "arxiv:2307.00883v1",
+        "title": "Augmenting Deep Learning Adaptation for Wearable Sensor Data through Combined Temporal-Frequency Image Encoding",
+        "venue_year": "arXiv 2023"
+      },
+      {
+        "paper_id": "arxiv:2210.09372v3",
+        "title": "Goal-Oriented Semantic Communications for 6G Networks",
+        "venue_year": "arXiv 2022"
+      },
+      {
+        "paper_id": "arxiv:2411.07088v3",
+        "title": "Eavesdropping on Goal-Oriented Communication: Timing Attacks and Countermeasures",
+        "venue_year": "arXiv 2024"
+      },
+      {
+        "paper_id": "semanticscholar:ea19fa74316d253125e6d396fa07b3262863babc",
+        "title": "Prognostic Value of [18F]FDG PET Radiomics to Detect Peritoneal and Distant Metastases in Locally Advanced Gastric Cancer—A Side Study of the Prospective Multicentre PLASTIC Study",
+        "venue_year": "Cancers 2023"
+      },
+      {
+        "paper_id": "semanticscholar:6cc2a3d680e6be8a8ff9d361f59ff65d9fd62b91",
+        "title": "Estimation of Calorific Value of Lignite Field in Kütahya-Gürağaç (Turkey) by means of Artificial Neural Network",
+        "venue_year": "International Journal of Economic and Environmental Geology 2022"
+      },
+      {
+        "paper_id": "semanticscholar:03e186c5778749be06c73e102db9ea060eee976d",
+        "title": "Value Function Decomposition for Iterative Design of Reinforcement Learning Agents",
+        "venue_year": "Neural Information Processing Systems 2022"
+      },
+      {
+        "paper_id": "semanticscholar:c5c83fac9d2f3a8498f34dabaa48f2b40069fa3c",
+        "title": "Harnessing The Potential of Open-Source Database Platform and Related Web Technologies for Managing Seed Inventory of Cereals Germplasm Collection",
+        "venue_year": "The Philippine journal of crop science 2025"
+      },
+      {
+        "paper_id": "semanticscholar:3f9b3d4b8f03a7733caba4acf1e40ae8b231a7fa",
+        "title": "Environmental data provide marginal benefit for predicting climate adaptation",
+        "venue_year": "PLoS Genetics 2025"
+      },
+      {
+        "paper_id": "semanticscholar:fce33018b198c811d2b359ed6c95d6313dd6b8a0",
+        "title": "Data quality and auditing within the Netherlands Heart Registration: using the PCI registry as an example",
+        "venue_year": "Netherlands Heart Journal 2023"
+      },
+      {
+        "paper_id": "semanticscholar:b62651a44ebcd80c21bdcf3bf597d17014a555be",
+        "title": "AI-Based Predictive Modelling of Digitalization Effects on Investment Decisions of Gen Z Investors",
+        "venue_year": "2026 5th International Conference on Innovative Practices in Technology and Management (ICIPTM) 2026"
+      },
+      {
+        "paper_id": "semanticscholar:ca11b76be90bf36ceb050b7c4c8fee866e0386f0",
+        "title": "Webpage Views as a Proxy for Angler Pressure and Effort: Insights from Bayesian Networks",
+        "venue_year": "2024"
+      },
+      {
+        "paper_id": "semanticscholar:35b04ef0f25a21f9c03daac26088f42c190f1635",
+        "title": "Supervised low-rank approximation of high-dimensional multivariate functional data via tensor decomposition",
+        "venue_year": "2024"
+      },
+      {
+        "paper_id": "semanticscholar:afbcd5b4558893525a4f1489a2b7c2db7c8735e2",
+        "title": "Threshold-Based Overlap of Breast Cancer High-Risk Classification Using Family History, Polygenic Risk Scores, and Traditional Risk Models in 180,398 Women",
+        "venue_year": "Cancers 2025"
+      },
+      {
+        "paper_id": "semanticscholar:7c31734a1fecb9ae90d2f5746e8f3da287d6400a",
+        "title": "Psychosocial literacy at work: The role of digital data",
+        "venue_year": "European Journal of Public Health 2023"
+      },
+      {
+        "paper_id": "semanticscholar:a13d2771cf3079ef5c7024d4d28a7791405c686d",
+        "title": "Website visits can predict angler presence using machine learning",
+        "venue_year": "2024"
+      },
+      {
+        "paper_id": "semanticscholar:593b4b126aa1c6023670aa68c33c0d1508459f13",
+        "title": "Beam Spin Asymmetry Measurements of Deeply Virtual π0 Production with CLAS12",
+        "venue_year": "Physics Letters B 2023"
+      }
+    ]
+  }
+}
