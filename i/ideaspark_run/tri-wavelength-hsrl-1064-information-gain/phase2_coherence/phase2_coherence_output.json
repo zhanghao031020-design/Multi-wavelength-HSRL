@@ -1,0 +1,355 @@
+{
+  "trace_report": {
+    "likely_fatal_attack": "Step 4/5 is most likely to be structurally broken because the candidate says the HSRL channels have correlated noise but then forms the sequential alpha1064 likelihood with a marginal sigma_s^2. Conditioning on y0 requires the joint-noise Schur complement and a residual-dependent conditional mean; otherwise the held-out channel can be credited with information already present in y0.",
+    "formalized_procedure": [
+      {
+        "step": "S1",
+        "consumes": [
+          "molecular and combined raw counts",
+          "overlap/filter calibration",
+          "clear-air repeats"
+        ],
+        "produces": [
+          "joint covariance blocks R00, R0s, Rs0, Rss",
+          "systematic residual distribution"
+        ],
+        "note": "The original wording 'range- and signal-conditioned covariance tables' did not state that the cross-covariance blocks are required."
+      },
+      {
+        "step": "S2",
+        "consumes": [
+          "OPAC/AERONET aerosol states",
+          "miepython",
+          "GRASP/T-matrix kernels"
+        ],
+        "produces": [
+          "F0(x)",
+          "Fs(x)",
+          "forward-model discrepancy samples"
+        ],
+        "note": "Forward-model spread must exclude stochastic measurement noise already represented in R."
+      },
+      {
+        "step": "S3",
+        "consumes": [
+          "y0",
+          "F0",
+          "R00",
+          "fixed prior and regularization"
+        ],
+        "produces": [
+          "baseline posterior samples x",
+          "products q(x)"
+        ],
+        "note": "Primary unit is the baseline inversion's native vertical state; if it couples bins, x is the entire profile and q is indexed by layer."
+      },
+      {
+        "step": "S4",
+        "consumes": [
+          "x samples",
+          "y0",
+          "F0",
+          "Fs",
+          "joint covariance blocks"
+        ],
+        "produces": [
+          "conditional predictions mu_s_given_0(x)",
+          "conditional noise variance S_s_given_0"
+        ],
+        "note": "This conditionalization was missing from the original formula and is the first attacked step."
+      },
+      {
+        "step": "S5",
+        "consumes": [
+          "q(x)",
+          "mu_s_given_0(x)",
+          "S_s_given_0",
+          "bias second moment B_s^2"
+        ],
+        "produces": [
+          "Vq",
+          "cqs",
+          "vs",
+          "Kq",
+          "signed risk gain Gq"
+        ],
+        "note": "If vs is exactly zero, define Gq=0 because s is deterministic given y0 and has no incremental information."
+      },
+      {
+        "step": "S6",
+        "consumes": [
+          "measured s",
+          "conditional likelihood p(s|x,y0)",
+          "Gq"
+        ],
+        "produces": [
+          "baseline or alpha1064-updated product posterior"
+        ],
+        "note": "Gq>0 updates; Gq<=0 retains the baseline. The discrepancy distribution is convolved with the conditional measurement likelihood."
+      },
+      {
+        "step": "S7",
+        "consumes": [
+          "synthetic truth",
+          "three retrieval arms"
+        ],
+        "produces": [
+          "RMSE",
+          "proper scores",
+          "coverage",
+          "singular-value diagnostics"
+        ],
+        "note": "Synthetic truth is independent of the evaluated inversion."
+      },
+      {
+        "step": "S8",
+        "consumes": [
+          "field profiles",
+          "AERONET column products",
+          "available in-situ vertical products"
+        ],
+        "produces": [
+          "field regime map"
+        ],
+        "note": "Layer-resolved comparison requires in-situ vertical truth; AERONET validates column-integrated products or isolated single-layer scenes."
+      },
+      {
+        "step": "S9",
+        "consumes": [
+          "optional delta355 and delta1064"
+        ],
+        "produces": [
+          "incremental alpha1064 value conditional on spectral depolarization"
+        ],
+        "note": "The same baseline and conditional-likelihood construction is reused."
+      }
+    ],
+    "dry_run": {
+      "instance": "Three equally weighted baseline-posterior states q=[1,2,3], raw alpha1064 predictions [0.8,1.0,1.2], y0 residuals [0.02,-0.01,0], joint noise R00=0.04, Rss=0.09, Rs0=R0s=0.03, observed s=1.22. Compare B_s^2=0.0025 with true q=3 against B_s^2=0.25 with true q=1.",
+      "execution": {
+        "mode": "executed",
+        "script": "conditional_coefficient=Rs0/R00; S=Rss-Rs0*R0s/R00; mu=[Fs_i+conditional_coefficient*(y0_i-F0_i)]; Vq=Var(q); cqs=Cov(q,mu); vs=Var(mu)+S; Kq=cqs/vs; Gq=cqs**2/vs-Kq**2*B2; reweight every state with exp(-(s-mu_i)**2/(2*(S+B2))); use updated mean iff Gq>0, else baseline mean.",
+        "output": "informative_safe: S=0.067500, conditional_predictions=[0.815,0.9925,1.2], Vq=0.666667, cqs=0.128333, vs=0.092254, Kq=1.391084, Gq=0.173685, errors base=1.000000/unconditional=0.430350/gated=0.430350. bias_dominated: same S and predictions, Gq=-0.305256, errors base=1.000000/unconditional=1.175669/gated=1.000000. constant-q and constant-s probes both give cqs=0 and therefore Gq=0."
+      },
+      "computed_quantities": [
+        {
+          "quantity": "conditional noise variance",
+          "value": "0.067500",
+          "arithmetic": "0.09 - 0.03^2/0.04"
+        },
+        {
+          "quantity": "informative-safe Gq",
+          "value": "0.173685",
+          "arithmetic": "0.128333^2/0.092254 - (0.128333/0.092254)^2*0.0025"
+        },
+        {
+          "quantity": "bias-dominated Gq",
+          "value": "-0.305256",
+          "arithmetic": "0.128333^2/0.092254 - (0.128333/0.092254)^2*0.25"
+        },
+        {
+          "quantity": "bias-case unconditional penalty",
+          "value": "+0.175669 squared error",
+          "arithmetic": "1.175669 - 1.000000"
+        }
+      ],
+      "anomalies": [
+        {
+          "anomaly": "The written algorithm uses marginal sigma_s^2 although Rs0=0.03 makes the correct conditional variance 0.0675 instead of Rss=0.09 and shifts every conditional prediction by Rs0/R00 times the y0 residual.",
+          "kind": "structural",
+          "why": "For any nonzero cross-covariance, the Gaussian sequential likelihood p(s|x,y0) has the Schur-complement variance and residual-dependent mean; using the marginal likelihood double-counts or misattributes correlated information."
+        },
+        {
+          "anomaly": "On this constructed case, unconditional assimilation worsens squared error from 1.000000 to 1.175669 when B_s^2=0.25, while the sign gate retains 1.000000.",
+          "kind": "instance_contingent",
+          "why": "The magnitude and even occurrence depend on the invented posterior, observed s, true q, and bias distribution; it motivates but cannot establish a real-data claim."
+        }
+      ]
+    },
+    "degenerate_probes": [
+      {
+        "probe": "empty posterior ensemble",
+        "behavior": "Vq, cqs, and vs are undefined",
+        "finding": "Patch S3 to emit no channel-value estimate and fail the retrieval-quality flag rather than attempting Gq."
+      },
+      {
+        "probe": "one posterior sample",
+        "behavior": "sample covariance is not estimable even though a population-form implementation may return zero",
+        "finding": "Patch S3 to require the baseline engine's existing posterior convergence/effective-sample diagnostic before computing Gq."
+      },
+      {
+        "probe": "all q identical or all conditional s predictions identical",
+        "behavior": "cqs=0 and Gq=0",
+        "finding": null
+      },
+      {
+        "probe": "tie at Gq=0",
+        "behavior": "the stated non-positive branch deterministically retains the baseline",
+        "finding": null
+      },
+      {
+        "probe": "vs=0 from deterministic s and zero conditional noise",
+        "behavior": "the written Kq divides by zero",
+        "finding": "Patch defines Gq=0 and no update because s is fully determined by y0."
+      },
+      {
+        "probe": "maximum profile size",
+        "behavior": "no size cap is specified; cost scales with the existing posterior engine and per-product covariance calculations",
+        "finding": null
+      }
+    ],
+    "claim_step_map": [
+      {
+        "claim": "the matched test attributes gain to the molecular channel rather than beta1064",
+        "established_by": "S3-S6",
+        "strength_grade": "conditional",
+        "assumptions_missing": [
+          "the baseline and augmented arms share identical priors, forward kernels, vertical coupling, and calibration except for conditional revelation of s",
+          "the joint covariance is correctly estimated"
+        ],
+        "arbitration": "argument",
+        "measured": null
+      },
+      {
+        "claim": "positive Gq predicts lower expected squared risk",
+        "established_by": "S5",
+        "strength_grade": "conditional",
+        "assumptions_missing": [
+          "the local ensemble-Gaussian approximation is adequate",
+          "B_s^2 represents the deployment systematic discrepancy",
+          "the baseline posterior is calibrated"
+        ],
+        "arbitration": "proof-obligations",
+        "measured": null
+      },
+      {
+        "claim": "gating avoids coverage loss under biased alpha1064",
+        "established_by": "S6-S8",
+        "strength_grade": "empirical",
+        "assumptions_missing": [],
+        "arbitration": "argument",
+        "measured": null
+      },
+      {
+        "claim": "low-SNR or redundant regimes contribute little",
+        "established_by": "S5-S8",
+        "strength_grade": "empirical",
+        "assumptions_missing": [],
+        "arbitration": "argument",
+        "measured": null
+      },
+      {
+        "claim": "the output is product-specific rather than one universal posterior",
+        "established_by": "S5-S6",
+        "strength_grade": "established",
+        "assumptions_missing": [],
+        "arbitration": "argument",
+        "measured": null
+      }
+    ],
+    "naive_comparison": {
+      "declared_branch": "(i) false-premise",
+      "naive_version": "Always condition the same y0 posterior on measured alpha1064 using the same conditional, discrepancy-aware likelihood, but compute no Gq and never retain the baseline product.",
+      "naive_fairness": "It uses the same y0 samples, forward calls, alpha1064 observation, joint covariance, and discrepancy distribution and is simpler only by omitting the product-risk calculation and sign decision.",
+      "instance_behavior": {
+        "naive": "informative case error 0.430350; bias-dominated case error 1.175669",
+        "mechanism": "informative case error 0.430350; bias-dominated case error 1.000000",
+        "divergence": "0 in the informative case and 0.175669 lower squared error for the mechanism in the bias-dominated case",
+        "kind": "instance_contingent"
+      },
+      "verdict": "confronts_obstacle",
+      "reasoning": "On the shared instance the extra risk term changes behavior exactly when expected systematic discrepancy dominates the variance benefit. This is only an executed sanity check; the falsification campaign must determine whether real layers exhibit the required regime split."
+    }
+  },
+  "verdict": "patched",
+  "unrepaired": [],
+  "applied_revisions": [
+    {
+      "scope": "coherence",
+      "op": "replace",
+      "field": "core_mechanism",
+      "value": "For each altitude product q_z, define the baseline observation y0 = [beta355, beta532, beta1064, alpha355, alpha532, delta532], with optional delta355 and delta1064 added only in a secondary ablation, and define the held-out observation s = alpha1064 from the 1064-nm molecular/combined separation. Estimate the full joint measurement covariance R in blocks R00, R0s, Rs0, and Rss from raw-count and calibration repeats, because s and y0 share shot noise, overlap correction, filter leakage, and calibration state. Run one physically constrained Bayesian or ensemble regularized inversion on y0 only, using the same scattering kernels, priors, and native vertical coupling in every arm, to obtain x from p(x|y0); x contains fine/coarse size-distribution parameters plus refractive-index and shape nuisance variables, and q_z(x) is one declared layer or column product. For every baseline-posterior sample compute the conditional alpha1064 prediction mu_s|0(x) = Fs(x) + Rs0 R00^-1 [y0 - F0(x)] and conditional random-error variance S_s|0 = Rss - Rs0 R00^-1 R0s, which together define p(s|x,y0) without double-counting information already present in y0. Estimate B_s^2 as the second moment of systematic discrepancy after removing the conditional within-repeat noise S_s|0: combine slow calibration-state residuals with matched-state deviations across the named miepython spherical and GRASP/T-matrix nonspherical kernels, and retain their empirical convolution as the discrepancy distribution used by the likelihood. From the baseline ensemble compute Vq = Var(q_z|y0), cqs = Cov(q_z,mu_s|0|y0), vs = Var(mu_s|0|y0) + S_s|0, and Kq = cqs/vs; under the stated local ensemble-Gaussian approximation define Gq = cqs^2/vs - Kq^2 B_s^2, with Gq defined as zero when vs is zero because s is then deterministic given y0. This creates matched controlled instances with identical y0 machinery and an independent oracle from OPAC/AERONET-derived synthetic truth and, for field scenes, column-integrated AERONET Version 3 Level 2 products or collocated vertical in-situ particle measurements. When Gq is positive, reweight the existing posterior samples with p(s|x,y0) convolved with the calibrated discrepancy distribution; when Gq is non-positive, retain the y0 posterior for that product and report s as redundant or bias-dominated. The output is a height-by-product alpha1064 value map plus paired baseline and augmented products, so usefulness may concentrate in coarse-mode products for mixed smoke-dust or marine layers while remaining negligible in weak-signal or spectrally redundant regimes. Because beta1064 is present in y0 in both arms and correlated noise is conditionally removed, any validated arm difference is attributable to the direct alpha1064 constraint under the stated covariance and model-discrepancy assumptions.",
+      "outcome": "applied",
+      "delta_summary": "Repairs T1/T2's structural finding by replacing the marginal held-out likelihood with the joint-covariance conditional likelihood and separating stochastic noise from systematic discrepancy."
+    },
+    {
+      "scope": "coherence",
+      "op": "replace",
+      "field": "core_mechanism_steps",
+      "value": "1. From molecular/combined raw counts, overlap/filter calibrations, and repeated clear-air profiles, estimate the joint covariance blocks R00, R0s, Rs0, and Rss as functions of the instrument's native range bin and observed count level; separately output slow calibration-state residuals after subtracting conditional within-repeat noise.\n2. Build one forward library with miepython for spherical aerosol and the existing GRASP/T-matrix kernels for nonspherical sensitivity, using OPAC components and AERONET Version 3 Level 2 size distributions; output F0(x), Fs(x), and matched-state cross-model deviations.\n3. Run the laboratory's existing regularized ensemble or Bayesian sampler on y0 only with identical prior and vertical coupling in every arm and with the anchor's unpinned acceptance-window width, accepted-solution count, and tie policy swept; if the baseline engine's existing posterior-quality diagnostic fails or returns fewer samples than it requires for covariance estimation, emit no Gq and flag the retrieval invalid.\n4. For every valid baseline sample compute mu_s|0(x) and S_s|0 from the joint covariance Schur complement, then output the conditional posterior-predictive alpha1064 distribution.\n5. Construct B_s^2 and the discrepancy distribution without reusing within-repeat random noise, compute Gq for every valid layer and product, and set Gq=0 when vs=0; output a signed alpha1064 expected-risk map.\n6. For positive-Gq products reweight the same samples with the conditional p(s|x,y0) convolved with discrepancy, while for non-positive-Gq products retain the baseline samples; propagate the chosen weights to size, volume, and effective-radius outputs with a provenance flag.\n7. On OPAC/AERONET-derived synthetic scenes, score y0-only, unconditional-alpha1064, and Gq-gated arms against known truth under matched joint noise, cross-talk, and scattering-model mismatch; output RMSE, CRPS or log predictive density, interval coverage, and generalized singular-value diagnostics.\n8. On field scenes, compare column-integrated products or isolated single-layer cases with AERONET Version 3 Level 2, and compare layer-resolved products only where collocated vertical in-situ measurements exist; output a regime map by aerosol class, native altitude bin, and measured alpha1064 SNR.\n9. Repeat steps 3-8 with optional delta355 and delta1064 included in y0 to test whether spectral depolarization makes alpha1064 redundant; output incremental value conditional on the final hardware configuration.",
+      "outcome": "applied",
+      "delta_summary": "Repairs T1's missing cross-covariance dataflow, ambiguous vertical unit, empty/one-sample posterior failures, vs=0 division, and AERONET layer-versus-column estimand mismatch."
+    },
+    {
+      "scope": "coherence",
+      "op": "replace",
+      "field": "core_mechanism_reasoning",
+      "value": "BLOCK 1 — PREMISES ledger:\nP1. Baseline-compatible aerosol states can disagree in conditional predicted alpha1064 when the missing longwave extinction intersects a weak direction of the 3beta+2alpha inverse; the ACDL full text reports longwave sensitivity to coarse particles, but whether 1064 nm is sufficient in this wavelength triplet is untested — falsification target.\nP2. The measured joint covariance and slow calibration-state residuals, after conditional within-repeat noise is removed, represent the instrumental error seen in aerosol layers at matched range, count level, and calibration state — untested — falsification target.\nP3. Matched-state spread between miepython and GRASP/T-matrix predictions conservatively represents particle-model discrepancy; the retrieved dust study reports cross-model disagreement, but irregular-particle families may be missed — untested — falsification target.\nObservation-model premise. Molecular and combined signals are co-registered estimates with correlated shot noise, overlap, filter leakage, and calibration error; sequential revelation therefore uses p(s|x,y0) from the joint covariance Schur complement, and clear-air calibration may still underrepresent aerosol-dependent cross-talk — untested — falsification target.\nESTIMAND. For declared product q and the population of layers or columns in a declared aerosol/SNR regime, the estimand is the change in out-of-sample squared error and proper predictive score caused solely by revealing measured alpha1064 after conditioning on the identical y0 inversion.\nBLOCK 2 — NAIVE-BASELINE AUDIT: the independently runnable naive version always conditions the y0 posterior on measured alpha1064 with the same conditional discrepancy-aware likelihood. Branch (i): it silently assumes every target has positive expected risk reduction, which is false when its covariance with conditional alpha1064 is small or systematic discrepancy dominates; Gq confronts that obstacle by comparing target-specific variance reduction with an independently calibrated squared-bias penalty. Generic Bayesian value-of-information and optimal-design formulas already exist, but this instance couples a post-construction sensor, correlated HSRL channels, vertically indexed products, and aerosol-shape model discrepancy; the claimed method contribution is the matched withheld-channel artifact and conditional product-release rule under that coupled observation model, not the textbook formula alone.\nBLOCK 3 — Design rationale: the diagnostic and release policy form a sequential pipeline because the second has no defensible product partition without the first, while a separate aerosol-mixture decomposition would require new machinery. Generic marginal Fisher information was rejected because it double-counts correlated channel information and cannot distinguish model bias from posterior contraction; an end-to-end neural retriever was rejected because it would confound sensor value with architecture and training data. The design avoids regressing to generic Tikhonov regularization, Raman extinction, or lidar-sun-photometer synergy nodes already present in the lineage.",
+      "outcome": "applied",
+      "delta_summary": "Repairs T1/T4 by stating the conditional observation model and assumptions next to the risk claim, and makes the independently constructed naive baseline fair rather than a strawman."
+    }
+  ],
+  "final_candidate": {
+    "title": "Null-Space-Gated 1064-nm HSRL for Identifiable Aerosol Retrieval",
+    "hook": "A 1064-nm molecular channel is not uniformly useful: it helps only when standard-channel-equivalent aerosol solutions make measurably different alpha1064 predictions. A product-specific risk map can identify those layers before the new channel is allowed to change the reported retrieval.",
+    "hook_shape_rationale": "Shape (a), surprising empirical reveal: the predicted regime split is in held-out product RMSE and proper-score improvement between positive-risk-gain and non-positive-risk-gain layers, rather than an assumed average benefit from one more channel. Shape (c) was viable because the method adds no wavelength or Raman receiver, but was rejected because hardware minimalism is already fixed by the user's instrument and is not the scientific surprise.",
+    "gap_closure": [
+      {
+        "gap": "No retrieved frontier work reports the conditional, target-specific information contributed by one held-out lidar channel relative to the exact same data vector, forward model, prior, and inversion code, so algorithmic regularization gains and sensor gains remain experimentally confounded — stakes: an apparent accuracy improvement can be credited to new hardware even when it comes from a changed prior or wavelength basis, undermining both instrument design and published conclusions.",
+        "main_pattern": "controlled_diagnostic_design",
+        "sub_pattern": "C02 (Design a Confound-Isolating Diagnostic)",
+        "companion_pattern": null,
+        "how_closed": "Closed by a matched posterior-null-space challenge that holds y0, the forward model, the prior, and the inversion fixed while alpha1064 alone is withheld and then revealed; corpus support is thin in aerosol lidar, so the structurally closest exemplars are controlled modality-withholding diagnostics from other domains."
+      },
+      {
+        "gap": "All closest frontier leaves assume that every available optical coefficient should be assimilated once calibrated; none tests whether a low-SNR or biased coefficient must be trusted for a given layer at all — stakes: unconditional assimilation can narrow posterior intervals while increasing real retrieval bias, especially aloft where the 1064 nm molecular signal is weak.",
+        "main_pattern": "heterogeneous_decomposition",
+        "sub_pattern": "C04 (Decompose for Differentiated Treatment)",
+        "companion_pattern": null,
+        "how_closed": "Closed by decomposing product-layer cases according to a downstream-risk gain that includes both alpha1064 variance reduction and bias penalty, then publishing the augmented posterior only where the gain is positive; corpus support is thin in lidar because C04 exemplars concern differentiated compression, so the required error decomposition is carried over rather than the surface application."
+      }
+    ],
+    "core_mechanism": "For each altitude product q_z, define the baseline observation y0 = [beta355, beta532, beta1064, alpha355, alpha532, delta532], with optional delta355 and delta1064 added only in a secondary ablation, and define the held-out observation s = alpha1064 from the 1064-nm molecular/combined separation. Estimate the full joint measurement covariance R in blocks R00, R0s, Rs0, and Rss from raw-count and calibration repeats, because s and y0 share shot noise, overlap correction, filter leakage, and calibration state. Run one physically constrained Bayesian or ensemble regularized inversion on y0 only, using the same scattering kernels, priors, and native vertical coupling in every arm, to obtain x from p(x|y0); x contains fine/coarse size-distribution parameters plus refractive-index and shape nuisance variables, and q_z(x) is one declared layer or column product. For every baseline-posterior sample compute the conditional alpha1064 prediction mu_s|0(x) = Fs(x) + Rs0 R00^-1 [y0 - F0(x)] and conditional random-error variance S_s|0 = Rss - Rs0 R00^-1 R0s, which together define p(s|x,y0) without double-counting information already present in y0. Estimate B_s^2 as the second moment of systematic discrepancy after removing the conditional within-repeat noise S_s|0: combine slow calibration-state residuals with matched-state deviations across the named miepython spherical and GRASP/T-matrix nonspherical kernels, and retain their empirical convolution as the discrepancy distribution used by the likelihood. From the baseline ensemble compute Vq = Var(q_z|y0), cqs = Cov(q_z,mu_s|0|y0), vs = Var(mu_s|0|y0) + S_s|0, and Kq = cqs/vs; under the stated local ensemble-Gaussian approximation define Gq = cqs^2/vs - Kq^2 B_s^2, with Gq defined as zero when vs is zero because s is then deterministic given y0. This creates matched controlled instances with identical y0 machinery and an independent oracle from OPAC/AERONET-derived synthetic truth and, for field scenes, column-integrated AERONET Version 3 Level 2 products or collocated vertical in-situ particle measurements. When Gq is positive, reweight the existing posterior samples with p(s|x,y0) convolved with the calibrated discrepancy distribution; when Gq is non-positive, retain the y0 posterior for that product and report s as redundant or bias-dominated. The output is a height-by-product alpha1064 value map plus paired baseline and augmented products, so usefulness may concentrate in coarse-mode products for mixed smoke-dust or marine layers while remaining negligible in weak-signal or spectrally redundant regimes. Because beta1064 is present in y0 in both arms and correlated noise is conditionally removed, any validated arm difference is attributable to the direct alpha1064 constraint under the stated covariance and model-discrepancy assumptions.",
+    "core_mechanism_reasoning": "BLOCK 1 — PREMISES ledger:\nP1. Baseline-compatible aerosol states can disagree in conditional predicted alpha1064 when the missing longwave extinction intersects a weak direction of the 3beta+2alpha inverse; the ACDL full text reports longwave sensitivity to coarse particles, but whether 1064 nm is sufficient in this wavelength triplet is untested — falsification target.\nP2. The measured joint covariance and slow calibration-state residuals, after conditional within-repeat noise is removed, represent the instrumental error seen in aerosol layers at matched range, count level, and calibration state — untested — falsification target.\nP3. Matched-state spread between miepython and GRASP/T-matrix predictions conservatively represents particle-model discrepancy; the retrieved dust study reports cross-model disagreement, but irregular-particle families may be missed — untested — falsification target.\nObservation-model premise. Molecular and combined signals are co-registered estimates with correlated shot noise, overlap, filter leakage, and calibration error; sequential revelation therefore uses p(s|x,y0) from the joint covariance Schur complement, and clear-air calibration may still underrepresent aerosol-dependent cross-talk — untested — falsification target.\nESTIMAND. For declared product q and the population of layers or columns in a declared aerosol/SNR regime, the estimand is the change in out-of-sample squared error and proper predictive score caused solely by revealing measured alpha1064 after conditioning on the identical y0 inversion.\nBLOCK 2 — NAIVE-BASELINE AUDIT: the independently runnable naive version always conditions the y0 posterior on measured alpha1064 with the same conditional discrepancy-aware likelihood. Branch (i): it silently assumes every target has positive expected risk reduction, which is false when its covariance with conditional alpha1064 is small or systematic discrepancy dominates; Gq confronts that obstacle by comparing target-specific variance reduction with an independently calibrated squared-bias penalty. Generic Bayesian value-of-information and optimal-design formulas already exist, but this instance couples a post-construction sensor, correlated HSRL channels, vertically indexed products, and aerosol-shape model discrepancy; the claimed method contribution is the matched withheld-channel artifact and conditional product-release rule under that coupled observation model, not the textbook formula alone.\nBLOCK 3 — Design rationale: the diagnostic and release policy form a sequential pipeline because the second has no defensible product partition without the first, while a separate aerosol-mixture decomposition would require new machinery. Generic marginal Fisher information was rejected because it double-counts correlated channel information and cannot distinguish model bias from posterior contraction; an end-to-end neural retriever was rejected because it would confound sensor value with architecture and training data. The design avoids regressing to generic Tikhonov regularization, Raman extinction, or lidar-sun-photometer synergy nodes already present in the lineage.",
+    "core_mechanism_steps": "1. From molecular/combined raw counts, overlap/filter calibrations, and repeated clear-air profiles, estimate the joint covariance blocks R00, R0s, Rs0, and Rss as functions of the instrument's native range bin and observed count level; separately output slow calibration-state residuals after subtracting conditional within-repeat noise.\n2. Build one forward library with miepython for spherical aerosol and the existing GRASP/T-matrix kernels for nonspherical sensitivity, using OPAC components and AERONET Version 3 Level 2 size distributions; output F0(x), Fs(x), and matched-state cross-model deviations.\n3. Run the laboratory's existing regularized ensemble or Bayesian sampler on y0 only with identical prior and vertical coupling in every arm and with the anchor's unpinned acceptance-window width, accepted-solution count, and tie policy swept; if the baseline engine's existing posterior-quality diagnostic fails or returns fewer samples than it requires for covariance estimation, emit no Gq and flag the retrieval invalid.\n4. For every valid baseline sample compute mu_s|0(x) and S_s|0 from the joint covariance Schur complement, then output the conditional posterior-predictive alpha1064 distribution.\n5. Construct B_s^2 and the discrepancy distribution without reusing within-repeat random noise, compute Gq for every valid layer and product, and set Gq=0 when vs=0; output a signed alpha1064 expected-risk map.\n6. For positive-Gq products reweight the same samples with the conditional p(s|x,y0) convolved with discrepancy, while for non-positive-Gq products retain the baseline samples; propagate the chosen weights to size, volume, and effective-radius outputs with a provenance flag.\n7. On OPAC/AERONET-derived synthetic scenes, score y0-only, unconditional-alpha1064, and Gq-gated arms against known truth under matched joint noise, cross-talk, and scattering-model mismatch; output RMSE, CRPS or log predictive density, interval coverage, and generalized singular-value diagnostics.\n8. On field scenes, compare column-integrated products or isolated single-layer cases with AERONET Version 3 Level 2, and compare layer-resolved products only where collocated vertical in-situ measurements exist; output a regime map by aerosol class, native altitude bin, and measured alpha1064 SNR.\n9. Repeat steps 3-8 with optional delta355 and delta1064 included in y0 to test whether spectral depolarization makes alpha1064 redundant; output incremental value conditional on the final hardware configuration.",
+    "falsification_prediction": "The minimal experiment uses OPAC/AERONET-derived unimodal and mixed fine-coarse scenes passed through the measured HSRL noise/cross-talk model, followed by held-out field profiles with AERONET Version 3 Level 2 or collocated in-situ products: run identical y0-only, unconditional-alpha1064, and Gq-gated inversions and compare coarse-mode-volume/effective-radius RMSE, CRPS or log predictive density, and interval coverage. If the mechanism is correct, positive-Gq layers improve the downstream product errors and proper scores relative to y0 while non-positive-Gq layers show no reliable gain, and gating avoids the coverage loss that unconditional assimilation produces under injected calibration or particle-model bias. The single load-bearing variable is Gq; as a negative control, permute Gq assignments across layers while leaving y0 and alpha1064 unchanged, which should erase the stratified downstream RMSE/proper-score advantage, and replace measured alpha1064 by its y0 posterior-predictive mean, which should return downstream performance to the y0 baseline. The idea is falsified if Gq does not rank realized product improvement on synthetic truth and independent field validation, if the permuted gate performs equally well, or if posterior intervals narrow without maintaining empirical coverage.",
+    "compute_budget": "Approximately 8 GPU-days on an 80GB-class GPU for forward-emulator fitting, posterior ensembles, and the full synthetic/field ablation campaign; $0 paid-API cost. CPU-only execution is possible with precomputed Mie/T-matrix lookup tables but will take longer.",
+    "differentiation_from_lit": [
+      {
+        "paper_id": "semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+        "delta": "That work jointly assimilates 532/1064/1572 nm 3beta+3alpha and attributes coarse sensitivity to 1572 nm, whereas this candidate withholds alpha1064 against the exact classical 355/532/1064 3beta+2alpha baseline, estimates its target-specific bias-adjusted risk contribution, and conditionally releases the augmented product."
+      },
+      {
+        "paper_id": "semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d",
+        "delta": "That abstract-level study analyzes a 3beta+2alpha+3delta spheroid table, whereas this candidate constructs a measured-alpha1064 posterior challenge and tests whether it separates baseline-equivalent states after channel covariance and model discrepancy are included."
+      },
+      {
+        "paper_id": "semanticscholar:4da7612bdd6f94e88cd0dced93dbf12e730994b0",
+        "delta": "That work compares dust scattering models and observes retrieval disagreement, whereas this candidate converts cross-model spread into an explicit squared-bias penalty that can reverse the decision to assimilate alpha1064 for a particular product and layer."
+      },
+      {
+        "paper_id": "openalex:W4412463310",
+        "delta": "That abstract-level Bayesian work quantifies posterior uncertainty from lidar data, whereas this candidate measures the counterfactual change caused by one held-out physical channel under an otherwise identical posterior and validates that change against downstream truth."
+      }
+    ],
+    "almost_prior_paper_id": "semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+    "what_step_was_missed": "The ACDL study would have needed to retain the classical 355/532/1064 3beta+2alpha vector as an identical control, predict held-out alpha1064 from its baseline-equivalent solution ensemble, and subtract a calibrated alpha1064 bias penalty from target-specific variance reduction before deciding whether to publish the augmented product.",
+    "signature_terms": [
+      "alpha1064 conditional channel value",
+      "HSRL posterior null-space challenge",
+      "bias-aware aerosol information gain",
+      "3beta 2alpha channel ablation",
+      "coarse-mode retrieval risk gating"
+    ],
+    "alias_terms": [
+      "Raman extinction independent constraint",
+      "lidar photometer optimal estimation synergy",
+      "goal-oriented experimental design",
+      "Fisher information sensor selection",
+      "preposterior value of information",
+      "sensor ablation conditional utility"
+    ],
+    "composition_note": ""
+  },
+  "falsification_rewritten": false
+}

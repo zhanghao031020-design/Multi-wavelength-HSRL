@@ -1,0 +1,1447 @@
+[
+ {
+  "title": "AttentionScore: A Target-Specific, Bias-Aware Scoring Function for Structure-Based Virtual Screening: A Case Study on METTL3",
+  "title_norm": "attentionscore a target specific bias aware scoring function for structure based",
+  "abstract": "Target-specific scoring functions offer a promising route to improve structure-based virtual screening beyond generic, bias-prone scoring schemes. Here, we introduce AttentionScore, a deep learning-based scoring function for METTL3 that integrates ligand-only and protein-ligand interaction information within a single end-to-end architecture. AttentionScore combines multihead attention-based encoders, joint autoencoder-style latent representations, and a multiscale fusion module that couples PLEC interaction fingerprints with ligand fingerprints (Avalon/ECFP4), enabling the model to exploit both interaction patterns and ligand chemotypes. To obtain a bias-aware evaluation, we construct a similarity-constrained (SC) split using ECFP4 Tanimoto clustering (τ = 0.50), define a harder extrapolative test set (Set 2) containing only molecules with Tc ≤ 0.50 to all training compounds, and systematically compare against scaffold-based and random splits. Cross-set similarity diagnostics with ECFP4 and PLEC fingerprints, together with threshold-sensitivity analyses, confirm that the SC protocol minimizes analogue leakage relative to conventional splits. On the SC test set (Set 1), AttentionScore (PLEC + Avalon) achieves PR-AUC = 0.9609, Precision = 0.9698, Recall = 0.7277, F1 = 0.8057, and MCC = 0.7388, and it maintains strong performance on the stricter Set 2 while consistently outperforming generic scoring functions and machine-learning baselines under matched conditions. Statistical analysis using paired Wilcoxon tests, bootstrap confidence intervals, and effect sizes supports that these gains are robust rather than split-specific artifacts. All data, code, pretrained models, and a Streamlit-based graphical interface for nonexpert use are publicly available, providing a transparent and accessible framework for bias-aware, target-specific virtual screening.",
+  "tldr": "AttentionScore, a deep learning-based scoring function for METTL3 that integrates ligand-only and protein-ligand interaction information within a single end-to-end architecture, is introduced, providing a transparent and accessible framework for bias-aware, target-specific virtual screening.",
+  "year": 2025,
+  "venue": "Journal of Chemical Information and Modeling",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Muhammad Junaid",
+   "Muhammad Zeeshan",
+   "Wenjin Li"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "25b129322fb58b4f3ac65726a771f8b0bfaba3e3",
+  "paper_id": "dblp:journals/jcisd/JunaidZL26",
+  "doi": "10.1021/acs.jcim.5c02142",
+  "arxiv_id": "",
+  "dblp_key": "journals/jcisd/JunaidZL26",
+  "paper_url": "https://www.semanticscholar.org/paper/25b129322fb58b4f3ac65726a771f8b0bfaba3e3",
+  "published_iso": "2025-12-23",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "BSM-DND: Bias and Sensitivity-Aware Multilingual Deepfake News Detection Using Bloom Filters and Recurrent Feature Elimination",
+  "title_norm": "bsm dnd bias and sensitivity aware multilingual deepfake news detection using bl",
+  "abstract": "The rapid spread of deepfake news across digital media platforms poses a growing threat to societal trust, public safety, and global security. With the increasing realism of AI-generated content, distinguishing between authentic and fabricated information has become increasingly challenging, especially in low-resource and multilingual content. In this work, we propose a novel bias and sensitivity-aware multilingual deepfake news detection framework, BSM-DND, which classifies news articles into three categories: Authentic (A), Fake but Not Dangerous (FND), and Fake and Dangerous (FD). Our approach incorporates language-specific preprocessing to extract features related to sensitive keywords, sentiment polarity, and structural complexity. To enhance efficiency in large-scale detection, the Bloom filter technique has been applied for rapid parallel keyword matching. By leveraging Support Vector Machines (SVMs), Random Forest (RF), and recursive feature elimination, we have optimized classification performance across multiple languages. Experimental results on English, Italian, and Bengali datasets demonstrate that our method has achieved high detection accuracy, with the most significant improvements observed for English language content, while also yielding substantial gains in the other two languages. In addition, the BSM-DND framework is scalable in low-resource environments, adaptable to multilingual scenarios with minimal overhead, and effective in quantifying the potential societal impact of deepfake news.",
+  "tldr": "A novel bias and sensitivity-aware multilingual deepfake news detection framework, BSM-DND, which classifies news articles into three categories: Authentic (A), Fake but Not Dangerous (FND), and Fake and Dangerous (FD).",
+  "year": 2025,
+  "venue": "IEEE Access",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Mohammed Alnaeem",
+   "M. M. Hafizur Rahman",
+   "Anuradha Banerjee",
+   "Abu Sufian"
+  ],
+  "citations": 2,
+  "source": "semanticscholar",
+  "source_id": "026fe2b1af864e971f85709269cf0397e9f7d4a1",
+  "paper_id": "dblp:journals/access/AlNaeemRBS25",
+  "doi": "10.1109/ACCESS.2025.3609831",
+  "arxiv_id": "",
+  "dblp_key": "journals/access/AlNaeemRBS25",
+  "paper_url": "https://doi.org/10.1109/access.2025.3609831",
+  "published_iso": null,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "DGPE: A Dual-Stream Geometric-Aware Positional Encoding for Transformer-Based Object Detection",
+  "title_norm": "dgpe a dual stream geometric aware positional encoding for transformer based obj",
+  "abstract": "Accurately modeling complex spatial relationships is a pivotal challenge for Transformer-based object detectors, as existing models often rely on static positional encodings that fail to capture dynamic, real-world scene layouts. To address this issue, this work proposes a novel Dual-stream Geometric-aware Positional Encoding (DGPE) method. The proposed method innovatively designs two parallel streams to decouple and synergistically learn the explicit geometric priors and implicit contextual associations. This fused information is then projected onto a lightweight network to generate a content-aware dynamic attention bias, which actively guides the self-attention mechanism. Experiments demonstrate that DGPE improves the Average Precision (AP) of a strong baseline model by 1.4% on the challenging MS COCO benchmark without any additional inference cost. Furthermore, the method exhibited excellent generalization in applications such as industrial defect detection and remote sensing analysis, achieving a significant 16.4% AP gain on the NWPU VHR-10 dataset. This work provides a novel and efficient pathway for enhancing the spatial reasoning capabilities of object detectors, with proven generalization to industrial and remote sensing applications. Our code and pre-trained models are publicly available at: https://github.com/Merrrci/DGPE",
+  "tldr": "A novel Dual-stream Geometric-aware Positional Encoding (DGPE) method for enhancing the spatial reasoning capabilities of object detectors, with proven generalization to industrial and remote sensing applications.",
+  "year": 2025,
+  "venue": "IEEE Access",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Han-Cheng Hsiang",
+   "Zunliang Yan",
+   "Yong Liu"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "ae92b77f79b2a770ed02eba05da2f08b632f4090",
+  "paper_id": "dblp:journals/access/HsiangYL25",
+  "doi": "10.1109/ACCESS.2025.3640410",
+  "arxiv_id": "",
+  "dblp_key": "journals/access/HsiangYL25",
+  "paper_url": "https://doi.org/10.1109/access.2025.3640410",
+  "published_iso": null,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Federated N-Gram-BERT Framework for Context-Aware Next Word Prediction and Sentence Completion in Privacy-Preserving Intelligent NLP Systems",
+  "title_norm": "federated n gram bert framework for context aware next word prediction and sente",
+  "abstract": "The ability to complete sentences and guess words is an essential component of NLP. Virtual assistants and advanced technology that dictate text to humans both gain from them. Because of their ambiguity, reliance on long-term events, and lack of information, humans are currently unable to complete these jobs. Common systems use RNNs and transformer topologies; however, these models may struggle to understand and identify uncommon words. Such limitations may hinder their productivity and make it more difficult for them to put their knowledge into practice. To overcome these challenges, this work employs federated learning for word guessing and N-gram modelling. To identify linguistic trends that manifest in many locations, the federated N-grams approach makes use of a large number of computers. Both bias and missing data can be reduced in this way. The Penn Treebank and AS WIKI-text are two of the basic datasets that we use to train and evaluate our model. Using optimisation techniques, we can understand the situation, handle unusual words, and account for bias in our guesses. The results of this study show that Fed-based learning has the potential to revolutionise language modelling by removing control mechanisms from AI while simultaneously protecting users' personal information. With the use of the N-grams method, predictions regarding the next word could be more precise and contextually aware.",
+  "tldr": "",
+  "year": 2025,
+  "venue": "International Conference on Computing, Communication and Automation",
+  "publication_types": [
+   "Conference"
+  ],
+  "authors": [
+   "M. Kathiravan",
+   "P. S",
+   "A. Jegatheesan"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "06d9d56fb6ee5cdfb2f2b7c1034373a9c2daf35d",
+  "paper_id": "doi:10.1109/ICCCA66364.2025.11325584",
+  "doi": "10.1109/ICCCA66364.2025.11325584",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/06d9d56fb6ee5cdfb2f2b7c1034373a9c2daf35d",
+  "published_iso": "2025-11-28",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Hierarchical Augmentation and Region-Aware Contrastive Learning for Semi-Supervised Semantic Segmentation of Remote Sensing Images",
+  "title_norm": "hierarchical augmentation and region aware contrastive learning for semi supervi",
+  "abstract": "Semi-supervised semantic segmentation has gained significant attention as a method to reduce the substantial expense associated with pixel-level labeling. The existing methods primarily rely on consistency regularization or self-training. Recent consistency regularization methods augment the input images with weak or strong augmentation (SA) to improve the performance. However, such simple augmentations are not sufficient to simulate the variations in remote sensing images. The self-training methods exclude the noisy pseudo labels by some selection from the unsupervised training process to obtain better performance. The selection may lead to semantic information loss and bias of latent distribution. To solve the above two problems, we propose hierarchical augmentation (HA) and region-aware contrastive (RC) learning, namely HARC, for remote sensing images. The HA strategy simulates three levels of remote sensing image variations, i.e., spatial variations, uniform spectral variations, and uneven spectral variations. It can significantly enhance the model’s capability to handle more intricate variations. The RC learning learns a class-wise feature distribution of all unlabeled samples instead of some screened unlabeled samples. It can eliminate semantic information loss and enhance the model’s resistance to noise from pseudo labels. Our method is evaluated on three public remote sensing datasets, and the experimental results demonstrate its superiority over state-of-the-art (SOTA) semi-supervised methods.",
+  "tldr": "",
+  "year": 2025,
+  "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Yuan Luo",
+   "Bin Sun",
+   "Shutao Li",
+   "Yulong Hu"
+  ],
+  "citations": 14,
+  "source": "semanticscholar",
+  "source_id": "b59a95cb0f26d8a1e577f9c483a0225aec364110",
+  "paper_id": "dblp:journals/tgrs/LuoSLH25",
+  "doi": "10.1109/TGRS.2024.3521586",
+  "arxiv_id": "",
+  "dblp_key": "journals/tgrs/LuoSLH25",
+  "paper_url": "https://www.semanticscholar.org/paper/b59a95cb0f26d8a1e577f9c483a0225aec364110",
+  "published_iso": null,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "DAGR: State-Conditioned Goal Representations via Difference-Aware Goal Cross-Attention",
+  "title_norm": "dagr state conditioned goal representations via difference aware goal cross atte",
+  "abstract": "Goal-conditioned reinforcement learning hinges on how the goal is encoded. Contrastive, metric, temporal-distance, and information-theoretic encoders differ in objective. They still share one trait. None of them sees the current state. Such a state-independent embedding cannot mark which part of the goal still needs action. The policy must then recover that cue by inverting both encoders. We propose DAGR. It refines the static embedding of any late-fusion encoder into a state-conditioned one through multi-scale gated cross-attention. A near-identity gated residual preserves the base representation. Difference-aware Goal Cross-Attention then biases the attention scores using a per-token state-goal discrepancy map. On OGBench, DAGR improves navigation. Our ablations trace the gain to the gated residual, not to the difference bias that names the method. On manipulation and puzzle tasks it matches or falls below the base. DAGR is a structured refinement, not a universal improvement.",
+  "tldr": "DAGR refines the static embedding of any late-fusion encoder into a state-conditioned one through multi-scale gated cross-attention through a near-identity gated residual that preserves the base representation.",
+  "year": 2026,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "Xing Lei",
+   "Wenyan Yang",
+   "Xuetao Zhang",
+   "Donglin Wang"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "bd9856d94a95c4c66c676cd18e3b341f0362227b",
+  "paper_id": "arxiv:2607.13731",
+  "doi": "",
+  "arxiv_id": "2607.13731",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/bd9856d94a95c4c66c676cd18e3b341f0362227b",
+  "published_iso": "2026-07-15",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "RESFL: An Uncertainty-Aware Framework for Responsible Federated Learning by Balancing Privacy, Fairness and Utility in Autonomous Vehicles",
+  "title_norm": "resfl an uncertainty aware framework for responsible federated learning by balan",
+  "abstract": "Federated Learning (FL) has gained prominence in machine learning applications across critical domains by enabling collaborative model training without centralized data aggregation. However, FL frameworks that protect privacy often sacrifice fairness and reliability. Differential privacy can reduce data leakage, but it may also obscure sensitive attributes needed for bias correction, thereby worsening performance gaps across demographic groups. This work studies the privacy-fairness trade-off in FL-based object detection and introduces RESFL, an integrated framework that jointly improves both objectives. RESFL combines adversarial privacy disentanglement with uncertainty-guided fairness-aware aggregation. The adversarial component uses a gradient reversal layer to suppress sensitive attribute information, reducing privacy risks while preserving fairness-relevant structure. The uncertainty-aware aggregation component uses an evidential neural network to adaptively weight client updates, prioritizing contributions with lower fairness disparities and higher confidence. This produces robust and equitable FL model updates. Experiments in high-stakes autonomous vehicle settings show that RESFL achieves high mAP on FACET and CARLA, reduces membership-inference attack success by 37%, reduces the equality-of-opportunity gap by 17% relative to the FedAvg baseline, and maintains stronger adversarial robustness. Although evaluated in autonomous driving, RESFL is domain-agnostic and can be applied to a broad range of application domains beyond this setting.",
+  "tldr": "This work studies the privacy-fairness trade-off in FL-based object detection and introduces RESFL, an integrated framework that jointly improves both objectives, and combines adversarial privacy disentanglement with uncertainty-guided fairness-aware aggregation.",
+  "year": 2025,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Dawood Wasif",
+   "Terrence J. Moore",
+   "Jin-Hee Cho"
+  ],
+  "citations": 4,
+  "source": "semanticscholar",
+  "source_id": "41cde8e1424488a1341c6f629b481c3623cdb64f",
+  "paper_id": "dblp:journals/corr/abs-2503-16251",
+  "doi": "10.48550/arXiv.2503.16251",
+  "arxiv_id": "2503.16251",
+  "dblp_key": "journals/corr/abs-2503-16251",
+  "paper_url": "https://www.semanticscholar.org/paper/41cde8e1424488a1341c6f629b481c3623cdb64f",
+  "published_iso": "2025-03-20",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Fairness-Aware Graph Neural Networks for ICU Length of Stay Prediction in IoT-Enabled Environments",
+  "title_norm": "fairness aware graph neural networks for icu length of stay prediction in iot en",
+  "abstract": "This study introduces a novel end-to-end framework designed to optimize patient outcomes and operational efficiency in intensive care units (ICUs) through fairness-aware and accurate length of stay (LOS) predictions within an IoT-enabled environment. Motivated by the concept of “fairness through unawareness,” our proposed framework employs a demographic feature exclusion strategy, preventing access to potentially discriminatory information, and thus enforcing an inductive bias that redirects learning toward non-discriminatory pattern dependencies. To address the loss of static information, we introduce a custom graph neural network that dynamically reconstructs patient relationships over time, adapting from static demographics to evolving inter-patient correlations via multi-modal embeddings (e.g., medications, procedures, vitals, conditions) and learned feature-driven edge formation. We evaluate our approach on MIMIC-IV across diverse time-series formats and demonstrate its superiority over top performing LOS prediction methods, showcasing notable performance improvements while maintaining comparable computational complexity. Additionally, we present a performance analysis highlighting our approach’s computational and predictive scalability across different graph sizes at inference, while underscoring its intrinsic ability to improve performance when deprived of demographic features by dynamically readjusting its expressive power, unlike all evaluated methodologies in this study. Finally, we present a comparative study against the literature’s top-performing LOS prediction approaches that highlights our method’s predictive superiority, demonstrating significant performance gains in predicting LOS exceeding 3 and 7 days, with improvements of up to 13.1% AUC and 10.3% ARP, and 14.1% AUC and 42.0% ARP, respectively. The code is available at https://github.com/icsa-hua/mimic_fairness_aware_gnn",
+  "tldr": "This study introduces a novel end-to-end framework designed to optimize patient outcomes and operational efficiency in intensive care units (ICUs) through fairness-aware and accurate length of stay (LOS) predictions within an IoT-enabled environment and demonstrates its superiority over top performing LOS prediction methods.",
+  "year": 2025,
+  "venue": "IEEE Access",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Angelos Christos Maroudis",
+   "Konstantina N. Karathanasopoulou",
+   "Charithea Stylianides",
+   "George J. Dimitrakopoulos",
+   "A. Panayides"
+  ],
+  "citations": 5,
+  "source": "semanticscholar",
+  "source_id": "392b7267441c369def05bc59a9115975e76505ba",
+  "paper_id": "dblp:journals/access/MaroudisKSDP25",
+  "doi": "10.1109/ACCESS.2025.3560180",
+  "arxiv_id": "",
+  "dblp_key": "journals/access/MaroudisKSDP25",
+  "paper_url": "https://doi.org/10.1109/access.2025.3560180",
+  "published_iso": null,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Fairness-Aware Classification over Incomplete Data",
+  "title_norm": "fairness aware classification over incomplete data",
+  "abstract": "The missing values widely existed in tabular data hinder the effective analysis of algorithmic fairness. Existing fairness intervention algorithms incorporate constraints or regularizers to reduce discrimination which rely on the complete information. They cannot effectively handle common tabular data with missing values in both sensitive and non-sensitive attributes without imputation. In this paper, we propose a novel Transformer-based fairness-aware prediction model FATE that mitigates the bias introduced by missing values to achieve algorithmic fairness without imputation. FATE consists of two modules, i.e., an incomplete data encoding (IDE) module and a debiased representation learning (DRL) module. IDE designs an incomplete tabular data embedding strategy and a missingness-aware Transformer block to effectively learn the observed data distribution and the missing state information. DRL converts fairness into attention parity when the sensitive attributes are completely missing. It offers a debiased attention mechanism to normalize attention weights in the attention score calculation process. We theoretically prove that, the differences in attention scores can represent the demographic disparities among sensitive groups which in FATE are bounded by a constant, substantially minimizing the group discrimination. Extensive experiments on three public real-world datasets demonstrate that, FATE, with the competitive fairness, yields more than 22% accuracy gain, compared to the state of the arts.",
+  "tldr": "A novel Transformer-based fairness-aware prediction model FATE that mitigates the bias introduced by missing values to achieve algorithmic fairness without imputation is proposed and theoretically proves that, the differences in attention scores can represent the demographic disparities among sensitive groups which in FATE are bounded by a constant, substantially minimizing the group discrimination.",
+  "year": 2025,
+  "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+  "publication_types": [
+   "Book",
+   "JournalArticle",
+   "Conference"
+  ],
+  "authors": [
+   "Xiaoye Miao",
+   "Lei Qiang",
+   "Guilin Huang",
+   "Yangyang Wu",
+   "Jianwei Yin"
+  ],
+  "citations": 2,
+  "source": "semanticscholar",
+  "source_id": "b3b1694f5ef4b36088c569d0d119457b20d540c7",
+  "paper_id": "dblp:conf/sigir/MiaoQHWY25",
+  "doi": "10.1145/3726302.3729975",
+  "arxiv_id": "",
+  "dblp_key": "conf/sigir/MiaoQHWY25",
+  "paper_url": "https://dl.acm.org/doi/pdf/10.1145/3726302.3729975",
+  "published_iso": "2025-07-13",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Scenario-Aware Framework for DL-Based CSI Feedback With Unified Training, Monitoring, and Updating",
+  "title_norm": "scenario aware framework for dl based csi feedback with unified training monitor",
+  "abstract": "The deep-learning-based (DL-based) channel state information (CSI) feedback faces significant challenges in open-world wireless communication systems, where CSI data are characterized by multiscenario diversity and high dynamics. These properties introduce distribution bias and distribution shift issues: the former leads to overfitting during model training, while the latter causes model degradation during deployment and catastrophic forgetting during updates. To address these challenges across the artificial intelligence (AI) lifecycle, this work proposes a unified scenarios-aware CSI feedback framework that operates throughout the training, monitoring, and updating phases. It includes: bias-resilient model training, which introduces CSI scenario awareness to enhance CSI reconstruction while mitigating overfitting; learnable-free out-of-distribution (OOD) detection for model monitoring, which identifies distribution shifts and enables efficient updates via in-distribution (ID) samples filtering; and forgetting-resistant model updating via a hybrid domain adaptation (HDA) strategy, which retains knowledge of known scenarios while improving CSI reconstruction in unseen scenarios. Extensive experiments demonstrate the superiority of the scenario-aware CSI feedback framework: it achieves up to 4.65 db normalized mean squared error (NMSE) improvement over its prototype in random bias setups dataset, enables responsive OOD detection using both Softmax and energy-based confidence functions with an average gain of 1 dB after updates on filtering ID samples, and facilitate adaptation to unseen scenarios (up to 0.30 similarity improvement) while preserving known knowledge (above 97.6% scenario-aware accuracy) even under significant scenario shifts.",
+  "tldr": "",
+  "year": 2025,
+  "venue": "IEEE Internet of Things Journal",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Haozhen Li",
+   "Xinyu Gu",
+   "Zhilin Du",
+   "Jiahui Chen",
+   "Zhenyu Liu",
+   "Lin Zhang"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "d7efd260340db6eee00352d96f2f413ba852c383",
+  "paper_id": "dblp:journals/iotj/LiGDCLZ25",
+  "doi": "10.1109/JIOT.2025.3585120",
+  "arxiv_id": "",
+  "dblp_key": "journals/iotj/LiGDCLZ25",
+  "paper_url": "https://www.semanticscholar.org/paper/d7efd260340db6eee00352d96f2f413ba852c383",
+  "published_iso": "2025-09-15",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "SalientFusion: Context-Aware Compositional Zero-Shot Food Recognition",
+  "title_norm": "salientfusion context aware compositional zero shot food recognition",
+  "abstract": "Food recognition has gained significant attention, but the rapid emergence of new dishes requires methods for recognizing unseen food categories, motivating Zero-Shot Food Learning (ZSFL). We propose the task of Compositional Zero-Shot Food Recognition (CZSFR), where cuisines and ingredients naturally align with attributes and objects in Compositional Zero-Shot learning (CZSL). However, CZSFR faces three challenges: (1) Redundant background information distracts models from learning meaningful food features, (2) Role confusion between staple and side dishes leads to misclassification, and (3) Semantic bias in a single attribute can lead to confusion of understanding. Therefore, we propose SalientFusion, a context-aware CZSFR method with two components: SalientFormer, which removes background redundancy and uses depth features to resolve role confusion; DebiasAT, which reduces the semantic bias by aligning prompts with visual features. Using our proposed benchmarks, CZSFood-90 and CZSFood-164, we show that SalientFusion achieves state-of-the-art results on these benchmarks and the most popular general datasets for the general CZSL. The code is avaliable at https://github.com/Jiajun-RUC/SalientFusion.",
+  "tldr": "SalientFusion is proposed, a context-aware CZSFR method with two components: SalientFormer, which removes background redundancy and uses depth features to resolve role confusion; DebiasAT, which reduces the semantic bias by aligning prompts with visual features.",
+  "year": 2025,
+  "venue": "International Conference on Artificial Neural Networks",
+  "publication_types": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "authors": [
+   "Jiajun Song",
+   "Xiaoou Liu"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "727749cc71c8e52108355bfebfe270e663f4d71f",
+  "paper_id": "dblp:conf/icann/SongL25",
+  "doi": "10.1007/978-3-032-04546-1_20",
+  "arxiv_id": "2509.03873",
+  "dblp_key": "conf/icann/SongL25",
+  "paper_url": "https://www.semanticscholar.org/paper/727749cc71c8e52108355bfebfe270e663f4d71f",
+  "published_iso": "2025-09-04",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Context-Aware Information Transfer via Digital Semantic Communication in UAV-Based Networks",
+  "title_norm": "context aware information transfer via digital semantic communication in uav bas",
+  "abstract": "In smart cities, bandwidth-constrained Unmanned Aerial Vehicles (UAVs) often fail to relay mission-critical data in time, compromising real-time decision-making. This highlights the need for faster and more efficient transmission of only the most relevant information. To address this, we propose DSC-UAV model, leveraging a context-adaptive Digital Semantic Communication (DSC) framework. This model redefines aerial data transmission through three core components: prompt-aware encoding, dynamic UAV-enabled relaying, and user mobility-optimized reinforcement learning. Ground users transmit context-driven visual content. Images are encoded via Vision Transformer combined with a prompt-text encoder to generate semantic features based on the desired context (generic or object-specific). These features are then quantized and transmitted over a UAV network that dynamically relays the data. Joint trajectory and resource allocation are optimized using Truncated Quantile Critic (TQC)-aided reinforcement learning technique, which offers greater stability and precision over standard SAC and TD3 due to its resistance to overestimation bias. Simulations demonstrate significant performance improvement, up to 22% gain in semantic-structural similarity and 14% reduction in Age of Information (AoI) compared to digital and prior UAV-semantic communication baselines. By integrating mobility control with context-driven visual abstraction, DSC-UAV advances resilient, information-centric surveillance for next-generation UAV networks in bandwidth-constrained environments.",
+  "tldr": "By integrating mobility control with context-driven visual abstraction, DSC-UAV advances resilient, information-centric surveillance for next-generation UAV networks in bandwidth-constrained environments.",
+  "year": 2026,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Joshi Poorvi",
+   "Gurusamy Mohan"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "c25a7662decc2c06ac20e41d01ea84ee9c8b0ecf",
+  "paper_id": "dblp:journals/corr/abs-2601-01430",
+  "doi": "10.48550/arXiv.2601.01430",
+  "arxiv_id": "2601.01430",
+  "dblp_key": "journals/corr/abs-2601-01430",
+  "paper_url": "https://www.semanticscholar.org/paper/c25a7662decc2c06ac20e41d01ea84ee9c8b0ecf",
+  "published_iso": "2026-01-04",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "FAST: Topology-Aware Frequency-Domain Distribution Matching for Coreset Selection",
+  "title_norm": "fast topology aware frequency domain distribution matching for coreset selection",
+  "abstract": "Coreset selection compresses large datasets into compact, representative subsets, reducing the energy and computational burden of training deep neural networks. Existing methods are either: (i) DNN-based, which are tied to model-specific parameters and introduce architectural bias; or (ii) DNN-free, which rely on heuristics lacking theoretical guarantees. Neither approach explicitly constrains distributional equivalence, largely because continuous distribution matching is considered inapplicable to discrete sampling. Moreover, prevalent metrics (e.g., MSE, KL, CE, MMD) cannot accurately capture higher-order moment discrepancies, leading to suboptimal coresets. In this work, we propose FAST, the first DNN-free distribution-matching coreset selection framework that formulates the coreset selection task as a graph-constrained optimization problem grounded in spectral graph theory and employs the Characteristic Function Distance (CFD) to capture full distributional information in the frequency domain. We further discover that naive CFD suffers from a\"vanishing phase gradient\"issue in medium and high-frequency regions; to address this, we introduce an Attenuated Phase-Decoupled CFD. Furthermore, for better convergence, we design a Progressive Discrepancy-Aware Sampling strategy that progressively schedules frequency selection from low to high, preserving global structure before refining local details and enabling accurate matching with fewer frequencies while avoiding overfitting. Extensive experiments demonstrate that FAST significantly outperforms state-of-the-art coreset selection methods across all evaluated benchmarks, achieving an average accuracy gain of 9.12%. Compared to other baseline coreset methods, it reduces power consumption by 96.57% and achieves a 2.2x average speedup, underscoring its high performance and energy efficiency.",
+  "tldr": "FAST is proposed, the first DNN-free distribution-matching coreset selection framework that formulates the coreset selection task as a graph-constrained optimization problem grounded in spectral graph theory and employs the Characteristic Function Distance (CFD) to capture full distributional information in the frequency domain.",
+  "year": 2025,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Jin Cui",
+   "Boran Zhao",
+   "Jiajun Xu",
+   "Jiaqi Guo",
+   "Shuo Guan",
+   "Pengju Ren"
+  ],
+  "citations": 2,
+  "source": "semanticscholar",
+  "source_id": "1f9e21734b85dee255b4f038ea3f87fc1941a4f5",
+  "paper_id": "dblp:journals/corr/abs-2511-19476",
+  "doi": "10.48550/arXiv.2511.19476",
+  "arxiv_id": "2511.19476",
+  "dblp_key": "journals/corr/abs-2511-19476",
+  "paper_url": "https://www.semanticscholar.org/paper/1f9e21734b85dee255b4f038ea3f87fc1941a4f5",
+  "published_iso": "2025-11-22",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Semantic-aware hybrid graph-based extractive summarization for arabic texts",
+  "title_norm": "semantic aware hybrid graph based extractive summarization for arabic texts",
+  "abstract": "The exponential growth of Arabic digital content has intensified the challenge of information overload, highlighting the need for effective Automatic Text Summarization (ATS) techniques. Existing graph-based approaches, such as TextRank and LexRank, demonstrate promising results but face notable limitations in Arabic, including shallow semantic modeling, neglect of sentence relevance, structural bias, and slow convergence. To address these challenges, this work introduces a hybrid graph–feature-based framework with four key innovations: (i) a refined graph construction strategy that integrates semantic features and sentence relevance into edge weights, (ii) a novel ranking algorithm, ST-Rank, that incorporates semantic information, achieves faster convergence through informed initialization, and leverages two new normalization strategies, (iii) a hybrid fusion mechanism that combines graph-based scores with semantic and statistical sentence-level attributes, and (iv) the design of novel feature sets to enhance sentence salience estimation. Extensive experiments on the Essex Arabic Summaries Corpus (EASC) demonstrate that the proposed approach surpasses current state-of-the-art summarization methods, achieving ROUGE-1 and ROUGE-2 F1-scores of 0.705 and 0.651, respectively, with significant gains over baseline and related techniques. Furthermore, ST-Rank exhibits markedly improved computational efficiency, converging up to five times faster than conventional graph-based methods. These results confirm the effectiveness and robustness of the proposed framework in advancing Arabic text summarization.",
+  "tldr": "Results confirm the effectiveness and robustness of the proposed framework in advancing Arabic text summarization, including a novel ranking algorithm, ST-Rank, that incorporates semantic information, achieves faster convergence through informed initialization, and leverages two new normalization strategies.",
+  "year": 2025,
+  "venue": "Journal of King Saud University: Computer and Information Sciences",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Aziz M. Qaroush",
+   "Lama Naser",
+   "M. Mali",
+   "A. Naji"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "20ad43f99cce3908fcc06fe3673b7f54180b1967",
+  "paper_id": "dblp:journals/jksucis/QaroushNMN25",
+  "doi": "10.1007/s44443-025-00359-x",
+  "arxiv_id": "",
+  "dblp_key": "journals/jksucis/QaroushNMN25",
+  "paper_url": "https://link.springer.com/content/pdf/10.1007/s44443-025-00359-x.pdf",
+  "published_iso": "2025-12-01",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Adaptive Beamforming Based Anti-Jamming for Frequency Hopping GNSS Signals: A Beam-Squint-Aware Approach",
+  "title_norm": "adaptive beamforming based anti jamming for frequency hopping gnss signals a bea",
+  "abstract": "Global navigation satellite system (GNSS) receivers are vulnerable to jamming because of extremely weak received signal power. To deal with significant performance degradation in suppressive jamming environments, adaptive beamforming is employed for pattern nulling at all jamming directions of arrival, while retrieving signals of interest (SoIs). Direct-sequence frequency-hopping (DS-FH) signals serve as a potential anti-jamming regime for mission-critical GNSS applications in severely jammed environments. Notably, frequency hopping causes the beam squint effect, changing the beam direction, which results in serious array gain loss across the receive bandwidth. This includes a shallower null depth, lower SoI beamforming gain, and an SoI output phase bias. Most adaptive beamforming algorithms employ a quasi-real-time processing architecture that struggles to effectively cope with the beam squint effect. In this article, we investigate the DS-FH signal in spatial adaptive processing (SAP) and the impact of beam squint on GNSS anti-jamming performance. We then propose a beam-squint-aware adaptive beamforming (BSaaB) framework to alleviate the beam squint effect and improve anti-jamming performance. By utilizing prior information of the FH sequence and introducing two compensation phase shifts of weights and steering vectors, the frequency mismatch in the covariance matrices can be compensated. Simulation results demonstrate the superior anti-jamming performance of the proposed BSaaB framework compared to typical state-of-the-art SAP algorithms in high-speed FH-GNSS.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Yihai Liao",
+   "Sicong Liu",
+   "Lingyu Chen",
+   "Xuemin Hong",
+   "Ao Peng",
+   "Jianghong Shi"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "2cb1bba01d23b08525c78a776c3bd3f2e75fd3ff",
+  "paper_id": "doi:10.1109/TAES.2026.3711049",
+  "doi": "10.1109/TAES.2026.3711049",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/2cb1bba01d23b08525c78a776c3bd3f2e75fd3ff",
+  "published_iso": null,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Leveraging Cross-Modal Information to Reduce Gender Bias in Facial Analysis Systems",
+  "title_norm": "leveraging cross modal information to reduce gender bias in facial analysis syst",
+  "abstract": "Facial analysis systems exhibit well-documented biases, particularly at the intersection of demographic attributes and facial expressions. Common mitigation approaches typically require costly model retraining or impose explicit fairness constraints that may compromise overall performance. We propose a novel cross-modal correction approach that leverages the complementary biases present in specialized models to achieve fairness through awareness. By combining gender predictions from FairFace with emotion predictions from EmoNet through a lightweight correction network, we demonstrate that models can naturally discover and correct bias patterns without explicit fairness objectives. Our method requires no retraining of base models and adds minimal computational overhead. Experiments on FACES and ADFES datasets show substantial improvements in both accuracy and fairness: emotion prediction accuracy increases from 80.7% to 92.9% on unseen test data, while average gender gaps decrease by from 13% to 7.5%. These gains transfer to gender prediction as well, with accuracy improvements of 2% and gap reductions of 6% respectively. This work presents a practical, model-agnostic solution for bias mitigation that can be readily applied to existing deployed systems.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "Conference on Algebraic Informatics",
+  "publication_types": [
+   "Conference"
+  ],
+  "authors": [
+   "Iris Dominguez-Catena",
+   "D. Paternain",
+   "Aranzazu Jurio",
+   "Mikel Galar"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "f8027a5543ec4d9d52a4af0ac48608d392c3d9ab",
+  "paper_id": "doi:10.1109/CAI68641.2026.11536269",
+  "doi": "10.1109/CAI68641.2026.11536269",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/f8027a5543ec4d9d52a4af0ac48608d392c3d9ab",
+  "published_iso": "2026-05-08",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Cost-Aware Diffusion Active Search",
+  "title_norm": "cost aware diffusion active search",
+  "abstract": "Active search for recovering objects of interest through online, adaptive decision making with autonomous agents requires trading off exploration of unknown environments with exploitation of prior observations in the search space. Prior work has proposed information gain and Thompson sampling based myopic, greedy approaches for agents to actively decide query or search locations when the number of targets is unknown. Decision making algorithms in such partially observable environments have also shown that agents capable of lookahead over a finite horizon outperform myopic policies for active search. Unfortunately, lookahead algorithms typically rely on building a computationally expensive search tree that is simulated and updated based on the agent's observations and a model of the environment dynamics. Instead, in this work, we leverage the sequence modeling abilities of diffusion models to sample lookahead action sequences that balance the exploration-exploitation trade-off for active search without building an exhaustive search tree. We identify the optimism bias in prior diffusion based reinforcement learning approaches when applied to the active search setting and propose mitigating solutions for efficient cost-aware decision making with both single and multi-agent teams. Our proposed algorithm outperforms standard baselines in offline reinforcement learning in terms of full recovery rate and is computationally more efficient than tree search in cost-aware active decision making.",
+  "tldr": "This work identifies the optimism bias in prior diffusion based reinforcement learning approaches when applied to the active search setting and proposes mitigating solutions for efficient cost-aware decision making with both single and multi-agent teams.",
+  "year": 2026,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Arundhati Banerjee",
+   "Jeff Schneider"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "175992940de275fc2356cfab9581ea28e2d02762",
+  "paper_id": "dblp:journals/corr/abs-2602-19538",
+  "doi": "10.48550/arXiv.2602.19538",
+  "arxiv_id": "2602.19538",
+  "dblp_key": "journals/corr/abs-2602-19538",
+  "paper_url": "https://www.semanticscholar.org/paper/175992940de275fc2356cfab9581ea28e2d02762",
+  "published_iso": "2026-02-23",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "LA-EDPO: Length-Aware Effect-Enhanced Direct Preference Optimization",
+  "title_norm": "la edpo length aware effect enhanced direct preference optimization",
+  "abstract": "This paper investigates the phenomena of reward hacking and likelihood drift encountered during the alignment of large language models with human preferences. Existing Direct Preference Optimization (DPO) methods suffer from the linear accumulation of implicit rewards relative to sequence length, which biases models toward generating structurally redundant content to achieve inflated scores, thereby inducing reward hacking. Furthermore, influenced by the asymmetry of divergence constraints, models frequently exhibit likelihood drift during the alignment process, resulting in insufficient confidence in high-quality responses. To address these challenges, we propose Length-Aware Effect-Enhanced Direct Preference Optimization (LA-EDPO). Specifically, we introduce a Length-Aware Module which, by introducing an adaptive length regularization mechanism, achieves mathematical decoupling of reward density, shifting the optimization objective from maximizing cumulative rewards to maximizing the marginal information gain per token, thus effectively suppressing redundant generation. Furthermore, we propose an Effect-Enhanced Module that constructs an asymmetric implicit reward paradigm, introducing prior support from the reference model to provide positive gradient momentum. This mitigates the likelihood drift trend while maintaining distribution anchors, thereby driving a more effective alignment optimization. Experimental results on mainstream benchmarks such as Arena-Hard-Auto and AlpacaEval 2.0 demonstrate that LA-EDPO achieves significant improvements in both raw win rate and length-controlled win rate. Without compromising fundamental model capabilities, this method substantially increases the information density and alignment quality of responses, proving its superiority and robustness as a general-purpose preference alignment method.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "2026 9th International Conference on Advanced Algorithms and Control Engineering (ICAACE)",
+  "publication_types": [
+   "Conference"
+  ],
+  "authors": [
+   "Wenhao Zhang"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "d0c22a369ab6e798619562f0b42fb7b9227a6055",
+  "paper_id": "doi:10.1109/ICAACE69793.2026.11508785",
+  "doi": "10.1109/ICAACE69793.2026.11508785",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/d0c22a369ab6e798619562f0b42fb7b9227a6055",
+  "published_iso": "2026-03-20",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Bayesian Orchestration of Multi-LLM Agents for Cost-Aware Sequential Decision-Making",
+  "title_norm": "bayesian orchestration of multi llm agents for cost aware sequential decision ma",
+  "abstract": "Large language models (LLMs) are increasingly deployed as autonomous decision agents in settings with asymmetric error costs: hiring (missed talent vs wasted interviews), medical triage (missed emergencies vs unnecessary escalation), and fraud detection (approved fraud vs declined legitimate payments). The dominant design queries a single LLM for a posterior over states, thresholds\"confidence,\"and acts; we prove this is inadequate for sequential decisions with costs. We propose a Bayesian, cost-aware multi-LLM orchestration framework that treats LLMs as approximate likelihood models rather than classifiers. For each candidate state, we elicit likelihoods via contrastive prompting, aggregate across diverse models with robust statistics, and update beliefs with Bayes rule under explicit priors as new evidence arrives. This enables coherent belief updating, expected-cost action selection, principled information gathering via value of information, and fairness gains via ensemble bias mitigation. In resume screening with costs of 40000 USD per missed hire, 2500 USD per interview, and 150 USD per phone screen, experiments on 1000 resumes using five LLMs (GPT-4o, Claude 4.5 Sonnet, Gemini Pro, Grok, DeepSeek) reduce total cost by 294000 USD (34 percent) versus the best single-LLM baseline and improve demographic parity by 45 percent (max group gap 22 to 5 percentage points). Ablations attribute 51 percent of savings to multi-LLM aggregation, 43 percent to sequential updating, and 20 percent to disagreement-triggered information gathering, consistent with the theoretical benefits of correct probabilistic foundations.",
+  "tldr": "A Bayesian, cost-aware multi-LLM orchestration framework that treats LLMs as approximate likelihood models rather than classifiers is proposed, which enables coherent belief updating, expected-cost action selection, principled information gathering via value of information, and fairness gains via ensemble bias mitigation.",
+  "year": 2026,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Danial Amin"
+  ],
+  "citations": 2,
+  "source": "semanticscholar",
+  "source_id": "76eacc66c15c7d9fb0d63314dfdc2d15945fdb70",
+  "paper_id": "dblp:journals/corr/abs-2601-01522",
+  "doi": "10.48550/arXiv.2601.01522",
+  "arxiv_id": "2601.01522",
+  "dblp_key": "journals/corr/abs-2601-01522",
+  "paper_url": "https://www.semanticscholar.org/paper/76eacc66c15c7d9fb0d63314dfdc2d15945fdb70",
+  "published_iso": "2026-01-04",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Investigating Personality-Aware Calibration Across Domains and Recommendation Approaches",
+  "title_norm": "investigating personality aware calibration across domains and recommendation ap",
+  "abstract": "Recommender systems (RS) help users make decisions among the huge amount of information available online, but they can also reinforce existing preferences, contributing to filter bubbles and popularity bias. Calibration can mitigate this issue by aligning recommendations with users' preference distributions; however, when it relies only on historical interactions, its diversity gains depend on how diverse the user profile already is. This paper extends our previous personality-aware calibration approach by examining whether Big Five traits provide complementary signals across domains and recommendation approaches. We evaluate the method using movie and music datasets, considering collaborative filtering and content-based models. The results indicate that personality-aware calibration can reduce miscalibration and improve global utility in both domains, although its effects vary across algorithms and calibration settings. In collaborative filtering, the observed effects are mainly associated with semantic diversity and reduced miscalibration. In the content-based setting, the gains are more evident in reduced miscalibration, long-tail coverage, popularity alignment, and overall utility. Overall, personality traits offer useful complementary signals for producing more balanced recommendations beyond users' historical behavior.",
+  "tldr": "The results indicate that personality-aware calibration can reduce miscalibration and improve global utility in both domains, although its effects vary across algorithms and calibration settings.",
+  "year": 2026,
+  "venue": "ACM SIGAPP Applied Computing Review",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Yuvisa Quispe Palomino",
+   "P. Atauchi",
+   "M. Manzato"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "6c66a3dfae4cfcdda6776232fd224a2111b729f3",
+  "paper_id": "doi:10.1145/3828534.3828536",
+  "doi": "10.1145/3828534.3828536",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/6c66a3dfae4cfcdda6776232fd224a2111b729f3",
+  "published_iso": "2026-06-01",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "NUA-FedBeam: Noisy-Uplink-Aware Federated Downlink Beamforming for Distributed MIMO",
+  "title_norm": "nua fedbeam noisy uplink aware federated downlink beamforming for distributed mi",
+  "abstract": "Federated learning (FL) enables distributed massive MIMO base stations to learn beamforming policies without exchanging raw channel state information (CSI), but most existing FL beamforming studies assume ideal, noise-free uplink aggregation, which is rarely satisfied in practical wireless deployments. This paper studies federated downlink beamforming under noisy uplink model-update transmissions and proposes NUA-FedBeam (Noisy-Uplink-Aware Federated Beamforming), a robust aggregation framework that explicitly models uplink aggregation noise and stabilizes learning under heterogeneous link qualities. NUA-FedBeam integrates three complementary mechanisms: client-side update clipping with error feedback to control unstable steps and reduce clipping bias, server-side shrinkage denoising to suppress aggregation noise, and SNR-aware weighting to down-weight unreliable uplinks during fusion. Using a time-correlated Rayleigh fading distributed MIMO downlink with ZF-supervised labels, extensive simulations across multiple uplink SNR regimes demonstrate that NUA-FedBeam achieves faster and more stable convergence, higher achievable downlink sum-rate than centralized learning and ideal-uplink FedAvg baselines, and substantial efficiency gains, including up to 80% reduction in uplink communication overhead and energy consumption. These results support noisy-uplink-aware federated beamforming as a practical approach for scalable, privacy-preserving coordination in future 6G distributed MIMO systems.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "IEEE Conference on Computer Communications",
+  "publication_types": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "authors": [
+   "Himanshu Tiwari",
+   "Binayak Kar",
+   "Priyanshu Tiwari"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "ce317548ab852df0bd7fda91f25c52f029df740f",
+  "paper_id": "dblp:conf/infocom/TiwariKT26",
+  "doi": "10.1109/INFOCOM59046.2026.11571649",
+  "arxiv_id": "",
+  "dblp_key": "conf/infocom/TiwariKT26",
+  "paper_url": "https://www.semanticscholar.org/paper/ce317548ab852df0bd7fda91f25c52f029df740f",
+  "published_iso": "2026-05-18",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Task-aware semantic model-update compression for over-the-air federated learning in 6G edge networks",
+  "title_norm": "task aware semantic model update compression for over the air federated learning",
+  "abstract": "",
+  "tldr": "This paper presents a task-aware semantic model-update compression framework for over-the-air federated learning (OTA-FL) in sixth-generation (6G) edge networks that achieves 93.74±0.31% accuracy on KU-HAR and 86.47±0.42% on ECG.",
+  "year": 2026,
+  "venue": "Telecommunications Systems",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Wadhah Al-Zofi"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "f46ca02b4867b937720a2c4f025c9c6c2e6978b2",
+  "paper_id": "doi:10.1007/s11235-026-01500-5",
+  "doi": "10.1007/s11235-026-01500-5",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/f46ca02b4867b937720a2c4f025c9c6c2e6978b2",
+  "published_iso": "2026-07-30",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Tuning-Free Efficient Estimation for Multi-Source Data via Covariance-Aware Shrinkage",
+  "title_norm": "tuning free efficient estimation for multi source data via covariance aware shri",
+  "abstract": "Modern statistical learning problems often involve multiple related data sets, where learning efficiency on a target set can be improved by utilizing related source sets, while heterogeneity among the source sets may introduce bias. Existing approaches are limited by suboptimal performance in multi-source settings, insufficient use of covariance information, or the computational burden of tuning procedures. We propose a tuning-free and covariance-aware shrinkage framework that constructs shrinkage directions using covariance information to improve efficiency. We establish finite-sample risk bounds that yield an explicit risk-improving interval for the shrinkage size, making the procedure fully data-driven and tuning-free. When multiple source sets are available, we further propose a novel sequential algorithm that shrinks the estimator toward the sources one at a time according to their estimated risk reduction. The proposed algorithm asymptotically attains the oracle risk under mild conditions and is guaranteed to improve over the single-step shrinkage method in the literature. The framework is further extended to general smooth \\(M\\)-estimation problems via a local quadratic approximation. Numerical studies show substantial gains over competing methods, especially when the source data sets are highly heterogeneous.",
+  "tldr": "A tuning-free and covariance-aware shrinkage framework that constructs shrinkage directions using covariance information to improve efficiency and is extended to general smooth \\(M\\)-estimation problems via a local quadratic approximation.",
+  "year": 2026,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "Wenbo Jing",
+   "Xi Chen",
+   "Yaqi Duan",
+   "Kaizheng Wang",
+   "Yichen Zhang"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "71ab57c60b213df28d7f964fd3454c50f251190f",
+  "paper_id": "arxiv:2606.30615",
+  "doi": "",
+  "arxiv_id": "2606.30615",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/71ab57c60b213df28d7f964fd3454c50f251190f",
+  "published_iso": "2026-06-29",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Entity-Aware Sequence Transduction for Player-Centric Ball Action Spotting",
+  "title_norm": "entity aware sequence transduction for player centric ball action spotting",
+  "abstract": "Player-centric ball action spotting requires temporally precise event detection together with actor attribution in crowded, partially observed multi-agent sports videos. Existing Denoising Sequence Transduction (DST) baselines treat the player-role dimension as part of a flattened frame-level representation, which weakens the inductive bias for modeling player-specific temporal evolution and inter-player interactions. To address this limitation, we propose Multi-Entity Denoising Sequence Transduction (ME-DST). ME-DST keeps the role-slot dimension throughout encoding. It uses temporal attention to model the history of each role slot, and spatial attention to exchange information across role slots at each frame. This factorized design gives the model a direct structure for separating within-player evolution from inter-player context. We also add learnable role embeddings, tracking-derived tactical features, and fused visual predictions from X3D-L and Swin3D-S. Experiments on the FOOTPASS dataset show that ME-DST reaches a Micro F1 of 0.778. This improves the strongest official TAAD+DST baseline by 10.3 percentage points. Controlled ablations show that preserving the entity axis and encoding role identity are central to this gain. These results suggest that explicit entity modeling is an effective inductive bias for player-centric sports event understanding.",
+  "tldr": "The proposed Multi-Entity Denoising Sequence Transduction (ME-DST) keeps the role-slot dimension throughout encoding, which suggests that explicit entity modeling is an effective inductive bias for player-centric sports event understanding.",
+  "year": 2026,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "Ruifeng Wang",
+   "Di Yang",
+   "Jiangtao Wang"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "a6d3b279315dd5b64467cef39cd2d07b816ef5fd",
+  "paper_id": "arxiv:2608.01696",
+  "doi": "",
+  "arxiv_id": "2608.01696",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/a6d3b279315dd5b64467cef39cd2d07b816ef5fd",
+  "published_iso": "2026-08-03",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Uncertainty-Aware Cross-Training for Semi-Supervised Medical Image Segmentation",
+  "title_norm": "uncertainty aware cross training for semi supervised medical image segmentation",
+  "abstract": "Semi-supervised learning has gained considerable popularity in medical image segmentation tasks due to its capability to reduce reliance on expert-examined annotations. Several mean-teacher (MT) based semi-supervised methods utilize consistency regularization to effectively leverage valuable information from unlabeled data. However, these methods often heavily rely on the student model and overlook the potential impact of cognitive biases within the model. Furthermore, some methods employ co-training using pseudo-labels derived from different inputs, yet generating high-confidence pseudo-labels from perturbed inputs during training remains a significant challenge. In this paper, we propose an Uncertainty-aware Cross-training framework for semi-supervised medical image Segmentation (UC-Seg). Our UC-Seg framework incorporates two distinct subnets to effectively explore and leverage the correlation between them, thereby mitigating cognitive biases within the model. Specifically, we present a Cross-subnet Consistency Preservation (CCP) strategy to enhance feature representation capability and ensure feature consistency across the two subnets. This strategy enables each subnet to correct its own biases and learn shared semantics from both labeled and unlabeled data. Additionally, we propose an Uncertainty-aware Pseudo-label Generation (UPG) component that leverages segmentation results and corresponding uncertainty maps from both subnets to generate high-confidence pseudo-labels. We extensively evaluate the proposed UC-Seg on various medical image segmentation tasks involving different modality images, such as MRI, CT, ultrasound, colonoscopy, and so on. The results demonstrate that our method achieves superior segmentation accuracy and generalization performance compared to other state-of-the-art semi-supervised methods. Our code and segmentation maps will be released at https://github.com/taozh2017/UCSeg",
+  "tldr": "The proposed UC-Seg framework incorporates two distinct subnets to effectively explore and leverage the correlation between them, thereby mitigating cognitive biases within the model and presenting a Cross-subnet Consistency Preservation (CCP) strategy to enhance feature representation capability and ensure feature consistency across the two subnets.",
+  "year": 2025,
+  "venue": "IEEE Transactions on Image Processing",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Kaiwen Huang",
+   "Tao Zhou",
+   "Huazhu Fu",
+   "Yizhe Zhang",
+   "Yi Zhou",
+   "Xiao-jun Wu"
+  ],
+  "citations": 10,
+  "source": "semanticscholar",
+  "source_id": "c1662cfb295df903c2d1e94c020deebe85783ac8",
+  "paper_id": "dblp:journals/tip/HuangZFZZW25",
+  "doi": "10.1109/TIP.2025.3599783",
+  "arxiv_id": "2508.09014",
+  "dblp_key": "journals/tip/HuangZFZZW25",
+  "paper_url": "https://www.semanticscholar.org/paper/c1662cfb295df903c2d1e94c020deebe85783ac8",
+  "published_iso": "2025-08-12",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Stragglers Can Contribute More: Uncertainty-Aware Distillation for Asynchronous Federated Learning",
+  "title_norm": "stragglers can contribute more uncertainty aware distillation for asynchronous f",
+  "abstract": "Asynchronous federated learning (FL) has recently gained attention for its enhanced efficiency and scalability, enabling local clients to send model updates to the server at their own pace without waiting for slower participants. However, such a design encounters significant challenges, such as the risk of outdated updates from straggler clients degrading the overall model performance and the potential bias introduced by faster clients dominating the learning process, especially under heterogeneous data distributions. Existing methods typically address only one of these issues, creating a conflict where mitigating the impact of outdated updates can exacerbate the bias created by faster clients, and vice versa. To address these challenges, we propose FedEcho, a novel framework that incorporates uncertainty-aware distillation to enhance the asynchronous FL performances under large asynchronous delays and data heterogeneity. Specifically, uncertainty-aware distillation enables the server to assess the reliability of predictions made by straggler clients, dynamically adjusting the influence of these predictions based on their estimated uncertainty. By prioritizing more certain predictions while still leveraging the diverse information from all clients, FedEcho effectively mitigates the negative impacts of outdated updates and data heterogeneity. Through extensive experiments, we demonstrate that FedEcho consistently outperforms existing asynchronous federated learning baselines, achieving robust performance without requiring access to private client data.",
+  "tldr": "FedEcho is proposed, a novel framework that incorporates uncertainty-aware distillation to enhance the asynchronous FL performances under large asynchronous delays and data heterogeneity, and consistently outperforms existing asynchronous federated learning baselines, achieving robust performance without requiring access to private client data.",
+  "year": 2025,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Yujia Wang",
+   "Fenglong Ma",
+   "Jinghui Chen"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "747448ba58f698ee17967dca0439db3d770f4366",
+  "paper_id": "dblp:journals/corr/abs-2511-19966",
+  "doi": "10.48550/arXiv.2511.19966",
+  "arxiv_id": "2511.19966",
+  "dblp_key": "journals/corr/abs-2511-19966",
+  "paper_url": "https://www.semanticscholar.org/paper/747448ba58f698ee17967dca0439db3d770f4366",
+  "published_iso": "2025-11-25",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Emotion-aware dual cross-attentive neural network with label fusion for stance detection in misinformative social media content",
+  "title_norm": "emotion aware dual cross attentive neural network with label fusion for stance d",
+  "abstract": "The rapid evolution of social media has generated an overwhelming volume of user-generated content, conveying implicit opinions and contributing to the spread of misinformation. The method aims to enhance the detection of stance where misinformation can polarize user opinions. Stance detection has emerged as a crucial approach to effectively analyze underlying biases in shared information and combating misinformation. This paper proposes a novel method for \\textbf{S}tance \\textbf{P}rediction through a \\textbf{L}abel-fused dual cross-\\textbf{A}ttentive \\textbf{E}motion-aware neural \\textbf{Net}work (SPLAENet) in misinformative social media user-generated content. The proposed method employs a dual cross-attention mechanism and a hierarchical attention network to capture inter and intra-relationships by focusing on the relevant parts of source text in the context of reply text and vice versa. We incorporate emotions to effectively distinguish between different stance categories by leveraging the emotional alignment or divergence between the texts. We also employ label fusion that uses distance-metric learning to align extracted features with stance labels, improving the method's ability to accurately distinguish between stances. Extensive experiments demonstrate the significant improvements achieved by SPLAENet over existing state-of-the-art methods. SPLAENet demonstrates an average gain of 8.92\\% in accuracy and 17.36\\% in F1-score on the RumourEval dataset. On the SemEval dataset, it achieves average gains of 7.02\\% in accuracy and 10.92\\% in F1-score. On the P-stance dataset, it demonstrates average gains of 10.03\\% in accuracy and 11.18\\% in F1-score. These results validate the effectiveness of the proposed method for stance detection in the context of misinformative social media content.",
+  "tldr": "The proposed method employs a dual cross-attention mechanism and a hierarchical attention network to capture inter and intra-relationships by focusing on the relevant parts of source text in the context of reply text and vice versa and incorporates emotions to effectively distinguish between different stance categories.",
+  "year": 2025,
+  "venue": "Engineering applications of artificial intelligence",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Lata Pangtey",
+   "M. Z. Rehman",
+   "Prasad Chaudhari",
+   "Shubhi Bansal",
+   "Nagendra Kumar"
+  ],
+  "citations": 5,
+  "source": "semanticscholar",
+  "source_id": "ba60ef33bf3149fabcd1fe13105473f595aa3ae4",
+  "paper_id": "dblp:journals/corr/abs-2505-23812",
+  "doi": "10.1016/j.engappai.2025.111109",
+  "arxiv_id": "2505.23812",
+  "dblp_key": "journals/corr/abs-2505-23812",
+  "paper_url": "https://arxiv.org/pdf/2505.23812",
+  "published_iso": "2025-05-27",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Learn to Think: Improving Multimodal Reasoning through Vision-Aware Self-Improvement Training",
+  "title_norm": "learn to think improving multimodal reasoning through vision aware self improvem",
+  "abstract": "Post-training with explicit reasoning traces is common to improve the reasoning capabilities of Multimodal Large Language Models (MLLMs). However, acquiring high-quality reasoning traces is often costly and time-consuming. Hence, the self-improvement paradigm has emerged, enabling MLLMs to self-generate reasoning traces for training without external supervision. Despite its effectiveness, we reveal two shortcomings in the self-improvement training of MLLMs: 1) data imbalance, where simple samples are over-trained, but the challenging yet crucial samples are under-trained; 2) language prior bias, where MLLMs overly rely on linguistic priors while neglecting the visual cues. To this end, we propose VISTA, a vision-aware self-improvement training framework for enhancing the multimodal reasoning of MLLMs. Specifically, VISTA first introduces a prefix resampling strategy to reuse the partial correct reasoning traces for efficient data collection, and then designs a vision-aware attention score to quantify the model's focus on visual information. Extensive experiments show that VISTA can be applied to various post-training scenarios, i.e., supervised fine-tuning and preference learning, and effectively enhances the multimodal reasoning performance across various MLLMs and tasks, e.g., bringing up to +13.66% average performance gains for Qwen2.5-VL-3B-Instruct.",
+  "tldr": "VISTA is proposed, a vision-aware self-improvement training framework for enhancing the multimodal reasoning of MLLMs that introduces a prefix resampling strategy to reuse the partial correct reasoning traces for efficient data collection, and designs a vision-aware attention score to quantify the model's focus on visual information.",
+  "year": 2026,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Qihuang Zhong",
+   "Liang Ding",
+   "Wenjie Xuan",
+   "Juhua Liu",
+   "Bo Du",
+   "Dacheng Tao"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "9f224d717abd8ccb02d04b3dbf605f6f9b6a18bb",
+  "paper_id": "dblp:journals/corr/abs-2605-11931",
+  "doi": "10.48550/arXiv.2605.11931",
+  "arxiv_id": "2605.11931",
+  "dblp_key": "journals/corr/abs-2605-11931",
+  "paper_url": "https://www.semanticscholar.org/paper/9f224d717abd8ccb02d04b3dbf605f6f9b6a18bb",
+  "published_iso": "2026-05-12",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Booking Funnel and Substitution-Aware User Behavior Modeling for Demand Prediction and Joint Room Pricing",
+  "title_norm": "booking funnel and substitution aware user behavior modeling for demand predicti",
+  "abstract": "User interactions on online travel platforms (OTPs) naturally follow a two-stage booking funnel, spanning hotel click from a multi-hotel listing page and booking conversion through room selection within the clicked hotel. Crucially, booking decisions are set-dependent: users select among multiple room types within the same hotel, where price changes of one option can shift demand to others. Two challenges arise in modeling such behavior: (i) the cascading booking-funnel behavior from hotel click to booking conversion, and (ii) intra-hotel substitution across room types. While accurate modeling of such behavior is essential for demand prediction and downstream optimization, existing methods typically ignore this structure by collapsing user behavior into a single stage and overlooking intra-hotel substitution effects, resulting in biased demand estimations and suboptimal decisions. In this paper, we propose BFSNet, a Booking Funnel and Substitution-aware neural network that decomposes booking demand into hotel click and booking conversion, enabling interpretable and stage-wise learning of user behavior. To capture the intra-hotel substitution effect, we introduce a mixing network-based substitution effect module that incorporates economic structural information by enforcing monotonic substitution relationships between the demand of a focal room and the prices of competing room types. To bridge prediction and downstream decision-making, we further develop a lightweight pricing procedure that distills the learned prediction model to efficiently evaluate candidate price vectors under operational constraints. Experiments on large-scale production data from a major online travel platform demonstrate consistent improvements in demand prediction accuracy and significant gains in downstream revenue.",
+  "tldr": "BFSNet is proposed, a Booking Funnel and Substitution-aware neural network that decomposes booking demand into hotel click and booking conversion, enabling interpretable and stage-wise learning of user behavior and to bridge prediction and downstream decision-making.",
+  "year": 2026,
+  "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+  "publication_types": [
+   "JournalArticle",
+   "Book",
+   "Conference"
+  ],
+  "authors": [
+   "Zhikang Fan",
+   "Zihao Chen",
+   "Pin Gao",
+   "Ruohan Zhan",
+   "Shaowen Zhang",
+   "Xingrui Li"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "2cd4ee6def16c224ef0bd46d0071456cb1b9c82c",
+  "paper_id": "dblp:conf/sigir/FanCGZZLWZCL26",
+  "doi": "10.1145/3805712.3809845",
+  "arxiv_id": "",
+  "dblp_key": "conf/sigir/FanCGZZLWZCL26",
+  "paper_url": "https://doi.org/10.1145/3805712.3809845",
+  "published_iso": "2026-07-19",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "RAIN: Redundancy-Aware Latent Injection for Quality-Preserving Image Watermarking",
+  "title_norm": "rain redundancy aware latent injection for quality preserving image watermarking",
+  "abstract": "Diffusion models \n have gained widespread adoption due to their ability to generate highly realistic images, \n yet their rapid proliferation also raises security and traceability concerns. \nTo address issues of \n ownership verification and accountability, \n current watermarking techniques primarily focus on embedding information into the internal mechanisms of generative pipelines. \nNevertheless, \n many existing methods inject watermarks directly into latent representations without adequately exploiting inherent redundancies or perceptual properties in latent space, leading to degraded image quality.\nIn this work, \n we conduct a systematic analysis aimed at quantifying differentiated redundancies present within latent space, and further propose a novel Redundancy-Aware Latent Injection framework RAIN based on the above analysis. \nSpecifically, a redundancy‑aware adaptive watermark fusion method is introduced to preserve image quality, which utilizes the differentiated redundancy distribution to guide adaptive watermark allocation in different perception tolerance regions.\nMoreover, a distribution alignment initialization strategy is designed to align the watermark’s initial distribution to the latent prior, reducing initialization bias and improving convergence efficiency.\nComprehensive experimental evaluations demonstrate that RAIN achieves state-of-the-art performance by delivering superior perceptual quality under high-capacity watermarking scenarios.",
+  "tldr": "A redundancy‑aware adaptive watermark fusion method is introduced to preserve image quality, which utilizes the differentiated redundancy distribution to guide adaptive watermark allocation in different perception tolerance regions.",
+  "year": 2026,
+  "venue": "AAAI Conference on Artificial Intelligence",
+  "publication_types": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "authors": [
+   "Yehan Sun",
+   "R. Ni",
+   "Chuangchuang Tan",
+   "Huan Liu",
+   "Wenhao Ni",
+   "Renshuai Tao"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "16242a7fe2ab8e77ce55e139a2fe0b284f411c6c",
+  "paper_id": "dblp:conf/aaai/SunNTLNTZ26",
+  "doi": "10.1609/aaai.v40i42.40892",
+  "arxiv_id": "",
+  "dblp_key": "conf/aaai/SunNTLNTZ26",
+  "paper_url": "https://doi.org/10.1609/aaai.v40i42.40892",
+  "published_iso": "2026-03-14",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Seek and You Shall Find: Design & Evaluation of a Context-Aware Interactive Search Companion",
+  "title_norm": "seek and you shall find design evaluation of a context aware interactive search ",
+  "abstract": "Many users struggle with effective online search and critical evaluation, especially in high-stakes domains like health, while often overestimating their digital literacy. Thus, in this demo, we present an interactive search companion that seamlessly integrates expert search strategies into existing search engine result pages. Providing context-aware tips on clarifying information needs, improving query formulation, encouraging result exploration, and mitigating biases, our companion aims to foster reflective search behaviour while minimising cognitive burden. A user study demonstrates the companion’s successful encouragement of more active and exploratory search, leading users to submit 75% more queries and view roughly twice as many results, as well as performance gains in difficult tasks. This demo illustrates how lightweight, contextual guidance can enhance search literacy and empower users through micro-learning opportunities. While the vision involves real-time LLM adaptivity, this study utilises a controlled implementation to test the underlying intervention strategies.",
+  "tldr": "An interactive search companion that seamlessly integrates expert search strategies into existing search engine result pages and provides context-aware tips on clarifying information needs, improving query formulation, encouraging result exploration, and mitigating biases is presented.",
+  "year": 2026,
+  "venue": "Conference on Human Information Interaction and Retrieval",
+  "publication_types": [
+   "JournalArticle",
+   "Book"
+  ],
+  "authors": [
+   "M. Bink",
+   "Marten Risius",
+   "U. Kruschwitz",
+   "David Elsweiler"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "c780a35688d9a9b30f1c7b08aa197661ef620d8c",
+  "paper_id": "dblp:conf/chiir/BinkRKE26",
+  "doi": "10.1145/3786304.3787914",
+  "arxiv_id": "2601.11287",
+  "dblp_key": "conf/chiir/BinkRKE26",
+  "paper_url": "https://doi.org/10.1145/3786304.3787914",
+  "published_iso": "2026-01-16",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Weighted Confidence Scoring for Context-Aware Emotion Recognition using Fine-Tuned DeBERTa",
+  "title_norm": "weighted confidence scoring for context aware emotion recognition using fine tun",
+  "abstract": "Human Emotion Recognition in Conversations (ERC) is critical for applications such as empathetic virtual assistants, mental health monitoring, and human-computer interaction. Conventional transformer-based models rely on raw SoftMax confidence scores, which are often miscalibrated, biased toward majority classes, and insensitive to dialogue context. To address these challenges, this paper proposes a finetuned DeBERTa model with a Weighted Confidence Scoring (WCS) framework. The WCS mechanism incorporates classbased weighting and contextual information from preceding dialogue turns to improve both predictive reliability and interpretability. Experiments on benchmark datasets (IEMOCAP, MELD, DailyDialog) show that WCS-DeBERTa consistently outperforms baseline models, achieving higher Macro-F1 $(+3.7 \\%)$, Balanced Accuracy $(+4.1 \\%)$, and improved calibration (ECE, Brier Score). Minority emotions such as fear and disgust also exhibit significant gains in precision and recall, as validated by per-class metrics and Precision-Recall curves. These results confirm WCS-DeBERTa as a robust framework for reliable and context-aware ERC, with strong applicability in empathetic AI systems.",
+  "tldr": "",
+  "year": 2025,
+  "venue": "2025 IEEE International Conference on Blockchain and Distributed Systems Security (ICBDS)",
+  "publication_types": [
+   "Conference"
+  ],
+  "authors": [
+   "S. Jakhete",
+   "N. Kulkarni"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "e1b61680de07a5d2baedab88177de2741754f35b",
+  "paper_id": "doi:10.1109/ICBDS67396.2025.11377279",
+  "doi": "10.1109/ICBDS67396.2025.11377279",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/e1b61680de07a5d2baedab88177de2741754f35b",
+  "published_iso": "2025-10-30",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Geometry-Aware Offline-to-Online Learning in Linear Contextual Bandits",
+  "title_norm": "geometry aware offline to online learning in linear contextual bandits",
+  "abstract": "",
+  "tldr": "This work proposes Ellipsoidal-MINUCB, which combines a standard online branch with an offline-informed pooled branch and uses offline information only when it tightens uncertainty, and establishes a high-probability regret bound for Ellipsoidal-MINUCB with epoch-wise learned certificates.",
+  "year": 2026,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Zean Han",
+   "Ruihan Lin",
+   "Zezhen Ding",
+   "Jiheng Zhang"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "4cfe03963bb38a48c34be79be29b1335042f9c2c",
+  "paper_id": "dblp:journals/corr/abs-2604-24016",
+  "doi": "10.48550/arXiv.2604.24016",
+  "arxiv_id": "",
+  "dblp_key": "journals/corr/abs-2604-24016",
+  "paper_url": "https://www.semanticscholar.org/paper/4cfe03963bb38a48c34be79be29b1335042f9c2c",
+  "published_iso": null,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Multi-Similarity Preserving Semantic-Aware Hashing for Cross-Modal Retrieval",
+  "title_norm": "multi similarity preserving semantic aware hashing for cross modal retrieval",
+  "abstract": "Hashing-based methods have gained widespread attention in cross-modal retrieval due to their significant potential for spatiotemporal efficiency and query accuracy, driving significant progress. However, most existing algorithms extract similarity information solely from labels, overlooking the consistent semantic similarities embedded in features. Additionally, some algorithms underutilize label semantics, neglecting inherent category relationships and their interplay with feature semantics, which compromises algorithmic effectiveness. Furthermore, current methods often suffer from weak discriminative power and semantic misalignment when embedding similarity information into hash codes, leading to learning biases. To address these shortcomings, a Multi-similarity Preserving Semantic-aware Hashing (MPSH) algorithm is proposed. MPSH first learns a shared semantic space from heterogeneous features to generate dynamic feature fusion similarity. Subsequently, it explores label distributions to construct category vectors, which are collaboratively associated with isomorphic feature representations to form a semantic-aware space. Finally, manifold embedding is employed to effectively preserve multi-similarity and data distribution, yielding semantically rich hash representations. Moreover, a non-relaxed discrete optimization algorithm is introduced to accelerate hash code iteration. Extensive experiments on multiple benchmark datasets, comparing MPSH with leading algorithms, demonstrate its superior efficiency and performance.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "IEEE transactions on circuits and systems for video technology (Print)",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Long Zheng",
+   "Hongmei Chen",
+   "Biao Xiang",
+   "Shi-Jinn Horng",
+   "Tianrui Li"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "f3aeb3b4b940a384b686c2b4a721ab361d80599e",
+  "paper_id": "doi:10.1109/TCSVT.2026.3680156",
+  "doi": "10.1109/TCSVT.2026.3680156",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/f3aeb3b4b940a384b686c2b4a721ab361d80599e",
+  "published_iso": "2026-08-01",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Bridging the Tokenizer Gap: Semantics and Distribution-aware Knowledge Transfer for Unbiased Cross-Tokenizer Distillation",
+  "title_norm": "bridging the tokenizer gap semantics and distribution aware knowledge transfer f",
+  "abstract": "Cross-tokenizer knowledge distillation, where the teacher and student employ different tokenizers, is becoming increasingly prevalent, yet it poses underexplored challenges: existing methods fail to capture the rich knowledge encoded in teacher logits, as evidenced by the neglect of semantic information, inaccurate and biased logit alignment, and discarding distributional structure—ultimately leading to unfavorable distillation. To address these issues, we propose SeDi, a semantics and distribution-aware knowledge transfer framework tailored for cross-tokenizer distillation. To preserve factual knowledge, SeDi employs bipartite graph-based alignment at the tokenization level and a sliding window re-encoding strategy at the vocabulary level, enabling unbiased transfer of the teacher’s next-token predictions into the student’s vocabulary space. To further retain distributional information, we align the student’s entropy with that of the teacher by incorporating the student’s own logits during training, which helps to mitigate the exposure bias problem. Experiments on ten datasets across three task domains and five different teacher-student model pairs with varying vocabulary sizes demonstrate that SeDi delivers substantial improvements, with gains of up to 19.8%.",
+  "tldr": "To preserve factual knowledge and retain distributional information, SeDi employs bipartite graph-based alignment at the tokenization level and a sliding window re-encoding strategy at the vocabulary level, enabling unbiased transfer of the teacher’s next-token predictions into the student’s vocabulary space.",
+  "year": 2026,
+  "venue": "AAAI Conference on Artificial Intelligence",
+  "publication_types": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "authors": [
+   "Huazheng Wang",
+   "Yongcheng Jing",
+   "Haifeng Sun",
+   "Jingyu Wang",
+   "Jianxin Liao",
+   "Leszek Rutkowski"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "82971d8a290bd26f40c361b349812459e2bdad0b",
+  "paper_id": "dblp:conf/aaai/WangJSWLRT26",
+  "doi": "10.1609/aaai.v40i39.40637",
+  "arxiv_id": "",
+  "dblp_key": "conf/aaai/WangJSWLRT26",
+  "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/download/40637/44598",
+  "published_iso": "2026-03-14",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "FragBERTa: a fragment-aware molecular representation model with sequential attachment-based fragment embeddings",
+  "title_norm": "fragberta a fragment aware molecular representation model with sequential attach",
+  "abstract": "Automated exploration of chemical space through machine learning has become a central strategy in modern drug discovery, where the ability to learn transferable molecular representations directly impacts predictive modeling performance. Recent advances in chemical language models have primarily relied on atom-level string encodings such as SMILES or SELFIES, treating molecules as sequences of individual atoms or characters. However, medicinal chemistry reasoning is often fragment-centric, emphasizing scaffolds, functional groups, and modular substructures rather than isolated atoms. In this study, we introduce FragBERTa, a molecular fragment-aware transformer-based representation language model pretrained using masked language modeling on Sequential Attachment-based Fragment Embedding (SAFE) representations. SAFE decomposes molecules into chemically meaningful fragments while preserving attachment information, enabling the model to learn fragment-level structural patterns within a sequence framework. FragBERTa is pretrained on 11 million unique SAFE sequences extracted from multiple public chemical databases and subsequently finetuned on diverse MoleculeNet benchmarks covering both regression (ESOL, FreeSolv, Lipophilicity, PDBbind) and classification (BACE, BBBP, HIV, Tox21, SIDER) tasks under both random and scaffold splits. Our evaluation shows that FragBERTa achieves competitive performance across tasks, often matching or surpassing prior models. In regression, it demonstrates strong gains in lipophilicity and the best scaffold-split performance on protein-ligand binding affinity within our comparison. In classification, FragBERTa attains the strongest reported random-split ROC-AUC results on BACE, HIV, and Tox21 and the strongest reported scaffold-split ROC-AUC performance on BBBP among the compared baselines, and delivers robust performance across bioactivity, permeability, and toxicity benchmarks, indicating that fragment-based representations effectively capture biologically driven and interaction-sensitive endpoints. Collectively, these findings suggest that fragment-based string representations offer advantages over atom-level representations such as SMILES and SELFIES for scaffold-sensitive and interaction-driven tasks, highlighting the value of fragment-level inductive bias for future molecular foundation models in drug discovery.",
+  "tldr": "FragBERTa is introduced, a molecular fragment-aware transformer-based representation language model pretrained using masked language modeling on Sequential Attachment-based Fragment Embedding (SAFE) representations, suggesting that fragment-based string representations offer advantages over atom-level representations for scaffold-sensitive and interaction-driven tasks.",
+  "year": 2026,
+  "venue": "Machine Learning: Science and Technology",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Neerav Kaushal",
+   "Ajay Mnv Penmatsa"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "96f7e2c27c85af2ad3b2a43f1612929b51ede9ea",
+  "paper_id": "doi:10.1088/2632-2153/ae911d",
+  "doi": "10.1088/2632-2153/ae911d",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://iopscience.iop.org/article/10.1088/2632-2153/ae911d/pdf",
+  "published_iso": "2026-07-27",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Dataset-aware entropy-maximized active learning for machine-learned interatomic potentials",
+  "title_norm": "dataset aware entropy maximized active learning for machine learned interatomic ",
+  "abstract": "We present an active learning framework for efficiently generating training data for machine-learned interatomic potentials (MLIPs). The method combines local entropy-driven molecular dynamics with global dataset-aware filtering: a per-configuration entropy term biases MD trajectories toward structurally diverse snapshots, while a global entropy measure, the log-determinant of the fingerprint covariance matrix of the entire dataset, selects only those configurations that provide genuinely new information. We employ dual covariance modes (per-atom for disordered structures and per-config for ordered phases) to achieve broad coverage of configuration space. Combined with a pre-trained foundation model (Allegro-OAM-L) and analytical fingerprint gradients from Gaussian overlap matrix eigenvalues, the framework produces high-quality domain-specific potentials with near- or sub-meV/atom accuracy on test data drawn from the same distribution at training-set sizes of order $10^{2}$ to $10^{3}$ entropy-selected DFT-labeled structures. We demonstrate the method on three systems spanning diverse bonding types and pressure-driven phase transitions: carbon (covalent), silicon (covalent/metallic), and NaCl (ionic). In learning curve comparisons against random molecular dynamics sampling at matched training set sizes ($N = 100$ to $800$), evaluated over three independent training-set draws per condition, entropy-driven sampling achieves a factor of approximately $3$ to $10$ lower energy MAE at $N = 800$ on in-distribution holdouts across the three systems, with the magnitude of the gain depending on the bonding type and the size at which the random-MD baseline saturates.",
+  "tldr": "An active learning framework for efficiently generating training data for machine-learned interatomic potentials (MLIPs) that combines local entropy-driven molecular dynamics with global dataset-aware filtering and dual covariance modes to achieve broad coverage of configuration space.",
+  "year": 2026,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "Meiyan Wang",
+   "Rishi Rao",
+   "Li Zhu"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "0b6a7c1bfd8676ed115cf3df170d655276dd4d42",
+  "paper_id": "arxiv:2605.20384",
+  "doi": "",
+  "arxiv_id": "2605.20384",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/0b6a7c1bfd8676ed115cf3df170d655276dd4d42",
+  "published_iso": "2026-05-19",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Hi-SAM: A Hierarchical Structure-Aware Multi-modal Framework for Large-Scale Recommendation",
+  "title_norm": "hi sam a hierarchical structure aware multi modal framework for large scale reco",
+  "abstract": "In recent years, multi-modal recommendation has attracted increasing attention, as items inherently possess rich semantic attributes such as text descriptions and cover images. Semantic ID-based approaches have demonstrated effectiveness by discretizing multi-modal information into compact discrete token representations. However, two critical challenges persist: (1) Suboptimal Multi-modal Tokenization: existing quantization methods (e.g., RQ-VAE) lack explicit disentanglement between shared cross-modal semantics and modality-specific details, causing information redundancy or modality collapse; (2) Architecture-Data Mismatch: vanilla Transformer architectures treat semantic ID sequences as flat token streams, ignoring the intrinsic hierarchy spanning user interactions, item sequences, and fine-grained tokens. Moreover, expanding each item into multiple tokens amplifies sequence length and accumulates noise, biasing attention toward local details while neglecting holistic item semantics. To address these challenges, we propose Hi-SAM, a Hierarchical Structure-Aware Multi-modal framework with two key designs: (1) Disentangled Semantic Tokenizer (DST), which unifies heterogeneous modalities via geometry-aware alignment on a shared hypersphere, and quantizes them through a coarse-to-fine strategy—shared codebooks distill cross-modal consensus while modality-specific codebooks recover complementary nuances from residuals, enforced by mutual information minimization to ensure explicit disentanglement; (2) Hierarchical Memory-Anchor Transformer (HMAT), which splits positional encoding into inter-item and intra-item orthogonal subspaces via Hierarchical RoPE to restore the flattened hierarchy, and inserts Anchor Tokens that condense each item into a compact memory—retaining fine-grained details for the current item while accessing historical items only through their compressed summaries. Extensive experiments and ablation studies on real-world datasets demonstrate consistent improvements over state-of-the-art baselines, especially in cold-start scenarios. Hi-SAM has been deployed on a large-scale social platform serving millions of daily users, achieving a 6.55% gain in the core online business metric.",
+  "tldr": "Hi-SAM is proposed, a Hierarchical Structure-Aware Multi-modal framework with two key designs that unifies heterogeneous modalities via geometry-aware alignment on a shared hypersphere, and quantizes them through a coarse-to-fine strategy.",
+  "year": 2026,
+  "venue": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+  "publication_types": [
+   "JournalArticle",
+   "Book",
+   "Conference"
+  ],
+  "authors": [
+   "Pin-Yu Pan",
+   "Tingting Zhou",
+   "Peiyao Lu",
+   "Tingting Fei",
+   "Hongxiang Chen",
+   "Chuan Luo"
+  ],
+  "citations": 3,
+  "source": "semanticscholar",
+  "source_id": "91250df2aac64321c92d887934d8da8b0065baba",
+  "paper_id": "dblp:journals/corr/abs-2602-11799",
+  "doi": "10.48550/arXiv.2602.11799",
+  "arxiv_id": "2602.11799",
+  "dblp_key": "journals/corr/abs-2602-11799",
+  "paper_url": "https://www.semanticscholar.org/paper/91250df2aac64321c92d887934d8da8b0065baba",
+  "published_iso": "2026-02-12",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Fusion Matters: Length-Aware Analysis of Positional-Encoding Fusion in Transformers",
+  "title_norm": "fusion matters length aware analysis of positional encoding fusion in transforme",
+  "abstract": "Transformers require positional encodings to represent sequence order, yet most prior work focuses on designing new positional encodings rather than examining how positional information is fused with token embeddings. In this paper, we study whether the fusion mechanism itself affects performance, particularly in long-sequence settings. We conduct a controlled empirical study comparing three canonical fusion strategies--element-wise addition, concatenation with projection, and scalar gated fusion--under identical Transformer architectures, data splits, and random seeds. Experiments on three text classification datasets spanning short (AG News), medium (IMDB), and long (ArXiv) sequences show that fusion choice has negligible impact on short texts but produces consistent gains on long documents. To verify that these gains are structural rather than stochastic, we perform paired-seed analysis and cross-dataset comparison across sequence-length regimes. Additional experiments on the ArXiv dataset indicate that the benefit of learnable fusion generalizes across multiple positional encoding families. Finally, we explore a lightweight convolutional gating mechanism that introduces local inductive bias at the fusion level, evaluated on long documents only. Our results indicate that positional-encoding fusion is a non-trivial design choice for long-sequence Transformers and should be treated as an explicit modeling decision rather than a fixed default.",
+  "tldr": "The results indicate that positional-encoding fusion is a non-trivial design choice for long-sequence Transformers and should be treated as an explicit modeling decision rather than a fixed default.",
+  "year": 2026,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "M. Hallam",
+   "Kuo-Kun Tseng"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "764e1689269446f6f7aaaaa256c0102426f6d288",
+  "paper_id": "dblp:journals/corr/abs-2601-05807",
+  "doi": "10.48550/arXiv.2601.05807",
+  "arxiv_id": "2601.05807",
+  "dblp_key": "journals/corr/abs-2601-05807",
+  "paper_url": "https://www.semanticscholar.org/paper/764e1689269446f6f7aaaaa256c0102426f6d288",
+  "published_iso": "2026-01-09",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Interpretable, Expert-Aligned Composite Metric with Domain-Aware Calibration for Evaluating Natural Language Generation",
+  "title_norm": "interpretable expert aligned composite metric with domain aware calibration for ",
+  "abstract": "Automated metrics for natural language generation (NLG) often show weak or unstable alignment with expert judgment in domain-specific settings that require interpretability and tunability. Hence, this study designs and validates an interpretable composite metric that can be calibrated to expert consensus while being transparent. The researchers propose Comprehensive Quality Scoring (CQS), a hierarchical metric integrating contextual coherence and continuity (C3) with 5 interpretable linguistic factors, specifically relevance, readability, conciseness, structure, and information density, also introducing CLARION-G. This constrained calibrator learns a nonnegative simplex weight vector while preserving factor-level attribution. Evaluation uses 20 agriculture-oriented farmer FAQ items with responses generated by a local LLaMA 3.1 (8B) model and scored by expert panels across Agriculture, Linguistics, and Information Technology using a rubric based on MetricEval. Expert ratings are z-scored per rater and aggregated into a consensus target, with reliability assessed via ICC(2,1). To prevent leakage under 𝑛=20, calibration is performed strictly within leave-one-out cross-validation (LOOCV) (train on 𝑛-1, freeze weights, score the held-out item), with uncertainty quantified via Fisher-z confidence intervals and bootstrap resampling (B=1000). CLARION-G maximizes a penalized correlation objective with fixed coefficients 𝜆1=0.01, 𝜆𝑏𝑎𝑙=0.005, and 𝜆𝑣𝑎𝑟=0.003, optimized using Differential Evolution (population=15, maxiter=50, tol=10−4, polish=True) with optional L-BFGS-B refinement (maxiter=300-500, ftol=10−6-10−8). In Agriculture, calibrated CQS achieves Pearson’s 𝑟=0.688 with 95% CI [0.353, 0.867], surpassing baselines (e.g., BERTScore, Prometheus, METEOR) with statistically significant dependent-correlation gains. Learned top-level weights allocate 0.4 to C3 and 0.6 to linguistic quality, emphasizing relevance and information density. Bland-Altman analysis shows no fixed bias with limits of agreement ±0.1134, and runtime remains practical (≈1.254 ms/item), supporting CQS/CLARION-G as an interpretable and operationally lightweight framework for expert-aligned NLG evaluation in specialized domains.",
+  "tldr": "The researchers propose Comprehensive Quality Scoring (CQS), a hierarchical metric integrating contextual coherence and continuity (C3) with 5 interpretable linguistic factors, specifically relevance, readability, conciseness, structure, and information density, also introducing CLARION-G, and validates an interpretable composite metric that can be calibrated to expert consensus while being transparent.",
+  "year": 2026,
+  "venue": "International journal of research and scientific innovation",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Allan C. Taracatac",
+   "Arnel C. Fajardo"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "13d475d18d7e4c44a0f04e2ff932217c62af2ade",
+  "paper_id": "doi:10.51244/ijrsi.2026.13020053",
+  "doi": "10.51244/ijrsi.2026.13020053",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/13d475d18d7e4c44a0f04e2ff932217c62af2ade",
+  "published_iso": null,
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "FocuSFT: Bilevel Optimization for Dilution-Aware Long-Context Fine-Tuning",
+  "title_norm": "focusft bilevel optimization for dilution aware long context fine tuning",
+  "abstract": "Large language models can now process increasingly long inputs, yet their ability to effectively use information spread across long contexts remains limited. We trace this gap to how attention budget is spent during supervised fine-tuning (SFT) on long sequences: positional biases and attention sinks cause the model to allocate most of its attention to positionally privileged tokens rather than semantically relevant content. This training-time attention dilution (the starvation of content tokens in the attention distribution) weakens the gradient signal, limiting the model's ability to learn robust long-context capabilities. We introduce FocuSFT, a bilevel optimization framework that addresses this problem at training time. An inner loop adapts lightweight fast-weight parameters on the training context to form a parametric memory that concentrates attention on relevant content, and the outer loop performs SFT conditioned on this sharpened representation. Both loops apply bidirectional attention over context tokens while preserving causal masking for responses, reducing the causal asymmetry that gives rise to attention sinks and aligning inner-outer behavior. On BABILong, FocuSFT improves accuracy by up to +14pp across 4K--32K context lengths; on RULER, it raises CWE aggregation from 72.9\\% to 81.1\\% at 16K; and on GPQA with agentic tool use, it yields a 24\\% relative gain in pass@1. Attention analysis shows that FocuSFT reduces attention sink mass by 529$\\times$ and triples context engagement during training. Code: https://github.com/JarvisPei/FocuSFT",
+  "tldr": "FocuSFT is introduced, a bilevel optimization framework that addresses the problem of training-time attention dilution in large language models by reducing the causal asymmetry that gives rise to attention sinks and aligning inner-outer behavior.",
+  "year": 2026,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Zehua Pei",
+   "Huiling Zhen",
+   "Xianzhi Yu",
+   "S. J. Pan",
+   "Mingxuan Yuan",
+   "Bei Yu"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "614ae644afd1b71d61d37f21b3b1f0c4b6472199",
+  "paper_id": "dblp:journals/corr/abs-2605-09932",
+  "doi": "10.48550/arXiv.2605.09932",
+  "arxiv_id": "2605.09932",
+  "dblp_key": "journals/corr/abs-2605-09932",
+  "paper_url": "https://www.semanticscholar.org/paper/614ae644afd1b71d61d37f21b3b1f0c4b6472199",
+  "published_iso": "2026-05-11",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "PRoID: Predicted Rate of Information Delivery in Multi-Robot Exploration and Relaying",
+  "title_norm": "proid predicted rate of information delivery in multi robot exploration and rela",
+  "abstract": "We address Multi-Robot Exploration and Relaying (MRER): a team of robots must explore an unknown environment and deliver acquired information to a fixed base station within a mission time limit. The central challenge is deciding when each robot should stop exploring and relay: this depends on what the robot is likely to find ahead, what information it uniquely holds, and whether immediate or future delivery is more valuable. Prior approaches either ignore the reporting requirement entirely or rely on fixed-schedule relay strategies that cannot adapt to environment structure, team composition, or mission progress. We introduce PRoID (Predicted Rate of Information Delivery), a relay criterion that uses learned map prediction to estimate each robot's future information gain along its planned path, accounting for what teammates are already relaying. PRoID triggers relay when immediate return yields higher information delivery per unit time. We further propose PRoID-Safe, a failure-aware extension that incorporates robot survival probability into the relay criterion, naturally biasing decisions toward earlier relay as failure risk grows. We evaluate on real-world indoor floor plan datasets and show that PRoID and PRoID-Safe outperform fixed-schedule baselines, with stronger relative gains in failure scenarios.",
+  "tldr": "This work introduces PRoID (Predicted Rate of Information Delivery), a relay criterion that uses learned map prediction to estimate each robot's future information gain along its planned path, accounting for what teammates are already relaying, and proposes PRoID-Safe, a failure-aware extension that incorporates robot survival probability into the relay criterion.",
+  "year": 2026,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Seungchan Kim",
+   "Seungjae Baek",
+   "Micah Corah",
+   "Graeme Best",
+   "Brady G. Moon",
+   "Sebastian A. Scherer"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "4c8c1e12fa5f0508c9162255012b49187b4fcd65",
+  "paper_id": "dblp:journals/corr/abs-2604-10433",
+  "doi": "10.48550/arXiv.2604.10433",
+  "arxiv_id": "2604.10433",
+  "dblp_key": "journals/corr/abs-2604-10433",
+  "paper_url": "https://www.semanticscholar.org/paper/4c8c1e12fa5f0508c9162255012b49187b4fcd65",
+  "published_iso": "2026-04-12",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Regularized Entropy Information Adaptation with Temporal-Awareness Networks for Simultaneous Speech Translation",
+  "title_norm": "regularized entropy information adaptation with temporal awareness networks for ",
+  "abstract": "Simultaneous Speech Translation (SimulST) requires balancing high translation quality with low latency. Recent work introduced REINA, a method that trains a Read/Write policy based on estimating the information gain of reading more audio. However, we find that information-based policies often lack temporal context, leading the policy to bias itself toward reading most of the audio before starting to write. We improve REINA using two distinct strategies: a supervised alignment network (REINA-SAN) and a timestep-augmented network (REINA-TAN). Our results demonstrate that while both methods significantly outperform the baseline and resolve stability issues, REINA-TAN provides a slightly superior Pareto frontier for streaming efficiency, whereas REINA-SAN offers more robustness against'read loops'. Applied to Whisper, both methods improve the pareto frontier of streaming efficiency as measured by Normalized Streaming Efficiency (NoSE) scores up to 7.1% over existing competitive baselines.",
+  "tldr": "This work improves REINA using two distinct strategies: a supervised alignment network (REINA-SAN) and a timestep-augmented network (REINA-TAN), which improve the pareto frontier of streaming efficiency as measured by Normalized Streaming Efficiency (NoSE) scores up to 7.1% over existing competitive baselines.",
+  "year": 2026,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Joseph Liu",
+   "Nameer Hirschkind",
+   "Xiao Yu",
+   "Mahesh Kumar Nandwana"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "806e4d6d39c9ceaa5d22d0461f6862f056528f62",
+  "paper_id": "dblp:journals/corr/abs-2604-09916",
+  "doi": "10.48550/arXiv.2604.09916",
+  "arxiv_id": "2604.09916",
+  "dblp_key": "journals/corr/abs-2604-09916",
+  "paper_url": "https://www.semanticscholar.org/paper/806e4d6d39c9ceaa5d22d0461f6862f056528f62",
+  "published_iso": "2026-04-10",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Subaquatic neural view synthesis with depth-guided refinement and multi-scale information fusion",
+  "title_norm": "subaquatic neural view synthesis with depth guided refinement and multi scale in",
+  "abstract": "Underwater images are often severely degraded by light attenuation and backscattering, which substantially impairs 3D reconstruction and novel-view synthesis. To address these challenges, we present a unified neural rendering framework for underwater novel-view synthesis. The framework couples a signed distance function (SDF) with a physics-based underwater image-formation (UIF) model. A depth-aware optimization scheme further improves geometric accuracy and color consistency. Specifically, we employ multi-resolution hash encoding for efficient spatial representation and replace analytical gradients with numerical gradients to mitigate locality bias and promote surface-normal continuity. Additionally, we introduce four pseudo-depth regularizers, namely transmittance dispersion, depth variance, inverse-depth correlation, and depth-aware frequency loss, to enhance structural stability. Extensive experiments on the SeaThru-NeRF and UW-GS shallow-water (S-UW) datasets demonstrate superior performance over prior methods across evaluation metrics, with especially large gains at long ranges and under strong scattering, indicating superior robustness and realism. These results underscore the value of physics-guided priors in neural rendering for challenging underwater conditions.",
+  "tldr": "A unified neural rendering framework for underwater novel-view synthesis that couples a signed distance function with a physics-based underwater image-formation model and employs multi-resolution hash encoding for efficient spatial representation and replaces analytical gradients with numerical gradients to mitigate locality bias and promote surface-normal continuity.",
+  "year": 2026,
+  "venue": "Neural Networks",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Huilin Ge",
+   "Zhengfang Wang",
+   "Bingying Hu",
+   "Xiaoping Chen",
+   "Zhiyu Zhu"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "a2c28a1fb77690bad9d9049f23da5f247bc89ca6",
+  "paper_id": "dblp:journals/nn/GeWHCZ26",
+  "doi": "10.1016/j.neunet.2026.109198",
+  "arxiv_id": "",
+  "dblp_key": "journals/nn/GeWHCZ26",
+  "paper_url": "https://www.semanticscholar.org/paper/a2c28a1fb77690bad9d9049f23da5f247bc89ca6",
+  "published_iso": "2026-05-01",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Exposure Bias as Epistemic Underidentification in Recursive Forecasting",
+  "title_norm": "exposure bias as epistemic underidentification in recursive forecasting",
+  "abstract": "Recursive multi-step forecasting is usually framed as distribution shift: models are trained on observed histories but deployed on their own predictions. We show this framing is incomplete by proving that, under partial observability or state truncation, recursive rollout is also an epistemic underidentification problem. Even with deterministic latent dynamics, one-step Bayes supervision identifies behavior only on observed contexts and need not identify the deployed recursive predictor once rollout queries self-generated induced states whose correct local targets are not determined by numeric state alone. We formalize this with induced states $Z$ and provenance variables $P$, and derive a decomposition of induced-state error into teacher-forcing/rollout mismatch, representation--class approximation, and provenance information gaps. Empirically, we show that rollout enters a distinct induced-state regime, that fixed induced states define a distinct local corrective task, and that closed-loop gains arise not only from local adaptation but also from changing the induced states visited during rollout. Using a simple binary provenance encoding, provenance-aware correction can further improve performance, though gains are conditional rather than uniform. These results recast exposure bias as reasoning under self-induced epistemic uncertainty.",
+  "tldr": "It is shown that rollout enters a distinct induced-state regime, that fixed induced states define a distinct local corrective task, and that closed-loop gains arise not only from local adaptation but also from changing the induced states visited during rollout.",
+  "year": 2026,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Riku Green",
+   "Zahraa S. Abdallah",
+   "T. M. S. Filho"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "59514c2dc1a40ed0bef71d8bbf9756e25675eff0",
+  "paper_id": "dblp:journals/corr/abs-2606-12990",
+  "doi": "10.48550/arXiv.2606.12990",
+  "arxiv_id": "2606.12990",
+  "dblp_key": "journals/corr/abs-2606-12990",
+  "paper_url": "https://www.semanticscholar.org/paper/59514c2dc1a40ed0bef71d8bbf9756e25675eff0",
+  "published_iso": "2026-06-11",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Residual Decomposition for Lithotype-Aware Characterization of Rock Mechanical Parameters from Well Logs Under Lithological Heterogeneity",
+  "title_norm": "residual decomposition for lithotype aware characterization of rock mechanical p",
+  "abstract": "Accurate characterization of rock mechanical parameters in heterogeneous geological formations remains challenging because lithological variations alter the relationship between logging signals and geomechanical responses. Existing approaches, including empirical formulas, pure machine learning models, and feature-augmented learning methods, often compress these variations into a single predictor, which can lead to biased estimates. To address this issue, this study proposes a heterogeneity-aware residual learning framework for rock mechanical parameter characterization from well logs. The method separates the prediction into a global component and a lithotype-conditioned correction, allowing lithological effects to be represented as structured residual behavior. This framework was developed and validated on deep coal-bearing formations in the Ordos Basin. By accounting for lithology-controlled response shifts, it produces predictions that better follow observed geological controls. Cross-well validation demonstrates reduced lithotype-induced bias and stable generalization within the studied formation. Further analysis shows that the performance gain is linked to the residual decomposition structure rather than to the addition of lithotype information alone. Compared with single-stage feature augmentation, the main advantage of the proposed framework is its ability to reduce systematic bias in lithological transition zones while preserving a transparent global–residual structure. Its demonstrated applicability is limited to wells within the studied coal-bearing formation, and broader transferability requires further validation.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "Applied Sciences",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Xugang Liu",
+   "B. Dang",
+   "Lei Li",
+   "Weixian Zhang",
+   "Wenze Zhou"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "22c61d4eca481fca297836aa8bf801201cb9bded",
+  "paper_id": "doi:10.3390/app16104656",
+  "doi": "10.3390/app16104656",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.mdpi.com/2076-3417/16/10/4656/pdf?version=1778244444",
+  "published_iso": "2026-05-08",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Improving Debugging in Verification-Aware Languages Through Automated Fault Localization: A Case Study in Dafny",
+  "title_norm": "improving debugging in verification aware languages through automated fault loca",
+  "abstract": "Verification-aware languages, like Dafny, integrate formal specifications directly into source code to enable static correctness checks. However, when verification fails, the feedback provided is often limited to the specific condition of the error, such as a violated postcondition, rather than the root cause of the fault. While Dafny's counterexample features provide concrete execution traces, these typically expose a single failing path per assertion failure, leaving the developer to manually look through the entire trace to locate the error. This paper investigates automated fault localization for verification-aware languages by comparing two paradigms: state-based and counterexample-based localization. Our state-based localization strategy replicates the ``snapshot''methodology of AutoFix by inferring invariants and predicates to identify suspicious program states. The counterexample-based strategy consists of a family of techniques that progressively enrich the use of verifier output: from raw counterexample extraction, to structured single-trace ranking, and to multi-trace aggregation. To validate these methods, we present an evaluation framework using MutDafny to generate a diverse mutant dataset from DafnyBench and measure localization effectiveness using the EXAM score. Our results show that counterexample-based approaches substantially outperform state-based localization in this setting. Structured ranking over a single trace yields the largest improvement over raw counterexample output, while multi-trace aggregation provides additional gains in robustness and debugging utility by increasing coverage and reducing path bias introduced by the solver. These findings demonstrate that effective fault localization in verification-aware languages depends both on using counterexample information, and how that information is structured and diversified.",
+  "tldr": "This paper investigates automated fault localization for verification-aware languages by comparing two paradigms: state-based and counterexample-based localization, and shows that counterexample-based approaches substantially outperform state-based localization in this setting.",
+  "year": 2026,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "Álvaro F. Silva",
+   "Isabel Amaral",
+   "João Pascoal Faria",
+   "Alexandra Mendes"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "d288aabfa07e9345215c235d4071f2791fb7497d",
+  "paper_id": "arxiv:2608.05399",
+  "doi": "",
+  "arxiv_id": "2608.05399",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/d288aabfa07e9345215c235d4071f2791fb7497d",
+  "published_iso": "2026-08-05",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Robust censored Poisson ptychography with joint framewise gain estimation for severe measurement mismatch.",
+  "title_norm": "robust censored poisson ptychography with joint framewise gain estimation for se",
+  "abstract": "Ptychographic measurements in practice often deviate from the ideal forward model because of detector saturation, framewise intensity drift, and residual background contamination. When these effects appear together, conventional fluctuation correction can become unstable and may lead to biased reconstructions. In this work, we develop a robust ptychographic reconstruction method for such severely mismatched data. Saturated pixels are treated as censored Poisson observations, and framewise gains are estimated jointly within a likelihood-based framework. After background correction, the measurements are incorporated through a pseudo-Poisson projection, while the gains are refined by damped Newton updates with prediction-guided masking and gauge normalization. This design preserves useful information in saturated regions and stabilizes the scale coupling between gains and object amplitude. Simulations and experiments show that, compared with the conventional fluctuation method, the proposed algorithm yields more stable reconstruction under strong clipping and intensity variation, indicating that both saturation-aware modeling and robust gain estimation are essential under severe mismatch.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "Optics Express",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Tianhao Ruan",
+   "Kaiyu Deng",
+   "Changjun Ke",
+   "Yishi Shi"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "566d32c481a1c3f41b3c67d2a08b82f5923fabf4",
+  "paper_id": "doi:10.1364/oe.597605",
+  "doi": "10.1364/oe.597605",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://doi.org/10.1364/oe.597605",
+  "published_iso": "2026-05-21",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "LBR: Towards Mitigating Length Bias in Large Language Models for Recommendation",
+  "title_norm": "lbr towards mitigating length bias in large language models for recommendation",
+  "abstract": "Large language models (LLMs) have recently emerged as powerful backbones for recommender systems by reformulating recommendation as a token-level generation task. Despite their promise, we identify a pervasive yet underexplored issue: $\\textit{Length Bias}$. Because items are represented by textual descriptions of varying lengths, LLM-based recommenders can be systematically biased in two ways. On the input side, longer item descriptions occupy more tokens in the context and thus receive disproportionately large aggregate attention mass during user preference modeling. On the output side, decoding based on summed autoregressive log-likelihood score inherently disfavors long items. Worse still, conventional length normalization can introduce an additional bias and even degrade recommendation performance. To address this problem, we propose $\\textbf{LBR}$ ($\\textbf{L}$ength $\\textbf{B}$ias $\\textbf{R}$eduction), a lightweight and model-agnostic framework for mitigating length bias in LLM-based recommendation. LBR mitigates input-side bias via Length-Aware Attention Calibration, which incorporates a length-dependent offset into attention logits to neutralize attention skew. For the output side, LBR introduces Effective Information Length Normalization, replacing naive token count with an information-theoretic length surrogate derived from the branching structure of the prefix tree. Extensive experiments on three real-world Amazon datasets and two representative LLM-based recommenders demonstrate that LBR substantially alleviates length bias while consistently improving recommendation accuracy and fairness, with negligible additional training and inference overhead (with an average NDCG@5 gain of 16.82%). The code is available at https://github.com/Void-JackLee/LBR.",
+  "tldr": "LBR is proposed, a lightweight and model-agnostic framework for mitigating length bias in LLM-based recommendation that substantially alleviates length bias while consistently improving recommendation accuracy and fairness, with negligible additional training and inference overhead.",
+  "year": 2026,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "Hongchen Li",
+   "Bohao Wang",
+   "Jingbang Chen",
+   "Weiqin Yang",
+   "Hang Pan",
+   "Bingde Hu"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "db3d9f73d46a7a3834f6c03ed9b2bd89ee3df5a0",
+  "paper_id": "arxiv:2607.04270",
+  "doi": "",
+  "arxiv_id": "2607.04270",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/db3d9f73d46a7a3834f6c03ed9b2bd89ee3df5a0",
+  "published_iso": "2026-07-05",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ },
+ {
+  "title": "Bias-Corrected Feature Selection for Short-Horizon FX Trading: Evidence from Liquid Currency Pairs",
+  "title_norm": "bias corrected feature selection for short horizon fx trading evidence from liqu",
+  "abstract": "Purpose: The paper deals with short-horizon foreign exchange (FX) predictability through predictive directional bias and how these are intertwined with the choice of features in weak-signal trading systems. Although FX markets are generally considered extremely efficient, temporal predictability at very short horizons might exist, but is exaggerated by feature selection, causing structural directional imbalance. This paper is intended to address the question of whether explicit bias-corrected feature selection can enhance tradable next-day FX performance under realistic cost constraints. Method: The approach of the study is the bias-corrected feature selection with Annealing (BFSA) and a fixed-penalty variant (BFSA-Fixed) built into a rolling walk-forward trading model. The process of feature selection and model estimation is repeated and re-estimated again in a time-respecting fashion, and forecasts are converted to directional trading decisions. The analysis takes into consideration transaction costs and puts emphasis on the net risk-adjusted performance, but not the sole predictive accuracy. Data: Daily information is provided in the empirical analysis of 14 liquid FX pairs, which include seven major and seven minor currencies. The motivation behind the choice of this universe is that it creates realistic conditions for execution, and it does not conflate the effects of extreme liquidity predictive performance with those of extreme liquidity. Results: Economic and statistically significant gains of performance with BFSA-Fixed at one day horizon (H = 1), as well as pair-level Sharpe ratios of 1 to 2 and above, annualized returns of 15 to 30, win rates of 55 to 60, and contained draws. These returns are constructively added together to a portfolio Sharpe of over 2. Conversely, performance reduces quickly in longer horizons (H = 2 and H = 3), with Sharpe ratios becoming negative and cumulative returns become flatten and negative, which are in line with rapid information decay and FX markets’ efficiency. Implications: The article shows that bias-corrected feature selection can significantly increase tradable next-day FX strategies with no leaning on persistent directional exposure or overfitting. Conclusion: The results justify the short-term use of bias-aware feature selection and highlight the inability of the FX to be predictable on a long-term basis.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "IEEE International Software Metrics Symposium",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "David Jukl",
+   "J. Lánský"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "8357df9fcaa062b5f0a17b9604588db9016752a7",
+  "paper_id": "doi:10.3390/metrics3010006",
+  "doi": "10.3390/metrics3010006",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.mdpi.com/3042-5042/3/1/6/pdf",
+  "published_iso": "2026-03-12",
+  "from_query": [
+   "bias-aware aerosol information gain"
+  ]
+ }
+]

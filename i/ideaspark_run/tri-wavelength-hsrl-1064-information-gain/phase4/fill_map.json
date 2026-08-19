@@ -1,0 +1,192 @@
+{
+  "method_name": "Robust Conditional Channel Value HSRL (RCCV-HSRL)",
+  "abstract_draft": "Multiwavelength aerosol inversion is ill posed because multiple size distributions, refractive indices, and shape models can reproduce the same compact optical vector. The classical 355/532/1064 nm lidar configuration supplies three backscatter and two extinction coefficients, so a new 1064-nm molecular channel is scientifically valuable only if its direct alpha1064 measurement constrains a product that the baseline cannot identify. Recent 3beta+3alpha ACDL retrievals report longwave sensitivity to coarse particles but do not isolate the marginal value of one extinction channel or its failure under model discrepancy (semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7). We propose Robust Conditional Channel Value HSRL (RCCV-HSRL), which first conditions alpha1064 on the correlated baseline-channel noise, then holds the operational inversion fixed while stress-testing its alpha1064 update across measured calibration states and spherical/nonspherical scattering models. For each product and altitude, RCCV-HSRL estimates the worst-declared-model squared-risk change `DeltaR_1064`; only a positive value permits alpha1064 to alter the released product. The proposal is falsified if `DeltaR_1064` fails to rank realized RMSE or proper-score improvement, if permuting the gate preserves the gain, or if narrower intervals lose empirical coverage. A successful result yields a defensible regime map showing where the molecular channel improves coarse-mode volume, effective radius, and mixture retrievals, and where it is redundant or unsafe.",
+  "motivation.problem_framing": "The structural problem is not merely that aerosol inversion is numerically unstable. A regularizer can return a smooth, repeatable size distribution even when the measurements do not distinguish it from another physically different distribution. In the classical 3beta+2alpha configuration, fine/coarse mixture, effective radius, refractive index, and particle shape can occupy the same weak directions of the optical-to-microphysical map; posterior narrowing can therefore reflect a prior or lookup-table restriction rather than new sensor information.\n\nThe user's instrument creates an unusually clean scientific test because beta1064 already belongs to the baseline while the new molecular separation adds direct alpha1064. The comparison can hold wavelengths, beta1064, forward kernels, prior, vertical coupling, and code fixed, revealing only alpha1064. The closest ACDL work instead changed the optical basis to 532/1064/1572 nm 3beta+3alpha, while the 2026 spheroid information-content study analyzes 3beta+2alpha+3delta without direct longwave extinction (semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7; semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d).\n\nThe remaining difficulty is that an installed channel can be informative under the nominal scattering model yet harmful when calibration drift, cross-talk, or particle-shape mismatch shifts its likelihood. RCCV-HSRL asks a stronger product-level question: after conditioning correlated channel noise, does revealing alpha1064 reduce squared retrieval risk for every declared calibration and particle model, or is its apparent gain a model-specific artifact?",
+  "motivation.why_now": "The gap is timely because three recent strands have nearly met: ACDL now demonstrates operational 3beta+3alpha regularized retrieval, a 2026 spheroid lookup table explicitly analyzes the information in 3beta+2alpha+3delta, and 2025 dust and Bayesian studies expose shape-model disagreement and posterior non-uniqueness (semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7; semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d; semanticscholar:4da7612bdd6f94e88cd0dced93dbf12e730994b0; openalex:W4412463310). The user's co-registered molecular and combined channels now make a true held-out alpha1064 experiment possible, while measured raw-count covariance and existing miepython, GRASP, T-matrix, OPAC, and AERONET resources make the cross-model stress test implementable without another wavelength or Raman receiver.",
+  "motivation.why_prior_stopped[0].what_they_did": "The ACDL study regularized aerosol size and integral-product retrieval from beta and alpha at 532, 1064, and 1572 nm and found enhanced coarse-particle sensitivity from the longest wavelength.",
+  "motivation.why_prior_stopped[0].what_they_did_not_do": "It did not keep the classical 355/532/1064 3beta+2alpha vector fixed, hold out alpha1064, or estimate whether one installed channel reduces product risk under calibration and particle-model misspecification.",
+  "motivation.why_prior_stopped[0].structural_reason_they_stopped": "Its objective was full-vector retrieval under a selected forward model, not causal attribution of one channel under an independently fixed deployment uncertainty set.",
+  "motivation.why_prior_stopped[1].what_they_did": "The spheroid study built and analyzed an information-rich lookup table for nonspherical aerosol retrieval from 3beta+2alpha+3delta observations.",
+  "motivation.why_prior_stopped[1].what_they_did_not_do": "It did not observe alpha1064, compare matched with-channel and without-channel products, or validate a channel-value prediction on field retrievals.",
+  "motivation.why_prior_stopped[1].structural_reason_they_stopped": "The measurement vector lacked the longwave extinction observation needed for a direct counterfactual test, and the retrieved evidence remains abstract-level for this audit.",
+  "motivation.why_prior_stopped[2].what_they_did": "The dust study compared multiple nonspherical scattering models using extinction, backscatter, and depolarization and documented persistent disagreement for larger particles.",
+  "motivation.why_prior_stopped[2].what_they_did_not_do": "It did not turn cross-model disagreement into an outer stress-test set that decides whether alpha1064 may alter an operational product.",
+  "motivation.why_prior_stopped[2].structural_reason_they_stopped": "Model choice was treated as a retrieval sensitivity result rather than as the adversarial deployment condition in a channel-value decision.",
+  "motivation.why_prior_stopped[3].what_they_did": "The Bayesian inverse-problem study represented multiple particle properties compatible with noisy lidar observations and propagated posterior uncertainty.",
+  "motivation.why_prior_stopped[3].what_they_did_not_do": "It did not withhold one physical channel under identical inference machinery or estimate a worst-model risk change that can reject an apparently informative update.",
+  "motivation.why_prior_stopped[3].structural_reason_they_stopped": "Posterior uncertainty within one specified observation model does not by itself separate sensor contribution from model misspecification or prior-driven contraction.",
+  "motivation.what_changes_when_gap_closes": "The extra receiver gains a product- and altitude-resolved justification rather than an average signal-to-noise argument: alpha1064 can be certified for coarse-mode volume or effective radius in some mixed or marine layers and explicitly rejected in redundant or bias-dominated layers. This also converts direct optical outputs such as the 1064-nm lidar ratio and longwave extinction Angstrom curvature into defensible constraints on downstream fine/coarse mixture, aerosol typing, coarse loading, and eventually PM10, while exposing the assumptions required for each product. The result directly extends the retrieval regimes left unresolved by the ACDL, spheroid, and multi-model dust studies.",
+  "core_claim": "After conditioning shared HSRL noise, alpha1064 should alter a released aerosol product only when its worst-declared-calibration-and-scattering-model risk improvement `DeltaR_1064(q,z)` is positive.",
+  "sub_claims": [
+    {
+      "id": "c1",
+      "statement": "A Schur-complement conditional likelihood isolates alpha1064 information from noise and calibration components already present in the 3beta+2alpha baseline.",
+      "supports_which_aspect": "separates the molecular channel's contribution from beta1064 and shared-channel covariance"
+    },
+    {
+      "id": "c2",
+      "statement": "Cross-model product risk can be negative even when nominal goal-oriented information gain is positive, because the operational inversion is fixed while calibration and particle physics vary outside it.",
+      "supports_which_aspect": "distinguishes harmful model-specific contraction from genuine inverse-problem conditioning"
+    },
+    {
+      "id": "c3",
+      "statement": "The sign of `DeltaR_1064(q,z)` yields a falsifiable height-by-product release policy that preserves the baseline when the channel is uncertified.",
+      "supports_which_aspect": "turns hardware value into an operational algorithm and explicit validity map"
+    }
+  ],
+  "key_equations": [
+    {
+      "id": "eq1",
+      "linked_step_id": "S4",
+      "latex": "\\mu_{s\\mid 0}^{(m)}(x)=F_s^{(m)}(x)+R_{s0}R_{00}^{-1}\\left(y_0-F_0^{(m)}(x)\\right)",
+      "description": "Conditional alpha1064 prediction after accounting for the baseline-channel residual carried by correlated noise.",
+      "description_zh": "在扣除与基线通道相关的噪声信息后，得到条件 alpha1064 预测。"
+    },
+    {
+      "id": "eq2",
+      "linked_step_id": "S4",
+      "latex": "S_{s\\mid 0}=R_{ss}-R_{s0}R_{00}^{-1}R_{0s}",
+      "description": "Schur-complement variance of the genuinely new random information in alpha1064.",
+      "description_zh": "Schur 补给出 alpha1064 相对已有通道真正新增的随机信息方差。"
+    },
+    {
+      "id": "eq3",
+      "linked_step_id": "S5",
+      "latex": "\\Delta R_m(q,z)=\\mathbb{E}_m\\!\\left[(q-a_0(y_0))^2-(q-a_1(y_0,s_m))^2\\mid y_0\\right]",
+      "description": "Paired product-risk improvement under one independently declared calibration and scattering model.",
+      "description_zh": "在一个独立指定的标定与散射模型下，比较加入 alpha1064 前后的成对产品风险。"
+    },
+    {
+      "id": "eq4",
+      "linked_step_id": "S5",
+      "latex": "\\Delta R_{1064}(q,z)=\\min_{m\\in\\mathcal{M}}\\Delta R_m(q,z)",
+      "description": "Worst-declared-model channel-value certificate used for product release.",
+      "description_zh": "取声明模型集合中的最差风险改善，作为产品是否采用 alpha1064 的证书。"
+    },
+    {
+      "id": "eq5",
+      "linked_step_id": "S7",
+      "latex": "p_{\\mathrm{out}}(q)=\\mathbb{1}[\\Delta R_{1064}>0]p(q\\mid y_0,s)+\\mathbb{1}[\\Delta R_{1064}\\leq0]p(q\\mid y_0)",
+      "description": "Product-specific release rule: update only when robust channel value is positive.",
+      "description_zh": "按产品执行发布门控：稳健通道价值为正才采用增强后验，否则保留基线后验。"
+    }
+  ],
+  "method_flow.high_level_pipeline": "RCCV-HSRL begins with the exact operational 3beta+2alpha retrieval and treats measured alpha1064 as a held-out observation rather than an automatic input. It estimates the joint channel covariance, conditions away information correlated with y0, and then replays the fixed operational update under an outer set of measured calibration states and spherical/nonspherical scattering models. Paired baseline and updated losses produce `DeltaR_1064(q,z)`, whose worst-model sign decides whether alpha1064 may alter each released product. Synthetic truth and independent field products test whether this certificate predicts realized error and coverage rather than merely posterior narrowing.",
+  "method_flow.steps": [
+    {
+      "step_id": "S1",
+      "title": "Calibrate the joint observation model",
+      "what_changes": "Estimate R00, R0s, Rs0, and Rss from raw molecular/combined counts, overlap and filter calibration, clear-air repeats, native range bins, and observed count level; retain all quality-controlled calibration states.",
+      "why_this_step": "Shared noise must be conditionally removed before alpha1064 can be credited with independent information.",
+      "linked_component": "engineering",
+      "linked_falsification": "metric_specification",
+      "input": "raw HSRL counts and calibration records",
+      "output": "joint covariance blocks and calibration-state set"
+    },
+    {
+      "step_id": "S2",
+      "title": "Declare nominal and outer physics models",
+      "what_changes": "Build operational F0 and Fs, then construct an independently fixed outer set from miepython, GRASP, and T-matrix kernels over OPAC and AERONET particle states.",
+      "why_this_step": "The value certificate must expose particle-model mismatch rather than silently marginalizing it away with the same model used for inference.",
+      "linked_component": "engineering",
+      "linked_falsification": "mechanism_distinguisher",
+      "input": "scattering codes, aerosol components, and measured calibration states",
+      "output": "nominal forward model and declared outer model set M"
+    },
+    {
+      "step_id": "S3",
+      "title": "Run the unchanged baseline inversion",
+      "what_changes": "Infer the baseline posterior and estimator a0 from y0 only while holding prior, vertical coupling, acceptance-window rules, and code fixed across every arm.",
+      "why_this_step": "An identical baseline is the controlled object that separates hardware value from changes in regularization or architecture.",
+      "linked_component": "engineering",
+      "linked_falsification": "both",
+      "input": "y0, R00, nominal F0, and the operational prior",
+      "output": "baseline posterior samples, a0, and products q_z"
+    },
+    {
+      "step_id": "S4",
+      "title": "Form the conditional alpha1064 channel",
+      "what_changes": "Compute the conditional alpha1064 mean and Schur-complement variance for each baseline-compatible state and each outer model.",
+      "why_this_step": "This is the mathematical correction that prevents correlated y0 information from being counted twice.",
+      "linked_component": "theory",
+      "linked_falsification": "mechanism_distinguisher",
+      "input": "baseline samples, y0 residuals, Fs, and all covariance blocks",
+      "output": "conditional alpha1064 predictive distributions"
+    },
+    {
+      "step_id": "S5",
+      "title": "Estimate robust product risk",
+      "what_changes": "For each m, replay hypothetical alpha1064 updates with the fixed nominal inversion, average paired squared-loss differences, and take their minimum as `DeltaR_1064(q,z)`.",
+      "why_this_step": "The worst-model paired loss is the load-bearing artifact that can identify a nominally informative but deployment-harmful channel.",
+      "linked_component": "theory",
+      "linked_falsification": "mechanism_distinguisher",
+      "input": "conditional channel draws, q truth states, a0, and nominal updated estimator a1",
+      "output": "per-model risk changes and robust certificate `DeltaR_1064`"
+    },
+    {
+      "step_id": "S6",
+      "title": "Compute occupied-method baselines",
+      "what_changes": "Compute classical goal-oriented posterior-variance reduction and the local covariance variance-minus-bias approximation without allowing either to control product release.",
+      "why_this_step": "The comparison proves whether robust cross-model risk adds anything beyond known GO-OED or a sensitivity proxy.",
+      "linked_component": "theory",
+      "linked_falsification": "mechanism_distinguisher",
+      "input": "baseline posterior covariances and nominal likelihood",
+      "output": "GO-OED and local diagnostic scores"
+    },
+    {
+      "step_id": "S7",
+      "title": "Release products conditionally",
+      "what_changes": "Use measured alpha1064 in p(s|x,y0) only for products with positive `DeltaR_1064`; otherwise release the unchanged y0 posterior with an uncertified-channel flag.",
+      "why_this_step": "Differentiated treatment converts the scientific diagnostic into an operational algorithm while preserving a safe baseline.",
+      "linked_component": "engineering",
+      "linked_falsification": "mechanism_distinguisher",
+      "input": "measured alpha1064, baseline samples, and robust certificate",
+      "output": "paired baseline/augmented posteriors and provenance flags"
+    },
+    {
+      "step_id": "S8",
+      "title": "Test on controlled aerosol truth",
+      "what_changes": "Compare y0-only, unconditional-alpha1064, GO-OED gating, and RCCV-HSRL under every declared synthetic noise, calibration, and scattering-model arm.",
+      "why_this_step": "Known truth isolates realized product risk from posterior confidence and directly exercises the negative-control prediction.",
+      "linked_component": "engineering",
+      "linked_falsification": "metric_specification",
+      "input": "OPAC/AERONET-derived scenes and measured instrument error model",
+      "output": "RMSE, proper scores, coverage, and conditioning diagnostics"
+    },
+    {
+      "step_id": "S9",
+      "title": "Transfer to independent field products",
+      "what_changes": "Validate column or isolated-layer products with AERONET Version 3 Level 2 and use vertical in-situ data only for height-resolved claims.",
+      "why_this_step": "Real transfer prevents the held-out diagnostic from remaining a synthetic-only result or mismatching column and layer estimands.",
+      "linked_component": "engineering",
+      "linked_falsification": "metric_specification",
+      "input": "coincident HSRL, AERONET, and available vertical in-situ observations",
+      "output": "field error, coverage, and aerosol/SNR regime map"
+    },
+    {
+      "step_id": "S10",
+      "title": "Condition on optional spectral depolarization",
+      "what_changes": "Repeat the full certificate with delta355 and delta1064 included in y0 when those channels become available.",
+      "why_this_step": "This establishes whether alpha1064 remains independently valuable after the final hardware configuration already constrains particle shape.",
+      "linked_component": "engineering",
+      "linked_falsification": "mechanism_distinguisher",
+      "input": "optional depolarization channels and all prior artifacts",
+      "output": "incremental alpha1064 value conditional on 1delta versus 3delta configurations"
+    }
+  ],
+  "method_flow.design_reasoning_echo": "The design treats sensor value as a controlled causal comparison rather than another regularizer: beta1064, the prior, vertical coupling, and code stay fixed while alpha1064 is conditionally revealed. Ordinary Fisher information and goal-oriented OED were rejected as the headline because their value is nonnegative under the same assumed model and collision retrieval already contains Gq-optimality; they cannot diagnose an installed channel that harms products under misspecification. Fully integrating the outer discrepancy set into the inner likelihood was also rejected because a correctly specified Bayesian update cannot have negative expected value. RCCV-HSRL instead freezes the operational inversion and uses independently declared calibration and physics alternatives as an outer deployment test, yielding a scoped worst-model certificate rather than a universal optimality claim.",
+  "feasibility_validation.data.verdict": "tight",
+  "feasibility_validation.data.rationale": "The instrument profiles, calibration repeats, OPAC, and AERONET Version 3 Level 2 are accessible, but height-resolved field validation is tight unless collocated aircraft or ground in-situ particle profiles exist; otherwise claims must remain synthetic plus column-integrated.",
+  "feasibility_validation.theoretical.verdict": "feasible",
+  "feasibility_validation.theoretical.rationale": "The conditional Gaussian identities and paired-risk estimator are standard to derive, provided the claim is explicitly limited to the declared outer model set rather than completeness over all aerosol physics.",
+  "feasibility_validation.engineering.verdict": "tight",
+  "feasibility_validation.engineering.rationale": "The binding work is estimating stable cross-channel covariance and replaying nested outer-model updates, but existing lookup tables and the estimated 8 GPU-day budget keep it implementable.",
+  "feasibility_validation.falsification.verdict": "feasible",
+  "feasibility_validation.falsification.rationale": "Synthetic truth, a permuted-certificate control, a posterior-predictive-mean alpha1064 control, and independently scored field products make the downstream RMSE/proper-score and coverage predictions directly testable.",
+  "feasibility_validation.overall": "tight",
+  "reviewer_concerns_and_responses[0].response": "The Phase 3 revision removes generic goal-oriented information gain from the novelty claim: `core_mechanism` makes arxiv:2411.07532v1 an explicit baseline and defines `DeltaR_1064` as worst-declared-model paired deployment risk with a fixed operational inversion. `core_mechanism_steps` also prevents the local Gq-style expression from controlling product release, so the candidate survives only if negative cross-model channel value is empirically real.",
+  "reviewer_concerns_and_responses[1].response": "A targeted scoop-check must determine whether observation-impact or degrees-of-freedom-for-signal methods already condition a correlated held-out observation, evaluate an independently fixed model-misspecification set, and use worst-model product risk to suppress a released retrieval. If that full combination exists, the transferable delta collapses and the work should be framed as an HSRL application rather than a new method.",
+  "reviewer_concerns_and_responses[2].response": "The defense is the controlled artifact in `core_mechanism`: identical y0 inference, beta1064, prior, and code, with alpha1064 alone revealed through p(s|x,y0), plus independent truth and field transfer. The headline must be a previously unmeasurable sign reversal between nominal GO-OED value and cross-model realized product risk; merely showing that more extinction information helps would trigger the confirmatory-diagnostic concern.",
+  "reviewer_concerns_and_responses[3].response": "The partition is not a sensitivity proxy: `core_mechanism_steps` estimates paired squared-product losses for each declared calibration/physics model and uses their minimum, while GO-OED and the local covariance score are non-gating baselines. The uniform y0-only and unconditional-alpha1064 arms independently identify whether differentiated release adds value, satisfying the C04 requirement that the decomposition and treatment be tested rather than asserted together.",
+  "domain_landscape.position_note": "RCCV-HSRL combines two mid-frequency patterns in this literature — a controlled diagnostic (35% of on-topic papers) followed by heterogeneous treatment (20%) — but applies them to causal channel attribution and robust product release rather than another constrained inverse solver."
+}

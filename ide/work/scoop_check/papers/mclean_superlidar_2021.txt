@@ -1,0 +1,2278 @@
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+https://doi.org/10.5194/amt-14-4755-2021
+© Author(s) 2021. This work is distributed under
+the Creative Commons Attribution 4.0 License.
+Retrieval of aerosol microphysical properties from atmospheric
+lidar sounding: an investigation using synthetic measurements
+and data from the ACEPOL campaign
+William G. K. McLean1, Guangliang Fu1, Sharon P. Burton2, and Otto P. Hasekamp1
+1Netherlands Institute for Space Research (SRON, NWO-I), Utrecht, the Netherlands
+2NASA Langley Research Center, Hampton, VA, USA
+Correspondence: William G. K. McLean (williamgkm@sron.nl)
+Received: 5 February 2021 – Discussion started: 26 February 2021
+Revised: 24 April 2021 – Accepted: 20 May 2021 – Published: 1 July 2021
+Abstract. This study presents an investigation of aerosol
+microphysical retrievals from high spectral resolution lidar
+(HSRL) measurements. Firstly, retrievals are presented for
+synthetically generated lidar measurements, followed by an
+application of the retrieval algorithm to real lidar measure-
+ments. Here, we perform the investigation for an aerosol
+state vector that is typically used in multi-angle polarime-
+ter (MAP) retrievals, so that the results can be interpreted in
+relation to a potential combination of lidar and MAP mea-
+surements. These state vectors correspond to a bimodal size
+distribution, where column number, effective radius, and ef-
+fective variance of both modes are treated as ﬁt parameters,
+alongside the complex refractive index and particle shape.
+The focus is primarily on a lidar conﬁguration based on that
+of the High Spectral Resolution Lidar-2 (HSRL-2), which
+participated in the ACEPOL (Aerosol Characterization from
+Polarimeter and Lidar) campaign, a combined project be-
+tween NASA and SRON (Netherlands Institute for Space
+Research). The measurement campaign took place between
+October and November 2017, over the western region of the
+USA. Six different instruments were mounted on the aero-
+plane: four MAPs and two lidar instruments, HSRL-2 and
+the Cloud Physics Lidar (CPL). Most of the ﬂights were car-
+ried out over land, passing over scenes with a low aerosol
+load. One of the ﬂights passed over a prescribed forest ﬁre
+in Arizona on 9 November, with a relatively higher aerosol
+optical depth (AOD), and it is the data from this ﬂight that
+are focussed on in this study. A retrieval of the aerosol mi-
+crophysical properties of the smoke plume mixture was at-
+tempted with the data from HSRL-2 and compared with a
+retrieval from the MAPs carried out in previous work per-
+taining to the ACEPOL data.
+The synthetic HSRL-2 retrievals resulted for the ﬁne mode
+in a mean absolute error (MAE) of 0.038 (0.025) µm for the
+effective radius (with a mean truth value of 0.195 µm), 0.052
+(0.037) for the real refractive index, 0.010 (7.20 × 10−3)
+for the imaginary part of the refractive index, 0.109 (0.071)
+for the spherical fraction, and 0.054 (0.039) for the AOD
+at 532 nm, where the retrievals inside brackets indicate the
+MAE for noise-free retrievals. For the coarse mode, we ﬁnd
+the MAE is 0.459 (0.254) µm for the effective radius (with
+a mean truth value of 1.970 µm), 0.085 (0.075) for the real
+refractive index, 2.06 × 10−4 (1.90 × 10−4) for the imagi-
+nary component, 0.120 (0.090) for the spherical fraction, and
+0.051 (0.039) for the AOD. A study of the sensitivity of re-
+trievals to the choice of prior and ﬁrst guess showed that, on
+average, the retrieval errors increase when the prior deviates
+too much from the truth value. These experiments revealed
+that the measurements primarily contain information on the
+size and shape of the aerosol, along with the column number.
+Some information on the real component of the refractive in-
+dex is also present, with the measurements providing little on
+absorption or on the effective variance of the aerosol distri-
+bution, as both of these were shown to depend heavily on the
+choice of prior.
+Retrievals using the HSRL-2 smoke-plume data yielded,
+for the ﬁne mode, an effective radius of 0.107 µm, a real re-
+fractive index of 1.561, an imaginary component of refractive
+index of 0.010, a spherical fraction of 0.719, and an AOD at
+532 nm of 0.505. Additionally, the single-scattering albedo
+Published by Copernicus Publications on behalf of the European Geosciences Union.
+
+
+4756
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+(SSA) from the HSRL-2 retrievals was 0.940. Overall, these
+results are in good agreement with those from the Spectropo-
+larimeter for Planetary Exploration (SPEX) and Research
+Scanning Polarimeter (RSP) retrievals.
+1
+Introduction
+Aerosols play a key role in the climate of the Earth and
+cause a direct climate forcing through absorbing and reﬂect-
+ing incoming shortwave radiation. Aerosol particles also in-
+directly modify the climate via their effect on cloud proper-
+ties (Seinfeld and Pandis, 2016; Hansen et al., 1998; Hay-
+wood and Boucher, 2000). The ﬁrst indirect effect, referred
+to as the Twomey effect (Twomey, 1974), is the effect that
+a larger quantity of aerosol particles results in an increased
+number of smaller droplets, increasing the reﬂectivity of the
+cloud. Smaller droplets also reduce the precipitation efﬁ-
+ciency, thereby increasing the lifetime of clouds (Albrecht,
+1989). Both the direct and indirect climate forcings are still
+not all that well understood and may be the greatest source of
+errors in attempting to make future projections about climate
+change (Andreae et al., 2005).
+The presence of aerosols in the atmosphere can have detri-
+mental effects on air quality and thereby human health.
+Aerosols are released into the atmosphere from a multitude
+of sources though can be classiﬁed broadly into two cate-
+gories: those originating from natural means and those re-
+sulting from anthropogenic inﬂuences on the planet. For ex-
+ample, sea salt and dust are amongst those aerosol particles
+emitted through natural means, whereas sulfuric acid salts
+used in industry are illustrative of the aerosols resulting from
+human inﬂuence. Aerosols are transported throughout the at-
+mosphere by means of localised turbulence and through the
+direct atmospheric transportation mechanisms. For example,
+desert dust upwelled from the Saharan region of Africa is
+often transported across the Atlantic Ocean into the Ama-
+zon rainforest (Yu et al., 2015). To further understand the
+effect on the climate that aerosol particles have, remote sens-
+ing measurements from satellite instruments are a necessity,
+coupled with advanced retrieval methods in order to under-
+stand their physical and optical properties. For quantiﬁcation
+of the direct effect, measurements of optical properties such
+as aerosol optical depth (AOD) and single-scattering albedo
+(SSA) are important (Loeb and Su, 2010; Lacagnina et al.,
+2015, 2017). For quantiﬁcation of the indirect effect, mea-
+surements of aerosol column number and size are needed
+(Dusek et al., 2006; Hasekamp et al., 2019b) as well as in-
+formation on the vertical proﬁle and measurements as close
+to the cloud as possible (Quaas et al., 2020).
+It has been well established that polarimetric remote sens-
+ing measurements can be used to achieve high-accuracy re-
+trievals of microphysical properties of an aerosol column.
+When carrying out passive remote sensing, observations
+from instruments mounted on satellites providing both in-
+tensity and degree of linear polarisation at multiple viewing
+angles contain the greatest wealth of information pertain-
+ing to aerosols in the atmosphere (Mishchenko and Travis,
+1997b; Hasekamp and Landgraf, 2007). This is due to the
+fact that the angular dependent scattering matrix elements of
+the aerosol particles are very sensitive to variations in the
+aerosol microphysical properties, such as the complex refrac-
+tive index, particle size, and particle distribution (Hansen and
+Travis, 1974; Mishchenko and Travis, 1997b). Additionally,
+the linear polarisation measurement is mainly comprised of
+radiation scattered one time; thus the most highly polarised
+signals will mainly be the results of single scattering. This
+means that the scattering matrix characterising the aerosol
+particles will largely remain preserved. Successful aerosol
+retrievals and applications from satellite-based polarimetric
+measurements have been performed with the POLarization
+and Directionality of the Earth’s Reﬂectances (POLDER) in-
+strument by Dubovik et al. (2011), Hasekamp et al. (2011),
+Lacagnina et al. (2015), Lacagnina et al. (2017), Chen et al.
+(2018), Chen et al. (2019), and Hasekamp et al. (2019a).
+Measurements using high spectral resolution lidar (HSRL)
+techniques can provide constraints on aerosol optical and/or
+microphysical properties, placing them into broad categories,
+such as differentiating between aerosols from naturally aris-
+ing processes and anthropogenically emitted aerosols (Bur-
+ton et al., 2012). Although the information on aerosol mi-
+crophysical and optical properties in lidar measurements is
+more limited than in multi-angle polarimetric measurements,
+an important asset of lidar measurements is that they pro-
+vide information as a function of altitude. An example of
+such an instrument is the Cloud-Aerosol Lidar with Or-
+thogonal Polarization (CALIOP) elastic backscattering li-
+dar, which has been in operation since 2006 (Winker et al.,
+2010). CALIOP measures the attenuated backscatter coefﬁ-
+cient at 532 and 1064 nm, along with the depolarisation ratio
+at 532 nm (2β + δpol). The latest generation of lidar instru-
+ments utilises the high spectral resolution lidar method (Hair
+et al., 2008). The HSRL technique can measure aerosol ex-
+tinction as a function of altitude. The HSRL techniques re-
+duce errors in the measurements and additionally provide
+an improved measurement of the aerosol depolarisation ra-
+tio (Burton et al., 2012), which is an important parameter
+for determining the particle shapes in an aerosol mixture.
+An instrument with such a setup is the ATmospheric LI-
+Dar (ATLID) instrument, which is planned for the upcom-
+ing ESA Earthcare mission (Illingworth et al., 2015). ATLID
+will measure the extinction, backscatter, and the depolarisa-
+tion ratio at 355 nm (α+β+δpol). The Cloud-Aerosol Trans-
+port System (CATS) instrument operated on board the ISS
+from 2015–2017. A problem with the laser however pre-
+cluded the testing of the HSRL method on this instrument
+(Yorks et al., 2014; Yorks et al., 2016). The measurement
+conﬁguration used for most of the CATS observations was at-
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+https://doi.org/10.5194/amt-14-4755-2021
+
+
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+4757
+tenuated backscatter and depolarisation at 532 and 1064 nm
+(2β + 2δpol).
+A combined measurement vector of three backscatter co-
+efﬁcients and two extinction coefﬁcients (3β + 2α) is gen-
+erally taken as the minimum level of information required
+in order to achieve sufﬁciently accurate retrievals of micro-
+physical properties (Müller et al., 1998; Böckmann et al.,
+2005; Veselovskii et al., 2002; Burton et al., 2016). This
+result was found from multiple sets of ground-based li-
+dar measurements (Müller et al., 1999; Böckmann, 2001;
+Donovan and Carswell, 1997). Several investigations of how
+much information can be extracted from multi-wavelength
+lidar measurements of aerosol optical properties have been
+carried out recently. Tesche et al. (2019) present retrievals
+from a measurement vector containing the backscatter co-
+efﬁcient at 355, 532, and 1064 nm and the extinction coef-
+ﬁcient at 355 and 532 nm, with a measurement of the de-
+polarisation ratio added at one wavelength, to try and de-
+termine the most optimal combination of input parameters
+to a retrieval. Using different combinations of depolarisa-
+tion ratio in the input, to account for the contribution of the
+non-spherical particles, Tesche et al. (2019) test the perfor-
+mance of the inversion using the model of Dubovik et al.
+(2006) for mixed dust scenarios, which is representative of
+aerosol scenarios such as long-range transport of mineral
+dust. They concluded that, dependent on the limitations of
+the instrument used, the standard input for inversion of lidar
+data with mineral dust particles present using the spheroid
+model of Dubovik et al. (2006) should be the 3β + 2α setup,
+with the addition of the depolarisation ratio (δpol) at as many
+wavelengths as possible. A multitude of studies were car-
+ried out on the retrieval of aerosol microphysical properties
+from the inversion of lidar measurements in the framework of
+the previous NASA Aerosol-Cloud-Ecosystem (ACE) mis-
+sion (Pérez-Ramírez et al., 2013; Veselovskii et al., 2013;
+Chemyakin et al., 2014, 2016; Whiteman et al., 2018; Pérez-
+Ramírez et al., 2019, 2020).
+Burton et al. (2016) use a forward model lookup table ap-
+proach on a 3β + 2α measurement combination to represent
+spherical particles for the determination of measurement sen-
+sitivities to assumptions and constraints in retrievals. They
+considered a mono-modal aerosol size distribution with the
+effective radius, effective variance, complex refractive index,
+and the particle number concentration as unknown parame-
+ters. Burton et al. (2016) ﬁnd that the 3β + 2α combination
+of measurements provides about three to four independent
+pieces of information and only limited information about
+aerosol absorption.
+In this work, we build further on the study of Burton et
+al. (2016) and extend it in the following aspects: (i) we use
+a retrieval state vector that is based on a bimodal size distri-
+bution as well as non-spherical particles, instead of a mono-
+modal size distribution with spherical particles. Our choice
+of state vector is in line with the aerosol description typi-
+cally used in MAP retrievals (Waquet et al., 2009; Hasekamp
+et al., 2011; Wu et al., 2015, 2016), so that the results can
+be interpreted in relation to potential combination of lidar
+and MAP measurements. (ii) Keeping in mind the results
+of uncertainty and information content analysis, we apply
+an iterative retrieval scheme, taking the lidar measurements
+and investigating where the information in the measurements
+goes in a retrieval of microphysical parameters. The prob-
+lem is clearly ill-posed and the system underdetermined, as
+the number of microphysical parameters we attempt to re-
+trieve can be around twice the number of measurements, de-
+pending on the conﬁguration. Based on synthetic observa-
+tions, we ﬁrst investigate the retrieval capability of two types
+of lidar, a so-called “super lidar” that operates with mea-
+surements of extinction coefﬁcient, backscatter coefﬁcient,
+and depolarisation ratio at 355, 532, and 1064 nm (3α, 3β,
+and 3δpol), similar to the measurement conﬁguration used by
+Haarig et al. (2018), and the High Spectral Resolution Lidar-
+2 (HSRL-2) instrument, which provides the same except for
+the extinction at 1064 nm and thus has a 2α, 3β, and 3δpol
+conﬁguration. The dependence on the retrieval of the chosen
+a priori values of the microphysical parameters was assessed.
+Finally, we apply our retrieval scheme to real HSRL-2 mea-
+surements obtained during the ACEPOL (Aerosol Character-
+ization from Polarimeter and Lidar) campaign, during which
+HSRL-2 was mounted on board the NASA Earth Resources-
+2 (ER-2) high-altitude (approximately 20 km) aircraft. The
+ACEPOL ﬂights were carried out from October to November
+2017, beginning from the NASA Armstrong airbase in Palm-
+dale, California, USA. In addition to HSRL-2, and the other
+lidar instrument on board (CPL, McGill et al., 2002), four
+polarimeters were also part of the payload: the Spectropo-
+larimeter for Planetary Exploration (SPEX airborne) (Smit et
+al., 2019), the Research Scanning Polarimeter (RSP) (Cairns
+et al., 2004), the Airborne Multi-angle SpectroPolarimetric
+Imager (AirMSPI) (Diner et al., 2013), and the Airborne
+Hyper-Angular Rainbow Polarimeter (AirHARP) (Martins et
+al., 2018). HSRL-2 returned height-resolved proﬁles of the
+backscatter coefﬁcient and the depolarisation ratio at three
+wavelengths, 355, 532, and 1064 nm, and the extinction co-
+efﬁcient at 355 and 532 nm. CPL measured the vertically
+resolved attenuated backscatter coefﬁcient at 355, 532, and
+1064 nm and the depolarisation ratio at 1064 nm. This study
+considers the column-integrated values of extinction coefﬁ-
+cient (i.e. AOD), backscatter coefﬁcient, and depolarisation
+ratio.
+The rest of this paper is structured as follows: Sect. 2 gives
+an overview of the retrieval algorithm used and deﬁnes the
+various quantities used in the retrievals. Section 3 outlines
+the measurements in the study, ﬁrstly describing the synthetic
+data, followed by the HSRL-2 measurements used in the real
+data retrievals. Also described in this section are the error
+models used in all retrievals. Section 4 then presents the re-
+sults of the retrievals, beginning with those from synthetic
+measurements in Sect. 4.1, followed by retrievals from ACE-
+https://doi.org/10.5194/amt-14-4755-2021
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+
+
+4758
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+POL lidar measurements in Sect. 4.2. Finally, Sect. 5 sum-
+marises the results and presents the conclusions of this study.
+2
+Methodology
+2.1
+Retrieval algorithm
+Here, the method used in retrieving the microphysical
+aerosol parameters from lidar measurements of optical prop-
+erties is described. The vector y represents the lidar mea-
+surements, which contains the aerosol layer optical depth,
+layer-integrated depolarisation ratio, and the layer-integrated
+backscatter coefﬁcient (or a selection) at different wave-
+lengths. These are all deﬁned in Sect. 2.2. The microphysical
+parameters to be retrieved are contained in the state vector,
+x. The retrieval of x from the measurement vector y requires
+a forward model, F. Thus we have the relationship:
+y = F(x) + ey,
+(1)
+where the error on the measurements is represented by the
+term ey. In the two-mode aerosol retrieval used in this study,
+the ﬁne and coarse aerosol modes are denoted by the sub-
+scripts “f”, and “c” respectively. Each of the aerosol modes
+is described by a log-normal function and is characterised by
+the effective radius rf;c
+eff , the effective variance vf;c
+eff, the real
+and the imaginary parts of the refractive index mf;c
+r
+and mf;c
+i ,
+the aerosol column number Nf;c, and the fraction of spheres
+f f;c
+sphere. The refractive indices themselves are not directly in-
+cluded in the state vector. As per recent work (Fu et al., 2020;
+Fu and Hasekamp, 2018), the spectrally dependent refractive
+indices were retrieved via a parameterisation, constructing
+the complex refractive index at each wavelength via
+mf;c(λ) =
+nf;c
+Cm
+X
+k=1
+Cf;c
+mkmk,f;c,
+(2)
+where the mode component coefﬁcients Cf;c
+mk are the param-
+eters included in the state vector, and nf ;c
+Cm is the number of
+coefﬁcients for the ﬁne or coarse mode. The ﬁxed spectrally
+dependent complex refractive indices for each component are
+prescribed as in the standard types of D’Almeida et al. (1991)
+(inorganic/sulfate, black carbon, and dust), shown in Table 1.
+In this work, we set nf ;c
+Cm = 2 and make the assumption that
+the ﬁne and the coarse mode respectively consist of inorganic
+and black carbon components and dust and inorganic compo-
+nents. An advantage to this parameterisation of the refractive
+indices is that it accounts for spectral dependence and also
+eliminates the broad order-of-magnitude range that the imag-
+inary component can occupy. With this parameterisation, the
+total number of parameters free to vary in the retrieval is six
+for each mode, thereby 12 in total for the bimodal setup we
+use.
+The retrieval of the state vector from the measurements
+was achieved with the application of a damped Gauss–
+Newton iteration method alongside Phillips–Tikhonov regu-
+larisation (Fu and Hasekamp, 2018). The inversion algorithm
+ﬁnds the solution ˆx, solving the minimisation–optimisation
+problem:
+x = min
+x
+
+[F(x) −y]T S−1
+y
+[F(x) −y]
+
++
+
+[x −xa]T γ 2W−1 [x −xa]
+
+.
+(3)
+Here, Sy is the measurement error covariance matrix, which
+is discussed further in Sect. 3. The diagonal matrix W con-
+tains weighting factors for the elements of the state vector in
+the side constraint provided by the a priori state vector, repre-
+sented by xa, ensuring that all of the state vector parameters
+remain the same order of magnitude. Assigning a weight to
+each state vector component also enables one to allow more
+ﬂexibility in the retrieval to certain parameters (Hasekamp
+et al., 2011). Table 2 gives the weights and priors used in all
+of the retrievals carried out in this study. The weights were
+chosen based on values used in Fu et al. (2020), with some
+minor adjustments.
+The forward model computes the aerosol optical proper-
+ties from the microphysical parameters. The Mie T-matrix
+geometrical optics database of Dubovik et al. (2006) is used,
+along with the proposed distribution of spheroid aspect ra-
+tios in order to calculate the optical properties for an aerosol
+distribution containing a mixture of spheroids and spherical
+particles, with the fraction of spherical particles a free pa-
+rameter. In addition to the underdeterminedness of the in-
+version problem, limitations to the forward model can fur-
+ther inhibit the retrieval of the microphysical properties.
+Veselovskii et al. (2016) found that the spheroid model strug-
+gles to replicate values of depolarisation ratio commensurate
+to those of pure dust. Several other studies have remarked on
+the limitations of the dust model, especially when retrieving
+properties for particles with a real refractive index larger than
+1.5 (Müller et al., 2012; Shin et al., 2018; Tesche et al., 2019;
+Kahnert et al., 2020)
+As the nature of the forward model is nonlinear, the in-
+version problem is solved in an iterative manner, through re-
+placing the forward model for iteration step n with the Taylor
+expansion up to ﬁrst order:
+F(x) ≈F(xn) + K(x −xn).
+(4)
+Here, K is the Jacobian matrix (where Kij = ∂Fi
+∂xj xn), con-
+taining the derivatives of the forward model with respect to
+each variable of the state vector. The optimisation problem
+for each iteration step can be written as
+˜xn+1 = min
+˜x
+
+[ ˜K ˜x −˜y]T [ ˜K ˜x −˜y]
+
++ γ 2 
+[˜x −˜xa]T [˜x −˜xa]
+
+,
+(5)
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+https://doi.org/10.5194/amt-14-4755-2021
+
+
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+4759
+Table 1. Refractive indices as a function of wavelength.
+355 nm
+532 nm
+1064 nm
+mr
+mi
+mr
+mi
+mr
+mi
+Black carbon
+1.75
+0.70
+1.75
+0.70
+1.76
+0.70
+Inorganic
+1.50
+1.00 × 10−7
+1.50
+1.00 × 10−7
+1.50
+1.00 × 10−7
+Dust
+1.53
+1.66 × 10−2
+1.53
+6.33 × 10−3
+1.53
+1.08 × 10−3
+where
+˜K = S
+−1
+2
+y
+KW
+1
+2 ,
+˜x = W−1
+2 x,
+and
+˜y = S
+−1
+2
+y
+(y −
+F(xn)).
+The solution is given by
+˜xn+1 = ˜xn + 3
+h
+( ˜KT ˜K + γ 2I)−1(KT ˜y −γ 2(˜xn −˜xa))
+i
+.
+(6)
+The parameter γ 2 is a regularisation parameter for the side
+constraint, which is varied for each iteration between 0.1 and
+5, and 3 is a ﬁlter factor limiting the step size of the state
+vector for each iteration. Per iteration, 3 is varied between
+0 and 1 with a step size of 0.1, and for each 3 a value of
+γ 2 is trialled. Inside this double loop, the forward model is
+calculated for each combination of 3 and γ 2. The forward
+model which yields the lowest value of χ2 is chosen as the
+best for that iteration. The following iteration then uses the
+corresponding state vector retrieved from the previous one, to
+compute a new forward model, and the process is repeated.
+At the end of the retrieval, the state vector and forward model
+with the lowest value of χ2 are then selected as the result.
+The goodness of ﬁt check serves to eliminate cases where
+the ﬁrst-guess state vector deviates too far from the optimum
+solution and does not approach it through the retrieval.
+The goodness of ﬁt, χ2, is calculated via
+χ2 =
+1
+nmeas
+nmeas
+X
+i=1
+(Fi −yi)2
+Sy(i,i) ,
+(7)
+where nmeas is the total number of lidar measurements (mul-
+tispectral values of AOD, layer-integrated backscatter coefﬁ-
+cient, and layer-integrated depolarisation ratio for the pixel).
+A criterion of χ2 ≤5 was imposed as the ﬁlter to determine
+the success of a retrieval.
+In order to quantify the quality of the retrievals that passed
+the goodness of ﬁt test, the mean absolute error (MAE) and
+the bias were used. The MAE is given by
+MAE =
+1
+npass
+npass
+X
+i=1
+|xretr
+i
+[j] −xtruth
+i
+[j]|,
+(8)
+with the bias calculated via
+bias =
+1
+npass
+npass
+X
+i=1
+(xretr
+i
+[j] −xtruth
+i
+[j]),
+(9)
+where the sum is over npass, the number of pixels that pass the
+goodness of ﬁt test. The variable xretr
+i
+[j] represents the jth
+element of the retrieved state vector for pixel i, with xtruth
+i
+[j]
+denoting the jth element of the true state vector for pixel i.
+Table 2. Prior and ﬁrst guess and weight for each parameter in the
+synthetic retrievals.
+Parameter
+Prior and
+Weight
+ﬁrst guess
+Aerosol loading of each mode
+0.0001
+2.0
+Spherical fraction of each mode
+0.5
+0.25
+Fine-mode effective radius
+0.2
+0.1
+Fine-mode effective variance
+0.2
+0.05
+Fine-mode black carbon coefﬁcient
+0.025
+0.025
+Fine-mode inorganic coefﬁcient
+0.95
+0.1
+Coarse-mode effective radius
+1.5
+1
+Coarse-mode effective variance
+0.5
+0.1
+Coarse-mode dust coefﬁcient
+0.5
+0.1
+Coarse-mode inorganic coefﬁcient
+0.5
+0.1
+2.2
+Aerosol optical properties
+The lidar measurements of optical properties are dependent
+on the scattering matrix. Under the general assumptions that
+(i) scattering takes place in an assembly of randomly orien-
+tated particles, each having a plane of symmetry; (ii) scat-
+tering occurs in an assemblage of particles and their mirror
+particles in equal numbers, and with random orientations;
+(iii) Rayleigh scattering occurring with or without depolar-
+isation effects (van de Hulst, 1957), the aerosol scattering
+matrix has a simpliﬁed block diagonal structure:
+F(2) =
+
+
+F11(2)
+F12(2)
+0
+0
+F12(2)
+F22(2)
+0
+0
+0
+0
+F33(2)
+F34(2)
+0
+0
+−F34(2)
+F44(2)
+
+, (10)
+where 2 is the scattering angle, and F11 is the phase function.
+The linear depolarisation ratio of an aerosol mixture is
+given by
+δpol
+col = F11(180◦) −F22(180◦)
+F11(180◦) + F22(180◦)
+(11)
+(e.g. Mishchenko et al., 2016). The aerosol extinction coef-
+ﬁcient, α, is deﬁned as the product of the extinction cross
+section, σ, and the aerosol concentration, N. Integrating this
+over a vertical column gives the AOD (τ).
+https://doi.org/10.5194/amt-14-4755-2021
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+
+
+4760
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+The backscatter coefﬁcient was calculated via
+βbs,int = 1
+4π
+z2
+Z
+z1
+dzαωF11(180◦),
+(12)
+where the integral is over altitude z. The retrievals pre-
+sented in this study use a combination of column-integrated
+extinction coefﬁcient (i.e. AOD), depolarisation ratio, and
+backscatter coefﬁcient, but the results would also apply to
+properties integrated over a particular vertical layer of the at-
+mosphere.
+3
+Measurements
+For this study, we use synthetically generated optical param-
+eters as measurements for the retrievals considered in the ﬁrst
+part of the paper. The focus of this work is on the HSRL-
+2 setup, with the synthetic retrievals using a conﬁguration
+analogous to that of the HSRL-2 instrument of the ACE-
+POL campaign, described in more detail in Sect. 3.2, along
+with the instrumental errors. Additionally, retrievals are pre-
+sented for a so-called super-lidar setup, used as a bench-
+mark test with the greatest amount of information available
+from HSRL measurements. Also shown are results from re-
+trievals with measurement conﬁgurations representing sim-
+pliﬁed versions of CPL and ATLID. In the second part of
+the paper, lidar retrievals from real HSRL-2 data taken dur-
+ing the ACEPOL campaign are presented and compared with
+measurements from SPEX airborne and the RSP.
+3.1
+Synthetic data
+In order to investigate the potential of lidar measurements
+in yielding aerosol microphysical properties, a suite of ex-
+periments carried out on synthetic data were performed.
+The measurement conﬁguration for the super-lidar setup is
+3α+3β +3δpol, with measurements at all three wavelengths:
+355, 532, and 1064 nm. HSRL-2 has a 2α+3β +3δpol setup,
+the same as for the super lidar but with the exception of the
+extinction coefﬁcient at 1064 nm. The CPL-type measure-
+ment setup uses the backscatter coefﬁcient at 355, 532, and
+1064 nm and the depolarisation ratio at 1064 (3β +δpol). The
+real CPL instrument returns the attenuated backscatter coefﬁ-
+cient, whilst the backscatter coefﬁcient used throughout this
+work, including both the forward model and the simulated
+data, is uncorrected for atmospheric attenuation. Thereby,
+the forward model used is not strictly correct for what is re-
+turned for the real CPL instrument but is still sufﬁcient to
+give a rough estimate of the information content of such a
+measurement in terms of the aerosol microphysics. Finally,
+ATLID returns extinction, backscatter, and depolarisation ra-
+tio at 355 nm (α + β + δpol).
+Synthetic measurements have been created for a two-mode
+setup: a ﬁne mode (denoted by the superscript f) and a coarse
+mode (denoted by the superscript c). The synthetic measure-
+ments were generated as follows: reff was randomly placed
+in the range (0.1, 0.3) for the ﬁne mode and (0.65, 3.4) for
+the coarse mode. The corresponding ranges of veff were (0.1,
+0.3) and (0.4, 0.6), for the ﬁne and coarse mode respectively.
+The fraction of spheres was placed in the range (0, 1) for both
+modes. The column number of each mode was calculated in-
+ternally from the input parameters, with the input AOD cre-
+ated in the range (0, 0.7) for the ﬁne mode and (0, 0.3) for
+the coarse mode. For the ﬁne-mode refractive indices, val-
+ues corresponding to those of black carbon and inorganic
+aerosols were chosen. The coarse-mode refractive indices
+were taken to be a mixture of inorganic and dust particles.
+The coefﬁcients were chosen such that the real component of
+the refractive index was in the range 1.30–1.69. Synthetic re-
+trievals from an HSRL-2 type instrument are the focal point
+of this study, as this instrumental conﬁguration represents the
+most advanced lidar setup currently in use.
+We assume the following error values: 1δpol
+355 = 0.001,
+1δpol
+532 = 0.007, 1δpol
+1064 = 0.007, with 1β and 1AOD both
+5 % for all three wavelengths. The error for the depolarisa-
+tion ratio is an absolute value, and the backscatter coefﬁcient
+error is a relative one, multiplied by the measurement. The
+error on depolarisation ratio was taken from Burton et al.
+(2015), and the backscatter error from Burton et al. (2016).
+We put errors on the synthetic measurements assuming Gaus-
+sian noise with standard deviation given by the values above.
+3.2
+ACEPOL HSRL-2 data
+The NASA Langley HSRL-2 instrument has been in opera-
+tion since 2012. It is a successor to the initial HSRL instru-
+ment, described extensively by Hair et al. (2008) and Burton
+et al. (2012) and validated by Rogers et al. (2009). The in-
+strument uses the HSRL method in order to measure the ex-
+tinction and backscatter coefﬁcients of aerosol distributions
+at 355 nm (Burton et al., 2018) and 532 nm independently.
+Additionally, HSRL-2 utilises the standard backscatter tech-
+nique for measuring the attenuated aerosol backscatter coef-
+ﬁcient at 1064 nm, which is used to retrieve aerosol backscat-
+ter coefﬁcient using Fernald (1984) with a minimum of error
+due to calibration against the 532 nm channel and the rela-
+tive lack of attenuation at 1064 nm, which makes the retrieval
+minimally sensitive to the unknown lidar ratio at 1064 nm
+(Müller et al., 2014). HSRL-2 measures the depolarisation
+ratio (Eq. 11) at all three lidar wavelengths. Thereby, the
+products returned from HSRL-2 are vertically resolved val-
+ues of the backscatter coefﬁcient and the depolarisation ratio
+at all three lidar wavelengths, 355, 532, and 1064 nm (Bur-
+ton et al., 2015), and the extinction coefﬁcient at the high-
+spectral-resolution channels 355 and 532 nm.
+HSRL-2 was the ﬁrst airborne lidar able to return the
+3α +2β combination of measurements, which, as mentioned
+before, is essential for the retrieval of aerosol microphysical
+properties (Müller et al., 2014). For the ACEPOL ﬂights, the
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+https://doi.org/10.5194/amt-14-4755-2021
+
+
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+4761
+HSRL technique gives both extinction and backscatter. Ex-
+tinction is measured with a vertical resolution of 150 m, over
+a 60 s period of ﬂight. The elastic backscatter technique gives
+the backscatter coefﬁcient, measured with a vertical resolu-
+tion of 15 m and a horizontal resolution of 1–2 km, depend-
+ing on the speed of the aeroplane. The aerosol depolarisation
+ratio is measured with the same horizontal and vertical res-
+olution as for the particulate backscatter, but here we work
+with values integrated over the total column.
+4
+Results
+This section presents ﬁrstly the results of retrievals carried
+out with synthetic measurements, generated in the way as
+described in Sect. 3.1. Following this, the results from re-
+trievals using measurements taken with HSRL-2 during the
+ACEPOL campaign are shown. In the synthetic measurement
+study, retrievals were carried out for synthetically generated
+lidar measurements with no added noise and with the inclu-
+sion of an instrumental noise model using the error setup
+described in Sect. 3.1. Measurements with no added noise
+represent an ideal theoretical case, as any measurement will
+have a certain degree of noise contained within it. However,
+this set of results serves as a best case scenario, with a cer-
+tain amount of degradation in retrieval quality evident as the
+noise is included. Plots showing the results of retrievals from
+an HSRL-2 setup with noise are presented in this subsec-
+tion, along with tabulated results of the same instrumental
+setup without added noise. Additionally, in table form, we
+present retrieval metrics for the aforementioned super-lidar
+setup (3α + 3β + 3δpol), along with results for instrumental
+setups corresponding to those of CPL and ATLID. We do not
+show the effective variance plots, nor do we include the re-
+sults in the tables later in this section. This is because it is
+the least-well retrieved parameter out of the six microphysi-
+cal parameters for each aerosol mode, with a strong depen-
+dence on the choice of prior, and no correlation was shown
+between the truth value and the retrieved value in any of the
+measurement conﬁgurations trialled. It is clear that the lidar
+measurements we use do not contain sufﬁcient information
+to provide constraints on the effective variance.
+4.1
+Synthetic data
+Firstly, retrieval metrics from an HSRL-2 setup are pre-
+sented, with scatter plots shown for the retrievals contain-
+ing added measurement noise. Following this, results from
+the prior sensitivity study are presented, where the retrieval
+metrics are plotted as a function of prior for the various mi-
+crophysical parameters. Finally, tables with retrieval metrics
+from the HSRL-2, super-lidar, CPL, and ATLID setups, sim-
+pliﬁed as described above, with and without noise are pre-
+sented. Figure 1 presents the results of retrieval versus truth
+for the microphysical parameters of each mode, for the case
+with added noise. Figure 2 shows the results for the AOD
+of each mode and the single-scattering albedo. All metrics
+correspond to the 997 pixels meeting the retrieval criterion
+(χ2 < 5).
+The ﬁne-mode plots are shown ﬁrst, with the effective ra-
+dius having an MAE of 0.038 µm, a bias of 0.016 µm, and
+a correlation coefﬁcient of 0.698. The column number re-
+trievals are plotted with logarithmic axes, with an MAE of
+4.14 × 1012 m−2, a bias of −3.06 × 1012 m−2, and a correla-
+tion coefﬁcient with a value of 0.793.
+The retrievals of the spherical fraction have an MAE of
+0.110, a bias of 0.043, and a correlation coefﬁcient of 0.842.
+The scatter plot shows a dispersion above and below the line
+y = x, with an overestimation on average as shown by the
+bias and a strong correlation between retrieval and truth. The
+real component of the refractive index has an MAE of 0.053
+and a bias of 2.31 × 10−4. Finally in the ﬁne-mode case, the
+logarithmic plot of the imaginary component of the refractive
+index shows an MAE of 0.010 and a bias of 9.12 × 10−4.
+The correlation between the truth and retrieval for both real
+and imaginary refractive index components is rather poor, as
+exempliﬁed by the r values of 0.349 and 0.251, respectively.
+Previous work considering spherical particles has also shown
+that it is challenging to retrieve the complex refractive index
+from lidar measurements (Müller et al., 2016).
+Beneath the ﬁne-mode plots, the corresponding results of
+the coarse-mode retrievals are shown. The retrievals of effec-
+tive radius have an MAE of 0.459 µm, a bias of −0.107 µm,
+and a correlation coefﬁcient of 0.686. The column num-
+ber retrievals have an MAE of 1.52 × 1010 m−2, a bias of
+−5.38×109 m−2, and a correlation coefﬁcient of 0.621. The
+spherical fraction retrievals have an MAE of 0.120, a bias
+of −0.087, and a correlation coefﬁcient of 0.868, showing
+an overall underestimation but a strong correlation. The real
+component of the refractive index has an MAE of 0.085 and
+a bias of 0.071, demonstrating an overestimation on average.
+The last plot shows the imaginary component of the refrac-
+tive index, on logarithmic axes, with an MAE of 1.71×10−4
+and a bias of 2.06×10−4. The respective r numbers are 0.522
+and 0.573.
+The ﬁnal set of plots, Fig. 2, shows the AOD at 532 nm for
+each aerosol mode, along with the single-scattering albedo
+at 532 nm. The MAE of the ﬁne-mode AOD is 0.054, with a
+bias of 0.033 and a correlation coefﬁcient of 0.962. The re-
+trievals of the coarse-mode AOD have an MAE of 0.051, a
+bias of −0.033, and a correlation coefﬁcient of 0.770. The
+ﬁne-mode AOD is underestimated, as indicated by the neg-
+ative bias, which is compensated by an overestimate in the
+coarse-mode AOD. The r values indicate a strong correla-
+tion for both, especially in the ﬁne-mode case. The single-
+scattering albedo retrievals have an MAE of 0.034 and a bias
+of 3.46×10−3. The correlation coefﬁcient of 0.375 indicates
+a poor relationship between the retrieved and the truth values.
+Figure 3 shows the results from the prior sensitivity study,
+with the mean bias and MAE shown. Additionally, in the
+https://doi.org/10.5194/amt-14-4755-2021
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+
+
+4762
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+Figure 1. Retrieved microphysical properties versus the truth values of both modes for the HSRL-2 setup with noise, for a total of 997 pixels
+from 1000 meeting the χ2 criterion. From top left to bottom right: ﬁne-mode effective radius, ﬁne-mode column number, ﬁne-mode spherical
+fraction, ﬁne-mode real refractive index at 550 nm, ﬁne-mode imaginary refractive index at 550 nm, coarse-mode effective radius, coarse-
+mode column number, coarse-mode spherical fraction, coarse-mode real refractive index at 550 nm, and coarse-mode imaginary refractive
+index at 550 nm. Appended to the top left of each plot are the following numbers: the mean absolute error, the average bias, and the correlation
+coefﬁcient. A positive bias indicates an average overestimation of the particular aerosol microphysical property, and a negative bias denotes
+that the parameter has been underestimated on average.
+upper-left of each plot, the mean truth value of the param-
+eter is shown. These plots are for the HSRL-2 setup with
+measurement noise. The top-left plot shows the results for
+rf
+eff and the top right rc
+eff. Each plot shows that the bias ap-
+proaches its lowest absolute value near the mean truth, with
+the MAE also having its minimum point close to where the
+prior equals the truth. Both metrics grow in size as the prior
+deviates from the truth. The change in retrieval metrics is not
+as pronounced for prior values below the mean truth, indi-
+cating that choosing a prior that is too large for the effective
+radius leads to greater retrieval errors than a prior that is too
+small.
+The middle two plots show the retrieval metrics for the
+spherical fraction, with the ﬁne-mode results on the left-
+hand side and the coarse-mode results on the right. For both
+aerosol modes, the bias approaches zero close to the mean
+truth value, with greater absolute values as the prior diverges
+to the parameter boundaries. The ﬁne-mode retrieval metrics
+approach a minimum value close to the mean truth value,
+contrasted with the coarse-mode metrics which all tend to
+their lowest values as the prior is increased. This indicates
+that an overestimation of the coarse-mode spherical fraction
+will lead to a lower retrieval error than an underestimation.
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+https://doi.org/10.5194/amt-14-4755-2021
+
+
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+4763
+Figure 2. Retrieved optical properties versus the truth values at 532 nm for the HSRL-2 setup with noise. (a) AOD of the ﬁne mode, (b) AOD
+of the coarse mode, and (c) single-scattering albedo for the full aerosol distribution. Appended to the top left of each plot are the following
+numbers: the mean absolute error, the average bias, and the correlation coefﬁcient. A positive bias indicates an average overestimation of the
+particular aerosol microphysical property, and a negative bias denotes that the parameter has been underestimated on average.
+Figure 3. Retrieval metrics as a function of prior, for the HSRL-2
+setup with noise. (a, b) Results for ﬁne- and coarse-mode effective
+radius, with the prior in micrometres (µm). (c, d) Results for ﬁne-
+and coarse-mode spherical fraction. (e, f) Results for the ﬁne-mode
+component of the real refractive index on the left and results for the
+imaginary component of the ﬁne-mode refractive index on the right.
+Each plot shows bias and MAE.
+The bottom-left plot shows the retrieval metrics for the
+real part of the ﬁne-mode refractive index. This plot was
+achieved by varying the real part of the inorganic component
+of the refractive index and keeping the black carbon com-
+ponent ﬁxed, which kept the imaginary component constant.
+The bias approaches zero close to the mean truth value, as ex-
+pected, and the MAE has its minimum near this point, with
+a greater value for an increased prior. The bottom-right plot
+illustrates the results of varying the prior for the imaginary
+component of the ﬁne-mode refractive index. This experi-
+ment was conducted through varying the imaginary part of
+the black carbon component and keeping the inorganic com-
+ponent ﬁxed, resulting in a constant real component. As for
+the real component, a bias near zero corresponding to the
+mean truth value is found, with the MAE close to its mini-
+mum at this value. The retrieval metrics rise as the prior is
+increased, which is consistent with that found for the real
+refractive index and for the effective radius. Overall, the de-
+pendence of the prior is relatively small for the real part of
+the refractive index but stronger for the imaginary part. Anal-
+ogous experiments were also carried out with the ﬁrst guess,
+which showed little variation compared to the experiments
+with a priori values.
+Table 3 presents the bias, RMSE, MAE, and correlation
+coefﬁcient for the HSRL-2 conﬁguration with and without
+added measurement noise. Table 4 gives the retrieval metrics
+for the super-lidar conﬁguration, using all nine optical pa-
+rameters in the measurement vector, for cases with and with-
+out noise. Comparing the super-lidar and HSRL-2 noise-free
+cases, it is clear that the addition of an extra extinction chan-
+nel in the measurement vector leads overall to a reduction
+in retrieval error; however this is not apparent for the cases
+with noise. In the noise-free case, both the retrieved ﬁne- and
+coarse-mode effective radius have a lower bias and MAE for
+the super-lidar setup than in the HSRL-2 setup, along with
+a stronger correlation for the super-lidar retrievals. Addition-
+ally, the coarse-mode real refractive index has lower bias and
+MAE values in the super-lidar case, along with a stronger
+correlation than for the HSRL-2 retrievals. However, the dif-
+ference between the super-lidar and HSRL-2 conﬁguration is
+not so clear where measurement noise is included, as overall
+the results are quite similar in that case.
+Table 5 shows the results from retrievals carried out us-
+ing the simpliﬁed CPL setup, with and without added mea-
+surement noise. Table 6 gives the results from retrievals per-
+https://doi.org/10.5194/amt-14-4755-2021
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+
+
+4764
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+Table 3. Results for retrievals with the 2α + 3β + 3δpol HSRL-2 conﬁguration with and without noise.
+HSRL-2 without noise
+HSRL-2 with noise
+Bias
+RMSE
+MAE
+R
+Bias
+RMSE
+MAE
+R
+mf
+r,550
+−2.76 × 10−3
+0.049
+0.037
+0.492
+2.31 × 10−4
+0.067
+0.052
+0.349
+mf
+i,550
+−3.00 × 10−4
+9.44 × 10−4
+7.20 × 10−3
+0.463
+7.35 × 10−5
+0.013
+0.010
+0.251
+rf
+eff
+0.012
+0.038
+0.025
+0.821
+0.016
+0.051
+0.038
+0.698
+f f
+sphere
+0.037
+0.117
+0.071
+0.922
+0.043
+0.163
+0.109
+0.842
+τf
+532
+0.028
+0.055
+0.039
+0.978
+0.033
+0.071
+0.054
+0.962
+mc
+r,550
+0.063
+0.105
+0.075
+0.432
+0.071
+0.112
+0.085
+0.522
+mc
+i,550
+1.57 × 10−4
+2.44 × 10−4
+1.90 × 10−4
+0.484
+1.71 × 10−4
+2.57 × 10−4
+2.06 × 10−4
+0.573
+rc
+eff
+−0.153
+0.364
+0.254
+0.909
+−0.107
+0.630
+0.459
+0.686
+f c
+sphere
+−0.071
+0.139
+0.090
+0.903
+−0.089
+0.166
+0.120
+0.868
+τc
+532
+−0.029
+0.055
+0.039
+0.848
+−0.033
+0.068
+0.051
+0.770
+ω532
+2.30 × 10−3
+0.032
+0.023
+0.639
+3.46 × 10−3
+0.046
+0.034
+0.375
+Table 4. Results for retrievals with the 3α + 3β + 3δpol super-lidar (SL) conﬁguration with and without noise.
+SL without noise
+SL with noise
+Bias
+RMSE
+MAE
+R
+Bias
+RMSE
+MAE
+R
+mf
+r,550
+5.49 × 10−3
+0.049
+0.036
+0.568
+0.015
+0.086
+0.066
+0.286
+mf
+i,550
+−1.03 × 10−3
+8.83 × 10−3
+6.61 × 10−3
+0.611
+9.12 × 10−4
+0.017
+0.013
+0.214
+rf
+eff
+3.03 × 10−3
+0.025
+0.016
+0.918
+8.90 × 10−3
+0.053
+0.038
+0.693
+f f
+sphere
+9.12 × 10−3
+0.088
+0.047
+0.953
+0.026
+0.155
+0.108
+0.855
+τf
+532
+5.99 × 10−4
+0.016
+0.011
+0.997
+7.08 × 10−3
+0.054
+0.040
+0.970
+mc
+r,550
+1.54 × 10−3
+0.028
+0.016
+0.825
+0.016
+0.067
+0.045
+0.461
+mc
+i,550
+−5.14 × 10−5
+1.68 × 10−4
+1.26 × 10−4
+0.402
+1.03 × 10−4
+2.86 × 10−4
+2.04 × 10−4
+0.264
+rc
+eff
+−0.049
+0.258
+0.156
+0.948
+−0.084
+0.641
+0.470
+0.682
+f c
+sphere
+7.40 × 10−4
+0.035
+0.018
+0.992
+−0.019
+0.108
+0.070
+0.928
+τc
+532
+−2.69 × 10−4
+0.013
+8.71 × 10−3
+0.988
+−4.46 × 10−3
+0.037
+0.026
+0.909
+ω532
+4.54 × 10−3
+0.027
+0.020
+0.752
+4.51 × 10−3
+0.051
+0.039
+0.341
+formed with the ATLID conﬁguration. With the exception of
+the coarse-mode refractive index components, the MAE and
+bias values of the noise-free setup of HSRL-2 are lower than
+those of CPL. This is also reﬂected in the greater values of
+correlation coefﬁcient in all of these cases. When noise is
+added, the HSRL-2 results also show mostly lower values of
+MAE and bias compared to CPL and a greater correlation
+coefﬁcient. Contrasting the noise-free retrievals for HSRL-2
+and ATLID show HSRL-2 to have lower values of MAE and
+bias in most cases, along with a stronger correlation for all
+parameters, with this also the case when measurement noise
+is included.
+Comparing the CPL and ATLID retrievals, the MAE val-
+ues of ATLID have a lower retrieval error for the ﬁne-
+mode parameters. The value of the correlation coefﬁcient
+for ATLID shows a notably greater value, especially for the
+ﬁne-mode spherical fraction. It should however be noted that
+CPL only measures the depolarisation ratio at 1064 nm, com-
+pared with ATLID’s singular measurement at 355 nm. The
+retrievals of the coarse-mode for CPL mostly have lower val-
+ues of MAE than for ATLID, probably owing to the inclu-
+sion of both depolarisation ratio and backscatter coefﬁcient
+measurements at 1064 nm for CPL. The correlation coefﬁ-
+cient is also larger for CPL than ATLID in the coarse-mode
+retrievals, with a strong correlation produced for the coarse-
+mode spherical fraction and also the coarse-mode AOD. Fig-
+ure 4 provides a visualisation of the bias and MAE shown in
+Tables 3–6, for the retrievals containing measurement noise.
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+https://doi.org/10.5194/amt-14-4755-2021
+
+
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+4765
+Table 5. Results for retrievals with the simpliﬁed CPL conﬁguration with and without noise.
+CPL without noise
+CPL with noise
+Bias
+RMSE
+MAE
+R
+Bias
+RMSE
+MAE
+R
+mf
+r,550
+0.045
+0.070
+0.056
+0.131
+0.048
+0.074
+0.060
+0.121
+mf
+i,550
+−6.62 × 10−4
+9.95 × 10−3
+8.50 × 10−3
+0.080
+−7.26 × 10−4
+0.010
+8.52 × 10−3
+0.082
+rf
+eff
+7.37 × 10−3
+0.062
+0.052
+−0.065
+0.013
+0.068
+0.056
+-0.153
+f f
+sphere
+2.74 × 10−3
+0.286
+0.249
+0.122
+7.84 × 10−3
+0.288
+0.251
+0.100
+τf
+532
+−0.052
+0.188
+0.124
+0.712
+−0.054
+0.182
+0.131
+0.724
+mc
+r,550
+0.073
+0.093
+0.077
+0.607
+0.069
+0.095
+0.077
+0.563
+mc
+i,550
+1.27 × 10−4
+1.51 × 10−4
+1.35 × 10−4
+0.821
+1.24 × 10−4
+1.58 × 10−4
+1.38 × 10−4
+0.776
+rc
+eff
+−0.498
+0.761
+0.574
+0.695
+−0.441
+0.772
+0.584
+0.597
+f c
+sphere
+−0.013
+0.145
+0.111
+0.873
+−5.27 × 10−3
+0.158
+0.120
+0.841
+τc
+532
+−0.029
+0.061
+0.047
+0.776
+−0.022
+0.067
+0.051
+0.747
+ω532
+0.011
+0.039
+0.030
+0.268
+0.012
+0.041
+0.032
+0.204
+Table 6. Results for retrievals with the Earthcare ATLID conﬁguration with and without noise. Note that the refractive indices would be the
+same for 355 nm, the wavelength at which ATLID is planned to operate.
+ATLID without noise
+ATLID with noise
+Bias
+RMSE
+MAE
+R
+Bias
+RMSE
+MAE
+R
+mf
+r,550
+−0.011
+0.054
+0.043
+0.299
+−9.91 × 10−3
+0.056
+0.044
+0.282
+mf
+i,550
+2.58 × 10−4
+9.76 × 10−3
+8.27 × 10−3
+0.153
+2.48 × 10−4
+9.84 × 10−3
+8.36 × 10−3
+0.142
+rf
+eff
+0.010
+0.058
+0.049
+0.318
+8.78 × 10−3
+0.059
+0.050
+0.297
+f f
+sphere
+0.019
+0.224
+0.177
+0.619
+0.025
+0.226
+0.179
+0.621
+τf
+532
+0.070
+0.131
+0.094
+0.918
+0.067
+0.138
+0.099
+0.910
+mc
+r,550
+0.096
+0.114
+0.101
+0.388
+0.090
+0.114
+0.101
+0.407
+mc
+i,550
+1.75 × 10−4
+2.12 × 10−4
+1.86 × 10−4
+0.468
+1.66 × 10−4
+2.11 × 10−4
+1.84 × 10−4
+0.484
+rc
+eff
+−0.380
+0.827
+0.666
+0.372
+−0.397
+0.838
+0.673
+0.353
+f c
+sphere
+3.51 × 10−3
+0.257
+0.218
+0.392
+−4.35 × 10−3
+0.256
+0.216
+0.423
+τc
+532
+−0.063
+0.090
+0.072
+0.653
+−0.058
+0.095
+0.076
+0.564
+ω532
+−3.43 × 10−4
+0.035
+0.028
+0.409
+3.83 × 10−4
+0.036
+0.029
+0.400
+4.2
+ACEPOL data
+In this subsection, lidar retrievals from real HSRL-2 mea-
+surements of particles in a smoke plume are presented. The
+lidar retrievals are performed on column-integrated lidar
+measurements and hence are representative of an entire at-
+mospheric column, in order to best facilitate comparison with
+polarimeter retrievals. Fu et al. (2020) have previously re-
+ported polarimetric retrievals of optical properties from mea-
+surements of this smoke plume, comparing retrievals from
+SPEX airborne and RSP. Here, we compare retrieved micro-
+physical properties from HSRL-2 to the values reported by
+Fu et al. (2020). Retrievals were carried out for 15 individual
+pixels, with the error covariance matrix the same as used for
+the synthetic retrievals. Fu et al. (2020) show the ﬂight path
+of the aircraft during this part of the measurement campaign.
+We found that the retrieval was quite sensitive to the choice
+of the ﬁrst guess for the ﬁne-mode effective radius, so we
+performed retrievals for several choices of ﬁrst guess and for
+each pixel chose the ﬁrst guess that resulted in the smallest
+χ2 between forward model and measurement. The ﬁrst guess
+of the other microphysical parameters was set to the result of
+the SPEX airborne retrieval. The prior values of the micro-
+physical parameters were ﬁxed to the middle of the range.
+Out of the 15 pixels, 10 were found to meet the criterion for
+a successful retrieval, χ2 ≤5.
+The median and standard deviation of microphysical pa-
+rameters and optical properties are presented in Table 7,
+along with the values from Fu et al. (2020) of SPEX and
+RSP retrievals shown additionally for comparison. As in Fu
+https://doi.org/10.5194/amt-14-4755-2021
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+
+
+4766
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+Figure 4. (a) Bias for each of the four instruments, for the various parameters, with panel (b) showing the corresponding values of MAE.
+et al. (2020), results are only shown for pixels with τ532 > 0.2
+to have reasonable sensitivity to the retrieval of microphysi-
+cal properties. The coarse-mode contribution to the measure-
+ments is negligible; thus only the ﬁne-mode microphysical
+properties are presented. The HSRL-2 retrieval of the real
+component of the refractive index is in good agreement with
+both polarimeter retrievals, although the imaginary compo-
+nent is not as close to that of the polarimeter results. This is
+also expected from the synthetic retrievals, which show poor
+capability of lidar measurements to constrain absorption.
+The values for effective radius between lidar and polarime-
+ter retrievals are in close agreement, with the lidar retrievals
+showing a larger standard deviation, perhaps illustrative of
+the greater difﬁculty in accurately retrieving the effective ra-
+dius for the lidar measurements. This is also expected from
+the synthetic experiment. For example, the MAE in Table 3
+for rf
+eff is much larger than what is expected from polarime-
+ters (Hasekamp et al., 2019a). The retrieved ﬁne-mode AOD
+from the HSRL-2 measurements at 532 nm is close to that of
+the polarimeter retrievals, with a slightly lower standard de-
+viation than for the polarimeter results. The retrieved value of
+the coarse-mode AOD lies within the range of the SPEX and
+RSP results. The single-scattering albedo, as for the imagi-
+nary component of the refractive index, does not reﬂect the
+same amount of absorption inferred from the polarimeter
+retrievals. This is expected because it is known that lidar
+measurements do not give the same insight into absorption
+properties as multi-angle spectropolarimetric measurements.
+The HSRL-2 retrieval of the fraction of spherical particles
+is lower than both polarimeter retrievals, though it is in line
+with the difference between SPEX and RSP.
+As discussed in Fu et al. (2020), the SPEX and RSP values
+are commensurate with those expected for a smoke plume,
+speciﬁcally that smoke is comprised mainly of ﬁne-mode
+particles (e.g. Russell et al., 2014), which is shown by the
+difference in the retrieved ﬁne-mode and coarse-mode AOD
+values. The clear dominance of the ﬁne mode is also evident
+from the values of AOD retrieved from the HSRL-2 mea-
+surements. The real component of the refractive index re-
+trieved from HSRL-2 is consistent with the results reported
+by Levin et al. (2010), from the Fire Laboratory at Missoula
+Experiment (FLAME), where the real component of refrac-
+tive index corresponding to biomass burning was found to be
+mostly in the range 1.55 to 1.60. Additionally, the SSA value
+for biomass burning was found by Nicolae et al. (2013) to
+have a value of 0.79 for smoke at 532 nm with an age of 6 h
+and 0.93 for smoke aged 18 h. The values retrieved by SPEX
+and RSP can be considered realistic for smoke; however as
+mentioned previously we do not expect a better retrieval of
+absorption properties from HSRL-2 than from MAPs.
+5
+Summary and conclusion
+In this study, an investigation into retrieving aerosol micro-
+physical properties from multi-spectral lidar measurements
+has been presented. Aerosol retrievals with a purpose-built
+algorithm were performed with a bimodal setup, in order to
+aid direct comparison with polarimetric retrievals. For the
+HSRL-2 conﬁguration, the three measurements of depolar-
+isation ratio yield information on the spherical fraction of
+the aerosol distribution. This leaves the two extinction mea-
+surements and the three backscatter measurements to provide
+information on the remaining microphysical properties. The
+problem is clearly ill-posed, and the system is underdeter-
+mined, with the number of unknowns exceeding the number
+of measurements by almost a factor of 2. Thus, it is clear that
+prior information is needed to provide a constraint on the mi-
+crophysical properties of the aerosol distribution.
+Firstly, experiments with synthetic measurements were
+carried out, in order to fully gauge the capability of retriev-
+ing microphysical properties from a bimodal aerosol distri-
+bution. The synthetic measurements study shows that with
+a 2α + 3β + 3δpol lidar setup corresponding to that of the
+HSRL-2 instrument, reasonable retrievals of microphysical
+properties of a bimodal aerosol ensemble can be performed.
+Speciﬁcally, this setup has the capability to retrieve infor-
+mation on ﬁne- and coarse-mode effective radius, column
+number, and spherical fraction. In many cases, the ﬁne-mode
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+https://doi.org/10.5194/amt-14-4755-2021
+
+
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+4767
+Table 7. Results of the HSRL-2 smoke-plume retrievals, along with the retrieved values from SPEX and RSP from Fu et al. (2020) for
+comparison.
+HSRL-2
+SPEX
+RSP
+Median
+SD
+Median
+SD
+Median
+SD
+Fine-mode real component of the refractive index (mf
+r,532)
+1.561
+0.030
+1.579
+0.019
+1.556
+0.059
+Fine-mode imaginary component of the refractive index (mf
+i,532)
+0.010
+0.011
+0.038
+0.011
+0.036
+0.013
+Fine-mode effective radius (rf
+eff, in µm)
+0.107
+0.053
+0.116
+0.004
+0.119
+0.007
+Fine-mode AOD (τf
+532)
+0.505
+0.202
+0.554
+0.238
+0.509
+0.231
+Coarse-mode (τc
+532)
+0.021
+0.007
+0.016
+0.011
+0.040
+0.029
+SSA (ω532)
+0.940
+0.086
+0.815
+0.044
+0.829
+0.044
+Fraction of spherical particles (fsphere)
+0.719
+0.232
+0.989
+0.149
+0.846
+0.133
+real component of the refractive index is also retrieved with
+a close match to the truth values, albeit with a relatively large
+spread. The majority of information provided by the lidar
+measurements goes to these microphysical properties, with
+a preference for the dominant mode, and it appears little to
+no information is provided for the imaginary component of
+refractive index or the effective variance. Adding noise to the
+measurement vector results in a degradation of retrieval qual-
+ity, as evident from the retrieval metrics shown, though of
+course a setup inclusive of noise more closely replicates that
+of actual lidar measurements from the atmosphere or from
+space. Information can also be gleaned from retrievals of the
+ﬁne- and coarse-mode AOD.
+As well as simulating lidar measurements for HSRL-2, the
+increase of the number of input parameters was also investi-
+gated as well as how this could improve retrieved quantities.
+This was carried out by adding the extinction at 1064 nm
+to the measurement vector of the synthetic measurements,
+which is not measured with HSRL-2. For the case with no
+added measurement error, raising the number of measure-
+ments from eight to nine values led to a reduction of the
+MAE and absolute value of bias in most cases, clearly evi-
+dent in the retrievals of effective radius and spherical frac-
+tion for both ﬁne and coarse modes. In the cases with added
+noise, it appears that the measurement noise diminishes any
+further constraint on the microphysical parameters that the
+extra value of extinction could potentially give.
+Also tested was a conﬁguration akin to that of a simpliﬁed
+CPL setup, with the experiments showing that only using a
+four-component measurement vector results in signiﬁcantly
+worse aerosol retrievals, as expected. Additionally, retrievals
+were performed using a measurement setup analogous to that
+of the monospectral ATLID instrument. A comparison to the
+results from HSRL-2 shows the latter is better suited to re-
+trieving information on the microphysical parameters. This
+is evident from the lower MAE in most cases for HSRL-2
+and the stronger correlation for all of the retrieved parame-
+ters.
+In the second part of this study, the retrieval algorithm
+was applied to lidar measurements from HSRL-2 taken dur-
+ing the ACEPOL campaign. These measurements were taken
+over a prescribed forest ﬁre in Arizona, with large AOD val-
+ues (including AOD > 1). The ACEPOL HSRL-2 retrievals
+yielded an effective radius and a real component of refrac-
+tive index close to those of the polarimeter retrievals, in line
+with that expected from biomass burning. The difference in
+the retrieved spherical fraction is close to the difference be-
+tween the SPEX and RSP retrievals from Fu et al. (2020).
+The imaginary component of the refractive index and con-
+sequently the single-scattering albedo proved to be underes-
+timated in comparison to the polarimeter retrievals, though
+lidar measurements are generally not expected to be able to
+fully characterise the absorption properties of an aerosol en-
+semble, since retrieved absorption properties are strongly de-
+pendent on the prior.
+Overall, this paper has presented an investigation of the
+quality of aerosol microphysical retrievals from air- or space-
+based lidar measurements with a bimodal approach. The ca-
+pability of an instrumental setup similar to that of HSRL-2
+was investigated, along with a super-lidar setup containing
+one additional lidar measurement. A setup with nine individ-
+ual lidar measurements, namely AOD, depolarisation ratio,
+and backscatter coefﬁcient at three wavelengths, appears to
+be the most optimal conﬁguration in the framework of this
+study, though when taking into account the concomitant er-
+ror associated with a measurement, the super-lidar setup does
+not yield more information than that of the HSRL-2 setup.
+Finally, applying the retrieval algorithm to data measured
+by HSRL-2 during the ACEPOL campaign showed the ca-
+pabilities of the algorithm in conducting retrievals of data
+with a relatively high AOD from biomass burning. The li-
+dar retrievals of the smoke-plume data yielded results close
+to those of the polarimeter retrievals for some of the mi-
+crophysical parameters. The effective radius retrieval was a
+close match to the SPEX result, with a good match in the real
+component of the ﬁne-mode refractive index. This work has
+considered a single atmospheric layer in the experiments that
+are presented, which can be taken as representative of either
+the entire atmospheric column below an aircraft or satellite
+or a single atmospheric layer of ﬁxed vertical dimension. A
+https://doi.org/10.5194/amt-14-4755-2021
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+
+
+4768
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+future study will investigate the combined effectiveness of
+aerosol retrievals utilising both lidar and polarimeter mea-
+surements.
+Code availability. The software is available on request from the au-
+thors.
+Data availability. The ACEPOL data from MAPs and lidars are
+available from the following website: https://www-air.larc.nasa.
+gov/cgi-bin/ArcView/acepol (last access: 25 June 2021, NASA,
+2021).
+Author contributions. WGKM and OPH designed the experiment
+and carried out the research. GF provided the column-integrated
+HSRL-2 data and contributed to the deﬁnition of the retrieval al-
+gorithm. SPB provided invaluable feedback that substantially im-
+proved the paper and was involved in operations and calibration
+processing of HSRL-2. OPH contributed to the campaign deﬁnition
+and ﬂight planning. WGKM and OPH wrote the paper.
+Competing interests. The authors declare that they have no conﬂict
+of interest.
+Disclaimer. Publisher’s note: Copernicus Publications remains
+neutral with regard to jurisdictional claims in published maps and
+institutional afﬁliations.
+Acknowledgements. We express our gratitude to everyone involved
+in the ACEPOL campaign. We acknowledge the former Aerosol-
+Cloud-Ecosystem (ACE) program at NASA’s Earth Science Divi-
+sion as a sponsor for ACEPOL ﬂights. We thank the ﬁeld teams
+making measurements on the ground as some of those were critical
+to the measurement accuracy (i.e. vicarious calibration). We also
+acknowledge the support received by the ground and air crew at
+NASA AFRC in Palmdale.
+Financial support. This research has been supported by the Ned-
+erlandse Organisatie voor Wetenschappelijk Onderzoek (grant no.
+ALW-GO/16-09).
+Review statement. This paper was edited by Daniel Perez-Ramirez
+and reviewed by three anonymous referees.
+References
+Albrecht,
+B.
+A.:
+Aerosols,
+Cloud
+Microphysics,
+and
+Fractional
+Cloudiness,
+Science,
+245,
+1227–1230,
+https://doi.org/10.1126/science.245.4923.1227, 1989.
+Andreae, M. O., Jones, C. D., and Cox, P. M.: Strong present-day
+aerosol cooling implies a hot future, Nature, 435, 1187–1190,
+https://doi.org/10.1038/nature03671, 2005.
+Böckmann, C.: Hybrid regularization method for the ill-posed
+inversion
+of
+multiwavelength
+lidar
+data
+in
+the
+retrieval
+of aerosol size distributions, Appl. Optics, 40, 1329–1342,
+https://doi.org/10.1364/AO.40.001329, 2001.
+Böckmann, C., Mironova, I., Müller, D., Schneidenbach, L.,
+and
+Nessler,
+R.:
+Microphysical
+aerosol
+parameters
+from
+multiwavelength lidar, J. Opt. Soc. Am. A, 22, 518–528,
+https://doi.org/10.1364/JOSAA.22.000518, 2005.
+Burton, S. P., Ferrare, R. A., Hostetler, C. A., Hair, J. W., Rogers, R.
+R., Obland, M. D., Butler, C. F., Cook, A. L., Harper, D. B., and
+Froyd, K. D.: Aerosol classiﬁcation using airborne High Spectral
+Resolution Lidar measurements – methodology and examples,
+Atmos. Meas. Tech., 5, 73–98, https://doi.org/10.5194/amt-5-73-
+2012, 2012.
+Burton, S. P., Hair, J. W., Kahnert, M., Ferrare, R. A., Hostetler,
+C. A., Cook, A. L., Harper, D. B., Berkoff, T. A., Seaman, S.
+T., Collins, J. E., Fenn, M. A., and Rogers, R. R.: Observa-
+tions of the spectral dependence of linear particle depolariza-
+tion ratio of aerosols using NASA Langley airborne High Spec-
+tral Resolution Lidar, Atmos. Chem. Phys., 15, 13453–13473,
+https://doi.org/10.5194/acp-15-13453-2015, 2015.
+Burton, S. P., Chemyakin, E., Liu, X., Knobelspiesse, K., Stamnes,
+S., Sawamura, P., Moore, R. H., Hostetler, C. A., and Ferrare,
+R. A.: Information content and sensitivity of the 3β + 2α li-
+dar measurement system for aerosol microphysical retrievals, At-
+mos. Meas. Tech., 9, 5555–5574, https://doi.org/10.5194/amt-9-
+5555-2016, 2016.
+Burton, S. P., Hostetler, C. A., Cook, A. L., Hair, J. W., Seaman,
+S. T., Scola, S., Harper, D. B., Smith, J. A., Fenn, M. A., Ferrare,
+R. A., Saide, P. E., Chemyakin, E. V., and Müller, D.: Calibra-
+tion of a high spectral resolution lidar using a Michelson inter-
+ferometer, with data examples from ORACLES, Appl. Optics,
+57, 6061–6075, https://doi.org/10.1364/AO.57.006061, 2018.
+Cairns, B., LaVeigne, J. D., Rael, A., and Granneman, R. D.:
+Atmospheric correction of HyperSpecTIR measurements using
+the research scanning polarimeter, in: Polarization: Measure-
+ment, Analysis, and Remote Sensing VI, Orlando, Orlando,
+Florida, United States, 12 April 2004, Proc. SPIE 5432, p. 95,
+https://doi.org/10.1117/12.542194, 2004.
+Chemyakin, E., Müller, D., Burton, S., Kolgotin, A., Hostetler,
+C., and Ferrare, R.: Arrange and average algorithm for the
+retrieval of aerosol parameters from multiwavelength high-
+spectral-resolution lidar/Raman lidar data, Appl. Optics, 53,
+7252–7266, https://doi.org/10.1364/AO.53.007252, 2014.
+Chemyakin, E., Burto, S., Kolgotin, A., Müller, D., Hostetler,
+C., and Ferrare, R.: Retrieval of aerosol parameters from
+multiwavelength lidar: investigation of the underlying in-
+verse mathematical problem, Appl. Optics, 55, 2188–2202,
+https://doi.org/10.1364/AO.55.002188, 2016.
+Chen, C., Dubovik, O., Henze, D. K., Lapyonak, T., Chin,
+M., Ducos, F., Litvinov, P., Huang, X., and Li, L.: Re-
+trieval of desert dust and carbonaceous aerosol emissions over
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+https://doi.org/10.5194/amt-14-4755-2021
+
+
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+4769
+Africa from POLDER/PARASOL products generated by the
+GRASP algorithm, Atmos. Chem. Phys., 18, 12551–12580,
+https://doi.org/10.5194/acp-18-12551-2018, 2018.
+Chen, C., Dubovik, O., Henze, D. K., Chin, M., Lapyonok,
+T., Schuster, G. L., Ducos, F., Fuertes, D., Litvinov, P., Li,
+L., Lopatin, A., Hu, Q., and Torres, B.: Constraining global
+aerosol emissions using POLDER/PARASOL satellite remote
+sensing observations, Atmos. Chem. Phys., 19, 14585–14606,
+https://doi.org/10.5194/acp-19-14585-2019, 2019.
+D’Almeida, G., Koepke, P., and Shettle, E.: Atmospheric Aerosols:
+Global Climatology and Radiative Characteristics, Studies in
+geophysical optics and remote sensing, A. Deepak Pub. (ADP),
+Hampton, USA, available at: https://books.google.co.uk/books?
+id=C1wRAQAAIAAJ (last access: 21 June 2021), 1991.
+Diner, D. J., Xu, F., Garay, M. J., Martonchik, J. V., Rheingans, B.
+E., Geier, S., Davis, A., Hancock, B. R., Jovanovic, V. M., Bull,
+M. A., Capraro, K., Chipman, R. A., and McClain, S. C.: The
+Airborne Multiangle SpectroPolarimetric Imager (AirMSPI): a
+new tool for aerosol and cloud remote sensing, Atmos. Meas.
+Tech., 6, 2007–2025, https://doi.org/10.5194/amt-6-2007-2013,
+2013.
+Donovan, D. P. and Carswell, A. I.: Principal component
+analysis applied to multiwavelength lidar aerosol backscat-
+ter and extinction measurements, Appl. Opt., 36, 9406–9424,
+https://doi.org/10.1364/AO.36.009406, 1997.
+Dubovik, O., Sinyuk, A., Lapyonok, T., Holben, B. N., Mishchenko,
+M., Yang, P., Eck, T. F., Volten, H., MuñOz, O., Veihelmann, B.,
+van der Zande, W. J., Leon, J.-F., Sorokin, M., and Slutsker, I.:
+Application of spheroid models to account for aerosol particle
+nonsphericity in remote sensing of desert dust, J. Geophys. Res.,
+111, D11208, https://doi.org/10.1029/2005JD006619, 2006.
+Dubovik, O., Herman, M., Holdak, A., Lapyonok, T., Tanré,
+D., Deuzé, J. L., Ducos, F., Sinyuk, A., and Lopatin, A.:
+Statistically optimized inversion algorithm for enhanced re-
+trieval of aerosol properties from spectral multi-angle polari-
+metric satellite observations, Atmos. Meas. Tech., 4, 975–1018,
+https://doi.org/10.5194/amt-4-975-2011, 2011.
+Dusek, U., Frank, G. P., Hildebrandt, L., Curtius, J., Schneider, J.,
+Walter, S., Chand, D., Drewnick, F., Hings, S., Jung, D., Bor-
+rmann, S., and Andreae, M. O.: Size Matters More Than Chem-
+istry for Cloud-Nucleating Ability of Aerosol Particles, Science,
+312, 1375–1378, https://doi.org/10.1126/science.1125261, 2006.
+Fernald,
+F.
+G.:
+Analysis
+of
+atmospheric
+lidar
+observa-
+tions:
+some
+comments,
+Appl.
+Optics,
+23,
+652–653,
+https://doi.org/10.1364/AO.23.000652, 1984.
+Fu, G. and Hasekamp, O.: Retrieval of aerosol microphysical and
+optical properties over land using a multimode approach, At-
+mos. Meas. Tech., 11, 6627–6650, https://doi.org/10.5194/amt-
+11-6627-2018, 2018.
+Fu, G., Hasekamp, O., Rietjens, J., Smit, M., Di Noia, A., Cairns,
+B., Wasilewski, A., Diner, D., Seidel, F., Xu, F., Knobelspiesse,
+K., Gao, M., da Silva, A., Burton, S., Hostetler, C., Hair, J., and
+Ferrare, R.: Aerosol retrievals from different polarimeters dur-
+ing the ACEPOL campaign using a common retrieval algorithm,
+Atmos. Meas. Tech., 13, 553–573, https://doi.org/10.5194/amt-
+13-553-2020, 2020.
+Haarig, M., Ansmann, A., Baars, H., Jimenez, C., Veselovskii,
+I., Engelmann, R., and Althausen, D.: Depolarization and
+lidar ratios at 355, 532, and 1064 nm and microphysi-
+cal properties of aged tropospheric and stratospheric Cana-
+dian wildﬁre smoke, Atmos. Chem. Phys., 18, 11847–11861,
+https://doi.org/10.5194/acp-18-11847-2018, 2018.
+Hair, J. W., Hostetler, C. A., Cook, A. L., Harper, D. B., Fer-
+rare, R. A., Mack, T. L., Welch, W., Izquierdo, L. R., and Ho-
+vis, F. E.: Airborne High Spectral Resolution Lidar for pro-
+ﬁling aerosol optical properties, Appl. Optics, 47, 6734–6752,
+https://doi.org/10.1364/AO.47.006734, 2008.
+Hansen, J. E. and Travis, L. D.: Light scattering in plan-
+etary
+atmospheres,
+Space
+Sci.
+Rev.,
+16,
+527–610,
+https://doi.org/10.1007/BF00168069, 1974.
+Hansen,
+J.
+E.,
+Sato,
+M.,
+Lacis,
+A.,
+Ruedy,
+R.,
+Tegen,
+I.,
+and
+Matthews,
+E.:
+Climate
+forcings
+in
+the
+Indus-
+trial
+era,
+P.
+Natl.
+Acad.
+Sci.
+USA,
+95,
+12753–12758,
+https://doi.org/10.1073/pnas.95.22.12753, 1998.
+Hasekamp, O. P. and Landgraf, J.: Retrieval of aerosol properties
+over land surfaces: capabilities of multiple-viewing-angle inten-
+sity and polarization measurements, Appl. Optics, 46, 3332–
+3344, https://doi.org/10.1364/AO.46.003332, 2007.
+Hasekamp, O. P., Litvinov, P., and Butz, A.: Aerosol prop-
+erties over the ocean from PARASOL multiangle photopo-
+larimetric measurements, J. Geophys. Res., 116, D14204,
+https://doi.org/10.1029/2010JD015469, 2011.
+Hasekamp, O. P., Fu, G., Rusli, S. P., Wu, L., Di Noia,
+A., aan de Brugh, J., Landgraf, J., Martijn Smit, J., Ri-
+etjens, J., and van Amerongen, A.: Aerosol measurements
+by SPEXone on the NASA PACE mission: expected re-
+trieval capabilities, J. Quant. Spectrosc. Ra., 227, 170–184,
+https://doi.org/10.1016/j.jqsrt.2019.02.006, 2019a.
+Hasekamp, O. P., Gryspeerdt, E., and Quaas, J.: Analysis of
+polarimetric satellite measurements suggests stronger cooling
+due to aerosol-cloud interactions, Nat. Commun., 10, 5405,
+https://doi.org/10.1038/s41467-019-13372-2, 2019b.
+Haywood, J. and Boucher, O.: Estimates of the direct and indirect
+radiative forcing due to tropospheric aerosols: A review, Rev.
+Geophys., 38, 513–543, https://doi.org/10.1029/1999RG000078,
+2000.
+Illingworth, A. J., Barker, H. W., Beljaars, A., Ceccaldi, M.,
+Chepfer, H., Clerbaux, N., Cole, J., Delanoë, J., Domenech,
+C., Donovan, D. P., Fukuda, S., Hirakata, M., Hogan, R. J.,
+Huenerbein, A., Kollias, P., Kubota, T., Nakajima, T., Naka-
+jima, T. Y., Nishizawa, T., Ohno, Y., Okamoto, H., Oki, R.,
+Sato, K., Satoh, M., Shephard, M. W., Velázquez-Blázquez, A.,
+Wandinger, U., Wehr, T., and van Zadelhoff, G.-J.: The Earth-
+CARE Satellite: The Next Step Forward in Global Measurements
+of Clouds, Aerosols, Precipitation, and Radiation, B. Am. Mete-
+orol. Soc., 96, 1311–1332, https://doi.org/10.1175/BAMS-D-12-
+00227.1, 2015.
+Kahnert, M., Kanngießer, F., Järvinen, E., and Schnaiter, M.:
+Aerosol-optics model for the backscatter depolarisation ratio of
+mineral dust particles, J. Quant. Spectrosc. Ra., 254, 107177,
+https://doi.org/10.1016/j.jqsrt.2020.107177, 2020.
+Lacagnina, C., Hasekamp, O. P., Bian, H., Curci, G., Myhre, G., van
+Noije, T., Schulz, M., Skeie, R. B., Takemura, T., and Zhang, K.:
+Aerosol single-scattering albedo over the global oceans: Com-
+paring PARASOL retrievals with AERONET, OMI, and Aero-
+Com models estimates, J. Geophys. Res.-Atmos., 120, 9814–
+9836, https://doi.org/10.1002/2015JD023501, 2015.
+https://doi.org/10.5194/amt-14-4755-2021
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+
+
+4770
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+Lacagnina, C., Hasekamp, O. P., and Torres, O.: Direct radia-
+tive effect of aerosols based on PARASOL and OMI satel-
+lite observations, J. Geophys. Res.-Atmos., 122, 2366–2388,
+https://doi.org/10.1002/2016JD025706, 2017.
+Levin, E. J. T., McMeeking, G. R., Carrico, C. M., Mack, L. E.,
+Kreidenweis, S. M., Wold, C. E., Moosmüller, H., Arnott, W. P.,
+Hao, W. M., Collett Jr., J. L., and Malm, W. C.: Biomass
+burning smoke aerosol properties measured during Fire Labora-
+tory at Missoula Experiments (FLAME), J. Geophys. Res., 115,
+D18210, https://doi.org/10.1029/2009JD013601, 2010.
+Loeb, N. G. and Su, W.: Direct Aerosol Radiative Forcing Uncer-
+tainty Based on a Radiative Perturbation Analysis, J. Climate, 23,
+5288–5293, https://doi.org/10.1175/2010JCLI3543.1, 2010.
+Martins, J. V., Fernandez-Borda, R., McBride, B., Remer, L., and
+Barbosa, H. M. J.: The Harp Hype Ran Gular Imaging Polarime-
+ter and the Need for Small Satellite Payloads with High Science
+Payoff for Earth Science Remote Sensing, in: IGARSS 2018–
+2018 IEEE International Geoscience and Remote Sensing Sym-
+posium, Valencia, Spain, 6304–6307, 2018.
+McGill, M., Hlavka, D., Hart, W., Scott, V. S., Spinhirne, J.,
+and Schmid, B.: Cloud Physics Lidar: instrument description
+and initial measurement results, Appl. Optics, 41, 3725–3734,
+https://doi.org/10.1364/AO.41.003725, 2002.
+Mishchenko, M. I. and Travis, L. D.: Satellite retrieval of aerosol
+properties over the ocean using polarization as well as inten-
+sity of reﬂected sunlight, J. Geophys. Res., 102, 16989–17013,
+https://doi.org/10.1029/96JD02425, 1997b.
+Mishchenko, M. I., Dlugach, J. M., and Liu, L.: Linear depolariza-
+tion of lidar returns by aged smoke particles, Appl. Optics, 55,
+9968–9973, https://doi.org/10.1364/AO.55.009968, 2016.
+Müller, D., Wandinger, U., Althausen, D., Mattis, I., and Ansmann,
+A.: Retrieval of physical particle properties from lidar observa-
+tions of extinction and backscatter at multiple wavelengths, Appl.
+Optics, 37, 2260–2263, https://doi.org/10.1364/AO.37.002260,
+1998.
+Müller, D., Wandinger, U., and Ansmann, A.: Microphysical parti-
+cle parameters from extinction and backscatter lidar data by in-
+version with regularization: theory, Appl. Optics, 38, 2346–2357,
+https://doi.org/10.1364/AO.38.002346, 1999.
+Müller, D., Hostetler, C. A., Ferrare, R. A., Burton, S. P., Che-
+myakin, E., Kolgotin, A., Hair, J. W., Cook, A. L., Harper, D.
+B., Rogers, R. R., Hare, R. W., Cleckner, C. S., Obland, M.
+D., Tomlinson, J., Berg, L. K., and Schmid, B.: Airborne Mul-
+tiwavelength High Spectral Resolution Lidar (HSRL-2) obser-
+vations during TCAP 2012: vertical proﬁles of optical and mi-
+crophysical properties of a smoke/urban haze plume over the
+northeastern coast of the US, Atmos. Meas. Tech., 7, 3487–3496,
+https://doi.org/10.5194/amt-7-3487-2014, 2014.
+Müller, D., Böckmann, C., Kolgotin, A., Schneidenbach, L., Che-
+myakin, E., Rosemann, J., Znak, P., and Romanov, A.: Micro-
+physical particle properties derived from inversion algorithms
+developed in the framework of EARLINET, Atmos. Meas. Tech.,
+9, 5007–5035, https://doi.org/10.5194/amt-9-5007-2016, 2016.
+Müller, D., Lee, K.-H., Gasteiger, J., Tesche, M., Weinzierl, B.,
+Kandler, K., Müller, T., Toledano, C., Otto, S., Althausen,
+D., and Ansmann, A.: Comparison of optical and microphys-
+ical properties of pure Saharan mineral dust observed with
+AERONET Sun photometer, Raman lidar, and in situ instru-
+ments during SAMUM 2006, J. Geophys. Res., 117, D07211,
+https://doi.org/10.1029/2011JD016825, 2012.
+NASA: Airborne Science Data for Atmospheric Composition,
+ACEPOL, available at: https://www-air.larc.nasa.gov/cgi-bin/
+ArcView/acepol, last access: 25 June 2021.
+Nicolae, D., Nemuc, A., Müller, D., Talianu, C., Vasilescu, J., Bel-
+egante, L., and Kolgotin, A.: Characterization of fresh and aged
+biomass burning events using multiwavelength Raman lidar and
+mass spectrometry, J. Geophys. Res.-Atmos., 118, 2956–2965,
+https://doi.org/10.1002/jgrd.50324, 2013.
+Pérez-Ramírez, D., Whiteman, D. N., Veselovskii, I., Kolgotin, A.,
+Korenskiy, M., and Alados-Arboledas, L.: Effects of system-
+atic and random errors on the retrieval of particle microphysical
+properties from multiwavelength lidar measurements using in-
+version with regularization, Atmos. Meas. Tech., 6, 3039–3054,
+https://doi.org/10.5194/amt-6-3039-2013, 2013.
+Pérez-Ramírez, D., Whiteman, D. N., Veselovskii, I., Colarco,
+P., Korenski, M., and da Silva, A.: Retrievals of aerosol sin-
+gle scattering albedo by multiwavelength lidar measurements:
+Evaluations with NASA Langley HSRL-2 during discover-
+AQ ﬁeld campaigns, Remote Sens. Environ., 222, 144–164,
+https://doi.org/10.1016/j.rse.2018.12.022, 2019.
+Pérez-Ramírez, D., Whiteman, D. N., Veselovskii, I., Korenski, M.,
+Colarco, P. R., and da Silva, A. M.: Optimized proﬁle retrievals
+of aerosol microphysical properties from simulated spaceborne
+multiwavelength Lidar, J. Quant. Spectrosc. Ra., 246, 106932,
+https://doi.org/10.1016/j.jqsrt.2020.106932, 2020.
+Quaas, J., Arola, A., Cairns, B., Christensen, M., Deneke, H.,
+Ekman, A. M. L., Feingold, G., Fridlind, A., Gryspeerdt, E.,
+Hasekamp, O., Li, Z., Lipponen, A., Ma, P.-L., Mülmenstädt,
+J., Nenes, A., Penner, J. E., Rosenfeld, D., Schrödner, R., Sin-
+clair, K., Sourdeval, O., Stier, P., Tesche, M., van Diedenhoven,
+B., and Wendisch, M.: Constraining the Twomey effect from
+satellite observations: issues and perspectives, Atmos. Chem.
+Phys., 20, 15079–15099, https://doi.org/10.5194/acp-20-15079-
+2020, 2020.
+Rogers, R. R., Hair, J. W., Hostetler, C. A., Ferrare, R. A., Obland,
+M. D., Cook, A. L., Harper, D. B., Burton, S. P., Shinozuka, Y.,
+McNaughton, C. S., Clarke, A. D., Redemann, J., Russell, P. B.,
+Livingston, J. M., and Kleinman, L. I.: NASA LaRC airborne
+high spectral resolution lidar aerosol measurements during MI-
+LAGRO: observations and validation, Atmos. Chem. Phys., 9,
+4811–4826, https://doi.org/10.5194/acp-9-4811-2009, 2009.
+Russell, P. B., Kacenelenbogen, M., Livingston, J. M., Hasekamp,
+O. P., Burton, S. P., Schuster, G. L., Johnson, M. S., Knobel-
+spiesse, K. D., Redemann, J., Ramachandran, S., and Holben, B.:
+A multiparameter aerosol classiﬁcation method and its applica-
+tion to retrievals from spaceborne polarimetry, J. Geophys. Res.-
+Atmos., 119, 9838–9863, https://doi.org/0.1002/2013JD021411,
+2014.
+Seinfeld, J. and Pandis, S.: Atmospheric Chemistry and Physics:
+From Air Pollution to Climate Change, Wiley, available at: https:
+//books.google.co.uk/books?id=n_RmCgAAQBAJ (last access:
+21 June 2021), 2016.
+Shin, S.-K., Tesche, M., Kim, K., Kezoudi, M., Tatarov, B.,
+Müller, D., and Noh, Y.: On the spectral depolarisation and li-
+dar ratio of mineral dust provided in the AERONET version
+3 inversion product, Atmos. Chem. Phys., 18, 12735–12746,
+https://doi.org/10.5194/acp-18-12735-2018, 2018.
+Atmos. Meas. Tech., 14, 4755–4771, 2021
+https://doi.org/10.5194/amt-14-4755-2021
+
+
+W. G. K. McLean et al.: Aerosol microphysical retrievals from lidar
+4771
+Smit, J. M., Rietjens, J. H. H., van Harten, G., Noia, A. D.,
+Laauwen, W., Rheingans, B. E., Diner, D. J., Cairns, B.,
+Wasilewski,
+A.,
+Knobelspiesse,
+K.
+D.,
+Ferrare,
+R.,
+and
+Hasekamp, O. P.: SPEX airborne spectropolarimeter cal-
+ibration and performance, Appl. Optics, 58, 5695–5719,
+https://doi.org/10.1364/AO.58.005695, 2019.
+Tesche, M., Kolgotin, A., Haarig, M., Burton, S. P., Ferrare, R.
+A., Hostetler, C. A., and Müller, D.: 3+2 + X: what is the most
+useful depolarization input for retrieving microphysical prop-
+erties of non-spherical particles from lidar measurements us-
+ing the spheroid model of Dubovik et al. (2006)?, Atmos.
+Meas. Tech., 12, 4421–4437, https://doi.org/10.5194/amt-12-
+4421-2019, 2019.
+Twomey, S.: Pollution and the planetary albedo, Atmos. Environ.,
+8, 1251–1256, https://doi.org/10.1016/0004-6981(74)90004-3,
+1974.
+van de Hulst, H.: Light Scattering by Small Particles, Structure
+of matter series, Wiley, available at: https://books.google.co.uk/
+books?id=BQwJAQAAIAAJ (last access: 21 June 2021), 1957.
+Veselovskii, I., Kolgotin, A., Griaznov, V., Müller, D., Wandinger,
+U., and Whiteman, D. N.: Inversion with regularization for
+the retrieval of tropospheric aerosol parameters from mul-
+tiwavelength lidar sounding, Appl. Optics, 41, 3685–3699,
+https://doi.org/10.1364/AO.41.003685, 2002.
+Veselovskii, I., Whiteman, D. N., Korenskiy, M., Kolgotin, A.,
+Dubovik, O., Perez-Ramirez, D., and Suvorina, A.: Retrieval of
+spatio-temporal distributions of particle parameters from multi-
+wavelength lidar measurements using the linear estimation tech-
+nique and comparison with AERONET, Atmos. Meas. Tech., 6,
+2671–2682, https://doi.org/10.5194/amt-6-2671-2013, 2013.
+Veselovskii, I., Goloub, P., Podvin, T., Bovchaliuk, V., Derimian, Y.,
+Augustin, P., Fourmentin, M., Tanre, D., Korenskiy, M., White-
+man, D. N., Diallo, A., Ndiaye, T., Kolgotin, A., and Dubovik,
+O.: Retrieval of optical and physical properties of African dust
+from multiwavelength Raman lidar measurements during the
+SHADOW campaign in Senegal, Atmos. Chem. Phys., 16, 7013–
+7028, https://doi.org/10.5194/acp-16-7013-2016, 2016.
+Waquet, F., Cairns, B., Knobelspiesse, K., Chowdhary, J., Travis,
+L. D., Schmid, B., and Mishchenko, M. I.: Polarimetric remote
+sensing of aerosols over land, J. Geophys. Res., 114, D01206,
+https://doi.org/10.1029/2008JD010619, 2009.
+Whiteman,
+D.
+N.,
+Pérez-Ramírez,
+D.,
+Veselovskii,
+I.,
+Co-
+larco, P., and Buchard, V.: Retrievals of aerosol micro-
+physics from simulations of spaceborne multiwavelength li-
+dar measurements, J. Quant. Spectrosc. Ra., 205, 27–39,
+https://doi.org/10.1016/j.jqsrt.2017.09.009, 2018.
+Winker, D. M., Pelon, J., Coakley, J. A., J., Ackerman, S. A., Charl-
+son, R. J., Colarco, P. R., Flamant, P., Fu, Q., Hoff, R. M.,
+Kittaka, C., Kubar, T. L., Le Treut, H., McCormick, M. P.,
+Mégie, G., Poole, L., Powell, K., Trepte, C., Vaughan, M. A.,
+and Wielicki, B. A.: The CALIPSO Mission: A Global 3D View
+of Aerosols and Clouds, B. Am. Meteorol. Soc., 91, 1211–1229,
+https://doi.org/10.1175/2010BAMS3009.1, 2010.
+Wu, L., Hasekamp, O., van Diedenhoven, B., and Cairns,
+B.: Aerosol retrieval from multiangle, multispectral pho-
+topolarimetric measurements: importance of spectral range
+and angular resolution, Atmos. Meas. Tech., 8, 2625–2638,
+https://doi.org/10.5194/amt-8-2625-2015, 2015.
+Wu, L., Hasekamp, O., van Diedenhoven, B., Cairns, B.,
+Yorks, J. E., and Chowdhary, J.: Passive remote sensing
+of aerosol layer height using near-UV multi-angle polar-
+ization measurements, Geophys. Res. Lett., 43, 8783–8790,
+https://doi.org/10.1002/2016GL069848, 2016.
+Yorks, J. E., McGill, M. J., Scott, V. S., Wake, S. W., Kup-
+chock, A., Hlavka, D. L., Hart, W. D., and Selmer, P. A.: The
+Airborne Cloud–Aerosol Transport System: Overview and De-
+scription of the Instrument and Retrieval Algorithms, J. Atmos.
+Ocean. Tech., 31, 2482–2497, https://doi.org/10.1175/JTECH-
+D-14-00044.1, 2014.
+Yorks, J. E., McGill, M. J., Palm, S. P., Hlavka, D. L., Selmer,
+P. A., Nowottnick, E. P., Vaughan, M. A., Rodier, S. D., and
+Hart, W. D.: An overview of the CATS level 1 processing algo-
+rithms and data products, Geophys. Res. Lett., 43, 4632–4639,
+https://doi.org/10.1002/2016GL068006, 2016.
+Yu, H., Chin, M., Yuan, T., Bian, H., Remer, L. A., Prospero,
+J. M., Omar, A., Winker, D., Yang, Y., Zhang, Y., Zhang,
+Z., and Zhao, C.: The fertilizing role of African dust in
+the Amazon rainforest: A ﬁrst multiyear assessment based
+on data from Cloud-Aerosol Lidar and Infrared Pathﬁnder
+Satellite Observations, Geophys. Res. Lett., 42, 1984–1991,
+https://doi.org/10.1002/2015GL063040, 2015.
+https://doi.org/10.5194/amt-14-4755-2021
+Atmos. Meas. Tech., 14, 4755–4771, 2021

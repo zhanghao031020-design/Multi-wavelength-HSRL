@@ -1,0 +1,23 @@
+[
+  {"paper_id": "openalex:W7130988361", "relevance": "core", "reason": "multiwavelength polarization Raman lidar raw-signal QA links automated scoring to hardware faults and operational aerosol observations"},
+  {"paper_id": "openalex:W7130943340", "relevance": "core", "reason": "automated regularized inversion of multiwavelength lidar optical data into aerosol microphysical parameters"},
+  {"paper_id": "openalex:W7160637612", "relevance": "adjacent", "reason": "uses lidar-derived vertical aerosol features to improve AOD-to-PM2.5 prediction, a useful downstream application without a multispectral or HSRL retrieval"},
+  {"paper_id": "openalex:W7138892005", "relevance": "adjacent", "reason": "physics-informed AI aerosol retrieval from passive hyperspectral satellite data is algorithmically relevant but does not use lidar or HSRL"},
+  {"paper_id": "openalex:W7170145528", "relevance": "adjacent", "reason": "laboratory extinction and backscatter measurement provides lidar-ratio calibration and aerosol-typing validation, but is single-wavelength and not a lidar retrieval"},
+  {"paper_id": "openalex:W4409516239", "relevance": "adjacent", "reason": "machine-learning aerosol optical-property prescription is a useful application baseline based on AERONET and MERRA-2 rather than lidar"},
+  {"paper_id": "openalex:W7134045552", "relevance": "adjacent", "reason": "long-term aerosol optical-depth reanalysis supplies application context and validation practice but no lidar or multispectral retrieval mechanism"},
+  {"paper_id": "openalex:W7160658758", "relevance": "adjacent", "reason": "stratospheric aerosol optical-property forcing dataset is a downstream climate application, not a multiwavelength lidar or HSRL method"},
+  {"paper_id": "openalex:W7162782979", "relevance": "core", "reason": "spaceborne lidar above-cloud aerosol optical-depth retrieval uses depolarization and two-wavelength information and is validated against HSRL-2"},
+  {"paper_id": "openalex:W7165732846", "relevance": "core", "reason": "range-resolved aerosol particle-size retrieval directly inverts multiwavelength lidar observations for Saharan dust"},
+  {"paper_id": "openalex:W7164559395", "relevance": "core", "reason": "multiwavelength lidar optical-to-microphysical conversion yields aerosol, CCN, and INP vertical products"},
+  {"paper_id": "openalex:W7167737967", "relevance": "core", "reason": "multiwavelength Raman, depolarization, and fluorescence lidar retrieval enables aerosol typing and demonstrates added hardware-channel value"},
+  {"paper_id": "openalex:W7131223278", "relevance": "adjacent", "reason": "physics-informed ML for black-carbon radiative forcing is a relevant aerosol application using multi-waveband inputs but not a lidar or HSRL retrieval"},
+  {"paper_id": "openalex:W4412583192", "relevance": "adjacent", "reason": "stratospheric aerosol transport and forcing provide an application and validation target, while the study relies on satellite and in situ observations rather than lidar"},
+  {"paper_id": "openalex:W7165025018", "relevance": "core", "reason": "directly retrieves aerosol microphysics from 3-beta, 2-alpha, 3-depolarization multiwavelength Raman and HSRL-2 measurements"},
+  {"paper_id": "openalex:W7130654343", "relevance": "adjacent", "reason": "lidar and ceilometer plume-height monitoring demonstrates a valuable atmospheric product and satellite correction, but not a multispectral HSRL mechanism"},
+  {"paper_id": "openalex:W7134891322", "relevance": "core", "reason": "physically constrained inversion combines multiwavelength lidar and polarimetry to retrieve vertically resolved aerosol chemical composition"},
+  {"paper_id": "openalex:W7135230961", "relevance": "core", "reason": "real airborne HSRL-2 and polarimeter synergy retrieves vertical aerosol chemical, optical, and microphysical products"},
+  {"paper_id": "openalex:W7160867105", "relevance": "core", "reason": "validates spaceborne 532 nm HSRL aerosol profiles against ground lidar and quantifies instrument and meteorological discrepancies"},
+  {"paper_id": "openalex:W4416960144", "relevance": "adjacent", "reason": "atmospheric particle imaging hardware and DDA-based inversion are useful optical-sensing background but are not lidar or aerosol-profile retrieval"},
+  {"paper_id": "openalex:W7138944254", "relevance": "off_topic", "reason": "pure review of crop-yield remote sensing in agriculture, outside atmospheric aerosol lidar and in an unrelated application domain"}
+]

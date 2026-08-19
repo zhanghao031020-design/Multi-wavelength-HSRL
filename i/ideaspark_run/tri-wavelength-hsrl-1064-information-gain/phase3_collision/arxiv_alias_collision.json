@@ -1,0 +1,1953 @@
+[
+ {
+  "title": "Surface-Enhanced Raman Spectroscopy and Transfer Learning Toward Accurate Reconstruction of the Surgical Zone",
+  "title_norm": "surface enhanced raman spectroscopy and transfer learning toward accurate recons",
+  "abstract": "Raman spectroscopy, a photonic modality based on the inelastic backscattering of coherent light, is a valuable asset to the intraoperative sensing space, offering non-ionizing potential and highly-specific molecular fingerprint-like spectroscopic signatures that can be used for diagnosis of pathological tissue in the dynamic surgical field. Though Raman suffers from weakness in intensity, Surface-Enhanced Raman Spectroscopy (SERS), which uses metal nanostructures to amplify Raman signals, can achieve detection sensitivities that rival traditional photonic modalities. In this study, we outline a robotic Raman system that can reliably pinpoint the location and boundaries of a tumor embedded in healthy tissue, modeled here as a tissue-mimicking phantom with selectively infused Gold Nanostar regions. Further, due to the relative dearth of collected biological SERS or Raman data, we implement transfer learning to achieve 100% validation classification accuracy for Gold Nanostars compared to Control Agarose, thus providing a proof-of-concept for Raman-based deep learning training pipelines. We reconstruct a surgical field of 30x60mm in 10.2 minutes, and achieve 98.2% accuracy, preserving relative measurements between features in the phantom. We also achieve an 84.3% Intersection-over-Union score, which is the extent of overlap between the ground truth and predicted reconstructions. Lastly, we also demonstrate that the Raman system and classification algorithm do not discern based on sample color, but instead on presence of SERS agents. This study provides a crucial step in the translation of intelligent Raman systems in intraoperative oncological spaces.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Ashutosh Raman",
+   "Ren A. Odion",
+   "Kent K. Yamamoto",
+   "Weston Ross",
+   "Tuan Vo-Dinh",
+   "Patrick J. Codd"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2401.08821v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2401.08821v1",
+  "published_iso": "2024-01-16T20:47:19Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "Optimal Transport for Change Detection on LiDAR Point Clouds",
+  "title_norm": "optimal transport for change detection on lidar point clouds",
+  "abstract": "Unsupervised change detection between airborne LiDAR data points, taken at separate times over the same location, can be difficult due to unmatching spatial support and noise from the acquisition system. Most current approaches to detect changes in point clouds rely heavily on the computation of Digital Elevation Models (DEM) images and supervised methods. Obtaining a DEM leads to LiDAR informational loss due to pixelisation, and supervision requires large amounts of labelled data often unavailable in real-world scenarios. We propose an unsupervised approach based on the computation of the transport of 3D LiDAR points over two temporal supports. The method is based on unbalanced optimal transport and can be generalised to any change detection problem with LiDAR data. We apply our approach to publicly available datasets for monitoring urban sprawling in various noise and resolution configurations that mimic several sensors used in practice. Our method allows for unsupervised multi-class classification and outperforms the previous state-of-the-art unsupervised approaches by a significant margin.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Marco Fiorucci",
+   "Peter Naylor",
+   "Makoto Yamada"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2302.07025v5",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2302.07025v5",
+  "published_iso": "2023-02-14T13:08:07Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "Towards Goal-oriented Prompt Engineering for Large Language Models: A Survey",
+  "title_norm": "towards goal oriented prompt engineering for large language models a survey",
+  "abstract": "Large Language Models (LLMs) have shown prominent performance in various downstream tasks and prompt engineering plays a pivotal role in optimizing LLMs' performance. This paper, not only as an overview of current prompt engineering methods, but also aims to highlight the limitation of designing prompts based on an anthropomorphic assumption that expects LLMs to think like humans. From our review of 50 representative studies, we demonstrate that a goal-oriented prompt formulation, which guides LLMs to follow established human logical thinking, significantly improves the performance of LLMs. Furthermore, We introduce a novel taxonomy that categorizes goal-oriented prompting methods into five interconnected stages and we demonstrate the broad applicability of our framework. With four future directions proposed, we hope to further emphasize the power and potential of goal-oriented prompt engineering in all fields.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Haochen Li",
+   "Jonathan Leung",
+   "Zhiqi Shen"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2401.14043v3",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2401.14043v3",
+  "published_iso": "2024-01-25T09:47:55Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Fisher Information as an Operational Metric for Structured Optical Beams",
+  "title_norm": "fisher information as an operational metric for structured optical beams",
+  "abstract": "Structured optical beams possess rich spatial features that are commonly characterized using entropic measures of field complexity. However, such measures do not directly quantify the operational usefulness of optical structure for parameter estimation and sensing. Here we introduce Fisher information as an operational metric to assess the metrological content of structured optical fields. By treating the measured intensity distribution as a statistical object, we define Fisher information with respect to physically relevant parameters, such as transverse displacement. We demonstrate that optical modes with comparable Shannon entropy can exhibit markedly different Fisher information, revealing sensitivity features associated with nodal structure and local curvature. Using Hermite--Gaussian modes as minimal test cases, we show that increasing modal order systematically enhances Fisher information. We then extend the analysis to two widely used families in structured light: Laguerre--Gaussian vortex beams and finite-energy Bessel--Gauss beams. Across these representative families, Fisher information provides a unified and experimentally accessible criterion for comparing structured optical fields in sensing applications.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "J. Sumaya-Martinez",
+   "J. Mulia-Rodriguez"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2512.23538v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2512.23538v1",
+  "published_iso": "2025-12-29T15:27:02Z",
+  "from_query": [
+   "Fisher information sensor selection"
+  ]
+ },
+ {
+  "title": "Information-Theoretic Foundations of DNA Data Storage",
+  "title_norm": "information theoretic foundations of dna data storage",
+  "abstract": "Due to its longevity and enormous information density, DNA is an attractive medium for archival data storage. Thanks to rapid technological advances, DNA storage is becoming practically feasible, as demonstrated by a number of experimental storage systems, making it a promising solution for our society's increasing need of data storage. While in living things, DNA molecules can consist of millions of nucleotides, due to technological constraints, in practice, data is stored on many short DNA molecules, which are preserved in a DNA pool and cannot be spatially ordered. Moreover, imperfections in sequencing, synthesis, and handling, as well as DNA decay during storage, introduce random noise into the system, making the task of reliably storing and retrieving information in DNA challenging. This unique setup raises a natural information-theoretic question: how much information can be reliably stored on and reconstructed from millions of short noisy sequences? The goal of this monograph is to address this question by discussing the fundamental limits of storing information on DNA. Motivated by current technological constraints on DNA synthesis and sequencing, we propose a probabilistic channel model that captures three key distinctive aspects of the DNA storage systems: (1) the data is written onto many short DNA molecules that are stored in an unordered fashion; (2) the molecules are corrupted by noise and (3) the data is read by randomly sampling from the DNA pool. Our goal is to investigate the impact of each of these key aspects on the capacity of the DNA storage system. Rather than focusing on coding-theoretic considerations and computationally efficient encoding and decoding, we aim to build an information-theoretic foundation for the analysis of these channels, developing tools for achievability and converse arguments.",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+   "Ilan Shomorony",
+   "Reinhard Heckel"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2211.05552v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2211.05552v1",
+  "published_iso": "2022-11-10T13:19:52Z",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "OPC UA for IO-Link Wireless in a Cyber Physical Finite Element Sensor Network for Shape Measurement",
+  "title_norm": "opc ua for io link wireless in a cyber physical finite element sensor network fo",
+  "abstract": "This paper presents the integration of OPC UA as a communication protocol in a wireless sensor network and the associated companion specifications as a semantic template for an information model. The Cyber Physical Finite Element Sensor Network (CPFEN ) for Shape Measurements, a distributed wireless system, uses IO-Link Wireless for data transmission at the sensor level, OPC UA provides a unified interface for data access, configuration, monitoring, and calibration tailored to the needs of the CPFEN for all level above. This opens up additional possibilities, such as integrated quality assurance or creating a digital twin, while improving scalability.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Henry Beuster",
+   "Lars-Michel Bretthauer",
+   "Gerd Scholl"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2504.03704v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2504.03704v1",
+  "published_iso": "2025-03-25T16:48:33Z",
+  "from_query": [
+   "sensor ablation conditional utility",
+   "Fisher information sensor selection"
+  ]
+ },
+ {
+  "title": "Multiclass Online Learnability under Bandit Feedback",
+  "title_norm": "multiclass online learnability under bandit feedback",
+  "abstract": "We study online multiclass classification under bandit feedback. We extend the results of Daniely and Helbertal [2013] by showing that the finiteness of the Bandit Littlestone dimension is necessary and sufficient for bandit online learnability even when the label space is unbounded. Moreover, we show that, unlike the full-information setting, sequential uniform convergence is necessary but not sufficient for bandit online learnability. Our result complements the recent work by Hanneke, Moran, Raman, Subedi, and Tewari [2023] who show that the Littlestone dimension characterizes online multiclass learnability in the full-information setting even when the label space is unbounded.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Ananth Raman",
+   "Vinod Raman",
+   "Unique Subedi",
+   "Idan Mehalel",
+   "Ambuj Tewari"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2308.04620v3",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2308.04620v3",
+  "published_iso": "2023-08-08T22:54:47Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "LiDAR-NeRF: Novel LiDAR View Synthesis via Neural Radiance Fields",
+  "title_norm": "lidar nerf novel lidar view synthesis via neural radiance fields",
+  "abstract": "We introduce a new task, novel view synthesis for LiDAR sensors. While traditional model-based LiDAR simulators with style-transfer neural networks can be applied to render novel views, they fall short of producing accurate and realistic LiDAR patterns because the renderers rely on explicit 3D reconstruction and exploit game engines, that ignore important attributes of LiDAR points. We address this challenge by formulating, to the best of our knowledge, the first differentiable end-to-end LiDAR rendering framework, LiDAR-NeRF, leveraging a neural radiance field (NeRF) to facilitate the joint learning of geometry and the attributes of 3D points. However, simply employing NeRF cannot achieve satisfactory results, as it only focuses on learning individual pixels while ignoring local information, especially at low texture areas, resulting in poor geometry. To this end, we have taken steps to address this issue by introducing a structural regularization method to preserve local structural details. To evaluate the effectiveness of our approach, we establish an object-centric multi-view LiDAR dataset, dubbed NeRF-MVL. It contains observations of objects from 9 categories seen from 360-degree viewpoints captured with multiple LiDAR sensors. Our extensive experiments on the scene-level KITTI-360 dataset, and on our object-level NeRF-MVL show that our LiDAR-NeRF surpasses the model-based algorithms significantly.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Tang Tao",
+   "Longfei Gao",
+   "Guangrun Wang",
+   "Yixing Lao",
+   "Peng Chen",
+   "Hengshuang Zhao",
+   "Dayang Hao",
+   "Xiaodan Liang",
+   "Mathieu Salzmann",
+   "Kaicheng Yu"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2304.10406v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2304.10406v2",
+  "published_iso": "2023-04-20T15:44:37Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "From Sparse to Dense: Toddler-inspired Reward Transition in Goal-Oriented Reinforcement Learning",
+  "title_norm": "from sparse to dense toddler inspired reward transition in goal oriented reinfor",
+  "abstract": "Reinforcement learning (RL) agents often face challenges in balancing exploration and exploitation, particularly in environments where sparse or dense rewards bias learning. Biological systems, such as human toddlers, naturally navigate this balance by transitioning from free exploration with sparse rewards to goal-directed behavior guided by increasingly dense rewards. Inspired by this natural progression, we investigate the Toddler-Inspired Reward Transition in goal-oriented RL tasks. Our study focuses on transitioning from sparse to potential-based dense (S2D) rewards while preserving optimal strategies. Through experiments on dynamic robotic arm manipulation and egocentric 3D navigation tasks, we demonstrate that effective S2D reward transitions significantly enhance learning performance and sample efficiency. Additionally, using a Cross-Density Visualizer, we show that S2D transitions smooth the policy loss landscape, resulting in wider minima that improve generalization in RL models. In addition, we reinterpret Tolman's maze experiments, underscoring the critical role of early free exploratory learning in the context of S2D rewards.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Junseok Park",
+   "Hyeonseo Yang",
+   "Min Whoo Lee",
+   "Won-Seok Choi",
+   "Minsu Lee",
+   "Byoung-Tak Zhang"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2501.17842v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2501.17842v1",
+  "published_iso": "2025-01-29T18:46:35Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Adapting the Exploration Rate for Value-of-Information-Based Reinforcement Learning",
+  "title_norm": "adapting the exploration rate for value of information based reinforcement learn",
+  "abstract": "In this paper, we consider the problem of adjusting the exploration rate when using value-of-information-based exploration. We do this by converting the value-of-information optimization into a problem of finding equilibria of a flow for a changing exploration rate. We then develop an efficient path-following scheme for converging to these equilibria and hence uncovering optimal action-selection policies. Under this scheme, the exploration rate is automatically adapted according to the agent's experiences. Global convergence is theoretically assured.\n  We first evaluate our exploration-rate adaptation on the Nintendo GameBoy games Centipede and Millipede. We demonstrate aspects of the search process, like that it yields a hierarchy of state abstractions. We also show that our approach returns better policies in fewer episodes than conventional search strategies relying on heuristic, annealing-based exploration-rate adjustments. We then illustrate that these trends hold for deep, value-of-information-based agents that learn to play ten simple games and over forty more complicated games for the Nintendo GameBoy system. Performance either near or well above the level of human play is observed.",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+   "Isaac J. Sledge",
+   "Jose C. Principe"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2212.11083v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2212.11083v2",
+  "published_iso": "2022-12-20T09:53:22Z",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "AblationBench: Evaluating Automated Planning of Ablations in Empirical AI Research",
+  "title_norm": "ablationbench evaluating automated planning of ablations in empirical ai researc",
+  "abstract": "Language model agents are increasingly used to automate scientific research, yet evaluating their scientific contributions remains a challenge. A key mechanism to obtain such insights is through ablation experiments. To this end, we introduce AblationBench, a benchmark suite for evaluating agents on ablation planning tasks in empirical AI research. It includes two tasks: AuthorAblation, which helps authors propose ablation experiments based on a method section and contains 83 instances, and ReviewerAblation, which helps reviewers find missing ablations in a full paper and contains 350 instances. For both tasks, we develop LM-based judges that serve as an automatic evaluation framework. Our experiments with frontier LMs show that these tasks remain challenging, with the best-performing LM system identifying only 45% of the original ablations on average, below human-level performance. We observe an inverse performance trend between the author and reviewer tasks, which we attribute to differences in model grounding. Lastly, we analyze the limitations of current LMs on these tasks, and find that chain-of-thought prompting outperforms an agent-based approach. Our data is available on https://huggingface.co/collections/ai-coscientist/ablationbench, and our code is available on https://github.com/ai-scientist-bench/ablation-bench .",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Talor Abramovich",
+   "Gal Chechik"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2507.08038v3",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2507.08038v3",
+  "published_iso": "2025-07-09T12:07:38Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "Modular and Automated Workflow for Streamlined Raman Signal Analysis",
+  "title_norm": "modular and automated workflow for streamlined raman signal analysis",
+  "abstract": "Raman spectroscopy is a powerful tool for material characterization. However, careful preprocessing is required for the identification and handling of noise, baseline drift, and random spikes. This paper presents a comprehensive approach to generating and preprocessing Raman spectra. Additionally, we describe methods for fitting Voigt peaks to the spectrum to determine peak parameters. The effectiveness of these methods is demonstrated using both synthetic and real Raman spectra, with code provided in an open-source GitHub repository.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Mykyta Kizilov",
+   "Vsevolod Cheburkanov",
+   "Joseph Harrington",
+   "Vladislav V. Yakovlev"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2507.17917v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2507.17917v1",
+  "published_iso": "2025-07-23T20:29:15Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "LiDAR-RT: Gaussian-based Ray Tracing for Dynamic LiDAR Re-simulation",
+  "title_norm": "lidar rt gaussian based ray tracing for dynamic lidar re simulation",
+  "abstract": "This paper targets the challenge of real-time LiDAR re-simulation in dynamic driving scenarios. Recent approaches utilize neural radiance fields combined with the physical modeling of LiDAR sensors to achieve high-fidelity re-simulation results. Unfortunately, these methods face limitations due to high computational demands in large-scale scenes and cannot perform real-time LiDAR rendering. To overcome these constraints, we propose LiDAR-RT, a novel framework that supports real-time, physically accurate LiDAR re-simulation for driving scenes. Our primary contribution is the development of an efficient and effective rendering pipeline, which integrates Gaussian primitives and hardware-accelerated ray tracing technology. Specifically, we model the physical properties of LiDAR sensors using Gaussian primitives with learnable parameters and incorporate scene graphs to handle scene dynamics. Building upon this scene representation, our framework first constructs a bounding volume hierarchy (BVH), then casts rays for each pixel and generates novel LiDAR views through a differentiable rendering algorithm. Importantly, our framework supports realistic rendering with flexible scene editing operations and various sensor configurations. Extensive experiments across multiple public benchmarks demonstrate that our method outperforms state-of-the-art methods in terms of rendering quality and efficiency. Our project page is at https://zju3dv.github.io/lidar-rt.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Chenxu Zhou",
+   "Lvchang Fu",
+   "Sida Peng",
+   "Yunzhi Yan",
+   "Zhanhua Zhang",
+   "Yong Chen",
+   "Jiazhi Xia",
+   "Xiaowei Zhou"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2412.15199v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2412.15199v1",
+  "published_iso": "2024-12-19T18:58:36Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "A Likelihood-Free Approach to Goal-Oriented Bayesian Optimal Experimental Design",
+  "title_norm": "a likelihood free approach to goal oriented bayesian optimal experimental design",
+  "abstract": "Conventional Bayesian optimal experimental design seeks to maximize the expected information gain (EIG) on model parameters. However, the end goal of the experiment often is not to learn the model parameters, but to predict downstream quantities of interest (QoIs) that depend on the learned parameters. And designs that offer high EIG for parameters may not translate to high EIG for QoIs. Goal-oriented optimal experimental design (GO-OED) thus directly targets to maximize the EIG of QoIs.\n  We introduce LF-GO-OED (likelihood-free goal-oriented optimal experimental design), a computational method for conducting GO-OED with nonlinear observation and prediction models. LF-GO-OED is specifically designed to accommodate implicit models, where the likelihood is intractable. In particular, it builds a density ratio estimator from samples generated from approximate Bayesian computation (ABC), thereby sidestepping the need for likelihood evaluations or density estimations. The overall method is validated on benchmark problems with existing methods, and demonstrated on scientific applications of epidemiology and neural science.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Atlanta Chakraborty",
+   "Xun Huan",
+   "Tommie Catanach"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2408.09582v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2408.09582v1",
+  "published_iso": "2024-08-18T19:45:49Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Reinforcement Learning for Heterogeneous Sensor Selection in Maritime Surveillance",
+  "title_norm": "reinforcement learning for heterogeneous sensor selection in maritime surveillan",
+  "abstract": "This paper presents an information-gain-guided reinforcement-learning sensor-selection framework for single-vessel tracking in heterogeneous maritime sensor networks. The proposed approach is motivated by information-theoretic sensor management: instead of activating all sensors or repeatedly performing computationally expensive online expected-information-gain evaluation, a learned policy selects one tracking-relevant sensor at each decision epoch. A Bayesian sequential Monte Carlo tracker estimates the vessel state from noisy measurements and provides a belief representation for scheduling under nonlinear and non-Gaussian conditions. A Proximal Policy Optimization agent selects one of five sensors deployed in a georeferenced simulation of the CMMI Smart Marina testbed at Ayia Napa Marina, Cyprus. The agent observes belief-state, detection-history, coverage, sensor-geometry, and realized-information-gain features. The reward is defined as a realized-information-gain term gated by an observability mask. Final-test simulations compare the proposed framework with random single-sensor selection, always-on sensing using all sensors simultaneously, and the expected-information-gain sensor-selection baseline proposed in our previous work. Results show that the learned policy achieves tracking performance close to always-on sensing while activating only one sensor per decision time step and avoiding the computationally expensive online entropy search required by expected-information-gain selection.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Andrei Starodubov",
+   "Yaqub Aris Prabowo",
+   "Andreas Hadjipieris",
+   "Roberto Galeazzi",
+   "Ioannis Kyriakides"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2607.22667v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2607.22667v1",
+  "published_iso": "2026-07-03T14:26:26Z",
+  "from_query": [
+   "Fisher information sensor selection",
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "A Conversationalist Approach to Information Quality in Information Interaction and Retrieval",
+  "title_norm": "a conversationalist approach to information quality in information interaction a",
+  "abstract": "Rather than using (proxies of) end user or expert judgment to decide on the ranking of information, this paper asks whether conversations about information quality might offer a feasible and valuable addition for ranking information. We introduce a theoretical framework for information quality, outlining how information interaction should be perceived as a conversation and quality be evaluated as a conversational contribution. Next, an overview is given of different systems of social alignment and their value for assessing quality and ranking information. We propose that a collaborative approach to quality assessment is preferable and raise key questions about the feasibility and value of such an approach for ranking information. We conclude that information quality is an inherently interactive concept, which involves an interaction between users of different backgrounds and in different situations as well as of quality signals on users' search behavior and experience.",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+   "Frans van der Sluis"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2210.07296v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2210.07296v1",
+  "published_iso": "2022-10-13T18:50:56Z",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "A Theory of Conditional Collapse under Low-Rank Weight-Space Ablations: I. The Single-Block Theory and Synthetic Validation",
+  "title_norm": "a theory of conditional collapse under low rank weight space ablations i the sin",
+  "abstract": "Activation patching and weight-space ablation both claim a component is causally responsible for a behavior, yet they act on different objects: one forward pass versus the parameters behind every forward pass. We ask when they agree.\n  We study an idealized model where a conditional computation is carried additively through a residual stream, $F(x)=F_0(x)+\\sum_iα_i(x)v_i$, read out by a linear functional, and prove three exact results. First, deleting a subset of carriers collapses a matched input pair onto the same unconditional output \\emph{if and only if} the removal is symmetric on the pair and leaves no outside contrast; the error is deterministic, and we give its exact form even when the two conditions hold only approximately. Second, patching a carrier moves the readout by its donor-receiver \\emph{contrast}, while ablating it moves the readout by its \\emph{absolute level}; neither bounds the other, and we construct pairs where every single-carrier patch flips the decision while no single-carrier ablation does. Third, for an attention head composed with its own layer's normalization and MLP, we derive an exact first-order interaction formula with a provably second-order remainder, vanishing identically when only the MLP is ablated but not, in general, when a head is.\n  Small transformers trained on a synthetic conditional task illustrate all three predictions: across thirty-nine ablation configurations the measured interaction is strongly rank-correlated with the idealized model's predictive accuracy (Spearman $-0.83$), and a second task and architecture reproduces the same pattern, including a further polarity reversal.\n  The single-block interaction result extends past one residual block, and the synthetic validation is tested against a real pretrained model, in a companion paper that takes this theory further along both axes.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Abdallah Khemais"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2608.03620v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2608.03620v2",
+  "published_iso": "2026-08-04T13:10:19Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "Efficient Implementation of the Global Cardinality Constraint with Costs",
+  "title_norm": "efficient implementation of the global cardinality constraint with costs",
+  "abstract": "The success of Constraint Programming relies partly on the global constraints and implementation of the associated filtering algorithms. Recently, new ideas emerged to improve these implementations in practice, especially regarding the all different constraint. In this paper, we consider the cardinality constraint with costs. The cardinality constraint is a generalization of the all different constraint that specifies the number of times each value must be taken by a given set of variables in a solution. The version with costs introduces an assignment cost and bounds the total sum of assignment costs. The arc consistency filtering algorithm of this constraint is difficult to use in practice, as it systematically searches for many shortest paths. We propose a new approach that works with upper bounds on shortest paths based on landmarks. This approach can be seen as a preprocessing. It is fast and avoids, in practice, a large number of explicit computations of shortest paths.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Margaux Schmied",
+   "Jean-Charles Regin"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2502.02688v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2502.02688v1",
+  "published_iso": "2025-02-04T20:03:53Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "Towards Realistic Scene Generation with LiDAR Diffusion Models",
+  "title_norm": "towards realistic scene generation with lidar diffusion models",
+  "abstract": "Diffusion models (DMs) excel in photo-realistic image synthesis, but their adaptation to LiDAR scene generation poses a substantial hurdle. This is primarily because DMs operating in the point space struggle to preserve the curve-like patterns and 3D geometry of LiDAR scenes, which consumes much of their representation power. In this paper, we propose LiDAR Diffusion Models (LiDMs) to generate LiDAR-realistic scenes from a latent space tailored to capture the realism of LiDAR scenes by incorporating geometric priors into the learning pipeline. Our method targets three major desiderata: pattern realism, geometry realism, and object realism. Specifically, we introduce curve-wise compression to simulate real-world LiDAR patterns, point-wise coordinate supervision to learn scene geometry, and patch-wise encoding for a full 3D object context. With these three core designs, our method achieves competitive performance on unconditional LiDAR generation in 64-beam scenario and state of the art on conditional LiDAR generation, while maintaining high efficiency compared to point-based DMs (up to 107$\\times$ faster). Furthermore, by compressing LiDAR scenes into a latent space, we enable the controllability of DMs with various conditions such as semantic maps, camera views, and text prompts.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Haoxi Ran",
+   "Vitor Guizilini",
+   "Yue Wang"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2404.00815v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2404.00815v2",
+  "published_iso": "2024-03-31T22:18:56Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "Goal-oriented Communications for the IoT: System Design and Adaptive Resource Optimization",
+  "title_norm": "goal oriented communications for the iot system design and adaptive resource opt",
+  "abstract": "Internet of Things (IoT) applications combine sensing, wireless communication, intelligence, and actuation, enabling the interaction among heterogeneous devices that collect and process considerable amounts of data. However, the effectiveness of IoT applications needs to face the limitation of available resources, including spectrum, energy, computing, learning and inference capabilities. This paper challenges the prevailing approach to IoT communication, which prioritizes the usage of resources in order to guarantee perfect recovery, at the bit level, of the data transmitted by the sensors to the central unit. We propose a novel approach, called goal-oriented (GO) IoT system design, that transcends traditional bit-related metrics and focuses directly on the fulfillment of the goal motivating the exchange of data. The improvement is then achieved through a comprehensive system optimization, integrating sensing, communication, computation, learning, and control. We provide numerical results demonstrating the practical applications of our methodology in compelling use cases such as edge inference, cooperative sensing, and federated learning. These examples highlight the effectiveness and real-world implications of our proposed approach, with the potential to revolutionize IoT systems.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Paolo Di Lorenzo",
+   "Mattia Merluzzi",
+   "Francesco Binucci",
+   "Claudio Battiloro",
+   "Paolo Banelli",
+   "Emilio Calvanese Strinati",
+   "Sergio Barbarossa"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2310.13948v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2310.13948v1",
+  "published_iso": "2023-10-21T09:05:36Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "FISHER: A Foundation Model for Multi-Modal Industrial Signal Comprehensive Representation",
+  "title_norm": "fisher a foundation model for multi modal industrial signal comprehensive repres",
+  "abstract": "Industrial signal analysis is hindered by severe data heterogeneity, which we characterize as the M5 problem. Existing solutions rely on specialized models that lack robustness and scalability, while large-scale pre-training has rarely been investigated in this area. In this work, we derive a prioritized roadmap for the M5 problem and propose FISHER, a Foundation model for multi-modal Industrial Signal compreHEnsive Representation. To address the foremost multi-sampling-rate problem, FISHER utilizes a novel sub-band modeling approach that treats sampling rate increments as concatenated sub-band information, enabling the adaptive usage of full signal bandwidth without resampling. FISHER is pre-trained by teacher-student self-distillation over external audio and music data. We also establish the RMIS benchmark, comprising 19 datasets across four modalities. In the experiment, FISHER outperforms 24 state-of-the-art series encoders (up to 2B) with much smaller sizes (up to 16x), showcasing groundbreaking diagnostic accuracy and remarkable versatility. We further demonstrate that 1) seamless adaptation to variable sampling rates is the key to generalization 2) audio and music data provide better temporal variability, which is essential for pre-training. Both FISHER and RMIS are open-sourced.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Pingyi Fan",
+   "Anbai Jiang",
+   "Shuwei Zhang",
+   "Xinhu Zheng",
+   "Zhiqiang Lv",
+   "Bing Han",
+   "Wenrui Liang",
+   "Junjie Li",
+   "Wei-Qiang Zhang",
+   "Yanmin Qian",
+   "Xie Chen",
+   "Jia Liu"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2507.16696v3",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2507.16696v3",
+  "published_iso": "2025-07-22T15:31:16Z",
+  "from_query": [
+   "Fisher information sensor selection"
+  ]
+ },
+ {
+  "title": "Multi-Point Detection of the Powerful Gamma Ray Burst GRB221009A Propagation through the Heliosphere on October 9, 2022",
+  "title_norm": "multi point detection of the powerful gamma ray burst grb221009a propagation thr",
+  "abstract": "We present the results of processing the effects of the powerful Gamma Ray Burst GRB221009A captured by the charged particle detectors (electrostatic analyzers and solid-state detectors) onboard spacecraft at different points in the heliosphere on October 9, 2022. To follow the GRB221009A propagation through the heliosphere we used the electron and proton flux measurements from solar missions Solar Orbiter and STEREO-A; Earth magnetosphere and the solar wind missions THEMIS and Wind; meteorological satellites POES15, POES19, MetOp3; and MAVEN - a NASA mission orbiting Mars. GRB221009A had a structure of four bursts: less intense Pulse 1 - the triggering impulse - was detected by gamma-ray observatories at 131659 UT (near the Earth); the most intense Pulses 2 and 3 were detected on board all the spacecraft from the list, and Pulse 4 detected in more than 500 s after Pulse 1. Due to their different scientific objectives, the spacecraft, which data was used in this study, were separated by more than 1 AU (Solar Orbiter and MAVEN). This enabled tracking GRB221009A as it was propagating across the heliosphere. STEREO-A was the first to register Pulse 2 and 3 of the GRB, almost 100 seconds before their detection by spacecraft in the vicinity of Earth. MAVEN detected GRB221009A Pulses 2, 3, and 4 at the orbit of Mars about 237 seconds after their detection near Earth. By processing the time delays observed we show that the source location of the GRB221009A was at RA 288.5 degrees, Dec 18.5 degrees (J2000) with an error cone of 2 degrees",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Andrii Voshchepynets",
+   "Oleksiy Agapitov",
+   "Lynn Wilson",
+   "Vassilis Angelopoulos",
+   "Samer T. Alnussirat",
+   "Michael Balikhin",
+   "Myroslava Hlebena",
+   "Ihor Korol",
+   "Davin Larson",
+   "David Mitchell",
+   "Christopher Owen",
+   "Ali Rahmati",
+   "Department of System Analysis",
+   "Optimization Theory",
+   "Uzhhorod National University",
+   " Uzhhorod",
+   " Ukraine",
+   "Space Sciences Laboratory",
+   " :",
+   "University of California Berkeley Berkeley",
+   "CA 94720",
+   " Astronomy",
+   "Space Physics Department",
+   "National Taras Shevchenko University of Kyiv",
+   " Kyiv",
+   " Ukraine",
+   "Goddard Space Flight Center",
+   "National Aeronautics",
+   "Space Administration",
+   " Greenbelt",
+   " MD",
+   "Department of Earth",
+   " Planetary",
+   "Space Sciences",
+   "University of California Los Angeles",
+   "Los Angeles",
+   " CA}",
+   "University of Sheffield",
+   " Sheffield",
+   " UK",
+   "Department of Algebra",
+   "Differential Equation",
+   "Uzhhorod National University",
+   " Uzhhorod",
+   " Ukraine",
+   "Department of Mathematical Analysis",
+   "The John Paul II Catholic University of Lublin",
+   " Lublin",
+   " Poland}"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2309.05856v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2309.05856v1",
+  "published_iso": "2023-09-11T22:40:01Z",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Autoregressivity in the Latent Space of a GP-VAE Language Model: An Empirical Ablation Study",
+  "title_norm": "autoregressivity in the latent space of a gp vae language model an empirical abl",
+  "abstract": "This paper provides an ablation-based analysis of latent autoregression in GP-VAE models, building upon our previous work introducing the architecture. Language models typically rely on an autoregressive factorization over tokens. In contrast, our prior work proposed shifting sequential structure to the latent space through a causal Gaussian process, while using a non-autoregressive decoder. Here, we conduct a systematic ablation study of the role played by latent autoregression. We compare (i) a full GP-VAE model with autoregressive latent dynamics, (ii) a non-autoregressive ablation in which latent variables are independent, and (iii) a standard token-level autoregressive Transformer. Our results show that, within the considered regime (medium-scale corpora and short training contexts), latent autoregression induces latent trajectories that are significantly more compatible with the Gaussian-process prior and exhibit greater long-horizon stability. In contrast, removing autoregression leads to degraded latent structure and unstable long-range behavior. These findings highlight the role of latent autoregression as an effective mechanism for organizing long-range structure, while remaining complementary to token-level autoregressive modeling. They should be interpreted as an empirical analysis of representational structure rather than as a proposal for a new architecture.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Yves Ruffenach"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2512.24102v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2512.24102v1",
+  "published_iso": "2025-12-30T09:23:09Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "High-fidelity stellar extinction with Gaia and APOGEE -- I. The method and a new extinction curve",
+  "title_norm": "high fidelity stellar extinction with gaia and apogee i the method and a new ext",
+  "abstract": "The scarcity of high-fidelity extinction measurements remains a bottleneck in deriving accurate stellar properties from Gaia parallaxes. In this work, we aim to derive precision extinction estimates for APOGEE DR19 stars, establishing a new benchmark for Galactic stellar population studies. We first determine reddening by comparing observed colorsr, etrieved from photometric surveys or standardized synthetic magnitudes from Gaia BP/RP spectra, to intrinsic colors predicted via an XGBoost model. The model is trained on minimally reddened stars to infer intrinsic colors and their associated uncertainties, using APOGEE stellar parameters (Teff, logg, [Fe/H], and [alpha/Fe]). The derived reddening values are then converted into extinctions using an anchor ratio of A_BP / A_RP = 1.694 +/- 0.004, derived from red-clump-like stars. Here, we provide extinction measurements in 39 filters across 10 photometric systems and introduce a new empirical extinction curve optimized for broadband passbands. Our extinction estimates (Av) outperform existing results (Bayestar19, StarHorse, SEDEX), achieving a typical precision of 0.03 mag in Av. Notably, we identify systematic deviations of up to 30% between monochromatic and passband-integrated extinction ratios at wavelengths greater than 700 nm. This result highlights the necessity of adopting passband-specific coefficients when correcting extinction to derive stellar parameters. The derived extinction and reddening data are available to the community for download through Zenodo.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Jie Yu",
+   "Luca Casagrande",
+   "John A. Taylor",
+   "Ioana Ciucă",
+   "Giacomo Cordoni",
+   "Ronald Drimmel",
+   "Shourya Khanna",
+   "Hiep Nguyen",
+   "Tomasz Różański",
+   "Dennis Stello",
+   "Haibo Yuan",
+   "Zhen Yuan"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2601.10595v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2601.10595v2",
+  "published_iso": "2026-01-15T17:03:08Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "LiDAR-HMR: 3D Human Mesh Recovery from LiDAR",
+  "title_norm": "lidar hmr 3d human mesh recovery from lidar",
+  "abstract": "In recent years, point cloud perception tasks have been garnering increasing attention. This paper presents the first attempt to estimate 3D human body mesh from sparse LiDAR point clouds. We found that the major challenge in estimating human pose and mesh from point clouds lies in the sparsity, noise, and incompletion of LiDAR point clouds. Facing these challenges, we propose an effective sparse-to-dense reconstruction scheme to reconstruct 3D human mesh. This involves estimating a sparse representation of a human (3D human pose) and gradually reconstructing the body mesh. To better leverage the 3D structural information of point clouds, we employ a cascaded graph transformer (graphormer) to introduce point cloud features during sparse-to-dense reconstruction. Experimental results on three publicly available databases demonstrate the effectiveness of the proposed approach. Code: https://github.com/soullessrobot/LiDAR-HMR/",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Bohao Fan",
+   "Wenzhao Zheng",
+   "Jianjiang Feng",
+   "Jie Zhou"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2311.11971v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2311.11971v2",
+  "published_iso": "2023-11-20T17:59:28Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "Goal-Oriented Sequential Bayesian Experimental Design for Causal Learning",
+  "title_norm": "goal oriented sequential bayesian experimental design for causal learning",
+  "abstract": "We present GO-CBED, a goal-oriented Bayesian framework for sequential causal experimental design. Unlike conventional approaches that select interventions aimed at inferring the full causal model, GO-CBED directly maximizes the expected information gain (EIG) on user-specified causal quantities of interest, enabling more targeted and efficient experimentation. The framework is both non-myopic, optimizing over entire intervention sequences, and goal-oriented, targeting only model aspects relevant to the causal query. To address the intractability of exact EIG computation, we introduce a variational lower bound estimator, optimized jointly through a transformer-based policy network and normalizing flow-based variational posteriors. The resulting policy enables real-time decision-making via an amortized network. We demonstrate that GO-CBED consistently outperforms existing baselines across various causal reasoning and discovery tasks-including synthetic structural causal models and semi-synthetic gene regulatory networks-particularly in settings with limited experimental budgets and complex causal mechanisms. Our results highlight the benefits of aligning experimental design objectives with specific research goals and of forward-looking sequential planning.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Zheyu Zhang",
+   "Jiayuan Dong",
+   "Jie Liu",
+   "Xun Huan"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2507.07359v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2507.07359v1",
+  "published_iso": "2025-07-10T00:53:57Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Privacy-Preserving State Estimation with Crowd Sensors: An Information-Theoretic Respective",
+  "title_norm": "privacy preserving state estimation with crowd sensors an information theoretic ",
+  "abstract": "Privacy-preserving state estimation for linear time-invariant dynamical systems with crowd sensors is considered. At any time step, the estimator has access to measurements from a randomly selected sensor from a pool of sensors with pre-specified models and noise profiles. A Luenberger-like observer is used to fuse the measurements with the underlying model of the system to recursively generate the state estimates. An additive privacy-preserving noise is used to constrain information leakage. Information leakage is measured via mutual information between the identity of the sensors and the state estimate conditioned on the actual state of the system. This captures an omnipotent adversary that not only can access state estimates but can also gather direct high-quality state measurements. Any prescribed level of information leakage is shown to be achievable by appropriately selecting the variance of the privacy-preserving noise. Therefore, privacy-utility trade-off can be fine-tuned.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Farhad Farokhi"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2509.17266v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2509.17266v1",
+  "published_iso": "2025-09-21T22:44:34Z",
+  "from_query": [
+   "Fisher information sensor selection"
+  ]
+ },
+ {
+  "title": "A One-Dimensional Energy Balance Model Parameterization for the Formation of CO2 Ice on the Surfaces of Eccentric Extrasolar Planets",
+  "title_norm": "a one dimensional energy balance model parameterization for the formation of co2",
+  "abstract": "Eccentric planets may spend a significant portion of their orbits at large distances from their host stars, where low temperatures can cause atmospheric CO2 to condense out onto the surface, similar to the polar ice caps on Mars. The radiative effects on the climates of these planets throughout their orbits would depend on the wavelength-dependent albedo of surface CO2 ice that may accumulate at or near apoastron and vary according to the spectral energy distribution of the host star. To explore these possible effects, we incorporated a CO2 ice-albedo parameterization into a one-dimensional energy balance climate model. With the inclusion of this parameterization, our simulations demonstrated that F-dwarf planets require 29% more orbit-averaged flux to thaw out of global water ice cover compared with simulations that solely use a traditional pure water ice-albedo parameterization. When no eccentricity is assumed, and host stars are varied, F-dwarf planets with higher bond albedos relative to their M-dwarf planet counterparts require 30% more orbit-averaged flux to exit a water snowball state. Additionally, the intense heat experienced at periastron aids eccentric planets in exiting a snowball state with a smaller increase in instellation compared with planets on circular orbits; this enables eccentric planets to exhibit warmer conditions along a broad range of instellation. This study emphasizes the significance of incorporating an albedo parameterization for the formation of CO2 ice into climate models to accurately assess the habitability of eccentric planets, as we show that, even at moderate eccentricities, planets with Earth-like atmospheres can reach surface temperatures cold enough for the condensation of CO2 onto their surfaces, as can planets receiving low amounts of instellation on circular orbits.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Vidya Venkatesan",
+   "Aomawa L. Shields",
+   "Russell Deitrick",
+   "Eric T. Wolf",
+   "Andrew Rushby",
+   "Department of Physics",
+   " Astronomy",
+   "University of California",
+   " Irvine",
+   " California",
+   " USA",
+   "School of Earth",
+   "Ocean Sciences",
+   "University of Victoria",
+   " Victoria",
+   " Canada",
+   "Laboratory for Atmospheric",
+   "Space Physics",
+   "University of Colorado Boulder",
+   " Boulder",
+   " Colorado",
+   " USA",
+   "Sellers Exoplanet Environment Collaboration",
+   "NASA Goddard Space Flight Center",
+   " Greenbelt",
+   " Maryland",
+   " USA",
+   "Blue Marble Space Institute of Science",
+   " Seattle",
+   " Washington",
+   " USA",
+   "Department of Earth",
+   "Planetary Sciences",
+   "Birkbeck University of London",
+   " London",
+   "United Kingdom"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2501.11667v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2501.11667v1",
+  "published_iso": "2025-01-20T18:48:29Z",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Dual-wavelength femtosecond laser-induced low-fluence single-shot damage and ablation of silicon",
+  "title_norm": "dual wavelength femtosecond laser induced low fluence single shot damage and abl",
+  "abstract": "A study of damage and ablation of silicon induced by two individual femtosecond laser pulses of different wavelengths, 1030 and 515 nm, is performed to address the physical mechanisms of dual-wavelength ablation and reveal possibilities for increasing the ablation efficiency. The produced ablation craters and damaged areas are analyzed as a function of time separation between the pulses and are compared with monochromatic pulses of the same total energy. Particular attention is given to low-fluence irradiation regimes when the energy densities in each pulse are below the ablation threshold and thus no shielding of the subsequent pulse by the ablation products occurs. The sequence order of pulses is demonstrated to be essential in bi-color ablation with higher material removal rates when a shorter-wavelength pulse arrives first at the surface. At long delays of 30-100 ps, the dual-wavelength ablation is found to be particularly strong with the formation of deep smooth craters. This is explained by the expansion of a hot liquid layer produced by the first pulse with a drastic decrease in the surface reflectivity at this timescale. The results provide insight into the processes of dual-wavelength laser ablation offering a better control of the energy deposition into material.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Alexander V. Bulgakov",
+   "Juraj Sládek",
+   "Jan Hrabovský",
+   "Inam Mirza",
+   "Wladimir Marine",
+   "Nadezhda M. Bulgakova"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2402.15884v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2402.15884v1",
+  "published_iso": "2024-02-24T19:18:45Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "More than magnetic isolation: Dynabeads as strong Raman reporters towards simultaneous capture and identification of targets",
+  "title_norm": "more than magnetic isolation dynabeads as strong raman reporters towards simulta",
+  "abstract": "Dynabeads are superparamagnetic particles used for immunomagnetic purification of cells and biomolecules. Post-capture, however, target identification relies on tedious culturing, fluorescence staining and/or target amplification. Raman spectroscopy presents a rapid detection alternative, but current implementations target cells themselves with weak Raman signals. We present antibody-coated Dynabeads as strong Raman reporter labels whose effect can be considered a Raman parallel of immunofluorescent probes. Recent developments in techniques for separating target-bound Dynabeads from unbound Dynabeads makes such an implementation feasible. We deploy Dynabeads anti-Salmonella to bind and identify Salmonella enterica, a major foodborne pathogen. Dynabeads present signature peaks at 1000 and 1600 1/cm from aliphatic and aromatic C-C stretching of polystyrene, and 1350 1/cm and 1600 1/cm from amide, alpha-helix and beta-sheet of antibody coatings of the Fe2O3 core, confirmed with electron dispersive X-ray (EDX) imaging. Their Raman signature can be measured in dry and liquid samples even at single shot ~30 x 30-micrometer area imaging using 0.5 s, 7 mW laser acquisition with single and clustered beads providing a 44- and 68-fold larger Raman intensity compared to signature from cells. Higher polystyrene and antibody content in clusters yields to the larger signal intensity and conjugation to bacteria strengthens clustering as a bacterium can bind to more than one bead as observed via transmission electron microscopy (TEM). Our findings shed light on the intrinsic Raman reporter nature of Dynabeads, demonstrating their dual function for target isolation and detection without additional sample preparation, staining, or unique plasmonic substrate engineering, advancing their applications in heterogeneous samples like food, water, and blood.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Jongwan Lee",
+   "Marissa McDonald",
+   "Nikiwe Mhlanga",
+   "Jeon Woong Kang",
+   "Rohit Karnik",
+   "Loza F. Tadesse"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2305.07199v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2305.07199v2",
+  "published_iso": "2023-05-12T02:10:20Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "End-to-End LiDAR optimization for 3D point cloud registration",
+  "title_norm": "end to end lidar optimization for 3d point cloud registration",
+  "abstract": "LiDAR sensors are a key modality for 3D perception, yet they are typically designed independently of downstream tasks such as point cloud registration. Conventional registration operates on pre-acquired datasets with fixed LiDAR configurations, leading to suboptimal data collection and significant computational overhead for sampling, noise filtering, and parameter tuning. In this work, we propose an adaptive LiDAR sensing framework that dynamically adjusts sensor parameters, jointly optimizing LiDAR acquisition and registration hyperparameters. By integrating registration feedback into the sensing loop, our approach optimally balances point density, noise, and sparsity, improving registration accuracy and efficiency. Evaluations in the CARLA simulation demonstrate that our method outperforms fixed-parameter baselines while retaining generalization abilities, highlighting the potential of adaptive LiDAR for autonomous perception and robotic applications.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Siddhant Katyan",
+   "Marc-André Gardner",
+   "Jean-François Lalonde"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2602.10492v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2602.10492v1",
+  "published_iso": "2026-02-11T03:51:10Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "PILL-CoDe: Inverse Design of Polypills via Automatic Differentiation for Prescribed Drug-Release Kinetics",
+  "title_norm": "pill code inverse design of polypills via automatic differentiation for prescrib",
+  "abstract": "Polypills are single oral dosage forms that combine multiple active pharmaceutical ingredients and excipients, enabling fixed-dose combination therapies, coordinated multi-phase release, and precise customization of patient-specific treatment protocols. Recent advances in additive manufacturing facilitate the physical realization of multi-material excipients, offering superior customization of target release profiles. However, polypill formulations remain tuned by ad hoc parameter sweeps. The current design workflows are ill-suited for the systematic exploration of the high-dimensional space of shapes, compositions, and release behaviors. We present PILL-CoDe, a polypill co-design framework that simultaneously optimizes tablet geometry and excipient distribution to match prescribed drug-release kinetics. The framework couples a supershape parametrization of the pill geometry with a coordinate-based neural network representation of the excipient distribution, and governs dissolution through a coupled system of modified Allen-Cahn and Fickian diffusion equations. Implemented in JAX, the entire pipeline is end-to-end differentiable, with automatic differentiation providing exact sensitivities for gradient-based co-optimization of shape and composition under manufacturability constraints. We demonstrate the method through single-phase and multi-excipient case studies, showing accurate matching of both monotonic and non-monotonic target release profiles.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Rahul Kumar Padhy",
+   "Aaditya Chandrasekhar",
+   "Amir M. Mirzendehdel"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2512.09154v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2512.09154v2",
+  "published_iso": "2025-12-09T22:08:50Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Quantum Fisher Information and its dynamical nature",
+  "title_norm": "quantum fisher information and its dynamical nature",
+  "abstract": "The importance of the quantum Fisher information metric is testified by the number of applications that this has in very different fields, ranging from hypothesis testing to metrology, passing through thermodynamics. Still, from the rich range of possible quantum Fisher information, only a handful are typically used and studied. This review aims at collecting a number of results scattered in the literature that can be useful to people who begin the study of Fisher information and to those who are already working on it to have a more organic understanding of the topic. Moreover, we complement the review with new results about the relation between Fisher information and physical evolutions. Extending the study done in [1], we prove that all the physically realisable dynamics can be defined solely in terms of their relation with respect to the Fisher information metric. Moreover, other properties as Markovianity, retrodiction or detailed balance can be expressed in the same formalism. These results show a fact that was partially overseen in the literature, namely the inherently dynamical nature of Fisher information.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Matteo Scandi",
+   "Paolo Abiuso",
+   "Jacopo Surace",
+   "Dario De Santis"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2304.14984v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2304.14984v2",
+  "published_iso": "2023-04-28T17:08:44Z",
+  "from_query": [
+   "Fisher information sensor selection"
+  ]
+ },
+ {
+  "title": "Ablating Concepts in Text-to-Image Diffusion Models",
+  "title_norm": "ablating concepts in text to image diffusion models",
+  "abstract": "Large-scale text-to-image diffusion models can generate high-fidelity images with powerful compositional ability. However, these models are typically trained on an enormous amount of Internet data, often containing copyrighted material, licensed images, and personal photos. Furthermore, they have been found to replicate the style of various living artists or memorize exact training samples. How can we remove such copyrighted concepts or images without retraining the model from scratch? To achieve this goal, we propose an efficient method of ablating concepts in the pretrained model, i.e., preventing the generation of a target concept. Our algorithm learns to match the image distribution for a target style, instance, or text prompt we wish to ablate to the distribution corresponding to an anchor concept. This prevents the model from generating target concepts given its text condition. Extensive experiments show that our method can successfully prevent the generation of the ablated concept while preserving closely related concepts in the model.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Nupur Kumari",
+   "Bingliang Zhang",
+   "Sheng-Yu Wang",
+   "Eli Shechtman",
+   "Richard Zhang",
+   "Jun-Yan Zhu"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2303.13516v3",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2303.13516v3",
+  "published_iso": "2023-03-23T17:59:42Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "Mid-infrared extinction toward the Galactic center",
+  "title_norm": "mid infrared extinction toward the galactic center",
+  "abstract": "We determine the mid-infrared (MIR, $\\sim$5~μm--22~μm) extinction towards the Galactic center using MIRI/MRS integral field unit (IFU) observations of the central $3''\\times3''$ region (near 5~μm) to $7''\\times7''$ region (near 22~μm). To measure the MIR extinction, we employ two approaches: modeling the intrinsic-to-observed dust thermal spectrum and assessing the differential extinction between hydrogen recombination lines. Expanding on prior work, we directly model the dust-opacity distribution along the line of sight, and we make available a Python code that provides a flexible tool for deriving intrinsic dust emission spectra. We confirm the spatial variability of extinction across the field, demonstrating that dusty sources--such as IRS~29N--exhibit higher local extinction. Furthermore, we verify the absence of PAH emission features in the Galactic center MIR spectra. Using the two complementary methods, we derive a refined ``best guess'' MIR extinction law for Sgr A* and the surrounding Galactic-center region. By applying the extinction law to a MIR flare measurement discussed in a companion paper Michail et al. 2025, we estimate a residual relative extinction uncertainty for the short MIRI/MRS grating on the order of $0.2~\\mathrm{mag}$ {from $\\sim$5 to $\\sim$18~μm\\ and $\\sim$0.3~mag from $\\sim$18 to $\\sim$22~μm}, consistent with our uncertainty estimate.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Sebastiano D. von Fellenberg",
+   "Joseph M. Michail",
+   "S. P. Willner",
+   "Braden Seefeldt-Gail",
+   "Tamojeet Roychowdhury",
+   "Macarena Garcia Marin",
+   "Giovanni G. Fazio",
+   "Nicole M. Ford",
+   "Daryl Haggard",
+   "Joseph L. Hora",
+   "Howard A. Smith",
+   "Zach Sumners",
+   "Gunther Witzel"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2511.14850v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2511.14850v1",
+  "published_iso": "2025-11-18T19:04:11Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "Super LiDAR Intensity for Robotic Perception",
+  "title_norm": "super lidar intensity for robotic perception",
+  "abstract": "Conventionally, human intuition defines vision as a modality of passive optical sensing, relying on ambient light to perceive the environment. However, active optical sensing, which involves emitting and receiving signals, offers unique advantages by capturing both radiometric and geometric properties of the environment, independent of external illumination conditions. This work focuses on advancing active optical sensing using Light Detection and Ranging (LiDAR), which captures intensity data, enabling the estimation of surface reflectance that remains invariant under varying illumination. Such properties are crucial for robotic perception tasks, including detection, recognition, segmentation, and Simultaneous Localization and Mapping (SLAM). A key challenge with low-cost LiDARs lies in the sparsity of scan data, which limits their broader application. To address this limitation, this work introduces an innovative framework for generating dense LiDAR intensity images from sparse data, leveraging the unique attributes of non-repeating scanning LiDAR (NRS-LiDAR). We tackle critical challenges, including intensity calibration and the transition from static to dynamic scene domains, facilitating the reconstruction of dense intensity images in real-world settings. The key contributions of this work include a comprehensive dataset for LiDAR intensity image densification, a densification network tailored for NRS-LiDAR, and diverse applications such as loop closure and traffic lane detection using the generated dense intensity images. Experimental results validate the efficacy of the proposed approach, which successfully integrates computer vision techniques with LiDAR data processing, enhancing the applicability of low-cost LiDAR systems and establishing a novel paradigm for robotic vision via active optical sensing--LiDAR as a Camera.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Wei Gao",
+   "Jie Zhang",
+   "Mingle Zhao",
+   "Zhiyuan Zhang",
+   "Shu Kong",
+   "Maani Ghaffari",
+   "Dezhen Song",
+   "Cheng-Zhong Xu",
+   "Hui Kong"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2508.10398v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2508.10398v2",
+  "published_iso": "2025-08-14T06:54:47Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "Goal-Oriented Bayesian Optimal Experimental Design for Nonlinear Models using Markov Chain Monte Carlo",
+  "title_norm": "goal oriented bayesian optimal experimental design for nonlinear models using ma",
+  "abstract": "Optimal experimental design (OED) provides a systematic approach to quantify and maximize the value of experimental data. Under a Bayesian approach, conventional OED maximizes the expected information gain (EIG) on model parameters. However, we are often interested in not the parameters themselves, but predictive quantities of interest (QoIs) that depend on the parameters in a nonlinear manner. We present a computational framework of predictive goal-oriented OED (GO-OED) suitable for nonlinear observation and prediction models, which seeks the experimental design providing the greatest EIG on the QoIs. In particular, we propose a nested Monte Carlo estimator for the QoI EIG, featuring Markov chain Monte Carlo for posterior sampling and kernel density estimation for evaluating the posterior-predictive density and its Kullback-Leibler divergence from the prior-predictive. The GO-OED design is then found by maximizing the EIG over the design space using Bayesian optimization. We demonstrate the effectiveness of the overall nonlinear GO-OED method, and illustrate its differences versus conventional non-GO-OED, through various test problems and an application of sensor placement for source inversion in a convection-diffusion field.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Shijie Zhong",
+   "Wanggang Shen",
+   "Tommie Catanach",
+   "Xun Huan"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2403.18072v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2403.18072v2",
+  "published_iso": "2024-03-26T19:49:58Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Translation Symmetry, Fisher Information, and the Entropy Power Inequality in Blahut--Arimoto Geometry",
+  "title_norm": "translation symmetry fisher information and the entropy power inequality in blah",
+  "abstract": "We identify a previously unrecognised structure in the finite-temperature geometry of Blahut--Arimoto (BA) rate-distortion optimisation.\n  The starting point is an exact partition identity. For every source density (p) and every inverse temperature $β>0$, the BA partition function $Z(x)=\\int q^*(y)e^{-β|x-y|^2}dy$ satisfies $$ Z(x)=\\left(\\fracπβ\\right)^{d/2}p(x). $$ This identity, obtained from the BA fixed-point equation, implies that the BA effective score $g_β=-\\nabla\\log Z$ coincides exactly with the classical Fisher score $s=-\\nabla\\log p$ for all temperatures. Moreover, if $v=-\\nabla\\log q^*$ denotes the translation mode generated by the quadratic-distortion symmetry, then its BA projection satisfies $\\mathcal P v=-s$.\n  These observations lead to the central identity $$ J(p)=\\mathcal R(v):=\\langle v,\\mathcal G v\\rangle_{L^2(q^*)}, $$ where $\\mathcal G$ is the BA relaxation kernel. Thus Fisher information is exactly the Rayleigh quotient of the translation mode and is therefore a temperature-invariant spectral quantity in the BA framework.\n  This yields a geometric interpretation of the Fisher information inequality: the inequality $$ J(X+Y)^{-1}\\ge J(X)^{-1}+J(Y)^{-1} $$ becomes the parallel-combination law of a Rayleigh quotient under convolution. The entropy power inequality then follows through the standard heat-flow argument.\n  The contribution is not a new proof of the entropy power inequality, but the identification of a hidden geometric structure: Fisher information as the spectral charge of the translation mode in BA rate-distortion geometry, with the entropy power inequality emerging as a consequence of this temperature-invariant fact.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Qiao Wang"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2606.09895v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2606.09895v1",
+  "published_iso": "2026-06-04T11:55:18Z",
+  "from_query": [
+   "Fisher information sensor selection"
+  ]
+ },
+ {
+  "title": "Ablation-Corrected Evaluation of Attribution Maps in Echocardiographic Ejection-Fraction Models",
+  "title_norm": "ablation corrected evaluation of attribution maps in echocardiographic ejection ",
+  "abstract": "Attribution maps for echocardiographic ejection-fraction models are evaluated by their overlap with an expert left-ventricular annotation, compared against a chance level that is computed from an area ratio rather than measured. We measure it. Two architectures trained on the same task attain overlap at 3.55 and 4.20 times measured chance, an eighteen percent difference a reader would take as the size of the gap between them. It is not. Replacing the annotated ventricle with a composition-matched surrogate changes one model's prediction six times more than replacing an equal-area control region and the other's twice, a factor of three; on sixty-two percent of cases for the second, neither the ventricle nor the attributed region moves the prediction at all. The reliability of this measurement, from two independent intervention batches, is 0.90 to 0.98. Overlap does not track the difference: scored against an ablation-derived label of which cases the model depends on the ventricle for, it reaches an area under the curve of 0.52 and 0.67. The design of the ablation also determines its answer, since ablating only the two annotated frames leaves the ventricle indistinguishable from a control region while ablating across all frames does not. A pediatric cohort reproduces all of these. We give the measured chance level, the symmetric-ablation protocol, the reliability estimate, and the ablation-prediction score as things to report alongside overlap.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Hyunkyung Han",
+   "Min Jung Kim"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2607.13738v5",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2607.13738v5",
+  "published_iso": "2026-07-15T11:54:09Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "Combining Constraint Programming Reasoning with Large Language Model Predictions",
+  "title_norm": "combining constraint programming reasoning with large language model predictions",
+  "abstract": "Constraint Programming (CP) and Machine Learning (ML) face challenges in text generation due to CP's struggle with implementing \"meaning'' and ML's difficulty with structural constraints. This paper proposes a solution by combining both approaches and embedding a Large Language Model (LLM) in CP. The LLM handles word generation and meaning, while CP manages structural constraints. This approach builds on GenCP, an improved version of On-the-fly Constraint Programming Search (OTFS) using LLM-generated domains. Compared to Beam Search (BS), a standard NLP method, this combined approach (GenCP with LLM) is faster and produces better results, ensuring all constraints are satisfied. This fusion of CP and ML presents new possibilities for enhancing text generation under constraints.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Florian Régin",
+   "Elisabetta De Maria",
+   "Alexandre Bonlarron"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2407.13490v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2407.13490v1",
+  "published_iso": "2024-07-18T13:15:55Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "Unsupervised confidence for LiDAR depth maps and applications",
+  "title_norm": "unsupervised confidence for lidar depth maps and applications",
+  "abstract": "Depth perception is pivotal in many fields, such as robotics and autonomous driving, to name a few. Consequently, depth sensors such as LiDARs rapidly spread in many applications. The 3D point clouds generated by these sensors must often be coupled with an RGB camera to understand the framed scene semantically. Usually, the former is projected over the camera image plane, leading to a sparse depth map. Unfortunately, this process, coupled with the intrinsic issues affecting all the depth sensors, yields noise and gross outliers in the final output. Purposely, in this paper, we propose an effective unsupervised framework aimed at explicitly addressing this issue by learning to estimate the confidence of the LiDAR sparse depth map and thus allowing for filtering out the outliers. Experimental results on the KITTI dataset highlight that our framework excels for this purpose. Moreover, we demonstrate how this achievement can improve a wide range of tasks.",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+   "Andrea Conti",
+   "Matteo Poggi",
+   "Filippo Aleotti",
+   "Stefano Mattoccia"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2210.03118v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2210.03118v1",
+  "published_iso": "2022-10-06T17:59:58Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "Goal oriented optimal design of infinite-dimensional Bayesian inverse problems using quadratic approximations",
+  "title_norm": "goal oriented optimal design of infinite dimensional bayesian inverse problems u",
+  "abstract": "We consider goal-oriented optimal design of experiments for infinite-dimensional Bayesian linear inverse problems governed by partial differential equations (PDEs). Specifically, we seek sensor placements that minimize the posterior variance of a prediction or goal quantity of interest. The goal quantity is assumed to be a nonlinear functional of the inversion parameter. We propose a goal-oriented optimal experimental design (OED) approach that uses a quadratic approximation of the goal-functional to define a goal-oriented design criterion. The proposed criterion, which we call the Gq-optimality criterion, is obtained by integrating the posterior variance of the quadratic approximation over the set of likely data. Under the assumption of Gaussian prior and noise models, we derive a closed-form expression for this criterion. To guide development of discretization invariant computational methods, the derivations are performed in an infinite-dimensional Hilbert space setting. Subsequently, we propose efficient and accurate computational methods for computing the Gq-optimality criterion. A greedy approach is used to obtain Gq-optimal sensor placements. We illustrate the proposed approach for two model inverse problems governed by PDEs. Our numerical results demonstrate the effectiveness of the proposed strategy. In particular, the proposed approach outperforms non-goal-oriented (A-optimal) and linearization-based (c-optimal) approaches.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "J. Nicholas Neuberger",
+   "Alen Alexanderian",
+   "Bart van Bloemen Waanders"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2411.07532v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2411.07532v1",
+  "published_iso": "2024-11-12T04:14:38Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Fisher Curvature Scaling at Critical Points: An Exact Information-Geometric Exponent from Periodic Boundary Conditions",
+  "title_norm": "fisher curvature scaling at critical points an exact information geometric expon",
+  "abstract": "We study the scalar curvature of the Fisher information metric on the microscopic coupling-parameter manifold of lattice spin models at criticality. For a $d$-dimensional lattice with periodic boundary conditions and $n = L^d$ sites, the Fisher manifold has $m = d \\cdot n$ dimensions (one per bond), and we find $|\\mathcal{R}(J_c)| \\sim n^{d_R}$ with $d_R = (dν+ 2η)/(dν+ η)$, where $ν$ and $η$ are the correlation-length and anomalous-dimension critical exponents. For 2D Ising ($ν= 1$, $η= 1/4$), this predicts $d_R = 10/9$, confirmed by exact transfer-matrix computations ($L = 6$--$9$: $d_R = 1.1115 \\pm 0.0002$) and multi-seed MCMC through $L = 24$. For 3D Ising ($ν= 0.630$, $η= 0.0363$), the prediction $d_R = 1.019$ is consistent with MCMC on $L^3$ tori up to $L = 10$ (power-law fit: $d_R = 1.040$). For 2D Potts $q = 3$ (predicted $33/29 \\approx 1.138$), FFT-MCMC through $L = 40$ shows $d_\\mathrm{eff}$ oscillating non-monotonically around $\\sim 1.20$, consistent with $O(1/(\\ln L)^2)$ logarithmic corrections. For $q = 4$ (predicted $22/19$), effective exponents oscillate with strong logarithmic corrections. The Ricci decomposition identity $R_3 = -R_1/2$, $R_4 = -R_2/2$ holds to 5--6 digits for all models. This exponent is distinct from Ruppeiner thermodynamic curvature and reflects the collective geometry of the growing Fisher manifold. We provide falsification criteria and predictions for additional universality classes.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Max Zhuravlev"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2603.07651v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2603.07651v1",
+  "published_iso": "2026-03-08T14:33:49Z",
+  "from_query": [
+   "Fisher information sensor selection"
+  ]
+ },
+ {
+  "title": "WEARDA: Recording Wearable Sensor Data for Human Activity Monitoring",
+  "title_norm": "wearda recording wearable sensor data for human activity monitoring",
+  "abstract": "We present WEARDA, the open source WEARable sensor Data Acquisition software package. WEARDA facilitates the acquisition of human activity data with smartwatches and is primarily aimed at researchers who require transparency, full control, and access to raw sensor data. It provides functionality to simultaneously record raw data from four sensors -- tri-axis accelerometer, tri-axis gyroscope, barometer, and GPS -- which should enable researchers to, for example, estimate energy expenditure and mine movement trajectories. A Samsung smartwatch running the Tizen OS was chosen because of 1) the required functionalities of the smartwatch software API, 2) the availability of software development tools and accessible documentation, 3) having the required sensors, and 4) the requirements on case design for acceptance by the target user group. WEARDA addresses five practical challenges concerning preparation, measurement, logistics, privacy preservation, and reproducibility to ensure efficient and errorless data collection. The software package was initially created for the project \"Dementia back at the heart of the community\", and has been successfully used in that context.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Richard M. K. van Dijk",
+   "Daniela Gawehns",
+   "Matthijs van Leeuwen"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2303.00064v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2303.00064v2",
+  "published_iso": "2023-02-28T20:07:46Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "Photon scattering errors during stimulated Raman transitions in trapped-ion qubits",
+  "title_norm": "photon scattering errors during stimulated raman transitions in trapped ion qubi",
+  "abstract": "We study photon scattering errors in stimulated Raman driven quantum logic gates. For certain parameter regimes, we find that previous, simplified models of the process significantly overestimate the gate error rate due to photon scattering. This overestimate is shown to be due to previous models neglecting the detuning dependence of the scattered photon frequency and Lamb-Dicke parameter, a second scattering process, interference effects on scattering rates to metastable manifolds, and the counter-rotating contribution to the Raman transition rate. The resulting improved model shows that there is no fundamental limit on gate error due to photon scattering for electronic ground state qubits in commonly-used trapped-ion species when the Raman laser beams are red detuned from the main optical transition. Additionally, photon scattering errors are studied for qubits encoded in metastable $D_{5/2}$ manifold, showing that gate errors below $10^{-4}$ are achievable for all commonly-used trapped ions.",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+   "I. D. Moore",
+   "W. C. Campbell",
+   "E. R. Hudson",
+   "M. J. Boguslawski",
+   "D. J. Wineland",
+   "D. T. C. Allcock"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2211.00744v4",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2211.00744v4",
+  "published_iso": "2022-11-01T20:56:22Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "LPFormer: LiDAR Pose Estimation Transformer with Multi-Task Network",
+  "title_norm": "lpformer lidar pose estimation transformer with multi task network",
+  "abstract": "Due to the difficulty of acquiring large-scale 3D human keypoint annotation, previous methods for 3D human pose estimation (HPE) have often relied on 2D image features and sequential 2D annotations. Furthermore, the training of these networks typically assumes the prediction of a human bounding box and the accurate alignment of 3D point clouds with 2D images, making direct application in real-world scenarios challenging. In this paper, we present the 1st framework for end-to-end 3D human pose estimation, named LPFormer, which uses only LiDAR as its input along with its corresponding 3D annotations. LPFormer consists of two stages: firstly, it identifies the human bounding box and extracts multi-level feature representations, and secondly, it utilizes a transformer-based network to predict human keypoints based on these features. Our method demonstrates that 3D HPE can be seamlessly integrated into a strong LiDAR perception network and benefit from the features extracted by the network. Experimental results on the Waymo Open Dataset demonstrate the state-of-the-art performance, and improvements even compared to previous multi-modal solutions.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Dongqiangzi Ye",
+   "Yufei Xie",
+   "Weijia Chen",
+   "Zixiang Zhou",
+   "Lingting Ge",
+   "Hassan Foroosh"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2306.12525v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2306.12525v2",
+  "published_iso": "2023-06-21T19:20:15Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "On Hardware-Aware Design and Optimization of Edge Intelligence",
+  "title_norm": "on hardware aware design and optimization of edge intelligence",
+  "abstract": "Edge intelligence systems, the intersection of edge computing and artificial intelligence (AI), are pushing the frontier of AI applications. However, the complexity of deep learning models and heterogeneity of edge devices make the design of edge intelligence systems a challenging task. Hardware-agnostic methods face some limitations when implementing edge systems. Thus, hardware-aware methods are attracting more attention recently. In this paper, we present our recent endeavors in hardware-aware design and optimization for edge intelligence. We delve into techniques such as model compression and neural architecture search to achieve efficient and effective system designs. We also discuss some challenges in hardware-aware paradigm.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Shuo Huai",
+   "Hao Kong",
+   "Xiangzhong Luo",
+   "Di Liu",
+   "Ravi Subramaniam",
+   "Christian Makaya",
+   "Qian Lin",
+   "Weichen Liu"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2607.16297v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2607.16297v1",
+  "published_iso": "2026-07-13T11:26:59Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Remembrances of Michael E. Fisher",
+  "title_norm": "remembrances of michael e fisher",
+  "abstract": "This contribution will be published in '50 years of the renormalization group', dedicated to the memory of Michael E. Fisher, edited by Amnon Aharony, Ora Entin-Wohlman, David Huse, and Leo Radzihovsky, World Scientific. These personal remembrances come in three parts. The first contains a brief personal perspective on Michael E. Fisher's contributions to science. The second tells how I came to work with Michael and describes events while I was under his supervision during my graduate years at Cornell University. The third part summarizes recent work, done in collaboration with Suraj Shankar, on thermalized buckling of isotopically compressed thin (perhaps atomically thin) sheets of materials such as graphene or MoS$_2$. These investigations were inspired by Michael's beautiful work on the effect of constraints at critical points, with fluctuations at all length scales, which leads to 'Fisher renormalization' of critical exponents. [1] Thin fluctuating sheets embedded in three dimensions, when they are tensionless as in a cantilever or 'diving board' geometry, are automatically at a critical point everywhere in a low temperature flat phase. However, when we consider thin sheets supported on multiple sides in various ways, Fisher's ideas lead to the inequivalence of isotensional and isometric thermodynamic ensembles, which triggers dramatic differences in some of the critical exponents associated with the two types of boundary conditions. [2] Readers not interested in my experiences while a student at Cornell University may only want to read parts I and III. There are also some concluding remarks.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "David R. Nelson"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2306.00955v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2306.00955v1",
+  "published_iso": "2023-06-01T17:50:27Z",
+  "from_query": [
+   "Fisher information sensor selection"
+  ]
+ },
+ {
+  "title": "Introduction to SQUID Sensors for Electronics Engineers",
+  "title_norm": "introduction to squid sensors for electronics engineers",
+  "abstract": "Flux transformers and superconducting quantum interference devices (SQUIDs) are two key superconducting devices used in the cutting-edge magnetic-field sensor systems, such as magnetocardiography (MCG) and magnetoencephalography (MEG). They are superconductor integrated circuits enabled by two superconductor elements, superconductor wire and Josephson junction, based on Meissner effect and Josephson effect. The principles of SQUID sensors are unfamiliar for electronics engineers who are trained with semiconductor electronics, due to the superconductor physics. We present an introduction to SQUID sensors, ranged from superconductor elements to the superconductor-semiconductor hybrid system. It is demonstrated that, SQUIDs inside are the resistor-inductor-capacitor (RLC) network driven by Josephson currents, and share the common network equation with normal RLC circuits; SQUID outside are magnetic-field-effect transistors (MFETs), and are dual to the semiconductor FETs in signal conversions; SQUID magnetic-field sensors are linear current amplifiers, as semiconductor FET electric-field sensors are linear voltage amplifiers.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Yongliang Wang"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2310.00573v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2310.00573v1",
+  "published_iso": "2023-10-01T05:07:34Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "On Supports for graphs of bounded genus",
+  "title_norm": "on supports for graphs of bounded genus",
+  "abstract": "Let $(X,\\mathcal{E})$ be a hypergraph. A support is a graph $Q$ on $X$ such that for each $E\\in\\mathcal{E}$, the subgraph of $Q$ induced on the elements in $E$ is connected. We consider the problem of constructing a support for hypergraphs defined by connected subgraphs of a host graph. For a graph $G=(V,E)$, let $\\mathcal{H}$ be a set of connected subgraphs of $G$. Let the vertices of $G$ be partitioned into two sets the \\emph{terminals} $\\mathbf{b}(V)$ and the \\emph{non-terminals} $\\mathbf{r}(V)$. We define a hypergraph on $\\mathbf{b}(V)$, where each $H\\in\\mathcal{H}$ defines a hyperedge consisting of the vertices of $\\mathbf{b}(V)$ in $H$.\n  We also consider the problem of constructing a support for the \\emph{dual hypergraph} - a hypergraph on $\\mathcal{H}$ where each $v\\in \\mathbf{b}(V)$ defines a hyperedge consisting of the subgraphs in $\\mathcal{H}$ containing $v$. In fact, we construct supports for a common generalization of the primal and dual settings called the \\emph{intersection hypergraph}.\n  As our main result, we show that if the host graph $G$ has bounded genus and the subgraphs in $\\mathcal{H}$ satisfy a condition of being \\emph{cross-free}, then there exists a support that also has bounded genus. Our results are a generalization of the results of Raman and Ray (Rajiv Raman, Saurabh Ray: Constructing Planar Support for Non-Piercing Regions. Discret. Comput. Geom. 64(3): 1098-1122 (2020)).\n  Our techniques imply a unified analysis for packing and covering problems for hypergraphs defined on surfaces of bounded genus. We also describe applications of our results for hypergraph colorings.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Rajiv Raman",
+   "Karamjeet Singh"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2503.21287v6",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2503.21287v6",
+  "published_iso": "2025-03-27T09:11:24Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "Person Detection and Tracking from an Overhead Crane LiDAR",
+  "title_norm": "person detection and tracking from an overhead crane lidar",
+  "abstract": "This paper investigates person detection and tracking in an industrial indoor workspace using a LiDAR mounted on an overhead crane. The overhead viewpoint introduces a strong domain shift from common vehicle-centric LiDAR benchmarks, and limited availability of suitable public training data. Henceforth, we curate a site-specific overhead LiDAR dataset with 3D human bounding-box annotations and adapt selected candidate 3D detectors under a unified training and evaluation protocol. We further integrate lightweight tracking-by-detection using AB3DMOT and SimpleTrack to maintain person identities over time. Detection performance is reported with distance-sliced evaluation to quantify the practical operating envelope of the sensing setup. The best adapted detector configurations achieve average precision (AP) up to 0.84 within a 5.0 m horizontal radius, increasing to 0.97 at 1.0 m, with VoxelNeXt and SECOND emerging as the most reliable backbones across this range. The acquired results contribute in bridging the domain gap between standard driving datasets and overhead sensing for person detection and tracking. We also report latency measurements, highlighting practical real-time feasibility. Finally, we release our dataset and implementations in GitHub to support further research",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Nilusha Jayawickrama",
+   "Henrik Toikka",
+   "Risto Ojala"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2603.04938v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2603.04938v1",
+  "published_iso": "2026-03-05T08:37:36Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "FrogBard-512: Design and Experimental Evaluation of a Four-Voice Permutation-Based Hash Function",
+  "title_norm": "frogbard 512 design and experimental evaluation of a four voice permutation base",
+  "abstract": "FrogBard-512 is an experimental 512-bit hash function based on a custom 2048-bit permutation organized as four 512-bit voices. The sequential mode uses a 1024-bit rate, a 1024-bit capacity, 128-byte message blocks, and a 16-round permutation. Each round combines public round constants, four AES-derived affine-equivalent byte substitutions, ARX quarter-rounds, a parity-dependent cross-voice mixing layer, and fixed lane permutations. The design also includes a separately domain-separated tree mode with 1 MiB leaves, multithreaded processing, and an AVX2 backend for four independent equal-length messages.\n  This paper gives a self-contained description of the construction, constant generation, padding, finalization, tree encoding, implementation profiles, and conformance vectors. It also reports an experimental evaluation covering fixed-vector tests, streaming equivalence, permutation inversion, scalar and SIMD agreement, sanitizer runs, Valgrind-based memory and race analysis, randomized API testing, libFuzzer, AFL++, reduced-round diffusion measurements, and large-stream statistical testing with PractRand and Dieharder.\n  The reported results provide evidence of implementation consistency and the absence of obvious statistical defects in the tested configurations. They do not establish collision resistance, preimage resistance, indifferentiability, or structural security. FrogBard-512 remains a research prototype and has not undergone independent cryptanalysis.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Victor Duarte Melo"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2606.21779v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2606.21779v1",
+  "published_iso": "2026-06-19T22:00:13Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "A Survey on Multimodal Wearable Sensor-based Human Action Recognition",
+  "title_norm": "a survey on multimodal wearable sensor based human action recognition",
+  "abstract": "The combination of increased life expectancy and falling birth rates is resulting in an aging population. Wearable Sensor-based Human Activity Recognition (WSHAR) emerges as a promising assistive technology to support the daily lives of older individuals, unlocking vast potential for human-centric applications. However, recent surveys in WSHAR have been limited, focusing either solely on deep learning approaches or on a single sensor modality. In real life, our human interact with the world in a multi-sensory way, where diverse information sources are intricately processed and interpreted to accomplish a complex and unified sensing system. To give machines similar intelligence, multimodal machine learning, which merges data from various sources, has become a popular research area with recent advancements. In this study, we present a comprehensive survey from a novel perspective on how to leverage multimodal learning to WSHAR domain for newcomers and researchers. We begin by presenting the recent sensor modalities as well as deep learning approaches in HAR. Subsequently, we explore the techniques used in present multimodal systems for WSHAR. This includes inter-multimodal systems which utilize sensor modalities from both visual and non-visual systems and intra-multimodal systems that simply take modalities from non-visual systems. After that, we focus on current multimodal learning approaches that have applied to solve some of the challenges existing in WSHAR. Specifically, we make extra efforts by connecting the existing multimodal literature from other domains, such as computer vision and natural language processing, with current WSHAR area. Finally, we identify the corresponding challenges and potential research direction in current WSHAR area for further improvement.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Jianyuan Ni",
+   "Hao Tang",
+   "Syed Tousiful Haque",
+   "Yan Yan",
+   "Anne H. H. Ngu"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2404.15349v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2404.15349v1",
+  "published_iso": "2024-04-14T18:43:16Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "Lattice vibrational modes in changchengite from Raman spectroscopy and first principles electronic structure",
+  "title_norm": "lattice vibrational modes in changchengite from raman spectroscopy and first pri",
+  "abstract": "We measured room-temperature phonon Raman spectra of changchengite (IrBiS) and compared the experimental phonon wavenumbers to the theoretical ones obtained by means of the \\emph{ab initio} density-functional-theory calculations in the presence and absence of the spin-orbit coupling effects. Combining two different excitation photon energies all the symmetry predicted Raman modes are experimentally observed. The electronic properties of IrBiS are found to be similar to the recently studied isostructural compound IrBiSe showing a large Dresselhaus spin-orbit valence band splitting. A good agreement between the experimental and theoretically predicted Raman phonon wavenumbers is found only when the lattice parameter is constrained to the experimental value. The inclusion of the spin orbit coupling does not significantly affect the phonon wavenumbers.",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+   "B. Chatterjee",
+   "D. Vengust",
+   "A. Mrzel",
+   "P. Sutar",
+   "E. Goreshnik",
+   "J. Mravlje",
+   "T. Mertelj"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2212.11349v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2212.11349v1",
+  "published_iso": "2022-12-21T20:40:53Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "Hardware-triggered Time Synchronization of Roadside Multi-lidar, Multi-camera Measurement System for Accurate Data Alignment",
+  "title_norm": "hardware triggered time synchronization of roadside multi lidar multi camera mea",
+  "abstract": "Accurate temporal alignment of heterogeneous sensors is necessary for reliable environment perception in roadside multi-lidar, multi-camera systems, particularly in dense urban traffic. For this purpose, an open-source, simple, modular, and configurable hardware-triggered time-synchronization circuit is presented in this work to perform temporal alignment or accurate time synchronization between a lidar and multiple cameras. In the designed circuit, a lidar synchronization pulse is used as a reference input, and independently programmable, time-delayed trigger pulses are generated for each camera, allowing flexible adaptation to varying sensor setups and mounting geometries. A series of experiments is conducted on a roadside-mounted perception system comprised of lidar and three cameras, in which the trigger delay is systematically varied, and its impact on spatial-temporal alignment is evaluated. For different classes of road users, the overlap between lidar point cloud measurements and camera measurements is quantified to identify delay configurations that maximize cross-sensor consistency. The proposed circuit is shown to achieve robust and repeatable synchronization while remaining straightforward to deploy, reconfigure, and extend due to its simple and open-source design. Following validation on a three-camera roadside system, the circuit is extended to a vehicle platform with seven cameras and a lidar, providing a low-cost, extensible solution for multi-sensor synchronization across infrastructure and vehicle setups. All hardware circuit design files and source codes are available at https://github.com/shiva-THI/hardware-trigger-time-sync-lidar-cameras.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Shiva Agrawal",
+   "Savankumar Bhanderi",
+   "Zhiran Yan",
+   "Gordon Elger"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2607.15889v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2607.15889v1",
+  "published_iso": "2026-07-17T12:04:18Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "Goal-oriented Tensor: Beyond AoI Towards Semantics-Empowered Goal-oriented Communications",
+  "title_norm": "goal oriented tensor beyond aoi towards semantics empowered goal oriented commun",
+  "abstract": "The intricate interplay of source dynamics, unreliable channels, and staleness of information has long been recognized as a significant impediment for the receiver to achieve accurate, timely, and most importantly, goal-oriented decision making. Thus, a plethora of promising metrics, such as Age of Information, Value of Information, and Mean Square Error, have emerged to quantify these underlying adverse factors. Following this avenue, optimizing these metrics has indirectly improved the utility of goal-oriented decision making. Nevertheless, no metric has hitherto been expressly devised to evaluate the utility of a goal-oriented decision-making process. To this end, this paper investigates a novel performance metric, the Goal-oriented Tensor (GoT), to directly quantify the impact of semantic mismatches on the goal-oriented decision making. Based on the GoT, we consider a sampler-decision maker pair that work collaboratively and distributively to achieve a shared goal of communications. We formulate an infinite-horizon Decentralized Partially Observable Markov Decision Process (Dec-POMDP) to conjointly deduce the optimal deterministic sampling policy and decision-making policy. The simulation results reveal that the sampler-decision maker co-design surpasses the current literature on AoI and its variants in terms of both goal achievement utility and sparse sampling rate, signifying a notable accomplishment for a sparse sampler and goal-oriented decision maker co-design.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Aimin Li",
+   "Shaohua Wu",
+   "Sumei Sun"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2305.04083v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2305.04083v2",
+  "published_iso": "2023-05-06T16:09:43Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "DTact: A Vision-Based Tactile Sensor that Measures High-Resolution 3D Geometry Directly from Darkness",
+  "title_norm": "dtact a vision based tactile sensor that measures high resolution 3d geometry di",
+  "abstract": "Vision-based tactile sensors that can measure 3D geometry of the contacting objects are crucial for robots to perform dexterous manipulation tasks. However, the existing sensors are usually complicated to fabricate and delicate to extend. In this work, we novelly take advantage of the reflection property of semitransparent elastomer to design a robust, low-cost, and easy-to-fabricate tactile sensor named DTact. DTact measures high-resolution 3D geometry accurately from the darkness shown in the captured tactile images with only a single image for calibration. In contrast to previous sensors, DTact is robust under various illumination conditions. Then, we build prototypes of DTact that have non-planar contact surfaces with minimal extra efforts and costs. Finally, we perform two intelligent robotic tasks including pose estimation and object recognition using DTact, in which DTact shows large potential in applications.",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+   "Changyi Lin",
+   "Ziqi Lin",
+   "Shaoxiong Wang",
+   "Huazhe Xu"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2209.13916v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2209.13916v1",
+  "published_iso": "2022-09-28T08:39:27Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "C.V. Raman as a Science Communicator: A Historical Perspective",
+  "title_norm": "c v raman as a science communicator a historical perspective",
+  "abstract": "C.V. Raman (1888 - 1970) was a creative scientist, enthusiastic teacher and a science celebrity in India. In all these roles, he communicated science effectively. In this essay, I ask how and why did he communicate science. I take a few examples from his research writings and show his ability to explain science lucidly. By looking into his thoughts on teaching and those of his students, I explore Raman, the teacher. Finally, I discuss a few aspects of his methods to communicate science to the public. I emphasize his exposition and reveal a dichotomy.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "G. V. Pavan Kumar"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2403.04773v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2403.04773v1",
+  "published_iso": "2024-02-27T11:51:13Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "UnLoc: A Universal Localization Method for Autonomous Vehicles using LiDAR, Radar and/or Camera Input",
+  "title_norm": "unloc a universal localization method for autonomous vehicles using lidar radar ",
+  "abstract": "Localization is a fundamental task in robotics for autonomous navigation. Existing localization methods rely on a single input data modality or train several computational models to process different modalities. This leads to stringent computational requirements and sub-optimal results that fail to capitalize on the complementary information in other data streams. This paper proposes UnLoc, a novel unified neural modeling approach for localization with multi-sensor input in all weather conditions. Our multi-stream network can handle LiDAR, Camera and RADAR inputs for localization on demand, i.e., it can work with one or more input sensors, making it robust to sensor failure. UnLoc uses 3D sparse convolutions and cylindrical partitioning of the space to process LiDAR frames and implements ResNet blocks with a slot attention-based feature filtering module for the Radar and image modalities. We introduce a unique learnable modality encoding scheme to distinguish between the input sensor data. Our method is extensively evaluated on Oxford Radar RobotCar, ApolloSouthBay and Perth-WA datasets. The results ascertain the efficacy of our technique.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Muhammad Ibrahim",
+   "Naveed Akhtar",
+   "Saeed Anwar",
+   "Ajmal Mian"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2307.00741v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2307.00741v1",
+  "published_iso": "2023-07-03T04:10:55Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "A geometric modelling framework to support the design of heterogeneous lattice structures with non-linearly varying geometry",
+  "title_norm": "a geometric modelling framework to support the design of heterogeneous lattice s",
+  "abstract": "Geometric modelling has been a crucial component of the design process ever since the introduction of the first Computer-Aided Design (CAD) systems. Additive Manufacturing (AM) pushes design freedom to previously unachievable limits. AM allows the manufacturing of lattice structures which are otherwise close to impossible to be manufactured conventionally. Yet, the geometric modelling of heterogeneous lattice structures is still greatly limited. Thus, the AM industry is now in a situation where the manufacturing capabilities exceed the geometric modelling capabilities. While there have been advancements in the modelling of heterogeneous lattice structures, the review of relevant literature revealed critical limitations of the existing approaches. These limitations include their inability to model non-linear variation of geometric parameters, as well as the limited amount of controllable geometric parameters. This work presents a novel geometric modelling methodology based on function representation as an attempt to bridge this gap. The proposed approach avoids the manual definition of geometric parameters and provides a method to control them with mathematical functions instead. A software prototype implementing the proposed approach is presented, and several use-cases are analysed.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Nikita Letov",
+   "Yaoyao Fiona Zhao"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2605.21971v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2605.21971v1",
+  "published_iso": "2026-05-21T04:01:33Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Distributed Utility Optimization in Vehicular Communication Systems",
+  "title_norm": "distributed utility optimization in vehicular communication systems",
+  "abstract": "In this paper, we study the problem of utility maximization in the uplink of vehicle-to-infrastructure communication systems. The studied scenarios consider four practical aspects of mobile radio communication links: i) Interference between adjacent channels, ii) interference between roadside units along the way, iii) fast and slow channel fadings, and iv) Doppler shift effects. We present first the system model for the IEEE 802.11p standard, which considers a communication network between vehicles and roadside infrastructure. Next, we formulate the problem of utility maximization in the network, and propose a distributed optimization scheme. This distributed scheme is based on a two-loop feedback configuration, where an outer-loop establishes the optimal signal to interference-noise ratio (SINR) that maximizes the utility function per vehicle and defines a quality-of-service objective. Meanwhile, inner-control loops adjust the transmission power to achieve this optimal SINR reference in each vehicle node regardless of interference, time-varying channel profiles and network latency. The computation complexity of the distributed utility maximization scheme is analyzed for each feedback loop. Simulation results indicate that the proposed scheme reaches the objective SINRs that maximize utility and improve energy efficiency in the network with a low time cost. The results also show that the maximum utility is consistently achieved for different propagation scenarios inside the vehicular communication network.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Miguel A. Diaz-Ibarra",
+   "Daniel U. Campos-Delgado",
+   "Carlos A. Gutierrez",
+   "Jose M. Luna-Rivera",
+   "Francisco J. Cabrera-Almeida"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2406.19064v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2406.19064v1",
+  "published_iso": "2024-06-27T10:30:44Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "STEER-ME: Assessing the Microeconomic Reasoning of Large Language Models",
+  "title_norm": "steer me assessing the microeconomic reasoning of large language models",
+  "abstract": "How should one judge whether a given large language model (LLM) can reliably perform economic reasoning? Most existing LLM benchmarks focus on specific applications and fail to present the model with a rich variety of economic tasks. A notable exception is Raman et al. [2024], who offer an approach for comprehensively benchmarking strategic decision-making; however, this approach fails to address the non-strategic settings prevalent in microeconomics, such as supply-and-demand analysis. We address this gap by taxonomizing microeconomic reasoning into $58$ distinct elements, focusing on the logic of supply and demand, each grounded in up to $10$ distinct domains, $5$ perspectives, and $3$ types. The generation of benchmark data across this combinatorial space is powered by a novel LLM-assisted data generation protocol that we dub auto-STEER, which generates a set of questions by adapting handwritten templates to target new domains and perspectives. Because it offers an automated way of generating fresh questions, auto-STEER mitigates the risk that LLMs will be trained to over-fit evaluation benchmarks; we thus hope that it will serve as a useful tool both for evaluating and fine-tuning models for years to come. We demonstrate the usefulness of our benchmark via a case study on $27$ LLMs, ranging from small open-source models to the current state of the art. We examined each model's ability to solve microeconomic problems across our whole taxonomy and present the results across a range of prompting strategies and scoring metrics.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Narun Raman",
+   "Taylor Lundy",
+   "Thiago Amin",
+   "Jesse Perla",
+   "Kevin Leyton-Brown"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2502.13119v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2502.13119v2",
+  "published_iso": "2025-02-18T18:42:09Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "Ice-Filling: Near-Optimal Channel Estimation for Dense Array Systems",
+  "title_norm": "ice filling near optimal channel estimation for dense array systems",
+  "abstract": "By deploying a large number of antennas with sub-half-wavelength spacing in a compact space, dense array systems (DASs) can fully unleash the multiplexing and diversity gains of limited apertures. To acquire these gains, accurate channel state information acquisition is necessary but challenging due to the large antenna numbers. To overcome this obstacle, this paper reveals that designing the observation matrix to exploit the high spatial correlation of DAS channels is crucial for realizing near-optimal Bayesian channel estimation. Specifically, we prove that the observation matrix design for channel estimation is equivalent to a time-domain duality of point-to-point multiple-input multiple-output precoding, except for the change in the total power constraint on the precoding matrix to the pilot-wise discrete power constraint on the observation matrix. Inspired by Bayesian regression, a novel ice-filling algorithm is proposed to design amplitude-and-phase controllable observation matrices, and a majorization-minimization algorithm is proposed to address the phase-only controllable case. Particularly, we prove that the ice-filling algorithm can be interpreted as a ``quantized\" water-filling algorithm, wherein the latter's continuous power-allocation process is converted into the former's discrete pilot-assignment process. To support the near-optimality of the proposed designs, we provide comprehensive analyses on the achievable mean square errors and their asymptotic expressions. Finally, numerical results confirm that our proposed designs achieve the near-optimal channel estimation performance and outperform existing approaches significantly.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Mingyao Cui",
+   "Zijian Zhang",
+   "Linglong Dai",
+   "Kaibin Huang"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2404.06806v3",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2404.06806v3",
+  "published_iso": "2024-04-10T07:52:41Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "Co-design of a novel CMOS highly parallel, low-power, multi-chip neural network accelerator",
+  "title_norm": "co design of a novel cmos highly parallel low power multi chip neural network ac",
+  "abstract": "Why do security cameras, sensors, and siri use cloud servers instead of on-board computation? The lack of very-low-power, high-performance chips greatly limits the ability to field untethered edge devices. We present the NV-1, a new low-power ASIC AI processor that greatly accelerates parallel processing (> 10X) with dramatic reduction in energy consumption (> 100X), via many parallel combined processor-memory units, i.e., a drastically non-von-Neumann architecture, allowing very large numbers of independent processing streams without bottlenecks due to typical monolithic memory. The current initial prototype fab arises from a successful co-development effort between algorithm- and software-driven architectural design and VLSI design realities. An innovative communication protocol minimizes power usage, and data transport costs among nodes were vastly reduced by eliminating the address bus, through local target address matching. Throughout the development process, the software and architecture teams were able to innovate alongside the circuit design team's implementation effort. A digital twin of the proposed hardware was developed early on to ensure that the technical implementation met the architectural specifications, and indeed the predicted performance metrics have now been thoroughly verified in real hardware test data. The resulting device is currently being used in a fielded edge sensor application; additional proofs of principle are in progress demonstrating the proof on the ground of this new real-world extremely low-power high-performance ASIC device.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "W Hokenmaier",
+   "R Jurasek",
+   "E Bowen",
+   "R Granger",
+   "D Odom"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2409.19389v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2409.19389v1",
+  "published_iso": "2024-09-28T15:47:16Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Dimension-Level Intent Fidelity Evaluation for Large Language Models: Evidence from Structured Prompt Ablation",
+  "title_norm": "dimension level intent fidelity evaluation for large language models evidence fr",
+  "abstract": "Holistic evaluation scores capture overall output quality but do not distinguish whether a model reproduced the structural form of a user's request from whether it preserved the user's specific intent. We propose a dimension-level intent fidelity evaluation framework, applied here through a structured prompt ablation study across 2,880 outputs spanning three languages, three task domains, and six LLMs, that separately measures structural recovery and intent fidelity for each semantic dimension. This framework reveals a systematic structural-fidelity split: among Chinese-language outputs with complete paired scores, 25.7% received perfect holistic alignment scores (GA=5) while exhibiting measurable dimensional intent deficits; among English-language outputs, this proportion rose to 58.6%. Human evaluation confirmed that these split-zone outputs represent genuine quality deficits and that dimensional fidelity scores track human judgements more reliably than holistic scores do. A public-private decomposition of 2,520 ablation cells characterises when models successfully compensate for missing intent and when they fail, while proxy annotation distinguishes prior inferability from default recoverability. A weight-perturbation experiment shows that moderate misalignment is typically absorbed, whereas severe dimensional inversion is consistently harmful. These findings demonstrate that dimension-level intent fidelity evaluation is a necessary complement to holistic assessment when evaluating LLM outputs for user-specific tasks.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "GAng Peng"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2605.14517v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2605.14517v1",
+  "published_iso": "2026-05-14T08:00:23Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "A Blueprint for the Milky Way's Stellar Populations. V. 3D Local Dust Extinction",
+  "title_norm": "a blueprint for the milky way s stellar populations v 3d local dust extinction",
+  "abstract": "Using a grid of empirically calibrated synthetic spectra developed in our previous study, we construct an all-sky 3D extinction map from the large collection of low-resolution XP spectra in Gaia DR3. Along each line of sight, with an area ranging from $0.2$ to $13.4$ deg$^2$, we determine both the reddening and metallicity of main-sequence stars and model the foreground extinction up to approximately $3$ kpc from the Sun. Furthermore, we explore variations in the total-to-selective extinction ratio in our parameter search and identify its mean systematic change across diverse cloud environments in both hemispheres. In regions outside the densest parts of the clouds, our reddening estimates are validated through comparisons with previous reddening maps. However, a notable discrepancy arises when compared to other independent work based on XP spectra, although our metallicity scale shows reasonable agreement with the high-resolution spectroscopic abundance scale. We also assess the accuracy of the XP spectra by applying our calibrated models, and confirm an increasing trend of flux overestimation at shorter wavelengths below $400$ nm.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Deokkeun An",
+   "Timothy C. Beers",
+   "Anirudh Chiti"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2404.14626v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2404.14626v2",
+  "published_iso": "2024-04-22T23:52:02Z",
+  "from_query": [
+   "Raman extinction independent constraint"
+  ]
+ },
+ {
+  "title": "Distribution Estimation under the Infinity Norm",
+  "title_norm": "distribution estimation under the infinity norm",
+  "abstract": "We present novel bounds for estimating discrete probability distributions under the $\\ell_\\infty$ norm. These are nearly optimal in various precise senses, including a kind of instance-optimality. Our data-dependent convergence guarantees for the maximum likelihood estimator significantly improve upon the currently known results. A variety of techniques are utilized and innovated upon, including Chernoff-type inequalities and empirical Bernstein bounds. We illustrate our results in synthetic and real-world experiments. Finally, we apply our proposed framework to a basic selective inference problem, where we estimate the most frequent probabilities in a sample.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Aryeh Kontorovich",
+   "Amichai Painsky"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2402.08422v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2402.08422v1",
+  "published_iso": "2024-02-13T12:49:50Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "Learning Bifunctional Push-grasping Synergistic Strategy for Goal-agnostic and Goal-oriented Tasks",
+  "title_norm": "learning bifunctional push grasping synergistic strategy for goal agnostic and g",
+  "abstract": "Both goal-agnostic and goal-oriented tasks have practical value for robotic grasping: goal-agnostic tasks target all objects in the workspace, while goal-oriented tasks aim at grasping pre-assigned goal objects. However, most current grasping methods are only better at coping with one task. In this work, we propose a bifunctional push-grasping synergistic strategy for goal-agnostic and goal-oriented grasping tasks. Our method integrates pushing along with grasping to pick up all objects or pre-assigned goal objects with high action efficiency depending on the task requirement. We introduce a bifunctional network, which takes in visual observations and outputs dense pixel-wise maps of Q values for pushing and grasping primitive actions, to increase the available samples in the action space. Then we propose a hierarchical reinforcement learning framework to coordinate the two tasks by considering the goal-agnostic task as a combination of multiple goal-oriented tasks. To reduce the training difficulty of the hierarchical framework, we design a two-stage training method to train the two types of tasks separately. We perform pre-training of the model in simulation, and then transfer the learned model to the real world without any additional real-world fine-tuning. Experimental results show that the proposed approach outperforms existing methods in task completion rate and grasp success rate with less motion number. Supplementary material is available at https: //github.com/DafaRen/Learning_Bifunctional_Push-grasping_Synergistic_Strategy_for_Goal-agnostic_and_Goal-oriented_Tasks",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+   "Dafa Ren",
+   "Shuang Wu",
+   "Xiaofan Wang",
+   "Yan Peng",
+   "Xiaoqiang Ren"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2212.01763v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2212.01763v1",
+  "published_iso": "2022-12-04T08:16:04Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Depth Estimation maps of lidar and stereo images",
+  "title_norm": "depth estimation maps of lidar and stereo images",
+  "abstract": "This paper as technology report is focusing on evaluation and performance about depth estimations based on lidar data and stereo images(front left and front right). The lidar 3d cloud data and stereo images are provided by ford. In addition, this paper also will explain some details about optimization for depth estimation performance. And some reasons why not use machine learning to do depth estimation, replaced by pure mathmatics to do stereo depth estimation. The structure of this paper is made of by following:(1) Performance: to discuss and evaluate about depth maps created from stereo images and 3D cloud points, and relationships analysis for alignment and errors;(2) Depth estimation by stereo images: to explain the methods about how to use stereo images to estimate depth;(3)Depth estimation by lidar: to explain the methods about how to use 3d cloud datas to estimate depth;In summary, this report is mainly to show the performance of depth maps and their approaches, analysis for them.",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+   "Fei Wu",
+   "Luoyu Chen"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2212.11741v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2212.11741v1",
+  "published_iso": "2022-12-22T14:32:55Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "A Theory of Goal-Oriented Medium Access: Protocol Design and Distributed Bandit Learning",
+  "title_norm": "a theory of goal oriented medium access protocol design and distributed bandit l",
+  "abstract": "The Goal-oriented Communication (GoC) paradigm breaks the separation between communication and the content of the data, tailoring communication decisions to the specific needs of the receiver and targeting application performance. While recent studies show impressive encoding performance in point-to-point scenarios, the multi-node distributed scenario is still almost unexplored. Moreover, the few studies to investigate this consider a centralized collision-free approach, where a central scheduler decides the transmission order of the nodes. In this work, we address the Goal-oriented Multiple Access (GoMA) problem, in which multiple intelligent agents must coordinate to share a wireless channel and avoid mutual interference. We propose a theoretical framework for the analysis and optimization of distributed GoMA, serving as a first step towards its complete characterization. We prove that the problem is non-convex and may admit multiple Nash Equilibrium (NE) solutions. We provide a characterization of each node's best response to others' strategies and propose an optimization approach that provably reaches one such NE, outperforming centralized approaches by up to 100% while also reducing energy consumption. We also design a distributed learning algorithm that operates with limited feedback and no prior knowledge.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Federico Chiariotti",
+   "Andrea Zanella"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2508.19141v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2508.19141v1",
+  "published_iso": "2025-08-26T15:49:21Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Revisiting Auxiliary Losses for Conditional Depth Routing: An Empirical Study",
+  "title_norm": "revisiting auxiliary losses for conditional depth routing an empirical study",
+  "abstract": "Conditional depth execution routes a subset of tokens through a lightweight cheap FFN while the remainder execute the standard full FFN at each controlled layer. The central difficulty is gate training: the gate decision must propagate through many layers before it influences the language modeling (LM) loss, so the resulting gradients are weak and noisy. Auxiliary losses are commonly stacked to stabilise training, yet the interactions among them -- particularly between a predictive auxiliary and explicit score supervision -- have not been systematically compared under controlled conditions.\n  We evaluate two gate designs under a 157.5M-parameter decoder-only model with controller-only training, 50% full-path budget, and 3-seed runs on a fineweb-edu subset. The MLP gate (G1) maps the current hidden state to a utility score; the JEPA-guided gate (G3) adds an action-conditional predictor that forecasts, in a low-dimensional latent space, the outcome of executing full vs. cheap per token, aligned against a fixed target head. Under the standard recipe with oracle-style utility regression and pairwise rank supervision (util/rank), G3 improves early-to-mid optimisation over G1 in 3/3 seeds (lower avg LM, faster threshold hits, ~10.3x lower grad norms), with 20k-step endpoint LM within a 0.005 heuristic reference.\n  A key finding (ablation A3): jointly removing util/rank improves best/avg LM and threshold-hit speed in 3/3 seeds for both gates, and the early-to-mid advantage of G3 over G1 disappears. We trace this to an off-policy oracle label that assumes all subsequent layers execute full, whereas gated execution routes only a fraction through full -- making util/rank net-negative under the current recipe. Removing util/rank also cuts the training FLOPs proxy from ~1.53x to ~1.07x full-only (2.87h to 1.75h on a V100-32GB, ~39%). Conclusions are scoped to the studied regime.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Qingwei Lin"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.17228v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.17228v1",
+  "published_iso": "2026-04-19T03:20:40Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "SynergyKGC: Reconciling Topological Heterogeneity in Knowledge Graph Completion via Topology-Aware Synergy",
+  "title_norm": "synergykgc reconciling topological heterogeneity in knowledge graph completion v",
+  "abstract": "Knowledge Graph Completion (KGC) fundamentally hinges on the coherent fusion of pre-trained entity semantics with heterogeneous topological structures to facilitate robust relational reasoning. However, existing paradigms encounter a critical \"structural resolution mismatch,\" failing to reconcile divergent representational demands across varying graph densities, which precipitates structural noise interference in dense clusters and catastrophic representation collapse in sparse regions. We present SynergyKGC, an adaptive framework that advances traditional neighbor aggregation to an active Cross-Modal Synergy Expert via relation-aware cross-attention and semantic-intent-driven gating. By coupling a density-dependent Identity Anchoring strategy with a Double-tower Coherent Consistency architecture, SynergyKGC effectively reconciles topological heterogeneity while ensuring representational stability across training and inference phases. Systematic evaluations on two public benchmarks validate the superiority of our method in significantly boosting KGC hit rates, providing empirical evidence for a generalized principle of resilient information integration in non-homogeneous structured data.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Xuecheng Zou",
+   "Yu Tang",
+   "Bingbing Wang"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2602.10845v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2602.10845v1",
+  "published_iso": "2026-02-11T13:31:58Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "Goal-oriented Tensor: Beyond Age of Information Towards Semantics-Empowered Goal-Oriented Communications",
+  "title_norm": "goal oriented tensor beyond age of information towards semantics empowered goal ",
+  "abstract": "Optimizations premised on open-loop metrics such as Age of Information (AoI) indirectly enhance the system's decision-making utility. We therefore propose a novel closed-loop metric named Goal-oriented Tensor (GoT) to directly quantify the impact of semantic mismatches on goal-oriented decision-making utility. Leveraging the GoT, we consider a sampler & decision-maker pair that works collaboratively and distributively to achieve a shared goal of communications. We formulate a two-agent infinite-horizon Decentralized Partially Observable Markov Decision Process (Dec-POMDP) to conjointly deduce the optimal deterministic sampling policy and decision-making policy. To circumvent the curse of dimensionality in obtaining an optimal deterministic joint policy through Brute-Force-Search, a sub-optimal yet computationally efficient algorithm is developed. This algorithm is predicated on the search for a Nash Equilibrium between the sampler and the decision-maker. Simulation results reveal that the proposed sampler & decision-maker co-design surpasses the current literature on AoI and its variants in terms of both goal achievement utility and sparse sampling rate, signifying progress in the semantics-conscious, goal-driven sparse sampling design.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Aimin Li",
+   "Shaohua Wu",
+   "Sumei Sun",
+   "Jie Cao"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2307.00535v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2307.00535v1",
+  "published_iso": "2023-07-02T10:27:32Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "PlatonSPAD: A novel SPAD sensor for large-scale high-resolution particle detectors",
+  "title_norm": "platonspad a novel spad sensor for large scale high resolution particle detector",
+  "abstract": "High-resolution 3D tracking with sub-nanosecond timing is required for the detection of elementary particles, such as neutrinos. Conventional detectors, which utilize analog silicon photomultipliers, face challenges in balancing spatial resolution and scalability. To address this issue, a CMOS single-photon avalanche diode (SPAD)-based high-resolution particle detector is being developed. This work presents a study on SPAD layout optimization and a 4x4 SPAD macropixel module, fabricated in 110 nm CIS technology. Measurement results confirm that high-fill-factor designs improve photon detection efficiency without significant noise degradation. Furthermore, event-driven photon mapping and time stamping, enabled by time-to-digital converters and dedicated pixel circuits integrated into the 4x4 SPAD macropixel, were successfully demonstrated. This work is an essential step towards a sensor that detects probabilistic particle interactions and it lays the groundwork for the development of future large-scale SPAD-based particle detectors.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Kodai Kaneyasu",
+   "Till Dieminger",
+   "Matthew Franks",
+   "Davide Sgalaberna",
+   "Claudio Bruschini",
+   "Edoardo Charbon"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2511.16684v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2511.16684v1",
+  "published_iso": "2025-11-13T09:29:24Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "Generalized LOAM: LiDAR Odometry Estimation with Trainable Local Geometric Features",
+  "title_norm": "generalized loam lidar odometry estimation with trainable local geometric featur",
+  "abstract": "This paper presents a LiDAR odometry estimation framework called Generalized LOAM. Our proposed method is generalized in that it can seamlessly fuse various local geometric shapes around points to improve the position estimation accuracy compared to the conventional LiDAR odometry and mapping (LOAM) method. To utilize continuous geometric features for LiDAR odometry estimation, we incorporate tiny neural networks into a generalized iterative closest point (GICP) algorithm. These neural networks improve the data association metric and the matching cost function using local geometric features. Experiments with the KITTI benchmark demonstrate that our proposed method reduces relative trajectory errors compared to the other LiDAR odometry estimation methods.",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+   "Kohei Honda",
+   "Kenji Koide",
+   "Masashi Yokozuka",
+   "Shuji Oishi",
+   "Atsuhiko Banno"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2210.16510v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2210.16510v1",
+  "published_iso": "2022-10-29T06:39:12Z",
+  "from_query": [
+   "lidar photometer optimal estimation synergy"
+  ]
+ },
+ {
+  "title": "Making Sense of Meaning: A Survey on Metrics for Semantic and Goal-Oriented Communication",
+  "title_norm": "making sense of meaning a survey on metrics for semantic and goal oriented commu",
+  "abstract": "Semantic communication (SemCom) aims to convey the meaning behind a transmitted message by transmitting only semantically-relevant information. This semantic-centric design helps to minimize power usage, bandwidth consumption, and transmission delay. SemCom and goal-oriented SemCom (or effectiveness-level SemCom) are therefore promising enablers of 6G and developing rapidly. Despite the surge in their swift development, the design, analysis, optimization, and realization of robust and intelligent SemCom as well as goal-oriented SemCom are fraught with many fundamental challenges. One of the challenges is that the lack of unified/universal metrics of SemCom and goal-oriented SemCom can stifle research progress on their respective algorithmic, theoretical, and implementation frontiers. Consequently, this survey paper documents the existing metrics -- scattered in many references -- of wireless SemCom, optical SemCom, quantum SemCom, and goal-oriented wireless SemCom. By doing so, this paper aims to inspire the design, analysis, and optimization of a wide variety of SemCom and goal-oriented SemCom systems. This article also stimulates the development of unified/universal performance assessment metrics of SemCom and goal-oriented SemCom, as the existing metrics are purely statistical and hardly applicable to reasoning-type tasks that constitute the heart of 6G and beyond.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Tilahun M. Getu",
+   "Georges Kaddoum",
+   "Mehdi Bennis"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2303.10867v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2303.10867v2",
+  "published_iso": "2023-03-20T05:05:34Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Augmenting Deep Learning Adaptation for Wearable Sensor Data through Combined Temporal-Frequency Image Encoding",
+  "title_norm": "augmenting deep learning adaptation for wearable sensor data through combined te",
+  "abstract": "Deep learning advancements have revolutionized scalable classification in many domains including computer vision. However, when it comes to wearable-based classification and domain adaptation, existing computer vision-based deep learning architectures and pretrained models trained on thousands of labeled images for months fall short. This is primarily because wearable sensor data necessitates sensor-specific preprocessing, architectural modification, and extensive data collection. To overcome these challenges, researchers have proposed encoding of wearable temporal sensor data in images using recurrent plots. In this paper, we present a novel modified-recurrent plot-based image representation that seamlessly integrates both temporal and frequency domain information. Our approach incorporates an efficient Fourier transform-based frequency domain angular difference estimation scheme in conjunction with the existing temporal recurrent plot image. Furthermore, we employ mixup image augmentation to enhance the representation. We evaluate the proposed method using accelerometer-based activity recognition data and a pretrained ResNet model, and demonstrate its superior performance compared to existing approaches.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Yidong Zhu",
+   "Md Mahmudur Rahman",
+   "Mohammad Arif Ul Alam"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2307.00883v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2307.00883v1",
+  "published_iso": "2023-07-03T09:29:27Z",
+  "from_query": [
+   "sensor ablation conditional utility"
+  ]
+ },
+ {
+  "title": "Goal-Oriented Semantic Communications for 6G Networks",
+  "title_norm": "goal oriented semantic communications for 6g networks",
+  "abstract": "Upon the arrival of emerging devices, including Extended Reality (XR) and Unmanned Aerial Vehicles (UAVs), the traditional communication framework is approaching Shannon's physical capacity limit and fails to guarantee the massive amount of transmission within latency requirements. By jointly exploiting the context of data and its importance to the task, an emerging communication paradigm shift to semantic level and effectiveness level is envisioned to be a key revolution in Sixth Generation (6G) networks. However, an explicit and systematic communication framework incorporating both semantic level and effectiveness level has not been proposed yet. In this article, we propose a generic goal-oriented semantic communication framework for various tasks with diverse data types, which incorporates both semantic level information and effectiveness-aware performance metrics. We first analyze the unique characteristics of all data types, and summarise the semantic information, along with corresponding extraction methods. We then propose a detailed goal-oriented semantic communication framework for different time-critical and non-critical tasks. In the goal-oriented semantic communication framework, we present the goal-oriented semantic information, extraction methods, recovery methods, and effectiveness-aware performance metrics. Last but not least, we present a goal-oriented semantic communication framework tailored for Unmanned Aerial Vehicle (UAV) control task to validate the effectiveness of the proposed goal-oriented semantic communication framework.",
+  "year": 2022,
+  "venue": "arXiv",
+  "authors": [
+   "Hui Zhou",
+   "Yansha Deng",
+   "Xiaonan Liu",
+   "Nikolaos Pappas",
+   "Arumugam Nallanathan"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2210.09372v3",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2210.09372v3",
+  "published_iso": "2022-10-17T19:12:35Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "C2HLSC: Leveraging Large Language Models to Bridge the Software-to-Hardware Design Gap",
+  "title_norm": "c2hlsc leveraging large language models to bridge the software to hardware desig",
+  "abstract": "High-Level Synthesis (HLS) tools offer rapid hardware design from C code, but their compatibility is limited by code constructs. This paper investigates Large Language Models (LLMs) for automatically refactoring C code into HLS-compatible formats. We present a case study using an LLM to rewrite C code for NIST 800-22 randomness tests, a QuickSort algorithm, and AES-128 into HLS-synthesizable C. The LLM iteratively transforms the C code guided by the system prompt and tool's feedback, implementing functions like streaming data and hardware-specific signals. With the hindsight obtained from the case study, we implement a fully automated framework to refactor C code into HLS-compatible formats using LLMs. To tackle complex designs, we implement a preprocessing step that breaks down the hierarchy in order to approach the problem in a divide-and-conquer bottom-up way. We validated our framework on three ciphers, one hash function, five NIST 800-22 randomness tests, and a QuickSort algorithm. Our results show a high success rate on benchmarks that are orders of magnitude more complex than what has been achieved generating Verilog with LLMs.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Luca Collini",
+   "Siddharth Garg",
+   "Ramesh Karri"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2412.00214v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2412.00214v2",
+  "published_iso": "2024-11-29T19:22:52Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Eavesdropping on Goal-Oriented Communication: Timing Attacks and Countermeasures",
+  "title_norm": "eavesdropping on goal oriented communication timing attacks and countermeasures",
+  "abstract": "Goal-oriented communication is a new paradigm that considers the meaning of transmitted information to optimize communication. One possible application is the remote monitoring of a process under communication costs: scheduling updates based on goal-oriented considerations can significantly reduce transmission frequency while maintaining high-quality tracking performance. However, goal-oriented scheduling also opens a timing-based side-channel that an eavesdropper may exploit to obtain information about the state of the remote process, even if the content of updates is perfectly secure. In this work, we study an eavesdropping attack against pull-based goal-oriented scheduling for the tracking of remote Markov processes. We provide a theoretical framework for defining the effectiveness of the attack and of possible countermeasures, as well as a practical heuristic that can provide a balance between the performance gains offered by goal-oriented communication and the information leakage.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Federico Mason",
+   "Federico Chiariotti",
+   "Pietro Talli",
+   "Andrea Zanella"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2411.07088v3",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2411.07088v3",
+  "published_iso": "2024-11-11T16:05:03Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Task-Driven Semantic Quantization and Imitation Learning for Goal-Oriented Communications",
+  "title_norm": "task driven semantic quantization and imitation learning for goal oriented commu",
+  "abstract": "Semantic communication marks a new paradigm shift from bit-wise data transmission to semantic information delivery for the purpose of bandwidth reduction. To more effectively carry out specialized downstream tasks at the receiver end, it is crucial to define the most critical semantic message in the data based on the task or goal-oriented features. In this work, we propose a novel goal-oriented communication (GO-COM) framework, namely Goal-Oriented Semantic Variational Autoencoder (GOS-VAE), by focusing on the extraction of the semantics vital to the downstream tasks. Specifically, we adopt a Vector Quantized Variational Autoencoder (VQ-VAE) to compress media data at the transmitter side. Instead of targeting the pixel-wise image data reconstruction, we measure the quality-of-service at the receiver end based on a pre-defined task-incentivized model. Moreover, to capture the relevant semantic features in the data reconstruction, imitation learning is adopted to measure the data regeneration quality in terms of goal-oriented semantics. Our experimental results demonstrate the power of imitation learning in characterizing goal-oriented semantics and bandwidth efficiency of our proposed GOS-VAE.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Yu-Chieh Chao",
+   "Yubei Chen",
+   "Weiwei Wang",
+   "Achintha Wijesinghe",
+   "Suchinthaka Wanninayaka",
+   "Songyang Zhang",
+   "Zhi Ding"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2502.17842v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2502.17842v2",
+  "published_iso": "2025-02-25T04:43:16Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Goal-oriented Semantic Communication for the Metaverse Application",
+  "title_norm": "goal oriented semantic communication for the metaverse application",
+  "abstract": "With the emergence of the metaverse and its role in enabling real-time simulation and analysis of real-world counterparts, an increasing number of personalized metaverse scenarios are being created to influence entertainment experiences and social behaviors. However, compared to traditional image and video entertainment applications, the exact transmission of the vast amount of metaverse-associated information significantly challenges the capacity of existing bit-oriented communication networks. Moreover, the current metaverse also witnesses a growing goal shift for transmitting the meaning behind custom-designed content, such as user-designed buildings and avatars, rather than exact copies of physical objects. To meet this growing goal shift and bandwidth challenge, this paper proposes a goal-oriented semantic communication framework for metaverse application (GSCM) to explore and define semantic information through the goal levels. Specifically, we first analyze the traditional image communication framework in metaverse construction and then detail our proposed semantic information along with the end-to-end wireless communication. We then describe the designed modules of the GSCM framework, including goal-oriented semantic information extraction, base knowledge definition, and neural radiance field (NeRF) based metaverse construction. Finally, numerous experiments have been conducted to demonstrate that, compared to image communication, our proposed GSCM framework decreases transmission latency by up to 92.6% and enhances the virtual object operation accuracy and metaverse construction clearance by up to 45.6% and 44.7%, respectively.",
+  "year": 2024,
+  "venue": "arXiv",
+  "authors": [
+   "Zhe Wang",
+   "Nan Li",
+   "Yansha Deng"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2408.03646v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2408.03646v1",
+  "published_iso": "2024-08-07T09:13:52Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Joint Transmission and Control in a Goal-oriented NOMA Network",
+  "title_norm": "joint transmission and control in a goal oriented noma network",
+  "abstract": "Goal-oriented communication shifts the focus from merely delivering timely information to maximizing decision-making effectiveness by prioritizing the transmission of high-value information. In this context, we introduce the Goal-oriented Tensor (GoT), a novel closed-loop metric designed to directly quantify the ultimate utility in Goal-oriented systems, capturing how effectively the transmitted information meets the underlying application's objectives. Leveraging the GoT, we model a Goal-oriented Non-Orthogonal Multiple Access (NOMA) network comprising multiple transmission-control loops. Operating under a pull-based framework, we formulate the joint optimization of transmission and control as a Partially Observable Markov Decision Process (POMDP), which we solve by deriving the belief state and training a Double-Dueling Deep Q-Network (D3QN). This framework enables adaptive decision-making for power allocation and control actions. Simulation results reveal a fundamental trade-off between transmission efficiency and control fidelity. Additionally, the superior utility of NOMA over Orthogonal Multiple Access (OMA) in multi-loop remote control scenarios is demonstrated.",
+  "year": 2025,
+  "venue": "arXiv",
+  "authors": [
+   "Kunpeng Liu",
+   "Shaohua Wu",
+   "Aimin Li",
+   "Qinyu Zhang"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2503.13873v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2503.13873v1",
+  "published_iso": "2025-03-18T03:57:34Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Tutorial-Cum-Survey on Semantic and Goal- Oriented Communication: Research Landscape, Challenges, and Future Directions",
+  "title_norm": "tutorial cum survey on semantic and goal oriented communication research landsca",
+  "abstract": "SemCom and goal-oriented SemCom are designed to transmit only semantically-relevant information and hence help to minimize power usage, bandwidth consumption, and transmission delay. Consequently, SemCom and goal-oriented SemCom embody a paradigm shift that can change the status quo that wireless connectivity is an opaque data pipe carrying messages whose context-dependent meaning and effectiveness have been ignored. On the other hand, 6G is critical for the materialization of major SemCom use cases (e.g., machine-to-machine SemCom) and major goal-oriented SemCom use cases (e.g., autonomous transportation). The paradigms of \\textit{6G for (goal-oriented) SemCom} and \\textit{(goal-oriented) SemCom for 6G} call for the tighter integration and marriage of 6G, SemCom, and goal-oriented SemCom. To facilitate this integration and marriage of 6G, SemCom, and goal-oriented SemCom, this comprehensive tutorial-cum-survey paper first explains the fundamentals of semantics and semantic information, semantic representation, theories of semantic information, and definitions of semantic entropy. It then builds on this understanding and details the state-of-the-art research landscape of SemCom and goal-oriented SemCom in terms of their respective algorithmic, theoretical, and realization research frontiers. This paper also exposes the fundamental and major challenges of SemCom and goal-oriented SemCom, and proposes novel future research directions for them in terms of their aforementioned research frontiers. By presenting novel future research directions for SemCom and goal-oriented SemCom along with their corresponding fundamental and major challenges, this tutorial-cum-survey article duly stimulates major streams of research on SemCom and goal-oriented SemCom theory, algorithm, and implementation for 6G and beyond.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Tilahun M. Getu",
+   "Georges Kaddoum",
+   "Mehdi Bennis"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2308.01913v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2308.01913v1",
+  "published_iso": "2023-07-04T07:48:19Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ },
+ {
+  "title": "Distortion Resilience for Goal-Oriented Semantic Communication",
+  "title_norm": "distortion resilience for goal oriented semantic communication",
+  "abstract": "Recent research efforts on Semantic Communication (SemCom) have mostly considered accuracy as a main problem for optimizing goal-oriented communication systems. However, these approaches introduce a paradox: the accuracy of Artificial Intelligence (AI) tasks should naturally emerge through training rather than being dictated by network constraints. Acknowledging this dilemma, this work introduces an innovative approach that leverages the rate distortion theory to analyze distortions induced by communication and compression, thereby analyzing the learning process. Specifically, we examine the distribution shift between the original data and the distorted data, thus assessing its impact on the AI model's performance. Founding upon this analysis, we can preemptively estimate the empirical accuracy of AI tasks, making the goal-oriented SemCom problem feasible. To achieve this objective, we present the theoretical foundation of our approach, accompanied by simulations and experiments that demonstrate its effectiveness. The experimental results indicate that our proposed method enables accurate AI task performance while adhering to network constraints, establishing it as a valuable contribution to the field of signal processing. Furthermore, this work advances research in goal-oriented SemCom and highlights the significance of data-driven approaches in optimizing the performance of intelligent systems.",
+  "year": 2023,
+  "venue": "arXiv",
+  "authors": [
+   "Minh-Duong Nguyen",
+   "Quang-Vinh Do",
+   "Zhaohui Yang",
+   "Quoc-Viet Pham",
+   "Won-Joo Hwang"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2309.14587v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2309.14587v2",
+  "published_iso": "2023-09-26T00:26:29Z",
+  "from_query": [
+   "goal-oriented experimental design"
+  ]
+ }
+]

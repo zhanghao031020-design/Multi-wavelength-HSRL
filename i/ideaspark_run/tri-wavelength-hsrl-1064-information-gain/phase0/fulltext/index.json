@@ -1,0 +1,119 @@
+{
+  "openalex:W4412526521": {
+    "file": "fulltext/openalex_W4412526521.md",
+    "title": "The Profiles of Aerosol Microphysical Properties and PM2.5 Mass Concentration Retrieve Based on HSRL",
+    "tier": "T2",
+    "source_used": "failed",
+    "intro_chars": 1219,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "openalex:W4412463310": {
+    "file": "fulltext/openalex_W4412463310.md",
+    "title": "A Bayesian approach for the retrieval of atmospheric particle properties from lidar data with uncertainty quantification",
+    "tier": "T2",
+    "source_used": "failed",
+    "intro_chars": 1104,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "semanticscholar:c184935082d3cc266e06d3facdfbbdd4e95813b6": {
+    "file": "fulltext/semanticscholar_c184935082d3cc266e06d3facdfbbdd4e95813b6.md",
+    "title": "Simultaneous Inversion of the Complex Refraction Index and the Particle Size Distribution of Nonspherical Aerosol Particles Using Latin Hypercube Sampling Method",
+    "tier": "T2",
+    "source_used": "failed",
+    "intro_chars": 1970,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "semanticscholar:3611a2822c18e742e0523b019a5f98b39579d210": {
+    "file": "fulltext/semanticscholar_3611a2822c18e742e0523b019a5f98b39579d210.md",
+    "title": "AecroFormer: First Noise-Robust Aerosol Microphysical Retrieval With Transformer Framework for Multiwavelength Raman Lidar Data",
+    "tier": "T2",
+    "source_used": "failed",
+    "intro_chars": 2592,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "semanticscholar:7918ded4b9280f32139b682ca1967b3c11157ca9": {
+    "file": "fulltext/semanticscholar_7918ded4b9280f32139b682ca1967b3c11157ca9.md",
+    "title": "A Modified Look-Up Table Based Algorithm with a Self-Posed Scheme for Fine-Mode Aerosol Microphysical Properties Inversion by Multi-Wavelength Lidar",
+    "tier": "T2",
+    "source_used": "failed",
+    "intro_chars": 1782,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "semanticscholar:5e1fd8eec7462d69ab603e69d2d06b66843ffe07": {
+    "file": "fulltext/semanticscholar_5e1fd8eec7462d69ab603e69d2d06b66843ffe07.md",
+    "title": "Aerosol Typing from Linear estimations for the Analytical Separation (ATLAS) of complex aerosol mixtures and improved identification of microphysical parameters from multiwavelength lidar data, part 2: case studies.",
+    "tier": "T2",
+    "source_used": "failed",
+    "intro_chars": 2018,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "semanticscholar:867020622e5e84aface21d90af0d0e34abe20372": {
+    "file": "fulltext/semanticscholar_867020622e5e84aface21d90af0d0e34abe20372.md",
+    "title": "Optical and Microphysical Properties of the Aerosols during a Rare Event of Biomass-Burning Mixed with Polluted Dust",
+    "tier": "T2",
+    "source_used": "failed",
+    "intro_chars": 1794,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "semanticscholar:0861110f1c90050071456b0f996d18c6894d2461": {
+    "file": "fulltext/semanticscholar_0861110f1c90050071456b0f996d18c6894d2461.md",
+    "title": "The algorithm of microphysical-parameter profiles of aerosol and small cloud droplets based on the dual-wavelength lidar data",
+    "tier": "T2",
+    "source_used": "pdf_paper_url_pymupdf",
+    "intro_chars": 10000,
+    "method_chars": 6955,
+    "warning": null
+  },
+  "semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d": {
+    "file": "fulltext/semanticscholar_3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d.md",
+    "title": "Model of Randomly Oriented Spheroids for the Retrieval of Non-Spherical Particle Microphysical Parameters from 3β + 2α + 3δ Lidar Measurements, Part 1: Structure and Analysis of the Information Content of a Central Spheroid Look-Up Table",
+    "tier": "A",
+    "source_used": "failed",
+    "intro_chars": 1848,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7": {
+    "file": "fulltext/semanticscholar_21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7.md",
+    "title": "Retrievals of vertically resolved aerosol microphysical particle parameters with regularization from spaceborne Aerosol and Carbon dioxide Detection Lidar (ACDL)",
+    "tier": "T2",
+    "source_used": "pdf_paper_url_pymupdf",
+    "intro_chars": 3369,
+    "method_chars": 20000,
+    "warning": null
+  },
+  "semanticscholar:011108702197f2e8880bdf9889eb3743501969c5": {
+    "file": "fulltext/semanticscholar_011108702197f2e8880bdf9889eb3743501969c5.md",
+    "title": "Vertical profiles of aerosol chemical species concentration retrieved through synergy of spaceborne lidar and polarimeter observations",
+    "tier": "T2",
+    "source_used": "pdf_paper_url_pymupdf",
+    "intro_chars": 10000,
+    "method_chars": 3948,
+    "warning": null
+  },
+  "semanticscholar:4da7612bdd6f94e88cd0dced93dbf12e730994b0": {
+    "file": "fulltext/semanticscholar_4da7612bdd6f94e88cd0dced93dbf12e730994b0.md",
+    "title": "Retrieval of microphysical properties of dust aerosols from extinction, backscattering and depolarization lidar measurements using various particle scattering models",
+    "tier": "T2",
+    "source_used": "pdf_paper_url_pymupdf",
+    "intro_chars": 2376,
+    "method_chars": 20000,
+    "warning": null
+  },
+  "semanticscholar:1f0cd526c2487d3b8c53caa1cb9b99c38215e9d8": {
+    "file": "fulltext/semanticscholar_1f0cd526c2487d3b8c53caa1cb9b99c38215e9d8.md",
+    "title": "Retrieving UV–Vis spectral single-scattering albedo of absorbing aerosols above clouds from synergy of ORACLES airborne and A-train sensors",
+    "tier": "T2",
+    "source_used": "pdf_paper_url_pymupdf",
+    "intro_chars": 4648,
+    "method_chars": 20000,
+    "warning": null
+  }
+}

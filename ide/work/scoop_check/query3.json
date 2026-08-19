@@ -1,0 +1,169 @@
+{
+  "arxiv": [
+    {
+      "title": "Fault tolerance for holonomic quantum computation",
+      "authors": [
+        "Ognyan Oreshkov",
+        "Todd A. Brun",
+        "Daniel A. Lidar"
+      ],
+      "year": 2013,
+      "abstract": "We review an approach to fault-tolerant holonomic quantum computation on stabilizer codes. We explain its workings as based on adiabatic dragging of the subsystem containing the logical information around suitable loops along which the information remains protected.",
+      "url": "http://arxiv.org/abs/1312.0165v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2013-12-01",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "1312.0165"
+    },
+    {
+      "title": "Minimum Energy Analysis for Robust Gaussian Joint Source-Channel Coding with a Square-Law Profile",
+      "authors": [
+        "Mohammadamin Baniasadi",
+        "Ertem Tuncel"
+      ],
+      "year": 2019,
+      "abstract": "A distortion-noise profile is a function indicating the maximum allowed source distortion value for each noise level in the channel. In this paper, the minimum energy required to achieve a distortion noise profile is studied for Gaussian sources which are transmitted robustly over Gaussian channels. We provide improved lower and upper bounds for the minimum energy behavior of the square-law profile using a family of lower bounds and our proposed coding scheme.",
+      "url": "http://arxiv.org/abs/1908.01463v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2019-08-05",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "1908.01463"
+    },
+    {
+      "title": "Towards effective information content assessment: analytical derivation of information loss in the reconstruction of random fields with model uncertainty",
+      "authors": [
+        "Aleksei Cherkasov",
+        "Kirill M. Gerke",
+        "Aleksey Khlyupin"
+      ],
+      "year": 2023,
+      "abstract": "Structures are abundant in both natural and human-made environments and usually studied in the form of images or scattering patterns. To characterize structures a huge variety of descriptors is available spanning from porosity to radial and correlation functions. In addition to morphological structural analysis, such descriptors are necessary for stochastic reconstructions, stationarity and representativity analysis. The most important characteristic of any such descriptor is its information content - or its ability to describe the structure at hand. For example, from crystallography it is well known that experimentally measurable $S_2$ correlation function lacks necessary information content to describe majority of structures. The information content of this function can be assessed using Monte-Carlo methods only for very small 2D images due to computational expenses. Some indirect quantitative approaches for this and other correlation function were also proposed. Yet, to date no methodology to obtain information content for arbitrary 2D or 3D image is available. In this work, we make a step toward developing a general framework to perform such computations analytically. We show, that one can assess the entropy of a perturbed random field and that stochastic perturbation of fields correlation function decreases its information content. In addition to analytical expression, we demonstrate that different regions of correlation function are in different extent informative and sensitive for perturbation. Proposed model bridges the gap between descriptor-based heterogeneous media reconstruction and information theory and opens way for computationally effective way to compute information content of any descriptor as applied to arbitrary structure.",
+      "url": "http://arxiv.org/abs/2305.13870v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2023-05-23",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2305.13870"
+    },
+    {
+      "title": "On mutual information, likelihood-ratios and estimation error for the additive Gaussian channel",
+      "authors": [
+        "Moshe Zakai"
+      ],
+      "year": 2004,
+      "abstract": "This paper considers the model of an arbitrary distributed signal x observed through an added independent white Gaussian noise w, y=x+w. New relations between the minimal mean square error of the non-causal estimator and the likelihood ratio between y and ωare derived. This is followed by an extended version of a recently derived relation between the mutual information I(x;y) and the minimal mean square error. These results are applied to derive infinite dimensional versions of the Fisher information and the de Bruijn identity. The derivation of the results is based on the Malliavin calculus.",
+      "url": "http://arxiv.org/abs/math/0409548v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2004-09-28",
+      "source": "arxiv",
+      "doi": "10.1109/TIT.2005.853297",
+      "arxiv_id": "math/0409548"
+    },
+    {
+      "title": "LiDAR-NeRF: Novel LiDAR View Synthesis via Neural Radiance Fields",
+      "authors": [
+        "Tang Tao",
+        "Longfei Gao",
+        "Guangrun Wang",
+        "Yixing Lao",
+        "Peng Chen",
+        "Hengshuang Zhao",
+        "Dayang Hao",
+        "Xiaodan Liang",
+        "Mathieu Salzmann",
+        "Kaicheng Yu"
+      ],
+      "year": 2023,
+      "abstract": "We introduce a new task, novel view synthesis for LiDAR sensors. While traditional model-based LiDAR simulators with style-transfer neural networks can be applied to render novel views, they fall short of producing accurate and realistic LiDAR patterns because the renderers rely on explicit 3D reconstruction and exploit game engines, that ignore important attributes of LiDAR points. We address this challenge by formulating, to the best of our knowledge, the first differentiable end-to-end LiDAR rendering framework, LiDAR-NeRF, leveraging a neural radiance field (NeRF) to facilitate the joint learning of geometry and the attributes of 3D points. However, simply employing NeRF cannot achieve satisfactory results, as it only focuses on learning individual pixels while ignoring local information, especially at low texture areas, resulting in poor geometry. To this end, we have taken steps to address this issue by introducing a structural regularization method to preserve local structural details. To evaluate the effectiveness of our approach, we establish an object-centric multi-view LiDAR dataset, dubbed NeRF-MVL. It contains observations of objects from 9 categories seen from 360-degree viewpoints captured with multiple LiDAR sensors. Our extensive experiments on the scene-level KITTI-360 dataset, and on our object-level NeRF-MVL show that our LiDAR-NeRF surpasses the model-based algorithms significantly.",
+      "url": "http://arxiv.org/abs/2304.10406v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2023-04-20",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2304.10406"
+    }
+  ],
+  "dblp": [],
+  "open_alex": [],
+  "openreview": [],
+  "semantic_scholar": [],
+  "crossref": [
+    {
+      "title": "Review of CALIOP lidar level 3 aerosol profile product: version 3 algorithm design",
+      "authors": [],
+      "year": 2018,
+      "abstract": "",
+      "url": "https://doi.org/10.5194/amt-2018-97-rc3",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2018-05-01",
+      "source": "crossref",
+      "doi": "10.5194/amt-2018-97-rc3",
+      "arxiv_id": null
+    },
+    {
+      "title": "Review of `CALIPSO lidar level 3 aerosol profile product: version 3 algorithm design'",
+      "authors": [],
+      "year": 2018,
+      "abstract": "",
+      "url": "https://doi.org/10.5194/amt-2018-97-rc1",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2018-04-23",
+      "source": "crossref",
+      "doi": "10.5194/amt-2018-97-rc1",
+      "arxiv_id": null
+    },
+    {
+      "title": "Review of 'CALIPSO lidar level 3 aerosol profile product: version 3 algorithm design'",
+      "authors": [],
+      "year": 2018,
+      "abstract": "",
+      "url": "https://doi.org/10.5194/amt-2018-97-rc2",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2018-04-27",
+      "source": "crossref",
+      "doi": "10.5194/amt-2018-97-rc2",
+      "arxiv_id": null
+    },
+    {
+      "title": "Mount St. Helens lidar",
+      "authors": [
+        "Vivian R. Queija"
+      ],
+      "year": 2010,
+      "abstract": "",
+      "url": "https://doi.org/10.3133/gip116",
+      "venue": "General Information Product",
+      "citation_count": 0,
+      "publication_date": "2010",
+      "source": "crossref",
+      "doi": "10.3133/gip116",
+      "arxiv_id": null
+    },
+    {
+      "title": "Lidar postcards",
+      "authors": [
+        "Heather A. Schreppel",
+        "Matthew J. Cimitile"
+      ],
+      "year": 2011,
+      "abstract": "",
+      "url": "https://doi.org/10.3133/gip124",
+      "venue": "General Information Product",
+      "citation_count": 0,
+      "publication_date": "2011",
+      "source": "crossref",
+      "doi": "10.3133/gip124",
+      "arxiv_id": null
+    }
+  ]
+}

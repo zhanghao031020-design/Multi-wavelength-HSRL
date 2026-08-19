@@ -1,0 +1,30 @@
+<head>
+<noscript><meta http-equiv="Refresh" content="0;URL=/viewmedia.cfm?r=1&rwjcode=ao&uri=ao-62-7-A1&seq=0" /></noscript>
+<title>OPG</title>
+<script nonce="KtpOqjyiVuzJAptJlh9gAVdfUQcKuLWtjYGTD6vxt1Y=" src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body>
+<p>Please wait...</p>
+<!-- Invisible Turnstile widget -->
+<div class="cf-turnstile"
+data-sitekey="0x4AAAAAACFTA5pxiJgXhCVc"
+data-size="compact"
+data-callback="onTurnstileReady">
+</div>
+<script nonce="KtpOqjyiVuzJAptJlh9gAVdfUQcKuLWtjYGTD6vxt1Y=">
+function onTurnstileReady(token) {
+// Submit Turnstile token (sets JS cookie and captcha cache on success)
+fetch('/util/turnstile.cfm?uri=' + encodeURIComponent('ao-62-7-A1'), {
+method: 'POST',
+headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+body: 'tsToken=' + encodeURIComponent(token)
+})
+.catch(function() {
+// logging silently fails = ignore
+})
+.finally(function() {
+window.location.replace('/viewmedia.cfm?r=1&rwjcode=ao&uri=ao-62-7-A1&seq=0');
+});
+}
+</script>
+</body>

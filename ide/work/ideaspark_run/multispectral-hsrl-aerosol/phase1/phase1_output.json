@@ -1,0 +1,234 @@
+{
+  "intake": {
+    "domain": "atmospheric aerosol remote sensing with multiwavelength high-spectral-resolution lidar",
+    "venue": "Atmospheric Measurement Techniques, Remote Sensing of Environment, or a lidar/optics instrumentation venue",
+    "time": "a 12-24 month hardware-and-retrieval study",
+    "data": [
+      "multiwavelength HSRL extinction, backscatter, and depolarization profiles",
+      "collocated relative-humidity and temperature profiles",
+      "AERONET column microphysics",
+      "targeted in-situ aerosol composition and hygroscopicity profiles for validation"
+    ],
+    "compute": "80GB-class GPUs (A100/H100), up to 8 concurrent (one node), approximately 150 GPU-days over 5 months, plus ~$10k inference/API budget for the full falsification campaign",
+    "expertise": "hardware-led lidar instrumentation with physics-based retrieval development",
+    "preference": "both",
+    "baseline": "snapshot inversion from 3-beta + 2-alpha (+ multiwavelength depolarization) HSRL observables, and AEROCHEMPro/GRASP lidar-polarimeter synergy",
+    "user_direction": "多波长高光谱分辨率激光雷达",
+    "excluded_direction": "n_a",
+    "limitation": "the hardware needs a defensible application and an algorithmic argument showing why its added observables change what can be retrieved",
+    "contribution_type": "system",
+    "_inferred_fields": [
+      "venue",
+      "time",
+      "data",
+      "compute",
+      "preference",
+      "baseline"
+    ]
+  },
+  "bottleneck_statement": "For vertically resolved aerosol composition, the forward map from a single-state monostatic multiwavelength HSRL optical vector (extinction, backscatter, and depolarization) to dry species fractions and aerosol water is structurally many-to-one: particle-size distribution, complex refractive index, nonsphericity, mixing state, and humidity can compensate for one another across wavelength. Current frontier leaves close only restricted versions: prescribed bimodal size and spherical-particle assumptions leave non-unique solutions in openalex:W7165732846, adding three-wavelength depolarization still leaves uniqueness across shape families and mixtures open in openalex:W7165025018, and the chemical-profiling frontier explicitly adds multi-angle polarimetry because lidar alone is not expected to distinguish all species in openalex:W7134891322 and openalex:W7135230961. Consequently, adding HSRL wavelengths can improve precision without proving that composition or water uptake has become identifiable; a hardware paper must demonstrate that its new observation changes the rank or conditioning of this inverse problem under realistic mixtures, not merely that it adds channels.",
+  "closest_adjacent": [
+    {
+      "paper_id": "openalex:W7134891322",
+      "is_anchor": true,
+      "summary_and_residue": "AEROCHEMPro/GRASP jointly fits multiwavelength lidar and multi-angle polarimetric level-1 observables to three vertical aerosol modes and six chemical species plus water content. Its method states that LUCE lidar measurements alone are not expected to distinguish all species, relies on synthetic observations and mode/mixing constraints, and still retrieves upper-layer water weakly, leaving the information contribution required from lidar hardware unresolved."
+    },
+    {
+      "paper_id": "openalex:W7135230961",
+      "is_anchor": false,
+      "summary_and_residue": "The airborne AEROCHEMPro demonstration combines three-wavelength HSRL-2 with a nine-band multi-angle Research Scanning Polarimeter for real vertical chemical profiling. It does not establish which chemical or hygroscopic degrees of freedom are identifiable from the active instrument itself, and broader quantitative validation of mixed-species ambiguity remains open."
+    },
+    {
+      "paper_id": "openalex:W7165732846",
+      "is_anchor": false,
+      "summary_and_residue": "This work makes range-resolved particle-size inversion tractable by imposing a two-mode lognormal distribution and fixed refractive-index/shape assumptions on multiwavelength lidar observations. Several parameter sets still fit comparably well and nonspherical dust violates the spherical forward model, so its solution does not close mixture or composition identifiability."
+    },
+    {
+      "paper_id": "openalex:W7167737967",
+      "is_anchor": false,
+      "summary_and_residue": "Fluorescence Raman and depolarization observables add biochemical sensitivity and improve aerosol typing beyond conventional optical channels. The result remains a regional class-typing demonstration; mixed layers, cross-instrument standardization, and quantitative species fractions are not resolved."
+    }
+  ],
+  "what_phase_0_did_not_address": [
+    "No retrieved frontier method shows that composition and aerosol water can be separated when two realistic mixtures generate the same single-state multiwavelength HSRL vector; the missing outcome is an experimentally demonstrated increase in inverse-problem distinguishability under model mismatch rather than lower error on an assumed particle family — stakes: instrument builders may spend laser power and receiver complexity on redundant channels, while climate and air-quality users receive apparently precise but composition-biased vertical products.",
+    "Every active-only frontier leaf treats each range-time sample primarily as a static optical state and inherits the assumption that all composition information needed for inversion is present in that snapshot; no retrieved paper tests whether this static-state sufficiency assumption is necessary — stakes: if false, published channel-count arguments and retrieval accuracies do not transfer to ambient mixed aerosols, blocking principled hardware design.",
+    "No retrieved leaf reports a product-level uncertainty that distinguishes photon noise from structural ambiguity across humidity, particle shape, and mixing-state regimes, including an explicit abstention condition when composition is not identifiable — stakes: operational source attribution, aerosol liquid-water correction, and CCN/visibility applications can fail silently in exactly the humid and mixed boundary layers where the products matter most."
+  ],
+  "method_lineage": {
+    "line": "optical-to-microphysical and chemical inversion from vertically resolved aerosol lidar observations",
+    "nodes": [
+      {
+        "node_id": "n0",
+        "method": "Klett/Fernald elastic-lidar inversion",
+        "move": "retrieve aerosol backscatter/extinction from an elastic return by imposing a lidar ratio and a boundary condition",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": ">16y",
+        "confidence": "high",
+        "residual_problem": "the extinction-backscatter relation and aerosol type are assumed rather than independently observed",
+        "is_frontier_leaf": false,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n1",
+        "method": "Raman lidar and HSRL separation of molecular and particulate returns",
+        "move": "add an independently constrained molecular or Raman channel so extinction and backscatter need not share an assumed lidar ratio",
+        "parent": "n0",
+        "provenance": "parametric",
+        "age_band": ">16y",
+        "confidence": "high",
+        "residual_problem": "independent optical coefficients remain insufficient to uniquely determine size, refractive index, shape, and composition",
+        "is_frontier_leaf": false,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n2",
+        "method": "multiwavelength 3-beta + 2-alpha regularized microphysical inversion",
+        "move": "use spectral extinction/backscatter and regularization or low-dimensional size distributions to estimate microphysics",
+        "parent": "n1",
+        "provenance": "parametric",
+        "age_band": "8-16y",
+        "confidence": "high",
+        "residual_problem": "solutions depend strongly on particle family, shape, refractive index, and regularization priors",
+        "is_frontier_leaf": false,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n3",
+        "method": "range-resolved prescribed-bimodal particle-size inversion",
+        "move": "reduce the ill-posed distribution to a small parametric bimodal family and optimize its parameters at each range",
+        "parent": "n2",
+        "provenance": "retrieved:openalex:W7165732846",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "multiple parameter sets fit similarly and spherical/refractive-index assumptions fail for dust",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n4",
+        "method": "3-beta + 2-alpha + 3-delta nonspherical retrieval",
+        "move": "encode a spheroidal shape family and add three-wavelength depolarization to constrain nonspherical particles",
+        "parent": "n2",
+        "provenance": "retrieved:openalex:W7165025018",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "uniqueness across broader shape families, mixtures, and ambient conditions is not established",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n5",
+        "method": "POLIPHON type-conditioned optical-to-microphysical conversion",
+        "move": "partition aerosols into types and apply AERONET-derived wavelength-specific conversion factors",
+        "parent": "n2",
+        "provenance": "retrieved:openalex:W7164559395",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "fixed type factors do not represent mixed or regionally varying aerosols and need direct product validation",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n6",
+        "method": "AEROCHEMPro/GRASP lidar-polarimeter chemical profiling",
+        "move": "add multi-angle polarized radiances and explicit chemical mixing rules to multiwavelength lidar profiles",
+        "parent": "n2",
+        "provenance": "retrieved:openalex:W7134891322",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "active-only identifiability is not established, validation is largely synthetic, and upper-layer water remains weakly constrained",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n7",
+        "method": "airborne HSRL-2 plus RSP AEROCHEMPro retrieval",
+        "move": "apply the lidar-polarimeter chemical framework to collocated real airborne measurements",
+        "parent": "n6",
+        "provenance": "retrieved:openalex:W7135230961",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "quantitative mixture ambiguity, independent validation, and transfer to operational geometries remain open",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n8",
+        "method": "fluorescence Raman and depolarization aerosol typing",
+        "move": "add a composition-sensitive fluorescence observable to conventional lidar optical and shape observables",
+        "parent": "n1",
+        "provenance": "retrieved:openalex:W7167737967",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "quantitative mixed-species retrieval and cross-system standardization remain unresolved",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "c0",
+        "method": "AERONET/GRASP multi-angle polarimetric inversion",
+        "move": "constrain size, shape, and complex refractive index using angular and polarization diversity rather than lidar spectral diversity alone",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": "8-16y",
+        "confidence": "high",
+        "residual_problem": "column integration lacks intrinsic vertical resolution and motivates active-passive synergy",
+        "is_frontier_leaf": false,
+        "is_collateral": true
+      },
+      {
+        "node_id": "c1",
+        "method": "humidified nephelometry and HTDMA hygroscopic-growth measurement",
+        "move": "observe the same aerosol at controlled humidity states to separate dry-particle properties from water uptake",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": ">16y",
+        "confidence": "high",
+        "residual_problem": "in-situ sampling does not provide non-invasive, continuous vertical profiles",
+        "is_frontier_leaf": false,
+        "is_collateral": true
+      },
+      {
+        "node_id": "c2",
+        "method": "Bayesian/optimal-estimation regularization for aerosol inversion",
+        "move": "represent non-uniqueness as a posterior conditioned on explicit priors and observation errors",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": ">16y",
+        "confidence": "high",
+        "residual_problem": "a posterior can quantify ambiguity but cannot create information absent from the observation operator",
+        "is_frontier_leaf": false,
+        "is_collateral": true
+      }
+    ],
+    "notes": "Retrieved nodes are grounded recent frontier evidence. Parametric nodes are awareness-only ancestry or collateral families, not citable novelty evidence. The lineage shows that regularization and type priors are existing cures for instability, whereas the live hardware question is whether an observation supplies independent information under realistic mixtures."
+  },
+  "domain_pattern_distribution": {
+    "n_total": 20,
+    "n_on_topic": 20,
+    "patterns": [
+      {"pattern_id": "assumption_audit_and_pivot", "count": 7, "share": 0.35, "saturation_band": "mid_frequency"},
+      {"pattern_id": "architectural_operator_substitution", "count": 4, "share": 0.2, "saturation_band": "mid_frequency"},
+      {"pattern_id": "generative_process_redesign", "count": 0, "share": 0.0, "saturation_band": "untested"},
+      {"pattern_id": "controlled_diagnostic_design", "count": 7, "share": 0.35, "saturation_band": "mid_frequency"},
+      {"pattern_id": "unify_into_shared_representation", "count": 4, "share": 0.2, "saturation_band": "mid_frequency"},
+      {"pattern_id": "reframe_as_solvable_object", "count": 4, "share": 0.2, "saturation_band": "mid_frequency"},
+      {"pattern_id": "self_supervised_signal_engineering", "count": 0, "share": 0.0, "saturation_band": "untested"},
+      {"pattern_id": "structural_prior_encoding", "count": 7, "share": 0.35, "saturation_band": "mid_frequency"},
+      {"pattern_id": "algebraic_equivalence_unification", "count": 0, "share": 0.0, "saturation_band": "untested"},
+      {"pattern_id": "heterogeneous_decomposition", "count": 10, "share": 0.5, "saturation_band": "saturated"},
+      {"pattern_id": "decompose_and_delegate", "count": 0, "share": 0.0, "saturation_band": "untested"},
+      {"pattern_id": "relax_discrete_search_to_continuous", "count": 0, "share": 0.0, "saturation_band": "untested"},
+      {"pattern_id": "adapt_via_conditioning", "count": 0, "share": 0.0, "saturation_band": "untested"},
+      {"pattern_id": "characterize_limit_then_surpass", "count": 0, "share": 0.0, "saturation_band": "untested"},
+      {"pattern_id": "targeted_self_supervised_objective", "count": 0, "share": 0.0, "saturation_band": "untested"}
+    ],
+    "saturation_threshold_saturated": 0.5,
+    "saturation_threshold_untested_count": 1,
+    "notes": "Heterogeneous decomposition is the only saturated pattern; the closest papers divide aerosols into fixed modes or types, and their shared limitation is that mixed states can violate those partitions."
+  },
+  "state": "proceed",
+  "ood_reasons": [],
+  "remedial_steps": []
+}

@@ -1,0 +1,243 @@
+{
+  "intake": {
+    "domain": "multiwavelength high-spectral-resolution lidar aerosol optical and microphysical inversion",
+    "venue": "Atmospheric Measurement Techniques / IEEE Transactions on Geoscience and Remote Sensing",
+    "time": "one paper-scale study using the existing instrument",
+    "data": [
+      "co-registered 355, 532, and 1064 nm molecular and combined-channel profiles",
+      "532 nm particle depolarization profiles",
+      "optional 355 and 1064 nm depolarization profiles",
+      "physics-based synthetic scenes with measured channel covariance and cross-talk",
+      "independent AERONET, sun-photometer, or in-situ aerosol validation when available"
+    ],
+    "compute": "80GB-class GPUs (A100/H100), up to 8 concurrent (one node), approximately 150 GPU-days over 5 months, plus ~$10k inference/API budget for the full falsification campaign",
+    "expertise": "HSRL hardware, three-wavelength spectral separation, and aerosol lidar signal processing",
+    "preference": "both",
+    "baseline": "classical 3beta+2alpha optical vector beta355/beta532/beta1064 plus alpha355/alpha532 and delta532, compared with the same vector augmented only by directly measured alpha1064 and its covariance",
+    "user_direction": "论证新增1064 nm分子通道是否能提升气溶胶反演精度，或在一定条件下缓解反演病态性，并提出可验证算法与应用。",
+    "excluded_direction": "n_a",
+    "limitation": "No Raman or additional wavelength is available; the scientific value assigned to the hardware must isolate the 1064 nm molecular channel from the 1064 nm elastic backscatter that the baseline already has.",
+    "contribution_type": "method",
+    "_inferred_fields": [
+      "venue",
+      "time",
+      "data",
+      "compute",
+      "preference",
+      "baseline",
+      "contribution_type"
+    ]
+  },
+  "bottleneck_statement": "For the class of aerosol inversions that map a small multiwavelength optical vector to a size distribution and refractive-index-dependent products, the standard 3beta+2alpha(+depolarization) configuration leaves coarse-mode size/volume, fine-coarse mixture fraction, and particle-model effects aligned along weak singular directions: regularization can select a stable answer without showing that the answer is data-identified. The recent ACDL study uses three extinction and three backscatter coefficients at 532/1064/1572 nm but still reports larger bimodal errors and attributes coarse-mode sensitivity to the added long wavelength without isolating the conditional marginal value of any one extinction observable (semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7); the 3beta+2alpha+3delta spheroid information-content study and the multi-model dust retrieval instead expose shape and size sensitivity under the classical missing-longwave-extinction setting, but do not test direct alpha1064 (semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d; semanticscholar:4da7612bdd6f94e88cd0dced93dbf12e730994b0). Consequently, current machinery cannot say, for an individual layer under measured noise and cross-talk, whether alpha1064 adds a genuinely independent constraint, merely repeats existing spectral information, or injects model-discrepancy bias.",
+  "closest_adjacent": [
+    {
+      "paper_id": "semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+      "is_anchor": true,
+      "summary_and_residue": "This work regularizes a Fredholm first-kind inversion using 3beta+3alpha at 532, 1064, and 1572 nm, and reports that 1572 nm improves sensitivity to roughly 1-2 micrometre coarse particles. It changes the whole wavelength basis and assimilates every channel unconditionally, so it neither isolates alpha1064 against the classical 355/532/1064 3beta+2alpha baseline nor provides a per-profile criterion for when its information exceeds measurement and forward-model error."
+    },
+    {
+      "paper_id": "semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d",
+      "is_anchor": false,
+      "summary_and_residue": "This study analyzes the information content of a nonspherical-particle lookup table for 3beta+2alpha+3delta measurements. It does not include directly measured alpha1064 or field retrieval validation, leaving the marginal longwave-extinction contribution unresolved. [residue is abstract-level: anchor fulltext unfetchable]"
+    },
+    {
+      "paper_id": "semanticscholar:4da7612bdd6f94e88cd0dced93dbf12e730994b0",
+      "is_anchor": false,
+      "summary_and_residue": "This work compares scattering models for dust retrieval from extinction, backscatter, and depolarization and demonstrates that inferred larger-particle properties remain model-dependent. It does not separate a channel's conditional information gain from a change in particle-shape model, so reduced fitting residual alone cannot certify that alpha1064 resolved an inverse degeneracy."
+    },
+    {
+      "paper_id": "openalex:W4412463310",
+      "is_anchor": false,
+      "summary_and_residue": "This Bayesian inversion represents multiple particle distributions compatible with the same noisy three-wavelength lidar data and reports posterior uncertainty rather than a single regularized answer. Its abstract-level evidence does not define a counterfactual channel-withholding test or account for alpha1064 cross-talk and model discrepancy when judging posterior contraction."
+    }
+  ],
+  "what_phase_0_did_not_address": [
+    "When distinct fine-coarse mixtures fit 3beta+2alpha(+delta) within realistic correlated noise, no retrieved frontier work determines whether the remaining ambiguity is removable by an actually measured observable or merely hidden by the prior; this is a class-level identifiability failure, with the ACDL and nonspherical-dust settings as primary instances — stakes: hardware teams cannot defend the cost of a 1064 nm molecular receiver, and users can receive overconfident coarse-mode radius, volume, or mass profiles.",
+    "No retrieved frontier work reports the conditional, target-specific information contributed by one held-out lidar channel relative to the exact same data vector, forward model, prior, and inversion code, so algorithmic regularization gains and sensor gains remain experimentally confounded — stakes: an apparent accuracy improvement can be credited to new hardware even when it comes from a changed prior or wavelength basis, undermining both instrument design and published conclusions.",
+    "All closest frontier leaves assume that every available optical coefficient should be assimilated once calibrated; none tests whether a low-SNR or biased coefficient must be trusted for a given layer at all — stakes: unconditional assimilation can narrow posterior intervals while increasing real retrieval bias, especially aloft where the 1064 nm molecular signal is weak.",
+    "For mixed smoke-dust, marine-pollution, and other bimodal layers, size distribution, refractive index, and nonspherical-shape errors can produce similar residuals under the classical optical vector, and the retrieved studies do not establish which atmospheric regimes make that ambiguity structurally distinguishable — stakes: aerosol typing, coarse-mode loading, PM10, and radiative-effect products remain regime-dependent without an honest validity map."
+  ],
+  "method_lineage": {
+    "line": "regularized inversion of multiwavelength lidar backscatter, extinction, and depolarization into aerosol size and refractive-index-dependent products",
+    "nodes": [
+      {
+        "node_id": "n0",
+        "method": "Mie/T-matrix Fredholm optical-kernel inversion",
+        "move": "Formulated aerosol optical coefficients as first-kind integral equations over particle size and refractive index.",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": ">16y",
+        "confidence": "high",
+        "residual_problem": "The compact optical vector admits non-unique, noise-sensitive particle distributions.",
+        "is_frontier_leaf": false,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n1",
+        "method": "Tikhonov/Phillips regularization for 3beta+2alpha lidar inversion",
+        "move": "Selected smooth nonnegative solutions using regularization rather than analytically inverting the ill-conditioned kernel.",
+        "parent": "n0",
+        "provenance": "parametric",
+        "age_band": "8-16y",
+        "confidence": "high",
+        "residual_problem": "Stability depends on priors and does not prove that coarse/fine modes are identified by measurements.",
+        "is_frontier_leaf": false,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n2",
+        "method": "Lookup-table and arrange-and-average constrained retrieval",
+        "move": "Restricted refractive-index and size solutions and averaged optical-residual-near-optimal candidates.",
+        "parent": "n1",
+        "provenance": "parametric",
+        "age_band": "8-16y",
+        "confidence": "high",
+        "residual_problem": "Accepted ensembles remain sensitive to size-mode and particle-shape assumptions.",
+        "is_frontier_leaf": false,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n3",
+        "method": "Self-posed lookup-table inversion for fine-mode aerosol",
+        "move": "Made constrained inversion faster and more stable for reduced and noisy multiwavelength inputs.",
+        "parent": "n2",
+        "provenance": "retrieved:semanticscholar:7918ded4b9280f32139b682ca1967b3c11157ca9",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "Mixed and coarse modes, where longwave sensitivity matters most, are not established.",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n4",
+        "method": "ACDL three-backscatter/three-extinction regularized retrieval",
+        "move": "Replaced the classical 355/532/1064 3beta+2alpha vector with 532/1064/1572 3beta+3alpha and used generalized-cross-validation regularization.",
+        "parent": "n1",
+        "provenance": "retrieved:semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "Bimodal errors remain large, and the marginal value, SNR threshold, and bias sensitivity of each added extinction channel are not isolated.",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n5",
+        "method": "Bayesian lidar particle-property inversion with uncertainty quantification",
+        "move": "Represented non-uniqueness as a posterior distribution instead of only a regularized point estimate.",
+        "parent": "n1",
+        "provenance": "retrieved:openalex:W4412463310",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "Posterior contraction may still reflect prior strength or model misspecification rather than independent channel information.",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n6",
+        "method": "Randomly oriented spheroid 3beta+2alpha+3delta information-content lookup table",
+        "move": "Added spectral depolarization and nonspherical kernels to expose size and shape information in the classical optical vector.",
+        "parent": "n2",
+        "provenance": "retrieved:semanticscholar:3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "Direct longwave extinction and field-level channel-value validation are absent.",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n7",
+        "method": "Multi-scattering-model dust inversion",
+        "move": "Compared alternative nonspherical kernels using extinction, backscatter, and depolarization observations.",
+        "parent": "n2",
+        "provenance": "retrieved:semanticscholar:4da7612bdd6f94e88cd0dced93dbf12e730994b0",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "Larger-particle properties disagree across shape models and against AERONET.",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "c1",
+        "method": "Raman-lidar extinction constraints",
+        "move": "Measured extinction independently of an assumed lidar ratio at selected wavelengths.",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": ">16y",
+        "confidence": "high",
+        "residual_problem": "Nighttime Raman signal and available wavelength limitations leave longwave and daytime coverage incomplete.",
+        "is_frontier_leaf": false,
+        "is_collateral": true
+      },
+      {
+        "node_id": "c2",
+        "method": "Lidar-sun-photometer optimal-estimation synergy",
+        "move": "Added independent column radiance and optical-depth constraints to reduce lidar-only non-uniqueness.",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": "8-16y",
+        "confidence": "high",
+        "residual_problem": "Column constraints do not directly certify the altitude-local information of one lidar channel.",
+        "is_frontier_leaf": false,
+        "is_collateral": true
+      },
+      {
+        "node_id": "c3",
+        "method": "Fisher-information and optimal-experiment design",
+        "move": "Evaluated which observations reduce target-parameter uncertainty before committing to an estimator.",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": ">16y",
+        "confidence": "high",
+        "residual_problem": "Classical local linear analysis can be misleading under nonlinear multimodal posteriors and forward-model discrepancy.",
+        "is_frontier_leaf": false,
+        "is_collateral": true
+      }
+    ],
+    "notes": "Retrieved nodes are the recent, citable frontier. Parametric nodes are awareness-only and prevent regression to established regularization, Raman, synergy, or generic optimal-design ideas. The shared inherited assumption is that a fixed optical vector plus a chosen prior is an adequate basis for judging identifiability; frontier gaps therefore concern conditional channel value and model-aware validity, not another generic regularizer."
+  },
+  "anchor_rule_pinning": {
+    "paper_id": "semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+    "method_chars": 20000,
+    "pinned": [
+      "The input optical vector contains beta and alpha at 532, 1064, and 1572 nm.",
+      "The forward relation is a first-kind Fredholm integral over particle radius with Mie kernels for spherical particles.",
+      "The size distribution is expanded in first-degree B-spline basis functions.",
+      "The regularization parameter gamma is selected by generalized cross-validation.",
+      "The refractive-index search spans real parts 1.3-1.6 and imaginary parts 0.001-0.2.",
+      "Negative volume distributions are rejected and solutions near minimum average relative optical error are averaged.",
+      "The simulation includes 10 unimodal and 14 bimodal distributions per aerosol model."
+    ],
+    "unpinned": [
+      "The numerical width of the near-minimum average-relative-error acceptance set.",
+      "The accepted-solution count N used for averaging in each retrieval.",
+      "Tie-breaking when candidate solutions have indistinguishable optical residuals."
+    ],
+    "sufficient_for_faithful_generator": false,
+    "why": "A faithful reproduction must sweep the unreported acceptance-window width, accepted-solution count, and tie policy rather than selecting one convenient setting."
+  },
+  "generation_constraints": [
+    "Any claim benchmarked against the anchor's arrange-and-average implementation must be reported across a grid over acceptance-window width, accepted-solution count, and tie policy, because those rules are unpinned by the fetched method text."
+  ],
+  "domain_pattern_distribution": {
+    "n_total": 24,
+    "n_on_topic": 20,
+    "patterns": [
+      {"pattern_id": "reframe_as_solvable_object", "count": 8, "share": 0.40, "saturation_band": "mid_frequency"},
+      {"pattern_id": "controlled_diagnostic_design", "count": 7, "share": 0.35, "saturation_band": "mid_frequency"},
+      {"pattern_id": "structural_prior_encoding", "count": 7, "share": 0.35, "saturation_band": "mid_frequency"},
+      {"pattern_id": "architectural_operator_substitution", "count": 5, "share": 0.25, "saturation_band": "mid_frequency"},
+      {"pattern_id": "heterogeneous_decomposition", "count": 4, "share": 0.20, "saturation_band": "mid_frequency"},
+      {"pattern_id": "decompose_and_delegate", "count": 2, "share": 0.10, "saturation_band": "mid_frequency"},
+      {"pattern_id": "unify_into_shared_representation", "count": 2, "share": 0.10, "saturation_band": "mid_frequency"},
+      {"pattern_id": "algebraic_equivalence_unification", "count": 1, "share": 0.05, "saturation_band": "untested"},
+      {"pattern_id": "assumption_audit_and_pivot", "count": 1, "share": 0.05, "saturation_band": "untested"}
+    ],
+    "saturation_threshold_saturated": 0.50,
+    "saturation_threshold_untested_count": 1,
+    "notes": "Reframing the inverse problem as a solvable constrained object is most common, but the closest works share the limitation that stable solutions are not the same as sensor-identified solutions under channel-specific noise and model discrepancy."
+  },
+  "fulltext_degraded": false,
+  "state": "proceed",
+  "ood_reasons": [],
+  "remedial_steps": []
+}

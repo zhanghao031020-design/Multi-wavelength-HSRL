@@ -1,0 +1,43 @@
+{
+  "selected_gaps": [
+    {
+      "gap": "No retrieved frontier method shows that composition and aerosol water can be separated when two realistic mixtures generate the same single-state multiwavelength HSRL vector; the missing outcome is an experimentally demonstrated increase in inverse-problem distinguishability under model mismatch rather than lower error on an assumed particle family — stakes: instrument builders may spend laser power and receiver complexity on redundant channels, while climate and air-quality users receive apparently precise but composition-biased vertical products.",
+      "chosen_pattern_id": "controlled_diagnostic_design",
+      "anchor_alternates": [],
+      "companion_pattern": "heterogeneous_decomposition",
+      "companion_rationale": "The confound-isolating diagnostic yields a paired-state humidity-response tensor O for the same dry aerosol; heterogeneous_decomposition operates on O to separate RH-invariant dry-particle structure from RH-responsive water uptake and produce the system's retrieval products.",
+      "selection_rationale": "This is the most load-bearing system gap because it decides whether added hardware observables create independent information or only reduce noise under a chosen prior. controlled_diagnostic_design constructs optically degenerate mixture pairs and varies humidity while holding dry composition fixed, directly measuring whether the new observation breaks the degeneracy; the companion decomposition turns that measured response into dry and wet product channels."
+    }
+  ],
+  "coherence_thread_type": "n_a",
+  "deliverable_coverage": "system — the anchor's controlled_diagnostic_design ships the synchronized multiwavelength HSRL-plus-humidity measurement protocol and chamber/field validation instrument; companion heterogeneous_decomposition ships its runnable paired-state retrieval.",
+  "user_direction_disposition": {
+    "verdict": "adopted",
+    "user_wanted": "多波长高光谱分辨率激光雷达",
+    "chosen": "a multiwavelength HSRL system whose extra water-vapor/temperature observables and paired-state retrieval are justified by a measurable increase in aerosol hygroscopic-state identifiability",
+    "why_departed": ""
+  },
+  "composition_note": "",
+  "pattern_saturation": {
+    "controlled_diagnostic_design": {
+      "share": 0.35,
+      "saturation_band": "mid_frequency",
+      "selection_note": ""
+    },
+    "heterogeneous_decomposition": {
+      "share": 0.5,
+      "saturation_band": "saturated",
+      "selection_note": "saturated lane — differentiation_from_lit must substantively defend the choice"
+    }
+  },
+  "deferred_gaps": [
+    {
+      "gap": "Every active-only frontier leaf treats each range-time sample primarily as a static optical state and inherits the assumption that all composition information needed for inversion is present in that snapshot; no retrieved paper tests whether this static-state sufficiency assumption is necessary — stakes: if false, published channel-count arguments and retrieval accuracies do not transfer to ambient mixed aerosols, blocking principled hardware design.",
+      "reason": "fails removal test — the anchor's paired-state diagnostic already tests static-state sufficiency as its causal comparison, so a separate assumption-audit leg would duplicate rather than complete the system story"
+    },
+    {
+      "gap": "No retrieved leaf reports a product-level uncertainty that distinguishes photon noise from structural ambiguity across humidity, particle shape, and mixing-state regimes, including an explicit abstention condition when composition is not identifiable — stakes: operational source attribution, aerosol liquid-water correction, and CCN/visibility applications can fail silently in exactly the humid and mixed boundary layers where the products matter most.",
+      "reason": "fails removal test — uncertainty decomposition is a required output of the anchor inversion and falsification protocol, but it does not need an independent gap-specific mechanism or paper leg"
+    }
+  ]
+}

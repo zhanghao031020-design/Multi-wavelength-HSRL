@@ -1,0 +1,1481 @@
+[
+ {
+  "title": "A value-of-information-based optimal sensor placement design framework for cost-effective structural health monitoring (with application to miter gate monitoring)",
+  "title_norm": "a value of information based optimal sensor placement design framework for cost ",
+  "abstract": "Structural health monitoring (SHM) involves collecting information to assess the health of a structure, typically to guide risk-informed maintenance decision-making or predict limit state behavior throughout its lifespan. Although the value of information (VoI) obtained from an SHM system can facilitate improved decision-making, it is important to estimate its overall utility by considering the costs involved in designing, developing, installing, maintaining, and operating the system. A feasible SHM system provides greater expected returns resulting from data-informed lifecycle management decisions than the cost of the SHM system design, fabrication, deployment, operation, and maintenance. That is, since data acquisition is a precursor to data-informed decision-making, the design of an SHM system governs its feasibility. Such cost-benefit analyses are a current topic of research in the SHM community. One approach that has been proposed for these analyses is a preposterior decision analysis using the VoI metric. In this paper, we propose a sensor optimization framework that maximizes the VoI over the structure’s lifecycle, constrained by a pre-decided maintenance policy. We use two different VoI metrics: the traditional expected VoI and a gambling-theory-inspired normalized expected-savings-to-investmentrisk ratio. We introduce three time-normalized, unitless VoI metrics that are valuable for evaluating the performance of an SHM design over an extended period. Furthermore, we consider the effect of different risk profiles on the overall optimal sensor design, recognizing that the cost of decision-making depends on the utility and risk perception of the decision-maker. We conduct a detailed analysis on the marginal utility gain of gathered information as we add more sensors, observing the utility to diminish in line with the law of diminishing returns as the information content increases. This framework is applied to the design of an SHM system used for monitoring miter gates.",
+  "tldr": "",
+  "year": 2024,
+  "venue": "Structural Health Monitoring",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Mayank Chadha",
+   "Zhen Hu",
+   "C. R. Farrar",
+   "Michael D. Todd"
+  ],
+  "citations": 3,
+  "source": "semanticscholar",
+  "source_id": "bb22aa3c6edcde50a2ce969ba4b11a6513562e03",
+  "paper_id": "doi:10.1177/14759217241275643",
+  "doi": "10.1177/14759217241275643",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/bb22aa3c6edcde50a2ce969ba4b11a6513562e03",
+  "published_iso": "2024-11-08",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "The Value of Information and Circular Settings",
+  "title_norm": "the value of information and circular settings",
+  "abstract": "We present a universal concept for the Value of Information (VoI), based on the works of Claude Shannon's and Ruslan Stratonovich that can take into account very general preferences of the agents and results in a single number. As such it is convenient for applications and also has desirable properties for decision theory and demand analysis. The Shannon/Stratonovich VoI concept is compared to alternatives and applied in examples. In particular we apply the concept to a circular spatial structure well known from many economic models and allow for various economic transport costs.",
+  "tldr": "",
+  "year": 2023,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "S. Behringer",
+   "Roman V. Bellavkin Department of Economics",
+   "U. Bielefeld",
+   "Sciences Po",
+   "School of Mathematical Sciences",
+   "Technology"
+  ],
+  "citations": 2,
+  "source": "semanticscholar",
+  "source_id": "4ce05d54aa814ae85ca04c0ab8d1095397f670f1",
+  "paper_id": "arxiv:2303.16126",
+  "doi": "",
+  "arxiv_id": "2303.16126",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/4ce05d54aa814ae85ca04c0ab8d1095397f670f1",
+  "published_iso": "2023-03-28",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Retracted: The Influence Mechanism of Information Interaction on Value Cocreation Based on the Smart Healthcare Context",
+  "title_norm": "retracted the influence mechanism of information interaction on value cocreation",
+  "abstract": "[This retracts the article DOI: 10.1155/2021/8778092.].",
+  "tldr": "This retracts the article DOI: 10.1155/2021/8778092 because of a lack of confidence in the authors' ability to assess the quality of the data.",
+  "year": 2023,
+  "venue": "Journal of Healthcare Engineering",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Journal of Healthcare Engineering"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "b8d8e062ae48b2c152f3e7f169aa4194450eb41a",
+  "paper_id": "doi:10.1155/2023/9783278",
+  "doi": "10.1155/2023/9783278",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://downloads.hindawi.com/journals/jhe/2023/9783278.pdf",
+  "published_iso": "2023-05-24",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Retracted: Model Value of Taiji Curve Algorithm in Economic Geographic and Natural Game Management Information System",
+  "title_norm": "retracted model value of taiji curve algorithm in economic geographic and natura",
+  "abstract": "<jats:p />",
+  "tldr": "",
+  "year": 2024,
+  "venue": "Journal of mathematics",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Journal of Mathematics"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "5e63840067f26d389e774cf29766af9c940affb2",
+  "paper_id": "doi:10.1155/2024/9789075",
+  "doi": "10.1155/2024/9789075",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://downloads.hindawi.com/journals/jmath/2024/9789075.pdf",
+  "published_iso": "2024-01-24",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Prognostic Value of [18F]FDG PET Radiomics to Detect Peritoneal and Distant Metastases in Locally Advanced Gastric Cancer—A Side Study of the Prospective Multicentre PLASTIC Study",
+  "title_norm": "prognostic value of 18f fdg pet radiomics to detect peritoneal and distant metas",
+  "abstract": "Simple Summary Patients with locally advanced gastric cancer have a five-year survival rate of 36–45% after curatively intended D2-gastrectomy combined with perioperative chemotherapy. This relatively poor survival is mainly due to recurrence of the disease. The aim of this study was to improve detection of peritoneal and distant metastases on [18F]FDG-PET images in patients with advanced gastric cancer using radiomics. Radiomics consists of the extraction of large amounts of quantitative features from medical imaging and the subsequent mining of this dataset for potential information to monitor disease characteristics in clinical practice. Three classification models were developed to determine the added value of radiomics: a model with clinical variables only, a model with radiomic features only, and a clinicoradiomic model, combining clinical variables and radiomic features. [18F]FDG-PET-based radiomics showed no additional value in predicting peritoneal and distant metastases in locally advanced gastric cancer patients. Abstract Aim: To improve identification of peritoneal and distant metastases in locally advanced gastric cancer using [18F]FDG-PET radiomics. Methods: [18F]FDG-PET scans of 206 patients acquired in 16 different Dutch hospitals in the prospective multicentre PLASTIC-study were analysed. Tumours were delineated and 105 radiomic features were extracted. Three classification models were developed to identify peritoneal and distant metastases (incidence: 21%): a model with clinical variables, a model with radiomic features, and a clinicoradiomic model, combining clinical variables and radiomic features. A least absolute shrinkage and selection operator (LASSO) regression classifier was trained and evaluated in a 100-times repeated random split, stratified for the presence of peritoneal and distant metastases. To exclude features with high mutual correlations, redundancy filtering of the Pearson correlation matrix was performed (r = 0.9). Model performances were expressed by the area under the receiver operating characteristic curve (AUC). In addition, subgroup analyses based on Lauren classification were performed. Results: None of the models could identify metastases with low AUCs of 0.59, 0.51, and 0.56, for the clinical, radiomic, and clinicoradiomic model, respectively. Subgroup analysis of intestinal and mixed-type tumours resulted in low AUCs of 0.67 and 0.60 for the clinical and radiomic models, and a moderate AUC of 0.71 in the clinicoradiomic model. Subgroup analysis of diffuse-type tumours did not improve the classification performance. Conclusion: Overall, [18F]FDG-PET-based radiomics did not contribute to the preoperative identification of peritoneal and distant metastases in patients with locally advanced gastric carcinoma. In intestinal and mixed-type tumours, the classification performance of the clinical model slightly improved with the addition of radiomic features, but this slight improvement does not outweigh the laborious radiomic analysis.",
+  "tldr": "Overall, [18F]FDG-PET-based radiomics showed no additional value in predicting peritoneal and distant metastases in locally advanced gastric cancer patients, and the classification performance of the clinical model slightly improved with the addition of radiomic features, but this slight improvement does not outweigh the laborious radiomic analysis.",
+  "year": 2023,
+  "venue": "Cancers",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Lieke C. E. Pullen",
+   "W. A. Noortman",
+   "L. Triemstra",
+   "Cas de Jongh",
+   "Fenna J. Rademaker",
+   "R. Spijkerman"
+  ],
+  "citations": 9,
+  "source": "semanticscholar",
+  "source_id": "ea19fa74316d253125e6d396fa07b3262863babc",
+  "paper_id": "doi:10.3390/cancers15112874",
+  "doi": "10.3390/cancers15112874",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.mdpi.com/2072-6694/15/11/2874/pdf?version=1684824181",
+  "published_iso": "2023-05-23",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Estimation of Calorific Value of Lignite Field in Kütahya-Gürağaç (Turkey) by means of Artificial Neural Network",
+  "title_norm": "estimation of calorific value of lignite field in kütahya gürağaç turkey by mean",
+  "abstract": "Artificial neural networks are generally information processing systems that mimic the working principles of the human brain or central nervous system. Artificial neural networks are a method that gives successful results in solving many daily life problems such as classification, modeling and prediction. Artificial neural networks accomplish this by adjusting the connection weights between neurons. It can solve prediction and classification problems with back propagation algorithm, which is widely used in artificial neural networks with multilayer perceptron. In this study, unknown calorific values were tried to be estimated by using the analysis values (depth, ash, moisture, sulfur, calorific value) of the drillings realized in the Kütahya -Gürağaç lignite field. An artificial neural network was created for this purpose. First, 8 neurons were used in the hidden layer of the network, and 10 neurons were used secondarily. In the artificial neural network, the learning function is sigma, the learning rate is 95%, and the network is trained using Levenberg-Marquardt as the training algorithm. The network with 10 neurons converged at the desired margin of error (1e-07) and was completed after 271 iterations. The relationship between actual calorie values and predicted calorie values with network training reached a high ratio of R2=0.97. After the training of the network is completed, the network is simulated for the estimation of seams with unknown caloric values. As a result, caloric values were determined with an average of 97% confidence interval for the unknown coal seams of the field.",
+  "tldr": null,
+  "year": 2022,
+  "venue": "International Journal of Economic and Environmental Geology",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Sedat Toraman",
+   "Cem Şensöğüt",
+   "Publisher International Journal of Economic and Enviromental Geology"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "6cc2a3d680e6be8a8ff9d361f59ff65d9fd62b91",
+  "paper_id": "doi:10.46660/ijeeg.v13i3.36",
+  "doi": "10.46660/ijeeg.v13i3.36",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.econ-environ-geol.org/index.php/ojs/article/download/36/22",
+  "published_iso": "2022-08-25",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Retracted: Value Exploration and Application of Digital Archive Information Resources under the Information Ecological Environment",
+  "title_norm": "retracted value exploration and application of digital archive information resou",
+  "abstract": "[This retracts the article DOI: 10.1155/2022/7135132.].",
+  "tldr": null,
+  "year": 2023,
+  "venue": "Journal of Environmental and Public Health",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Journal of Environmental and Public Health"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "fa67ee65ed41666a695ea330622f5eecc9c3a6db",
+  "paper_id": "doi:10.1155/2023/9874146",
+  "doi": "10.1155/2023/9874146",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://downloads.hindawi.com/journals/jeph/2023/9874146.pdf",
+  "published_iso": "2023-10-04",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Risk Estimation in Differential Fuzzing via Extreme Value Theory",
+  "title_norm": "risk estimation in differential fuzzing via extreme value theory",
+  "abstract": "Differential testing is a highly effective technique for automatically detecting software bugs and vulnerabilities when the specifications involve an analysis over multiple executions simultaneously. Differential fuzzing, in particular, operates as a guided randomized search, aiming to find (similar) inputs that lead to a maximum difference in software outputs or their behaviors. However, fuzzing, as a dynamic analysis, lacks any guarantees on the absence of bugs: from a differential fuzzing campaign that has observed no bugs (or a minimal difference), what is the risk of observing a bug (or a larger difference) if we run the fuzzer for one or more steps?This paper investigates the application of Extreme Value Theory (EVT) to address the risk of missing or underestimating bugs in differential fuzzing. The key observation is that differential fuzzing as a random process resembles the maximum distribution of observed differences. Hence, EVT, a branch of statistics dealing with extreme values, is an ideal framework to analyze the tail of the differential fuzzing campaign to contain the risk. We perform experiments on a set of real-world Java libraries and use differential fuzzing to find information leaks via side channels in these libraries. We first explore the feasibility of EVT for this task and the optimal hyperparameters for EVT distributions. We then compare EVT-based extrapolation against baseline statistical methods like Markov’s as well as Chebyshev’s inequalities, and the Bayes factor. EVT-based extrapolations outperform the baseline techniques in 14.3% of cases and tie with the baseline in 64.2% of cases. Finally, we evaluate the accuracy and performance gains of EVT-enabled differential fuzzing in real-world Java libraries, where we reported an average saving of tens of millions of bytecode executions by an early stop.",
+  "tldr": "This paper investigates the application of Extreme Value Theory (EVT) to address the risk of missing or underestimating bugs in differential fuzzing and investigates the feasibility of EVT for this task and the optimal hyperparameters for EVT distributions.",
+  "year": 2025,
+  "venue": "International Conference on Automated Software Engineering",
+  "publication_types": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "authors": [
+   "Rafael Báez",
+   "Alejandro Olivas",
+   "Nathan K. Diamond",
+   "M. Frias",
+   "Yannic Noller",
+   "Saeid Tizpaz-Niari University of Texas at El Paso"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "49201a7a3137ed9499044b5579d638774c13a2f9",
+  "paper_id": "dblp:journals/corr/abs-2511-02927",
+  "doi": "10.1109/ASE63991.2025.00036",
+  "arxiv_id": "2511.02927",
+  "dblp_key": "journals/corr/abs-2511-02927",
+  "paper_url": "https://www.semanticscholar.org/paper/49201a7a3137ed9499044b5579d638774c13a2f9",
+  "published_iso": "2025-11-04",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Myocardial infarction in the population of some Russian regions and its prognostic value",
+  "title_norm": "myocardial infarction in the population of some russian regions and its prognost",
+  "abstract": "Aim. To study the prevalence of myocardial infarction (MI) in the population of Russian regions and its contribution to cardiovascular events.Material and methods. The analysis material was representative samples of the population aged 35-64 years from 11 Russian regions,  examined within the multicenter study “Epidemiology of Cardiovascular Diseases and their Risk Factors in Regions  of Russian Federation”. The response rate was about 80%. The study used a community-based  systematic stratified multiply random sample. During the study, information on prior MI was obtained using a standard questionnaire. Anthropometry and measurement of blood pressure (BP) and heart rate (HR) with an automatic BP monitor were performed. Resting electrocardiography (ECG) was performed, followed by Minnesota coding. Major and minor QQS waves and STT segments were considered as ischemic  ECG abnormalities. Biochemical parameters were determined using an Arkhitect 000 Clinical Chemistry Analyzer. The median prospective  follow-up was 6,21 [5,25; 6,75] years. A composite endpoint (CE) was analyzed, including cardiovascular death and non-fatal MI. During the follow-up period, 363 all-cause deaths were detected,  of which 134 were from cardiovascular diseases, while 196 — CEs. Statistical analysis was carried out in R 3.6.1 environment.Results. The MI prevalence among the Russian population was 2,9%; 5,2% for men and 1,5% for women,  increasing  with age. Men with prior MI were  more likely to take statins and beta-blockers  than women as follows: 39,0% vs 25,6% and 29,3% vs 27,1%, respectively. MI newly diagnosed within the follow-up  period was associated with the following risk factors (RFs): smoking, increased BP, HR, triglycerides and glucose.  For individuals with prior MI, a significant relationship was found only with smoking.  Multiple comparison  of the contribution of RFs, ECG abnormalities,  and prior MI showed  that the inclusion of ischemic ECG abnormalities in the analysis significantly increases  the risk of cardiovascular events in individuals without prior MI compared with individuals without both MI and ECG changes.  A high CE risk was noted in patients with prior MI: relative risk (RR), 4,73 (2,92-7,65); the addition of ischemic ECG abnormalities increased the RR to 5,75 (3,76-8,8).Conclusion. The RR of CEs in patients  with prior MI without or with ischemic ECG changes  is 4,73 and 5,75 times higher than in patients without MI and ECG abnormalities. The risk factors  identified  in this case cannot explain such an increase  in CEs. It is obvious  that people  with prior MI need  rehabilitation. The presence of RFs in patients with newly diagnosed  MI indicates insufficient primary prevention, which suggests  that strengthening preventive measures to eliminate conventional risk factors in patients with newly diagnosed  MI will help reduce the risk of recurrent MI or cardiovascular  mortality.",
+  "tldr": "It is shown that the inclusion of ischemic ECG abnormalities in the analysis significantly increases the risk of cardiovascular events in individuals without prior MI compared with individuals without both MI and ECG changes, which suggests that people with prior MI need rehabilitation.",
+  "year": 2022,
+  "venue": "Russian Journal of Cardiology",
+  "publication_types": [],
+  "authors": [
+   "S. Shalnova",
+   "O. Drapkina",
+   "V. Kutsenko",
+   "A. Kapustina",
+   "G. Muromtseva",
+   "E. Yarovaya"
+  ],
+  "citations": 28,
+  "source": "semanticscholar",
+  "source_id": "56c9c47dcb221bf0a916ca02f0ff322905cd7b49",
+  "paper_id": "doi:10.15829/1560-4071-2022-4952",
+  "doi": "10.15829/1560-4071-2022-4952",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://russjcardiol.elpub.ru/jour/article/download/4952/3730",
+  "published_iso": "2022-06-06",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Determination of Spatial Changes in Basic Characteristics and Nutrients of Soil Using Geographic Information Systems",
+  "title_norm": "determination of spatial changes in basic characteristics and nutrients of soil ",
+  "abstract": "Soil, along with air and water, is one of life's three indispensable components and has been counted among the five basic elements since ancient times. A single physical or chemical property of soil is insufficient to determine soil quality; assessing a combination of these properties provides more reliable and comprehensive insights into soil quality characteristics. Choosing soil sampling points representative of the region's overall structure enhances the accuracy of quality assessments. This study, conducted in Yozgat province in the Central Anatolia region, aims to generate topographic and essential nutrient element maps using a Geographic Information System (GIS) technique based on analyses of soil samples collected from 30 different wild rosehip cultivation areas. Maps were created for texture, total calcium carbonate (CaCO3), pH, electrical conductivity (EC), macronutrients (N, P, K, Ca, and Mg), micronutrients (Fe, Mn, Zn, and Cu), exchangeable sodium (Na), and the Universal Soil Loss Equation's soil erosion factor (USLE-K). Initially, slope, aspect, elevation, and relief maps were generated using a digital elevation model obtained from ASTER DEM (GDEM). Results indicate that areas up to 1500 m above sea level comprise 89.32% of the province's total area. Areas with a 0-5º slope represent 50.74% of the total area. South, west, and east-facing aspects prevail in the province. The three most extensive land use/cover categories are non-irrigated arable land (35.294%), continuously irrigated land (14.212%), and agricultural areas with natural vegetation (10.458%), respectively. Areas with EC values below 750 µmhos cm-1 constitute 45.47% of the total area. Analysis revealed that 16.61% of the province is moderately calcareous, 39.47% is calcareous, and 37.05% is highly calcareous. The lowest pH value was recorded in the Aydıncık district.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "Tekirdağ Ziraat Fakültesi Dergisi",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "ÖF Karaca",
+   "T. Yakupoğlu"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "d04ccb906dad4e4c739f88469662ca45d66b75d4",
+  "paper_id": "doi:10.33462/jotaf.1661036",
+  "doi": "10.33462/jotaf.1661036",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/d04ccb906dad4e4c739f88469662ca45d66b75d4",
+  "published_iso": "2026-05-22",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Value Function Decomposition for Iterative Design of Reinforcement Learning Agents",
+  "title_norm": "value function decomposition for iterative design of reinforcement learning agen",
+  "abstract": "Designing reinforcement learning (RL) agents is typically a difficult process that requires numerous design iterations. Learning can fail for a multitude of reasons, and standard RL methods provide too few tools to provide insight into the exact cause. In this paper, we show how to integrate value decomposition into a broad class of actor-critic algorithms and use it to assist in the iterative agent-design process. Value decomposition separates a reward function into distinct components and learns value estimates for each. These value estimates provide insight into an agent's learning and decision-making process and enable new training methods to mitigate common problems. As a demonstration, we introduce SAC-D, a variant of soft actor-critic (SAC) adapted for value decomposition. SAC-D maintains similar performance to SAC, while learning a larger set of value predictions. We also introduce decomposition-based tools that exploit this information, including a new reward influence metric, which measures each reward component's effect on agent decision-making. Using these tools, we provide several demonstrations of decomposition's use in identifying and addressing problems in the design of both environments and agents. Value decomposition is broadly applicable and easy to incorporate into existing algorithms and workflows, making it a powerful tool in an RL practitioner's toolbox.",
+  "tldr": "Value decomposition is broadly applicable and easy to incorporate into existing algorithms and workflows, making it a powerful tool in an RL practitioner's toolbox and used in identifying and addressing problems in the design of both environments and agents.",
+  "year": 2022,
+  "venue": "Neural Information Processing Systems",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "J. MacGlashan",
+   "Evan Archer",
+   "A. Devlic",
+   "Takuma Seno",
+   "Craig Sherstan",
+   "Peter R. Wurman"
+  ],
+  "citations": 11,
+  "source": "semanticscholar",
+  "source_id": "03e186c5778749be06c73e102db9ea060eee976d",
+  "paper_id": "dblp:conf/nips/MacGlashanADSSW22",
+  "doi": "10.48550/arXiv.2206.13901",
+  "arxiv_id": "2206.13901",
+  "dblp_key": "conf/nips/MacGlashanADSSW22",
+  "paper_url": "http://arxiv.org/pdf/2206.13901",
+  "published_iso": "2022-06-24",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Harnessing The Potential of Open-Source Database Platform and Related Web Technologies for Managing Seed Inventory of Cereals Germplasm Collection",
+  "title_norm": "harnessing the potential of open source database platform and related web techno",
+  "abstract": "Philippine Cereals Genetic Resources Information Database (PCGRID) exemplifies that industry-class germplasm documentation and inventory system can be developed and implemented using open-source database system platforms and web technologies such as PostgreSQL and the Yii framework. These open-source resources perform well with off-the-shelf retail consumer market hardware configurations and commercial domain hosting and cloud services. The PCGRID has shown that rapid access, better-quality information, effective data filtration; improved data integrity and streamlined and integrated data management is a better forward option for seed inventory management and germplasm documentation, in general. Online implementation and administration further improve functionality and value of the system. Data can be accessed and retrieved, appended, and reviewed anytime, anywhere where internet services are available. Online administration, however, involve operational costs such as subscription to services providers or as additional server load to the institution’s in-house systems facilities or acquisition and installation of hardware systems and internet subscription. Moreover, a dedicated systems administrator is necessary for keeping the database system updated, continuing systems design and features improvement, and to rectify bugs and crashes.",
+  "tldr": "The PCGRID has shown that rapid access, better-quality information, effective data filtration; improved data integrity and streamlined and integrated data management is a better forward option for seed inventory management and germplasm documentation, in general.",
+  "year": 2025,
+  "venue": "The Philippine journal of crop science",
+  "publication_types": [
+   "JournalArticle",
+   "Review"
+  ],
+  "authors": [
+   "Philippine Journal of Crop Science",
+   "Rodolfo C. Camaclang III",
+   "Sancho G. Bon",
+   "A. Hao",
+   "John Paolo D. Banares"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "c5c83fac9d2f3a8498f34dabaa48f2b40069fa3c",
+  "paper_id": "doi:10.63568/vol49iss3pp16-24",
+  "doi": "10.63568/vol49iss3pp16-24",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/c5c83fac9d2f3a8498f34dabaa48f2b40069fa3c",
+  "published_iso": "2025-01-27",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Clinical and dosimetric dataset of time-to-event normal tissue complication probability for osteoradionecrosis",
+  "title_norm": "clinical and dosimetric dataset of time to event normal tissue complication prob",
+  "abstract": "Osteoradionecrosis of the jaw (ORNJ) is a radiation-induced late toxicity that can dramatically decrease patients' quality of life. Recent increases in survival rates of head and neck cancers associated with human papillomavirus (HPV) infection have resulted in a higher frequency of radiation-induced toxicities, particularly ORNJ. Recent work with Normal Tissue Complication Probability (NTCP) models and a Weibull Accelerated Failure Time (WAFT) model have further developed our understanding of ORNJ clinical/dosimetric risk factors and longitudinal features, respectively. In this data descriptor, 1129 head and neck cancer (HNC) patients received curative intent radiotherapy (RT) at MD Anderson Cancer Center and were follow-up with clinical and radiological assessments at 3-6, 12, 18, 24 months, and then annually following the conclusion of RT for development of ORNJ. This data, in addition to the patients' demographic, supplementary clinical, and dosimetric information was recorded in a comma-separated value file embedded within this data descriptor. This large, longitudinal dataset is a significant resource for further systematic analysis of post-RT normal tissue outcomes in HNC.",
+  "tldr": "This large, longitudinal dataset is a significant resource for further systematic analysis of post-RT normal tissue outcomes in HNC and further developed understanding of ORNJ clinical/dosimetric risk factors and longitudinal features.",
+  "year": 2025,
+  "venue": "medRxiv",
+  "publication_types": [],
+  "authors": [
+   "MD Anderson Head and Neck Cancer Symptom Working G",
+   "Spatial-Non-spatial Multi-Dimensional Analysis of ",
+   "OPC-Survivor Program",
+   "N. West",
+   "S. Kamel",
+   "A. Wentzel"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "7df6e3746b356befcac18ebc4a2db67f1274bff6",
+  "paper_id": "doi:10.1101/2025.08.12.25333524",
+  "doi": "10.1101/2025.08.12.25333524",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.medrxiv.org/content/medrxiv/early/2025/08/16/2025.08.12.25333524.full.pdf",
+  "published_iso": "2025-08-16",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Mandol: An Agglomerative Agent Memory System for Long-Term Conversations",
+  "title_norm": "mandol an agglomerative agent memory system for long term conversations",
+  "abstract": "Long-term conversational agents need to remember and query cross-session, multi-typed information with complex correlations. Existing agent memory systems rely on heterogeneous vector and graph databases, which fragment memory information and cause high cross-database I/O latency. For retrieval, common RAG-style methods tend to introduce noise, miss correlated clues, and lack token budget control, degrading LLM accuracy and efficiency. We propose Mandol, an agglomerative memory system that consolidates fragmented memory representations and storage into a unified memory-native architecture. Its core components include: (1) a hierarchical memory model that organizes memory into a basic layer representing raw memory information and a high-level abstract layer that agglomerates basic memories into traceable abstract memories, both uniformly represented as structured semantic graphs; (2) an agglomerative semantic data structure combining SemanticMap and SemanticGraph, which natively fuses key-value, vector, and graph structures and provides unified hybrid retrieval operators to eliminate cross-database I/O; and (3) a quantitative query mechanism with query-adaptive routing, quantitative denoising and conflict resolution, and token-constrained context generation, all without involving LLMs during retrieval. Experiments on two widely used long-term conversation benchmarks, LoCoMo and LongMemEval, show that Mandol achieves the best overall accuracy among representative agent memory systems. For performance comparison, Mandol also obtains a 5.4x retrieval speedup and a 4.8x insertion speedup under 10 QPS concurrent load, while still maintaining low latency on consumer-grade hardware.",
+  "tldr": "Mandol, an agglomerative memory system that consolidates fragmented memory representations and storage into a unified memory-native architecture, is proposed and Experiments on two widely used long-term conversation benchmarks show that Mandol achieves the best overall accuracy among representative agent memory systems.",
+  "year": 2026,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Yuhan Zhang",
+   "Zhiyuan Guo",
+   "Ziheng Zeng",
+   "Wei Wang",
+   "Wentao Wu",
+   "Lijie Xu Institute of Software"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "7c31c2a517bcab53fd7c6d2767c3f53356e5bdb8",
+  "paper_id": "dblp:journals/corr/abs-2606-29778",
+  "doi": "10.48550/arXiv.2606.29778",
+  "arxiv_id": "2606.29778",
+  "dblp_key": "journals/corr/abs-2606-29778",
+  "paper_url": "https://www.semanticscholar.org/paper/7c31c2a517bcab53fd7c6d2767c3f53356e5bdb8",
+  "published_iso": "2026-06-29",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "[Expert consensus on the quality control of in situ culture technique for amniotic fluid cells on slides (2025 Edition)].",
+  "title_norm": "expert consensus on the quality control of in situ culture technique for amnioti",
+  "abstract": "",
+  "tldr": "In-situ culturing technique on glass slides for amniotic fluid cells has the advantages of simple operation, direct in-situ culture and cell harvest, direct automatic scanning of the glass slides, karyotyping analysis based on clones, and shortening the reporting cycle.",
+  "year": 2025,
+  "venue": "Zhonghua yi xue yi chuan xue za zhi = Zhonghua yixue yichuanxue zazhi = Chinese journal of medical genetics",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Clinical Genetics Group Of The Medical Geneticists",
+   "Genetic Disease Control Group Of The Professional ",
+   "Xiaohua Tang",
+   "Lingqian Wu"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "85ca4b57cdbefed485eaa86ca8e2b8aeda44d20d",
+  "paper_id": "doi:10.3760/cma.j.cn511374-20250517-00302",
+  "doi": "10.3760/cma.j.cn511374-20250517-00302",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/85ca4b57cdbefed485eaa86ca8e2b8aeda44d20d",
+  "published_iso": "2025-07-10",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Environmental data provide marginal benefit for predicting climate adaptation",
+  "title_norm": "environmental data provide marginal benefit for predicting climate adaptation",
+  "abstract": "Climate change poses a major challenge for both natural and cultivated species. Genomic tools are increasingly used in both conservation and breeding to identify adaptive loci that can be used to guide management in future climates. Here, we study the utility of climate and genomic data for identifying promising alleles using common gardens of a large, geographically diverse sample of traditional maize varieties to evaluate multiple approaches. First, we used genotype data to predict environmental characteristics of germplasm collections to identify varieties that may be pre-adapted to target environments. Second, we used environmental GWAS (envGWAS) to identify loci associated with historical divergence along climatic gradients. Finally, we compared the value of environmental data and envGWAS-prioritized loci to genomic data for prioritizing traditional varieties. We find that maize yield traits are best predicted by genome-wide relatedness and population structure, and that incorporating envGWAS-identified variants or environment-of-origin data provide little additional predictive information. While our results suggest that environmental data provide limited benefit in predicting fitness-related phenotypes, environmental GWAS is nonetheless a potentially powerful approach to identify individual novel loci associated with adaptation, especially when coupled with high density genotyping.",
+  "tldr": "It is found that maize yield traits are best predicted by genome-wide relatedness and population structure, and that incorporating envGWAS-identified variants or environment-of-origin data provide little additional predictive information.",
+  "year": 2025,
+  "venue": "PLoS Genetics",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Forrest Li",
+   "Daniel J Gates",
+   "E. Buckler",
+   "M. Hufford",
+   "Garrett M. Janzen",
+   "R. Rellán-Álvarez"
+  ],
+  "citations": 11,
+  "source": "semanticscholar",
+  "source_id": "3f9b3d4b8f03a7733caba4acf1e40ae8b231a7fa",
+  "paper_id": "doi:10.1371/journal.pgen.1011714",
+  "doi": "10.1371/journal.pgen.1011714",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1011714&type=printable",
+  "published_iso": "2025-06-01",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Hilbert Boundary Value Problems for Hyper Monogenic Functions on The Hyperplane",
+  "title_norm": "hilbert boundary value problems for hyper monogenic functions on the hyperplane",
+  "abstract": ". This paper systematically studies Hilbert boundary value problems for hyper monogenic functions on the hyperplane for the solutions being of any integer orders at the inﬁnity, where the negative order cases are new even when restricted to the complex plane context. The explicit solution formulas are given and the solvability conditions are speciﬁed. The results are proved through using the Cliﬀord symmetric extension method to reduce Hilbert boundary value problems to Riemann boundary value problems.",
+  "tldr": "",
+  "year": 2022,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "P. Dang",
+   "Jinyuan Du",
+   "Tao Qian Faculty of Information Technology",
+   "Macau University of Science",
+   "Technology",
+   "Macao"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "0f447ce46bd5c96f3cf85bf82b58a6f8bbd9ecbb",
+  "paper_id": "arxiv:2202.13586",
+  "doi": "",
+  "arxiv_id": "2202.13586",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/0f447ce46bd5c96f3cf85bf82b58a6f8bbd9ecbb",
+  "published_iso": "2022-02-28",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Retracted: TOPSIS Method for Teaching Effect Evaluation of College English with Interval-Valued Intuitionistic Fuzzy Information",
+  "title_norm": "retracted topsis method for teaching effect evaluation of college english with i",
+  "abstract": "<jats:p />",
+  "tldr": null,
+  "year": 2023,
+  "venue": "Journal of mathematics",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Journal of Mathematics"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "9792478b5f10bbb23cc847f666b5505c51ddaa42",
+  "paper_id": "doi:10.1155/2023/9813989",
+  "doi": "10.1155/2023/9813989",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://downloads.hindawi.com/journals/jmath/2023/9813989.pdf",
+  "published_iso": "2023-10-11",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Retracted: Assessment of the Business Proposals Using Frank Aggregation Operators Based on Interval-Valued T-Spherical Fuzzy Information",
+  "title_norm": "retracted assessment of the business proposals using frank aggregation operators",
+  "abstract": "<jats:p />",
+  "tldr": null,
+  "year": 2023,
+  "venue": "Journal of Function Spaces",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Journal of Function Spaces"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "c4b4abd865a782079947947ff5a6d154947321ce",
+  "paper_id": "doi:10.1155/2023/9846917",
+  "doi": "10.1155/2023/9846917",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://downloads.hindawi.com/journals/jfs/2023/9846917.pdf",
+  "published_iso": "2023-10-11",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Secondary Prevention of AFAIS: Deploying Traditional Regression, Machine Learning, and Deep Learning Models to Validate and Update CHA2DS2-VASc for 90-Day Recurrence",
+  "title_norm": "secondary prevention of afais deploying traditional regression machine learning ",
+  "abstract": "Backgrounds/Objectives: Atrial fibrillation (AF) confers a fivefold greater risk of acute ischaemic stroke (AIS) relative to normal sinus rhythm. Among patients with AF-related AIS (AFAIS), recurrence is common: AFAIS rate is sixfold higher in secondary versus primary prevention patients. Guidelines recommend oral anticoagulation for primary and secondary prevention on the basis of CHA2DS2-VASc. However, guideline adherence is poor for secondary prevention. This is, in part, because the predictive value of CHA2DS2-VASc has not been ascertained with respect to recurrence: patients with and without previous stroke were not routinely differentiated in validation studies. We put forth a protocol to (1) validate, and (2) update CHA2DS2-VASc for secondary prevention, aiming to deliver a CPR that better captures 90-day recurrence risk for a given AFAIS patient. Overwhelmingly poor quality of reporting has been deplored among published clinical prediction rules (CPRs). Combined with the fact that machine learning (ML) and deep learning (DL) methods are rife with challenges, registered protocols are needed to make the CPR literature more validation-oriented, transparent, and systematic. This protocol aims to lead by example for prior planning of primary and secondary analyses to obtain incremental predictive value for existing CPRs. Methods: The Virtual International Stroke Trials Archive (VISTA), which has compiled data from 38 randomised controlled trials (RCTs) in AIS, was screened for patients that (1) had an AF diagnosis, and (2) were treated with vitamin K antagonists (VKAs) or without any antithrombotic medication. This yielded 2763 AFAIS patients. Patients without an AF diagnosis were also retained under the condition that they were treated with VKAs or without any antithrombotic medication, which yielded 7809 non-AF AIS patients. We will validate CHA2DS2-VASc for 90-day recurrence and secondary outcomes (7-day recurrence, 7- and 90-day haemorrhagic transformation, 90-day decline in functional status, and 90-day all-cause mortality) by examining discrimination, calibration, and clinical utility. To update CHA2DS2-VASc, logistic regression (LR), extreme gradient boosting (XGBoost), and multilayer perceptron (MLP) models will be trained using nested cross-validation. The MLP model will employ transfer learning to leverage information from the non-AF AIS patient cohort. Results: Models will be assessed on a hold-out test set (25%) using area under the receiver operating characteristic curve (AUC), calibration curves, and F1 score. Shapley additive explanations (SHAP) will be used to interpret the models and construct the updated CPRs. Conclusions: The CPRs will be compared by means of discrimination, calibration, and clinical utility. In so doing, the CPRs will be evaluated against each other, CHA2DS2-VASc, and default strategies, with test tradeoff analysis performed to balance ease-of-use with clinical utility.",
+  "tldr": "A protocol to validate and update CHA2DS2-VASc for secondary prevention, aiming to deliver a CPR that better captures 90-day recurrence risk for a given AFAIS patient and to lead by example for prior planning of primary and secondary analyses to obtain incremental predictive value for existing CPRs.",
+  "year": 2025,
+  "venue": "Journal of Clinical Medicine",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Jenny Simon",
+   "Łukasz Kraiński",
+   "M. Karliński",
+   "Maciej Niewada",
+   "On Behalf Of The Vista-Acute Collaboration"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "a13605f6903597dac382c0083740dc8c55b32919",
+  "paper_id": "doi:10.3390/jcm14207327",
+  "doi": "10.3390/jcm14207327",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/a13605f6903597dac382c0083740dc8c55b32919",
+  "published_iso": "2025-10-01",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Revisiting Shape and Texture Reliance with Category-Separability-Calibrated Suppression",
+  "title_norm": "revisiting shape and texture reliance with category separability calibrated supp",
+  "abstract": "Feature-suppression evaluations infer model reliance on shape or texture from the accuracy loss caused by attenuating each type of information. Such losses, however, conflate feature reliance with the amount of category-relevant information removed by the corresponding transformation. Because shape and texture are suppressed using different operators, their effects are not directly comparable. We introduce the Semantic Degradation Index (SDI), which quantifies the suppression-induced reduction in category separability relative to clean images in a fixed clean-reference discriminative space constructed from handcrafted features. On an ImageNet16-like benchmark, we use SDI to compare Gaussian blur for texture suppression with grid distortion for shape suppression over their overlapping degradation range. At comparable SDI values, all five evaluated ImageNet-trained convolutional neural networks (CNNs) retain less accuracy under Gaussian blur than under grid distortion. This results supports stronger texture than shape reliance under the evaluated operators, contrasting with the shape-dominant conclusion obtained from unmatched suppression conditions. The evaluated Vision Transformers (ViTs) also generally retain more accuracy than CNNs under both operators. To determine whether this advantage extends beyond classification, We evaluate fixed brain-encoding models using clean and suppressed images from the Natural Scenes Dataset. Under both operators, ViT features show smaller suppression-induced decreases in noise-ceiling-normalized explained variance than CNN features. These findings establish category separability as an important reference for interpreting suppression-based feature reliance and show that the CNN-ViT robustness difference extends to model representations predictive of human visual cortical responses.",
+  "tldr": "These findings establish category separability as an important reference for interpreting suppression-based feature reliance and show that the CNN-ViT robustness difference extends to model representations predictive of human visual cortical responses.",
+  "year": 2026,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "Ning Jiang",
+   "Tianyi Luo",
+   "Zhengyong Huang",
+   "Yao Sui Institute of Medical Technology",
+   "Peking University Health Science Center",
+   "Beijing"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "0866bfbf7a5a885979782b322a4b9f8fec5b39d1",
+  "paper_id": "arxiv:2607.16298",
+  "doi": "",
+  "arxiv_id": "2607.16298",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/0866bfbf7a5a885979782b322a4b9f8fec5b39d1",
+  "published_iso": "2026-07-13",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Data quality and auditing within the Netherlands Heart Registration: using the PCI registry as an example",
+  "title_norm": "data quality and auditing within the netherlands heart registration using the pc",
+  "abstract": "Aim The aim of this article is to present the method and results of the data quality control system and au﻿dit within the Netherlands Heart Registration (NHR) using data of patients treated with percutaneous coronary intervention (PCI) in the Netherlands as an example. Methods The NHR is a Dutch nationwide registry of all cardiac interventions, comprising data from all 71 hospitals, of which 30 are cardiac intervention or heart centres. Each year, within the NHR, data validation and verification is performed by standard quality controls and monitoring visits (audits). For the audit in 2019, a sample of 50–100 medical records of patients treated with PCI in 2016 and 2017 were reviewed in each hospital by an independent audi﻿tor. The data received by the NHR were compared with the information in the hospitals’ medical records. In to﻿tal 12 patient characteristics, 5 intervention variables and 3 outcome variables were screened. The value of a variable was considered discrepant if more than 10% of the medical records reviewed regarding this variable were not consistent with the reported data received by the NHR. Results For all variables together, the consistency was high, 97.6%. All variables, except multivessel disease (9.3% discrepancy in the 2622 medical records reviewed), had an accuracy above 95%. Conclusion The results of the audit of the PCI medical records show that the overall quality of the data is high. For variables such as multivessel disease it is important to improve knowledge of the definitions and to train all those involved in the registration process.",
+  "tldr": "The results of the audit of the PCI medical records show that the overall quality of the data is high, and for variables such as multivessel disease it is important to improve knowledge of the definitions and to train all those involved in the registration process.",
+  "year": 2023,
+  "venue": "Netherlands Heart Journal",
+  "publication_types": [
+   "JournalArticle",
+   "Review"
+  ],
+  "authors": [
+   "S. Houterman",
+   "A. Dullemen",
+   "M. Versteegh",
+   "W. Aengevaeren",
+   "P. Danse",
+   "E. Brinkman"
+  ],
+  "citations": 34,
+  "source": "semanticscholar",
+  "source_id": "fce33018b198c811d2b359ed6c95d6313dd6b8a0",
+  "paper_id": "doi:10.1007/s12471-022-01752-1",
+  "doi": "10.1007/s12471-022-01752-1",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://link.springer.com/content/pdf/10.1007/s12471-022-01752-1.pdf",
+  "published_iso": "2023-01-16",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Pharmacometabolomics Enables Real-World Drug Metabolism Sciences",
+  "title_norm": "pharmacometabolomics enables real world drug metabolism sciences",
+  "abstract": "Background/Objectives: Pharmacogenomics (PGx) has revolutionized personalized medicine, notably by predicting drug responses through the study of the metabolic genotype of drug-metabolizing enzymes. However, these genotypes rely heavily on the availability and completeness of drug metabolism information and do not account for (all) “phenoconversion” factors, like drug–drug interactions and comorbidities. To address these limitations, a more phenotypic approach would be desirable, for which pharmacometabolomics (PMx) could be useful by studying and elucidating drug metabolism in patient samples, such as blood and urine. Methods: This study explored the potential of PMx to analyze real-world drug metabolite profiles of the extensively studied drug cyclosporine (CsA) using 24-h urine samples from 732 kidney and 350 liver transplant recipients included in the TransplantLines Biobank and Cohort Study (NCT identifier NCT03272841). Detected metabolites were matched with existing information on CsA metabolism gathered through a comprehensive literature review, aiming to confirm previously reported metabolites and identify potentially unreported ones. Results: Our analyses confirmed the urinary presence of CsA and six known metabolites. Additionally, we detected three known metabolites not previously reported in urine and identified one unreported metabolite, potentially suggesting the involvement of glutathione conjugation. Lastly, the observed metabolic patterns showed no notable differences between kidney and liver transplant recipients. Conclusions: Our findings demonstrate the potential of PMx to enhance the understanding of drug metabolism, even for well-studied compounds such as CsA. Moreover, this study highlights the value of PMx in real-world drug metabolism research and its potential to complement PGx in advancing personalized medicine.",
+  "tldr": "The findings demonstrate the potential of PMx to enhance the understanding of drug metabolism, even for well-studied compounds such as CsA.",
+  "year": 2025,
+  "venue": "Metabolites",
+  "publication_types": [
+   "JournalArticle",
+   "Review"
+  ],
+  "authors": [
+   "Fleur B Nijdam",
+   "Marieke A. J. Hof",
+   "H. Blokzijl",
+   "S. J. Bakker",
+   "E. Hak",
+   "G. Hopfgartner"
+  ],
+  "citations": 5,
+  "source": "semanticscholar",
+  "source_id": "8cda24bd3f45f0eeb6f73c2e832dc891a54855c0",
+  "paper_id": "doi:10.3390/metabo15010039",
+  "doi": "10.3390/metabo15010039",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://doi.org/10.3390/metabo15010039",
+  "published_iso": "2025-01-01",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "A spatial-temporal short-term traffic flow prediction model based on dynamical-learning graph convolution mechanism",
+  "title_norm": "a spatial temporal short term traffic flow prediction model based on dynamical l",
+  "abstract": "Short-term traﬃc ﬂow prediction is a vital branch of the Intelligent Traﬃc System (ITS) and plays an important role in traﬃc management. Graph convolution network (GCN) is widely used in traﬃc prediction models to better deal with the graphical structure data of road networks. However, the inﬂuence weights among diﬀerent road sections are usually distinct in real life, and hard to be manually analyzed. Traditional GCN mechanism, relying on manually-set adjacency matrix, is unable to dynamically learn such spatial pattern during the training. To deal with this drawback, this paper proposes a novel location graph convolutional network (Location-GCN). Location-GCN solves this problem by adding a new learnable matrix into the GCN mechanism, using the absolute value of this matrix to represent the distinct inﬂuence levels among diﬀerent nodes. Then, long short-term memory (LSTM) is employed in the proposed traﬃc prediction model. Moreover, Trigonometric function encoding is used in this study to enable the short-term input sequence to convey the long-term periodical information. Ultimately, the proposed model is compared with the baseline models and evaluated on two real word traﬃc ﬂow datasets. The results show our model is more accurate and robust on both datasets than other representative traﬃc prediction models.",
+  "tldr": "A novel location graph convolutional network (Location-GCN), adding a new learnable matrix into the GCN mechanism, using the absolute value of this matrix to represent the distinct inﬂuence levels among diﬀerent nodes, and is compared with the baseline models and evaluated on two real word traﬃc datasets.",
+  "year": 2022,
+  "venue": "Information Sciences",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Zhijun Chen",
+   "Zheng Lu",
+   "Qiushi Chen",
+   "Hongliang Zhong",
+   "Yishi Zhang",
+   "Jie Xue"
+  ],
+  "citations": 87,
+  "source": "semanticscholar",
+  "source_id": "d500bb8ecc7a9b8e8be233994cdde2d8c0adc7c3",
+  "paper_id": "dblp:journals/isci/ChenLCZZXW22",
+  "doi": "10.48550/arXiv.2205.04762",
+  "arxiv_id": "2205.04762",
+  "dblp_key": "journals/isci/ChenLCZZXW22",
+  "paper_url": "http://arxiv.org/pdf/2205.04762",
+  "published_iso": "2022-05-10",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "High Accuracy Pulmonary Vessel Segmentation for Contrast and Non-contrast CT Images and Clinical Evaluation",
+  "title_norm": "high accuracy pulmonary vessel segmentation for contrast and non contrast ct ima",
+  "abstract": "Accurate segmentation of pulmonary vessels plays a very critical role in diagnosing and assessing various lung diseases. Currently, many automated algorithms are primarily targeted at CTPA (Computed Tomography Pulmonary Angiography) types of data. However, the segmentation precision of these methods is insufficient, and support for NCCT (Non-Contrast Computed Tomography) types of data is also a requirement in some clinical scenarios. In this study, we propose a 3D image segmentation algorithm for automated pulmonary vessel segmentation from both contrast-enhanced and non-contrast CT images. In the network, we designed a Vessel Lumen Structure Optimization Module (VLSOM), which extracts the centerline (Cl) of vessels and adjusts the weights based on the positional information and adds a Cl-Dice Loss to supervise the stability of the vessels structure. We used 427 sets of high-precision annotated CT data from multiple vendors and countries to train the model and achieved Cl-DICE, Cl-Recall, and Recall values of 0.892, 0.861, 0.924 for CTPA data and 0.925, 0.903, 0.949 for NCCT data. This shows that our model has achieved good performance in both accuracy and completeness of pulmonary vessel segmentation. We finally conducted a clinical visual assessment on an independent external test dataset. The average score for accuracy and robustness, branch abundance, assistance for diagnosis and vascular continuity are 4.26, 4.17, 4.33, 3.83 respectively while the full score is 5. These results highlight the great potential of this method in clinical application.",
+  "tldr": "A 3D image segmentation algorithm for automated pulmonary vessel segmentation from both contrast-enhanced and non-contrast CT images is proposed and a clinical visual assessment shows that the model has achieved good performance in both accuracy and completeness of pulmonary vessel segmentation.",
+  "year": 2025,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "Ying Ming",
+   "S. Luo",
+   "Longfei Zhao",
+   "Ruijie Zhao",
+   "Bing Li",
+   "Qiqi Xu"
+  ],
+  "citations": 3,
+  "source": "semanticscholar",
+  "source_id": "3739517dbc0d8841978d42612b6d2d691d0960e7",
+  "paper_id": "arxiv:2503.16988",
+  "doi": "",
+  "arxiv_id": "2503.16988",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/3739517dbc0d8841978d42612b6d2d691d0960e7",
+  "published_iso": "2025-03-21",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "AI-Based Predictive Modelling of Digitalization Effects on Investment Decisions of Gen Z Investors",
+  "title_norm": "ai based predictive modelling of digitalization effects on investment decisions ",
+  "abstract": "The rapid expansion of digital technologies has fundamentally reshaped financial markets and transformed how investors access information, evaluate risk, and make investment decisions. Among different investor groups, Generation $Z$ (Gen $Z)$ represents a distinct cohort characterized by high digital literacy, frequent use of mobile platforms, and strong engagement with data-driven and social-media-influenced financial content. This study examines how digitalization influences the investment decision-making behaviour of Gen $\\mathbf{Z}$ investors using an AI-based predictive modelling approach. The research integrates behavioural finance concepts with machine learning techniques to analyse patterns in digital platform usage, information sources, risk perception, and investment preferences. By applying predictive models to survey and behavioural data, the study identifies key digital factors such as fintech applications, algorithmic recommendations, real-time market access, and online financial communities that significantly shape Gen $\\mathbf{Z}$ investment decisions. The findings suggest that digitalization enhances investment participation and speed of decisionmaking, while simultaneously increasing exposure to information overload, herding behaviour, and speculative risk. The AI-based framework improves predictive accuracy by capturing non-linear relationships and interaction effects that traditional analytical methods often overlook. This study contributes to the emerging literature on digital finance and investor behavior by demonstrating the value of AI-driven analysis in understanding generational investment patterns. Practical implications highlight the need for investor education, ethical AI design in fintech platforms, and regulatory awareness to support informed and sustainable investment behavior among Gen $\\mathbf{Z}$ investors.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "2026 5th International Conference on Innovative Practices in Technology and Management (ICIPTM)",
+  "publication_types": [
+   "Conference",
+   "Review"
+  ],
+  "authors": [
+   "Vandana M.M. Institute of Management",
+   "Maharishi Markandeshwar",
+   "M. M. I. O. Management",
+   "Sultan Singh"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "b62651a44ebcd80c21bdcf3bf597d17014a555be",
+  "paper_id": "doi:10.1109/ICIPTM69057.2026.11466023",
+  "doi": "10.1109/ICIPTM69057.2026.11466023",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/b62651a44ebcd80c21bdcf3bf597d17014a555be",
+  "published_iso": "2026-02-19",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Edge Computing for Agricultural Monitoring: A Bandwidth-Efficient IoT Approach for Real-Time Sensor Data Analysis",
+  "title_norm": "edge computing for agricultural monitoring a bandwidth efficient iot approach fo",
+  "abstract": "This paper presents an edge computing architecture for agricultural monitoring systems that addresses bandwidth constraints while maintaining real-time alerting capabilities. Traditional cloud-centric approaches to agricultural IoT often struggle with network limitations, particularly in rural environments with unreliable connectivity. Our implementation leverages Node-RED as an edge processing platform to filter, aggregate, and selectively transmit sensor data from temperature, soil moisture, and humidity sensors. Through a 24-hour simulation of typical agricultural conditions, we demonstrate a 77% reduction in data transmission requirements compared to traditional cloud-based approaches, transmitting only 1,984 of 8,641 total data points while preserving all critical information. The system maintains responsive alert detection for potentially harmful conditions including excessive temperatures and inadequate soil moisture levels. Rolling averages implemented at the edge effectively reduce noise while maintaining trend visibility and enabling meaningful pattern analysis. The architecture balances local processing with selective cloud transmission, creating a highly efficient monitoring system suitable for bandwidth-constrained agricultural environments. This approach demonstrates the practical value of edge computing for making smart farming technologies more accessible and cost-effective, particularly in regions with limited connectivity options.",
+  "tldr": "",
+  "year": 2025,
+  "venue": "International Conference Computing Methodologies and Communication",
+  "publication_types": [
+   "Conference"
+  ],
+  "authors": [
+   "Vaitla Sreedevi",
+   "V. D. O. Ece",
+   "Vibha Kulkarni",
+   "S.Kanakaprabha",
+   "Dhruva R.Rinku",
+   "D. Ece"
+  ],
+  "citations": 2,
+  "source": "semanticscholar",
+  "source_id": "7ff4d264702501cd594837c9c7733718402a9686",
+  "paper_id": "doi:10.1109/ICCMC65190.2025.11140594",
+  "doi": "10.1109/ICCMC65190.2025.11140594",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/7ff4d264702501cd594837c9c7733718402a9686",
+  "published_iso": "2025-07-23",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Open database for GPD analyses",
+  "title_norm": "open database for gpd analyses",
+  "abstract": "This article summarizes the main ideas behind creating an open database proposed for use in the exploration of generalized parton distributions (GPDs). This lightweight database is well suited for GPD phenomenology and is designed to store both experimental and lattice-QCD data. It can also aid in benchmarking GPD-related developments, such as GPD models. The database utilizes a new data format based on the YAML serialization language, enabling the storage of essential information for modern analyses, such as replica values. It includes interfaces for both Python and C++, allowing straightforward integration with analysis codes.",
+  "tldr": "An open database proposed for use in the exploration of generalized parton distributions (GPDs) and utilizes a new data format based on the YAML serialization language, enabling the storage of essential information for modern analyses, such as replica values.",
+  "year": 2025,
+  "venue": "The European Physical Journal C",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "V. Burkert",
+   "A. Camsonne",
+   "P. Chatagnon",
+   "K. Cichy",
+   "M. Constantinou",
+   "H. Dutrieux"
+  ],
+  "citations": 2,
+  "source": "semanticscholar",
+  "source_id": "271502ad178e6bd375f6a1e6d959ee697f8368a3",
+  "paper_id": "arxiv:2503.18152",
+  "doi": "10.1140/epjc/s10052-025-14512-3",
+  "arxiv_id": "2503.18152",
+  "dblp_key": "",
+  "paper_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-025-14512-3.pdf",
+  "published_iso": "2025-03-23",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Webpage Views as a Proxy for Angler Pressure and Effort: Insights from Bayesian Networks",
+  "title_norm": "webpage views as a proxy for angler pressure and effort insights from bayesian n",
+  "abstract": "Reliable angler activity data inform fisheries management. Traditionally, such data are gathered through surveys, but an innovative cost-effective approach involves utilizing online platforms and smartphone applications. These citizen-sourced data were reported to correlate with conventional survey information. However, the nature of this correlation--whether direct or mediated by intermediate variables--remains unclear. We applied BNs to data from conventional surveys, the Angler's Atlas website, the MyCatch smartphone application, and environmental data across Alberta and Ontario, Canada, to detect probabilistic dependencies. Using Bayesian model averaging, we quantified the strength of connections between variables. Waterbody webpage views were directly related to daily and weekly-aggregated boat counts in Ontario (51\\% and 100\\% probability) and to weekly-aggregated creel survey-reported fishing duration in Alberta (100\\%). This highlights the value of citizen-sourced data in providing unique insights beyond meteorological factors, with online interest serving as a potentially reliable proxy for angler pressure and effort.",
+  "tldr": "",
+  "year": 2024,
+  "venue": "",
+  "publication_types": [
+   "Review"
+  ],
+  "authors": [
+   "A. T. Tayebi",
+   "Julia S. Schmid",
+   "Sean Simmons",
+   "M. Poesch",
+   "Mark A. Lewis",
+   "P. R. D. O. Mathematics"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "ca11b76be90bf36ceb050b7c4c8fee866e0386f0",
+  "paper_id": "arxiv:2402.07964",
+  "doi": "",
+  "arxiv_id": "2402.07964",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/ca11b76be90bf36ceb050b7c4c8fee866e0386f0",
+  "published_iso": "2024-02-12",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Supervised low-rank approximation of high-dimensional multivariate functional data via tensor decomposition",
+  "title_norm": "supervised low rank approximation of high dimensional multivariate functional da",
+  "abstract": "Motivated by the challenges of analyzing high-dimensional ($p \\gg n$) sequencing data from longitudinal microbiome studies, where samples are collected at multiple time points from each subject, we propose supervised functional tensor singular value decomposition (SupFTSVD), a novel dimensionality reduction method that leverages auxiliary information in the dimensionality reduction of high-dimensional functional tensors. Although multivariate functional principal component analysis is a natural choice for dimensionality reduction of multivariate functional data, it becomes computationally burdensome in high-dimensional settings. Low-rank tensor decomposition is a feasible alternative and has gained popularity in recent literature, but existing methods in this realm are often incapable of simultaneously utilizing the temporal structure of the data and subject-level auxiliary information. SupFTSVD overcomes these limitations by generating low-rank representations of high-dimensional functional tensors while incorporating subject-level auxiliary information and accounting for the functional nature of the data. Moreover, SupFTSVD produces low-dimensional representations of subjects, features, and time, as well as subject-specific trajectories, providing valuable insights into the biological significance of variations within the data. In simulation studies, we demonstrate that our method achieves notable improvement in tensor approximation accuracy and loading estimation by utilizing auxiliary information. Finally, we applied SupFTSVD to two longitudinal microbiome studies where biologically meaningful patterns in the data were revealed.",
+  "tldr": "SupFTSVD is proposed, a novel dimensionality reduction method that leverages auxiliary information in the dimensionality reduction of high-dimensional functional tensors while incorporating subject-level auxiliary information and accounting for the functional nature of the data.",
+  "year": 2024,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "Mohammad Samsul Alam",
+   "A. Staicu",
+   "Pixu Shi Department of BiostatisticsBioinformatics",
+   "D. University",
+   "Department of Statistics",
+   "North Carolina State University"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "35b04ef0f25a21f9c03daac26088f42c190f1635",
+  "paper_id": "arxiv:2409.13819",
+  "doi": "",
+  "arxiv_id": "2409.13819",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/35b04ef0f25a21f9c03daac26088f42c190f1635",
+  "published_iso": "2024-09-20",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Including an infrequently measured time-varying error-prone covariate in survival analyses: a simulation-based comparison of methods.",
+  "title_norm": "including an infrequently measured time varying error prone covariate in surviva",
+  "abstract": "Epidemiologic studies often evaluate the association between an exposure and an event risk. When time-varying, exposure updates usually occur at discrete visits although changes are in continuous time and survival models require values to be constantly known. Moreover, exposures are likely measured with error, and their observation truncated at the event time. We aimed to quantify in a Cox regression the bias in the association resulting from intermittent measurements of an error-prone exposure. Using simulations under various scenarios, we compared five methods: last observation carried-forward (LOCF), classical two-stage regression-calibration using measurements up to the event (RC) or also after (PE-RC), multiple imputation (MI) and joint modeling of the exposure and the event (JM). The LOCF, and to a lesser extent the classical RC, showed substantial bias in almost all 45 scenarios. The RC bias was avoided when considering post-event information. The MI performed relatively well, as did the JM. Illustrations exploring the association of Body Mass Index and Executive Functioning with dementia risk showed consistent conclusions. Accounting for measurement error and discrete updates is critical when studying time-varying exposures. MI and JM techniques may be applied in this context, while classical RC should be avoided due to the informative truncation.",
+  "tldr": "Five methods were compared: last observation carried-forward (LOCF), classical two-stage regression-calibration using measurements up to the event (RC), multiple imputation (MI) and joint modeling of the exposure and the event (JM), which showed substantial bias and the RC bias was avoided when considering post-event information.",
+  "year": 2026,
+  "venue": "American Journal of Epidemiology",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "V. Philipps",
+   "Laurence S. Freedman",
+   "V. Deffner",
+   "Catherine Helmer",
+   "Hélène Jacqmin-Gadda",
+   "H. Boshuizen"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "497a64bbfbd6fa283e3a0f93adf0539e8490fa64",
+  "paper_id": "doi:10.1093/aje/kwag059",
+  "doi": "10.1093/aje/kwag059",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/497a64bbfbd6fa283e3a0f93adf0539e8490fa64",
+  "published_iso": "2026-03-13",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Testing the limits of past-adapted explanations by post-endpoint randomisation: anticipatory EEG as a worked case",
+  "title_norm": "testing the limits of past adapted explanations by post endpoint randomisation a",
+  "abstract": "A predictive model can fit its data even when its information set is insufficient; fit alone cannot establish sufficiency. This Perspective introduces Level II-A, a new design-based inference framework to test this distinction, illustrated in anticipatory EEG using contingent negative variation. A pre-event endpoint is committed before the delay to the imperative event is randomised. That later-assigned delay thereby becomes a negative-control probe of whether past-adapted information was sufficient for an already committed result. Under the past-adapted factorisation, accounts using only pre-commitment information cannot systematically order the endpoint by that delay. Leakage-safe preprocessing, a frozen label-blind comparator and retained-sample qualifications carry the exclusion to the confirmatory residual. A qualified material negative ordering supports conditional insufficiency without identifying a mechanism; an adequately sensitive null supports a bounded affirmative conclusion calibrated by the pipeline's false-adequacy rate. A non-compensatory rule separates these from diagnostic failure, selection-limited, opposite-direction and inconclusive outcomes. No human EEG data are analysed. In the synthetic benchmark, grid-based false-adequacy boundaries are $15\\,\\mu\\mathrm{V\\,s^{-1}}$ for assignment isolation and $30\\,\\mu\\mathrm{V\\,s^{-1}}$ for the sequential e-value route, in both directions. The design transfers wherever endpoint commitment precedes an exogenous label, probing sufficiency only where a declared alternative predicts ordering by it. It turns\"the past explains it\"from a working explanatory assumption into a magnitude-qualified, testable claim.",
+  "tldr": "",
+  "year": 2026,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "George Sopasakis",
+   "Alexandros Sopasakis Research",
+   "D. Department",
+   "AB Ximantis",
+   "Onsala",
+   "Sweden."
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "740c508250be5d7ca1167505609da82d80b8c99f",
+  "paper_id": "arxiv:2608.12072",
+  "doi": "",
+  "arxiv_id": "2608.12072",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/740c508250be5d7ca1167505609da82d80b8c99f",
+  "published_iso": "2026-08-12",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Reproducing LightMem: Naive RAG Is Just as Good for Memory Management",
+  "title_norm": "reproducing lightmem naive rag is just as good for memory management",
+  "abstract": "Long-term conversational agents require access to information from earlier interactions, such as a user's preferences, past requests, or previously mentioned facts. Repeatedly providing the full dialogue history can be expensive as conversations grow, so many memory approaches instead transform past interactions into compact entries that can be retrieved when needed. LightMem is a recent lightweight memory-management approach that reports strong effectiveness while maintaining relatively low construction cost. However, it still relies on a separate constructed memory representation and is evaluated with only one retriever, leaving unclear how sensitive its results are to retriever choice and whether memory construction discards answer-relevant information. In this study, we reproduce LightMem and compare it with Naive RAG, which retrieves directly from raw user turns. We recover LightMem's main configuration trend, but find that retriever choice is a major source of performance variation: changing only the retriever over a fixed LightMem store shifts answer accuracy from 58.1% to 75.5%. Constructed memories also do not consistently outperform raw-turn retrieval. Naive RAG generally performs better at matched retrieval depths, whereas LightMem performs better mainly under tight answering-token budgets. Oracle evaluation further shows that memory construction removes some answer-relevant information. Overall, LightMem offers a context-efficiency trade-off rather than a general advantage over Naive RAG. Its value depends on the retriever and available token budget, motivating future work on retrieval, reranking, query formulation, and their interaction with raw and constructed memory representations.",
+  "tldr": "Overall, LightMem offers a context-efficiency trade-off rather than a general advantage over Naive RAG, whose value depends on the retriever and available token budget, motivating future work on retrieval, reranking, query formulation, and their interaction with raw and constructed memory representations.",
+  "year": 2026,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "Yong Zhou",
+   "Shuai Wang",
+   "B. Koopman",
+   "Guido Zuccon The University of Queensland",
+   "Csiro",
+   "Google"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "0f643d1dcabde669bf8c9e33367acdd126debba1",
+  "paper_id": "arxiv:2607.29104",
+  "doi": "",
+  "arxiv_id": "2607.29104",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/0f643d1dcabde669bf8c9e33367acdd126debba1",
+  "published_iso": "2026-07-31",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Assessing Self-Absorbed Molecular Lines as Tracers of Gravitational Collapse",
+  "title_norm": "assessing self absorbed molecular lines as tracers of gravitational collapse",
+  "abstract": "Redshifted self-absorption features in molecular lines are commonly interpreted as signatures of gravitational collapse in pre- and protostellar cores. The shape of the line profile then encodes information on the dynamics of the collapse. There exist well-established observational techniques to estimate infall velocities from these profiles, but these have historically been calibrated on constant-velocity slab models, whereas more realistic simulations of gravitational collapse produce highly non-uniform radial velocity profiles. We produce synthetic line observations of a simulated collapsing prestellar core, including a treatment of the time-dependent chemical evolution. Applying observational techniques to the synthetic line profiles, we find that the estimated infall velocities are significantly and systematically lower than the mass-weighted infall velocities from the simulation. This is primarily because the self-absorption features tend to originate from the outer regions of the core, well beyond the location of the peak infall velocity. Velocities and mass accretion rates measured via these techniques are likely to underestimate the true values.",
+  "tldr": "",
+  "year": 2025,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "Lillian Y. Cai",
+   "F. Priestley",
+   "Sarah E. Ragan School of Physics",
+   "Astronomy",
+   "C. University",
+   "D. Sciences"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "e68bf1cc8499da3994dbf51e6cf1391735bba544",
+  "paper_id": "arxiv:2509.25399",
+  "doi": "",
+  "arxiv_id": "2509.25399",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/e68bf1cc8499da3994dbf51e6cf1391735bba544",
+  "published_iso": "2025-09-29",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Correlation studies of the $^{7}$He excited states",
+  "title_norm": "correlation studies of the 7 he excited states",
+  "abstract": "The unbound nucleus $^{7}$He was recently studied in the $^2$H($^{6}$He,$^1$H)$^{7}$He reaction at 29 $A\\,$MeV beam energy in Ref.[M.S. Golovkov et al., Phys. Rev. C 109, L061602 (2024)]. The excitation spectrum of $^{7}$He was measured up to $E_T=8$ MeV ($E_T$ is energy above the $^{6}$He-$n$ threshold). Angular distribution for the $^{6}$He-$n$ decay of the $^{7}$He $3/2^-$ ground state can be explained by a strong spin alignment induced by a reaction mechanism. The correlation information for the higher-lying $^{7}$He excitations is available as backward-forward asymmetry for the $^{6}$He-$n$ decay in the $^{7}$He frame. The asymmetry function has an expressed energy profile which may be explained by using quite restrictive assumptions about structure of $^{7}$He excitations or/and peculiarities of the reaction mechanism. In the analysis of [M.S. Golovkov et al., Phys. Rev. C 109, L061602 (2024)] the observation the $s_{1/2}$ state in $^{7}$He is declared with $E_r \\approx 2.0$ MeV. Our work is based on the same $^{7}$He data. However, the data analysis was improved and also the data interpretation is substantiated with the detailed PWBA reaction studies and coupled-channel calculations of the $^{7}$He continuous spectrum. The idea of the $s_{1/2}$ resonant state with $E_r \\approx 2.0$ is rejected. In addition, the position of the $1/2^-$ state in $^{7}$He is confined to the interval $E_r=2.2-3.0$ MeV, with ``preferred'' value 2.6 MeV. There is indication on the second $3/2^-$ state in the data with $E_r \\sim 4.5$ MeV and with the lower resonance energy limit $E_r \\gtrsim 3.5$ MeV. Importance and prospects of more detailed correlation studies of $^{7}$He continuum are discussed.",
+  "tldr": "",
+  "year": 2025,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "M. Khirk",
+   "L. Grigorenko",
+   "E. Nikolskii",
+   "P. G. S. F. L. O. N. Reactions",
+   "Jinr",
+   "Dubna"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "59b3197cf2418de26c865f4de3354b06f2416a8a",
+  "paper_id": "arxiv:2503.17859",
+  "doi": "",
+  "arxiv_id": "2503.17859",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/59b3197cf2418de26c865f4de3354b06f2416a8a",
+  "published_iso": "2025-03-22",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Including an infrequently measured time-dependent error-prone covariate in survival analyses: a simulation-based comparison of methods",
+  "title_norm": "including an infrequently measured time dependent error prone covariate in survi",
+  "abstract": "Epidemiologic studies often evaluate the association between an exposure and an event risk. When time-varying, exposure updates usually occur at discrete visits although changes are in continuous time and survival models require values to be constantly known. Moreover, exposures are likely measured with error, and their observation truncated at the event time. We aimed to quantify in a Cox regression the bias in the association resulting from intermittent measurements of an error-prone exposure. Using simulations under various scenarios, we compared five methods: last observation carried-forward (LOCF), classical two-stage regression-calibration using measurements up to the event (RC) or also after (PE-RC), multiple imputation (MI) and joint modeling of the exposure and the event (JM). The LOCF, and to a lesser extent the classical RC, showed substantial bias in almost all 43 scenarios. The RC bias was avoided when considering post-event information. The MI performed relatively well, as did the JM. Illustrations exploring the association of Body Mass Index and Executive Functioning with dementia risk showed consistent conclusions. Accounting for measurement error and discrete updates is critical when studying time-varying exposures. MI and JM techniques may be applied in this context, while classical RC should be avoided due to the informative truncation.",
+  "tldr": "Five methods were compared: last observation carried-forward (LOCF), classical two-stage regression-calibration using measurements up to the event (RC) or also after (PE-RC), multiple imputation (MI) and joint modeling of the exposure and the event (JM), which showed substantial bias in almost all 43 scenarios.",
+  "year": 2025,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "V. Philipps",
+   "L. Freedman",
+   "V. Deffner",
+   "C. Helmer",
+   "H. Boshuizen",
+   "Anne C. M. Thiébaut"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "492df51ab3c22e391033b706fad880920f81ed82",
+  "paper_id": "arxiv:2502.16362",
+  "doi": "",
+  "arxiv_id": "2502.16362",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/492df51ab3c22e391033b706fad880920f81ed82",
+  "published_iso": "2025-02-22",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "The velocity field of the Scorpius-Centaurus OB association. I. Method and general properties",
+  "title_norm": "the velocity field of the scorpius centaurus ob association i method and general",
+  "abstract": "We present a nonparametric reconstruction of the three-dimensional velocity field of the Scorpius-Centaurus OB association (Sco-Cen). Using Gaia DR3 astrometry and radial velocities, we inferred the velocity field using information field theory on a 70 70 50 grid at a 3 pc resolution. Our model suggests the existence of a primary stellar velocity field with a secondary field that accounts for an additional young kinematic component in Upper Scorpius and Lupus. We find clear tracers of a feedback-driven expansion of the association, while Galactic rotation appears to play a subordinate role. The results confirm the existence of cluster chains and reveal coherent large-scale expansion with characteristic speeds of 1--2 km,s -1 -1 . Power spectra indicate an excess of small-scale structure and slopes shallower than Kolmogorov, consistent with energy injection from stellar feedback. Maps of the divergence reveal net positive values, implying an approximate dispersal timescale of 10--15 Myr. A comparison with molecular gas in Lupus and Ophiuchus shows broadly consistent patterns but systematic velocity offsets of several km,s -1 , suggesting partial decoupling for optically visible young stars and gas. The framework presented provides a physically motivated description of the Sco-Cen velocity field and a basis for quantifying the dynamical state and feedback history of OB associations in the local Galaxy.",
+  "tldr": "",
+  "year": 2025,
+  "venue": "Astronomy &amp; Astrophysics",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "S. Hutschenreuter",
+   "J. Alves",
+   "L. Posch",
+   "J. Großschedl",
+   "M. Piecka",
+   "N. Miret-Roig"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "314e15df3764e6889f9b02dbdcdf9f1fa71d56b9",
+  "paper_id": "arxiv:2509.13607",
+  "doi": "10.1051/0004-6361/202557273",
+  "arxiv_id": "2509.13607",
+  "dblp_key": "",
+  "paper_url": "https://doi.org/10.1051/0004-6361/202557273",
+  "published_iso": "2025-09-17",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Threshold-Based Overlap of Breast Cancer High-Risk Classification Using Family History, Polygenic Risk Scores, and Traditional Risk Models in 180,398 Women",
+  "title_norm": "threshold based overlap of breast cancer high risk classification using family h",
+  "abstract": "Simple Summary Breast cancer is influenced by both inherited genetic factors and lifestyle or personal factors such as age, family history, and reproductive history. Scientists have developed tools to estimate a woman’s risk of developing breast cancer. One type of tool, called a polygenic risk score, uses many small genetic variations to estimate risk, while another, the Gail model, uses personal and family medical information. We studied how well these tools predict breast cancer risk in women of European and Asian backgrounds. Our research included more than 180,000 women and compared performance across age groups and cancer types. We found that genetic scores were especially useful in younger women and in women of Asian background, while the Gail model worked better in older women of European background. However, both tools showed some inaccuracy when comparing predicted and observed risks. Overall, combining genetic information with traditional risk factors could improve how doctors identify women at higher risk for breast cancer, leading to more personalized screening and prevention strategies across different populations. Abstract Background: Breast cancer polygenic risk scores (PRS) and traditional risk models (e.g., the Gail model [Gail]) are known to contribute largely independent information, but it is unclear how the overlap varies by ancestry, age, disease type (invasive breast cancer, DCIS), and risk threshold. Methods: In a retrospective case–control study, we evaluated risk prediction performance in 180,398 women (161,849 of European ancestry; 18,549 of Asian ancestry). Odds ratios (ORs) from logistic regression models and the area under the receiver operating characteristic curve (AUC) were estimated. Results: PRS for invasive disease showed a stronger association in younger (<50 years) women (OR = 2.51, AUC = 0.622) than in women ≥ 50 years (OR = 2.06, AUC = 0.653) of European ancestry. PRS performance in Asians was lower (OR range = 1.62–1.64, AUC = 0.551–0.600). Gail performance was modest across groups and poor in younger Asian women (OR = 0.94–0.99, AUC = 0.523–0.533). Age interactions were observed for both PRS (p < 0.001) and Gail (p < 0.001) in Europeans, whereas in Asians, age interaction was observed only for Gail (invasive: p < 0.001; DCIS: p = 0.002). PRS identified more high-risk individuals than Gail in Asian populations, especially ≥50 years, while Gail identified more in Europeans. Overlap between PRS, Gail, and family history was limited at higher thresholds. Calibration analysis, comparing empirical and model-based ROC curves, showed divergence for both PRS and Gail (p < 0.001), which indicates miscalibration. In Europeans, family history and prior biopsies drove Gail discrimination. In younger Asians, age at first live birth was influential. Conclusions: PRS adds value to risk stratification beyond traditional tools, especially in younger women and Asian ancestry populations.",
+  "tldr": "It was found that genetic scores were especially useful in younger women and in women of Asian background, while the Gail model worked better in older women of European background, but both tools showed some inaccuracy when comparing predicted and observed risks.",
+  "year": 2025,
+  "venue": "Cancers",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "P. Ho",
+   "Christine Kim Yan Loo",
+   "R. Lim",
+   "Meng Huang Goh",
+   "M. Abubakar",
+   "Thomas U. Ahearn"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "afbcd5b4558893525a4f1489a2b7c2db7c8735e2",
+  "paper_id": "doi:10.3390/cancers17213561",
+  "doi": "10.3390/cancers17213561",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.mdpi.com/2072-6694/17/21/3561/pdf?version=1762180004",
+  "published_iso": "2025-11-01",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "$\\beta$-delayed proton pandemonium: A first detailed $^{31}$Cl($\\beta p \\gamma$)$^{30}$P decay scheme",
+  "title_norm": "beta delayed proton pandemonium a first detailed 31 cl beta p gamma 30 p decay s",
+  "abstract": "Positron decays of proton-rich nuclides exhibit large $Q$ values, producing complex cascades which frequently involve various radiations, including protons and $\\gamma$ rays. Often, only one of the two is measured in a single experiment, limiting the accuracy and completeness of the decay scheme. An example is $^{31}$Cl, for which protons and $\\gamma$ rays have been measured separately in detail but never with substantial sensitivity to proton-$\\gamma$ coincidences. We provide detailed measurements of $^{31}$Cl $\\beta$-delayed proton decay including $\\beta$-$p$-$\\gamma$ sequences, extract spectroscopic information on $^{31}$S excited states as well as their $\\beta^+$ feedings, and compare to shell-model calculations. A fast fragmented beam of $^{31}$Cl provided by the National Superconducting Cyclotron Laboratory (NSCL) was deposited in the Gaseous Detector with Germanium Tagging (GADGET) system. GADGET's gas-filled Proton Detector was used to detect $\\beta$-delayed protons, and the Segmented Germanium Array (SeGA) was used to detect $\\beta$-delayed $\\gamma$ rays. As many as 20 previously unobserved $\\beta$-delayed proton transitions are reported, most of which populate excited states of $^{30}$P. The first detailed $^{31}$Cl($\\beta p \\gamma$)$^{30}$P decay scheme is presented, including updated $\\beta$-delayed proton energies and intensities, as well as several new $^{31}$S levels. Improved agreement is found with theoretical calculations of the Gamow-Teller strengths $B(\\text{GT})$ for $^{31}$S excitation energies $7.5<E_x<9.5$ MeV. The present work demonstrates that the ability to detect $\\beta$-delayed protons and $\\gamma$ rays in coincidence is essential for accurate positron decay schemes to compare with nuclear structure theory. This phenomenon for $\\beta$-delayed protons resembles the pandemonium effect originally introduced for $\\beta$-delayed $\\gamma$ rays.",
+  "tldr": "",
+  "year": 2025,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "T. Budner",
+   "M. Friedman",
+   "Lijie Sun",
+   "C. Wrede",
+   "B. A. Brown",
+   "D. P'erez-Loureiro"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "fdc6fc2c833e14bfd566bde6924ff951d186634e",
+  "paper_id": "arxiv:2510.04456",
+  "doi": "",
+  "arxiv_id": "2510.04456",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/fdc6fc2c833e14bfd566bde6924ff951d186634e",
+  "published_iso": "2025-10-06",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Qualitative Descriptive Research Investigating Burn Survivors’ Perspectives on Quality of Care Aspects",
+  "title_norm": "qualitative descriptive research investigating burn survivors perspectives on qu",
+  "abstract": "Burn care quality indicators are used to monitor and improve quality of care and for benchmark purposes. The perspectives of burn survivors, however, are not included in current sets of quality indicators while patient-centred care gains importance. The aim of this study was to explore burn survivors’ perspectives on quality aspects of burn care, which was used to translate their perspectives into patient-centred quality of care indicators. Qualitative descriptive research was conducted in a patient panel group. First, thematic analysis was applied to the focus groups to identify overarching themes. Second, patient-centred quality indicators, informed by burn survivors’ valued aspects of care, were defined. Ten burn survivors with an average age of 54 years (SD = 11; range 38–72 years) and mean TBSA burned of 14% (SD = 11%; range 5–35%) participated in two focus groups. Four overarching themes were identified, pointing to the importance of (1) information tailored to the different phases of recovery, (2) significant others’ wellbeing and involvement, (3) a therapeutic relationship and low-threshold access to healthcare professionals and (4) to participate in decision-making. Eighteen patient-centred process quality of care indicators within nine aspects of care were formulated. The overarching themes are reflected in patient-centred quality indicators, which present a broadened and complementary view of existing clinical quality indicators for burn care. Evaluating these patient-centred quality indicators may increase quality of care and refine patient-centred care.",
+  "tldr": "Burn survivors’ perspectives on quality aspects of burn care were used to translate their perspectives into patient-centred quality of care indicators, which present a broadened and complementary view of existing clinical quality indicators for burn care.",
+  "year": 2024,
+  "venue": "European burn journal",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Raaba S M Thambithurai",
+   "L. van Dammen",
+   "M. V. van Baar",
+   "H. Wanders",
+   "A. Weel-Koenders",
+   "T. Haanstra"
+  ],
+  "citations": 3,
+  "source": "semanticscholar",
+  "source_id": "17cdfa67d324d5925035d007b5435a5e0a4ad6bf",
+  "paper_id": "doi:10.3390/ebj5030021",
+  "doi": "10.3390/ebj5030021",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.mdpi.com/2673-1991/5/3/21/pdf?version=1719886442",
+  "published_iso": "2024-07-01",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Analysis of Mumbai floods in recent years with crowdsourced data",
+  "title_norm": "analysis of mumbai floods in recent years with crowdsourced data",
+  "abstract": "Mumbai, a densely populated city, experiences frequent extreme rainfall events leading to floods and waterlogging. However, the lack of real-time flood monitoring and detailed past flooding data limits the scientific analysis to extreme rainfall assessment. To address this, we explore the usability of crowdsourced data for identifying flood hotspots and extracting reliable flood information from the past. Through an automated program, we filter and retrieve flood-related data from Twitter, using location information to generate flood maps for past heavy rainfall events. The validity of the retrieved data is confirmed by comparing it with volunteered geographic information (VGI) which is more accurate but less abundant. In the absence of direct flood information, Twitter data is cross-verified with the Height above the Nearest Drainage (HAND) map, which serves as a proxy for elevation. Interestingly, while extreme rainfall events are increasing in frequency, recent Twitter-based information shows a decrease in flood reporting, attributed to effective mitigation measures implemented at various flood hotspots. Local surveys support this finding and highlight measures such as underground storage tanks and pumping stations that have reduced flood severity. Our study demonstrates the value of crowdsourced data in identifying urban flood hotspots and its potential for real-time flood monitoring and forecasting. This approach can be adapted for data-sparse urban regions to generate location-specific warnings, contributing to improved early warnings and mitigating the impact on lives and property.",
+  "tldr": "",
+  "year": 2023,
+  "venue": "Urban Climate",
+  "publication_types": [
+   "JournalArticle",
+   "Review"
+  ],
+  "authors": [
+   "Shrabani S. Tripathy",
+   "S. Chaudhuri",
+   "R. Murtugudde",
+   "Vedant Mharte",
+   "Dulari Parmar",
+   "M. Pinto"
+  ],
+  "citations": 25,
+  "source": "semanticscholar",
+  "source_id": "127a2cb0f7bd87c9eedb6ad77430fb7c7cabcbcf",
+  "paper_id": "arxiv:2306.09770",
+  "doi": "10.1016/j.uclim.2024.101815",
+  "arxiv_id": "2306.09770",
+  "dblp_key": "",
+  "paper_url": "https://arxiv.org/pdf/2306.09770",
+  "published_iso": "2023-06-16",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Investigating the multidimensional separation behavior of particles in a cyclosizer setting -- A case study on calcite, fluorite and magnesite",
+  "title_norm": "investigating the multidimensional separation behavior of particles in a cyclosi",
+  "abstract": "Particle separation is typically investigated regarding one particulate property only. Virtually all separation processes, however, act on various particle properties in different ways. Modern particle analytical modalities enable a statistically meaningful multidimensional particle characterization. Within this study, individual particle fractions of magnesite, calcite and fluorite (-71 $\\mu m$) are processed via the turbulent cross-flow separator cascade Cyclosizer (M16, MARC Technologies Pty Ltd), consisting of 5 hydrocyclones, thus producing 5 different product streams. Particle characterization is achieved via dynamic image analysis from which information on the particle shape and size is obtained. Using this data, bivariate Tromp functions are computed, which show the combined effect of the particle descriptors of roundness and area-equivalent diameter on the separation behavior. While the first cyclones recover predominantly coarse particles with high roundness values, fine particles with varying roundness are recovered in the latter cyclones.",
+  "tldr": "",
+  "year": 2024,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "J. Sygusch",
+   "Thomas Wilhelm",
+   "O. Furat",
+   "Volker Schmidt",
+   "Martin Rudolph Helmholtz-Zentrum Dresden-Rossendorf",
+   "Helmholtz Institute Freiberg for Resource Technology"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "fcc1798884e65d150a51c63b7ceecd08ed2b35cf",
+  "paper_id": "arxiv:2402.00488",
+  "doi": "",
+  "arxiv_id": "2402.00488",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/fcc1798884e65d150a51c63b7ceecd08ed2b35cf",
+  "published_iso": "2024-02-01",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Host star properties of hot, warm and cold Jupiters in the solar neighborhood from \\textit{Gaia} DR3: clues to formation pathways",
+  "title_norm": "host star properties of hot warm and cold jupiters in the solar neighborhood fro",
+  "abstract": "Giant planets exhibit diverse orbital properties, hinting at their distinct formation and dynamic histories. In this paper, using $\\textit{Gaia}$ DR3, we investigate if and how the orbital properties of Jupiters are linked to their host star properties, particularly their metallicity and age. We obtain metallicities for main sequence stars of spectral type F, G, and K, hosting hot, warm, and cold Jupiters with varying eccentricities. We compute the velocity dispersion of host stars of these three groups using kinematic information from $\\textit{Gaia}$ DR3 and obtain average ages using velocity dispersion-age relation. We find that host stars of hot Jupiters are relatively metal-rich ([Fe/H]=$0.18 \\pm 0.13$) and young ( median age $3.97 \\pm 0.51$ Gyr) compared to the host stars of cold Jupiters in nearly circular orbits, which are relatively metal-poor ($0.03 \\pm 0.18$) and older (median age $6.07 \\pm 0.79$ Gyr). Host stars of cold Jupiters in high eccentric orbits, on the other hand, show metallicities similar to that of the hosts of hot Jupiters, but are older, on average (median age $6.25 \\pm 0.92$ Gyr). The similarity in metallicity between hosts of hot Jupiters and hosts of cold Jupiters in high eccentric orbits supports high eccentricity migration as the potential origin of hot Jupiters, with the latter serving as the progenitors. However, the average age difference between them suggests that the older hot Jupiters may have been engulfed by the star in a timescale of $\\sim 6$ Gyr. This allows us to estimate the value of stellar tidal quality factor $Q'_\\ast\\sim10^{6\\pm1}$.",
+  "tldr": "",
+  "year": 2024,
+  "venue": "",
+  "publication_types": [],
+  "authors": [
+   "B. Banerjee",
+   "M. Narang",
+   "P. Manoj",
+   "Thomas Henning",
+   "H. Tyagi",
+   "A. Surya"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "d39e7533e6df35f45508e624cbd850b789dcf6f6",
+  "paper_id": "arxiv:2404.16499",
+  "doi": "",
+  "arxiv_id": "2404.16499",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/d39e7533e6df35f45508e624cbd850b789dcf6f6",
+  "published_iso": "2024-04-25",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Psychosocial literacy at work: The role of digital data",
+  "title_norm": "psychosocial literacy at work the role of digital data",
+  "abstract": "Abstract The burden caused by poor psychosocial working environments on the working population, organizations, societies, and economies are a major challenge to occupational health, and fair work. A key enabler for accelerating the promotion of healthy and safe workplaces is the enhancement of psychosocial health literacy at work, to support not only workers and organizations but also communities and countries to understand, recognize and take effective actions to protect and promote their own psychosocial health and sustainability. Digitalization, on the other hand has been an enabler for knowledge creation and added value to information. The present work proposes a methodology that combines digital big data on psychosocial health of the Portuguese working population (PWP), allied with quantitative and qualitive approaches to the design of psychosocial literacy at work tailored interventions. In the promotion of psychosocial safe working environments collaborative co-design models are often recognized has effective because the process undertakes meaningful engagement with workers, enlarged community, health and safety professionals and decision makers, to uncover specific wisdom and ensure tailored psychosocial work literacy interventions. Each organization is unique and undertakes its own “personality”, so individualized interventions for dealing with the organization individual psychosocial profile are the most effective way to design such interventions. The digital data from the PWP are allied with a qualitative tailored approach admitting results maximization by using digital big data and algorithm calculation for several values and cluster identification incorporating individual and organizational specificities, using the data from the Portuguese Observatory on Occupational Factors (Popsy@Work). Its intended to raise awareness on the need to democratize the access to psychosocial health at work. Key messages • Digital big data on psychosocial health monitoring, reporting and foresight, allows the promotion of robust metrics and reference values for the Portuguese working population. • Psychosocial literacy at work is potentiated by collaborative co-design models – aligning digital big data and qualitative individualized approaches.",
+  "tldr": "This work proposes a methodology that combines digital big data on psychosocial health of the Portuguese working population (PWP), allied with quantitative and qualitive approaches to the design ofPsychosocial literacy at work tailored interventions.",
+  "year": 2023,
+  "venue": "European Journal of Public Health",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "Jansen",
+   "K. Papathanasaki",
+   "Of",
+   "Toxicology",
+   "U. Crete",
+   "Heraklion"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "7c31734a1fecb9ae90d2f5746e8f3da287d6400a",
+  "paper_id": "doi:10.1093/eurpub/ckad160.1488",
+  "doi": "10.1093/eurpub/ckad160.1488",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://academic.oup.com/eurpub/article-pdf/33/Supplement_2/ckad160.1488/52417726/ckad160.1488.pdf",
+  "published_iso": "2023-10-01",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Small metal artifact detection and inpainting in cardiac CT images",
+  "title_norm": "small metal artifact detection and inpainting in cardiac ct images",
+  "abstract": "Background: Quantification of cardiac motion on pre-treatment CT imaging for stereotactic arrhythmia radiotherapy patients is difficult due to the presence of image artifacts caused by metal leads of implantable cardioverter-defibrillators (ICDs). The CT scanners’ onboard metal artifact reduction tool does not sufficiently reduce these artifacts. More advanced artifact reduction techniques require the raw CT projection data and thus are not applicable to already reconstructed CT images. New methods are needed to accurately reduce the metal artifacts in already reconstructed CTs to recover the otherwise lost anatomical information. Purpose: To develop a methodology to automatically detect metal artifacts in cardiac CT scans and inpaint the affected volume with anatomically consistent structures and values. Methods: Breath-hold ECG-gated 4DCT scans of 12 patients who underwent cardiac radiation therapy for treating ventricular tachycardia were collected. The metal artifacts in the images caused by the ICD leads were manually contoured. A 2D U-Net deep learning (DL) model was developed to segment the metal artifacts automatically using eight patients for training, two for validation, and two for testing. A dataset of 592 synthetic CTs was prepared by adding segmented metal artifacts from the patient 4DCT images to artifact-free cardiac CTs of 148 patients. A 3D image inpainting DL model was trained to refill the metal artifact portion in the synthetic images with realistic image contents that approached the ground truth artifact-free images. The trained inpainting model was evaluated by analyzing the automated segmentation results of the four heart chambers with and without artifacts on the synthetic dataset. Additionally, the raw cardiac patient images with metal artifacts were processed using the inpainting model and the results of metal artifact reduction were qualitatively inspected. Results: The artifact detection model worked well and produced a Dice score of 0.958 ± 0.008. The inpainting model for synthesized cases was able to recreate images that were nearly identical to the ground truth with a structural similarity index of 0.988 ± 0.012. With the chamber segmentations on the artifact-free images as the reference, the average surface Dice scores improved from 0.684 ± 0.247 to 0.964 ± 0.067 and the Hausdorff distance reduced from 3.4 ± 3.9 mm to 0.7 ± 0.7 mm. The inpainting model’s use on cardiac patient CTs was visually inspected and the artifact-inpainted images were visually plausible. Conclusion: We successfully developed two deep models to detect and inpaint metal artifacts in cardiac CT images. These deep models are useful to improve the heart chamber segmentation and cardiac motion analysis in CT images corrupted by mental artifacts. The trained models and example data are available to the public through GitHub.",
+  "tldr": "Two deep models to detect and inpaint metal artifacts in cardiac CT images are successfully developed and useful to improve the heart chamber segmentation and cardiac motion analysis in CT images corrupted by mental artifacts.",
+  "year": 2024,
+  "venue": "arXiv.org",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "T. McKeown",
+   "H. Gach",
+   "Yao Hao",
+   "Hongyu An",
+   "C. G. Robinson",
+   "P. Cuculich"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "38f9934ae70ba5fd4df41aba9134d85b39d75b3c",
+  "paper_id": "arxiv:2409.17342",
+  "doi": "",
+  "arxiv_id": "2409.17342",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/38f9934ae70ba5fd4df41aba9134d85b39d75b3c",
+  "published_iso": "2024-09-25",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Website visits can predict angler presence using machine learning",
+  "title_norm": "website visits can predict angler presence using machine learning",
+  "abstract": "Understanding and predicting recreational angler effort is important for sustainable fisheries management. However, conventional methods of measuring angler effort, such as surveys, can be costly and limited in both time and spatial extent. Models that predict angler effort based on environmental or economic factors typically rely on historical data, which often limits their spatial and temporal generalizability due to data scarcity. In this study, high-resolution data from an online fishing platform and easily accessible auxiliary data were tested to predict daily boat presence and aerial counts of boats at almost 200 lakes over five years in Ontario, Canada. Lake-information website visits alone enabled predicting daily angler boat presence with 78% accuracy. While incorporating additional environmental, socio-ecological, weather and angler-reported features into machine learning models did not remarkably improve prediction performance of boat presence, they were substantial for the prediction of boat counts. Models achieved an R2 of up to 0.77 at known lakes included in the model training, but they performed poorly for unknown lakes (R2 = 0.21). The results demonstrate the value of integrating data from online fishing platforms into predictive models and highlight the potential of machine learning models to enhance fisheries management.",
+  "tldr": "High-resolution data from an online fishing platform and easily accessible auxiliary data were tested to predict daily boat presence and aerial counts of boats at almost 200 lakes over five years in Ontario, Canada and the value of integrating data from online fishing platforms into predictive models was demonstrated.",
+  "year": 2024,
+  "venue": "",
+  "publication_types": [
+   "Review"
+  ],
+  "authors": [
+   "Julia S. Schmid",
+   "Sean Simmons",
+   "Mark A. Lewis",
+   "M. Poesch",
+   "Pouria Ramazi Department of Mathematical",
+   "Statistical Sciences"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "a13d2771cf3079ef5c7024d4d28a7791405c686d",
+  "paper_id": "arxiv:2409.17425",
+  "doi": "",
+  "arxiv_id": "2409.17425",
+  "dblp_key": "",
+  "paper_url": "https://www.semanticscholar.org/paper/a13d2771cf3079ef5c7024d4d28a7791405c686d",
+  "published_iso": "2024-09-25",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Concept for the Evaluation of Carcinogenic Substances in Population-Based Human Biomonitoring",
+  "title_norm": "concept for the evaluation of carcinogenic substances in population based human ",
+  "abstract": "The Human Biomonitoring (HBM) Commission at the German Environment Agency holds the opinion that for environmental carcinogens for which no exposure levels can be assumed and are harmless to health, health-based guidance values corresponding to the classical definition of the HBM-I or HBM-II value cannot be established. Therefore, only reference values have been derived so far for genotoxic carcinogens from exposure data of the general population or subpopulations. The concept presented here opens up the possibility of performing health risk assessments of carcinogenic substances in human biomonitoring, and thus goes decisively beyond the purely descriptive statistical reference value concept. Using the presented method, quantitative dose descriptors of internal exposure can be derived from those of external exposure, provided that sufficient toxicokinetic information is available. Dose descriptors of internal exposure then allow the simple estimate of additional lifetime cancer risks for measured biomarker concentrations or, conversely, of equivalent concentrations for selected risks, such as those considered as tolerable for the general population. HBM data of chronic exposures to genotoxic carcinogens can thus be used to assess the additional lifetime cancer risk referring to the general population and to justify and prioritize risk management measures.",
+  "tldr": "HBM data of chronic exposures to genotoxic carcinogens can thus be used to assess the additional lifetime cancer risk referring to the general population and to justify and prioritize risk management measures.",
+  "year": 2022,
+  "venue": "International Journal of Environmental Research and Public Health",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "K. Wollin",
+   "P. Apel",
+   "Y. Chovolou",
+   "U. Pabel",
+   "T. Schettgen",
+   "M. Kolossa-Gehring"
+  ],
+  "citations": 7,
+  "source": "semanticscholar",
+  "source_id": "846b55de14a3bfdcffa3a5be471d8a8762a6432b",
+  "paper_id": "doi:10.3390/ijerph19127235",
+  "doi": "10.3390/ijerph19127235",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.mdpi.com/1660-4601/19/12/7235/pdf?version=1655456840",
+  "published_iso": "2022-06-01",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "Beam Spin Asymmetry Measurements of Deeply Virtual π0 Production with CLAS12",
+  "title_norm": "beam spin asymmetry measurements of deeply virtual π0 production with clas12",
+  "abstract": "The new experimental measurements of beam spin asymmetry were performed for the deeply virtual exclusive $\\pi^0$ production in a wide kinematic region with the photon virtualities $Q^2$ up to 8 GeV$^2$ and the Bjorken scaling variable $x_B$ in the valence regime. The data were collected by the CEBAF Large Acceptance Spectrometer (CLAS12) at Jefferson Lab with longitudinally polarized 10.6 GeV electrons scattered on an unpolarized liquid-hydrogen target. Sizable asymmetry values indicate a substantial contribution from transverse virtual photon amplitudes to the polarized structure functions.The interpretation of these measurements in terms of the Generalized Parton Distributions (GPDs) demonstrates their sensitivity to the chiral-odd GPD $\\bar E_T$, which contains information on quark transverse spin densities in unpolarized and polarized nucleons and provides access to the proton's transverse anomalous magnetic moment. Additionally, the data were compared to a theoretical model based on a Regge formalism that was extended to the high photon virtualities.",
+  "tldr": "",
+  "year": 2023,
+  "venue": "Physics Letters B",
+  "publication_types": [
+   "JournalArticle"
+  ],
+  "authors": [
+   "A. Kim",
+   "S. Diehl",
+   "K. Joo",
+   "V.Kubarovsky",
+   "P.Achenbach",
+   "Z.Akbar"
+  ],
+  "citations": 9,
+  "source": "semanticscholar",
+  "source_id": "593b4b126aa1c6023670aa68c33c0d1508459f13",
+  "paper_id": "arxiv:2307.07874",
+  "doi": "10.1016/j.physletb.2024.138459",
+  "arxiv_id": "2307.07874",
+  "dblp_key": "",
+  "paper_url": "https://doi.org/10.1016/j.physletb.2024.138459",
+  "published_iso": "2023-07-15",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "On the multipole mixing ratio of the 1066 keV transition from the 0.52 μs isomer of 180Hf",
+  "title_norm": "on the multipole mixing ratio of the 1066 kev transition from the 0 52 μs isomer",
+  "abstract": "The nucleus $^{180}$Hf is one of the most primary of examples of an axially symmetric prolate rotor. Combined with the presence of high-$K$ isomers, spectroscopic studies can provide important information on the nature of its single-particle levels. Precise measurements are essential for constraining nuclear models and interpreting the nature of such isomeric states. In this work, the nucleus $^{180}$Hf was populated using the proton pick-up reaction $^{181}$Ta($^{11}$B,$^{12}$C)$^{180}$Hf at beam energy of 47 MeV at Horia Hulubei National Institute of Nuclear Physics and Engineering (IFIN-HH). The spin of the 1374 keV state and the mixing ratio of the $1066$ keV transition have been measured, the latter with an increased precision compared to the previous value from literature. The presently measured spin of the 1374 keV state, currently assigned a tentative value of $(4^-_1)$, favors one of the two different values reported in the literature. The particular state constitutes the band-head of a rotational band in $^{180}$Hf. The measured multipolarity mixing ratio of the inter-band transition $1374 \\rightarrow 309$ keV can provide important information for the testing and constraining of theoretical nuclear models used for the study of the intrinsic properties of $^{180}$Hf as well as its neighboring isotopes.",
+  "tldr": "",
+  "year": 2022,
+  "venue": "Nuclear Physics",
+  "publication_types": [],
+  "authors": [
+   "A. Chalil",
+   "T. Mertzimekis",
+   "A. Zyriliou",
+   "P. Vasileiou",
+   "N. Florea",
+   "C. Mihai"
+  ],
+  "citations": 0,
+  "source": "semanticscholar",
+  "source_id": "06f1cae3aecc4f874844f24e290f3f4f82b71d32",
+  "paper_id": "arxiv:2210.16019",
+  "doi": "10.1016/j.nuclphysa.2023.122620",
+  "arxiv_id": "2210.16019",
+  "dblp_key": "",
+  "paper_url": "https://www.sciencedirect.com/science/article/am/pii/S0375947423000234",
+  "published_iso": "2022-10-28",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ },
+ {
+  "title": "47 c Assessment of Willingness to Pay for Sustainable Ecotourism Development in the Salt Range Wetlands, Punjab Pakistan",
+  "title_norm": "47 c assessment of willingness to pay for sustainable ecotourism development in ",
+  "abstract": "Wetlands are the source of vital ecosystems which provide human societies with essential and extremely valuable life-supporting functions. The rapid population growth and resultant exploitation of lands, water bodies, and forests have badly influenced wetland resources. Wetlands are non-market goods as they do not have market value. So, it is important to evaluate these resources economically to identify their significance. Therefore, this study aims to identify the visitors’ willingness to pay for the economic valuation of Salt Range wetlands comprised of Kalar Kahar, Uchali, Jhalar, Khabeki, and Namal Lakes. A qualitative method was used to gather relevant information from the respondents by using a questionnaire. By applying the willingness to pay (WTP) technique it was found that about 85.34% of tourists were agreed to visit these lakes because of their naturalness. Similarly, the mean WTP in Kalar Kahar lake was PKR. 1808, in Uchali lakes was PKR.1820 while in Namal lake it was PKR. 1848. It is concluded that all the lakes are equally important and economically valuable for the tourists as there was a frictional difference in mean WTP. It is suggested that these lakes should be conserved for future generations to sustain the long-term economic benefits for the concerned stakeholders through the initiation of ecotourism.",
+  "tldr": "",
+  "year": 2022,
+  "venue": "International Journal of Economic and Environmental Geology",
+  "publication_types": [],
+  "authors": [
+   "Muhammad Ghous",
+   "S. Siddiqui",
+   "Publisher International Journal of Economic and Enviromental Geology"
+  ],
+  "citations": 1,
+  "source": "semanticscholar",
+  "source_id": "95360149b177ba0e5affdd7268821c174f0a1e4c",
+  "paper_id": "doi:10.46660/ijeeg.v13i2.30",
+  "doi": "10.46660/ijeeg.v13i2.30",
+  "arxiv_id": "",
+  "dblp_key": "",
+  "paper_url": "https://www.econ-environ-geol.org/index.php/ojs/article/download/30/17",
+  "published_iso": "2022-06-08",
+  "from_query": [
+   "preposterior value of information"
+  ]
+ }
+]
