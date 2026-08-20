@@ -1,0 +1,270 @@
+{
+  "title": "Null-Space-Gated 1064-nm HSRL for Identifiable Aerosol Retrieval",
+  "method_name": "Robust Conditional Channel Value HSRL (RCCV-HSRL)",
+  "abstract_draft": "Multiwavelength aerosol inversion is ill posed because multiple size distributions, refractive indices, and shape models can reproduce the same compact optical vector. The classical 355/532/1064 nm lidar configuration supplies three backscatter and two extinction coefficients, so a new 1064-nm molecular channel is scientifically valuable only if its direct alpha1064 measurement constrains a product that the baseline cannot identify. Recent 3beta+3alpha ACDL retrievals report longwave sensitivity to coarse particles but do not isolate the marginal value of one extinction channel or its failure under model discrepancy (semanticscholar:21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7). We propose Robust Conditional Channel Value HSRL (RCCV-HSRL), which first conditions alpha1064 on the correlated baseline-channel noise, then holds the operational inversion fixed while stress-testing its alpha1064 update across measured calibration states and spherical/nonspherical scattering models. For each product and altitude, RCCV-HSRL estimates the worst-declared-model squared-risk change `DeltaR_1064`; only a positive value permits alpha1064 to alter the released product. The proposal is falsified if `DeltaR_1064` fails to rank realized RMSE or proper-score improvement, if permuting the gate preserves the gain, or if narrower intervals lose empirical coverage. A successful result yields a defensible regime map showing where the molecular channel improves coarse-mode volume, effective radius, and mixture retrievals, and where it is redundant or unsafe.",
+  "core_claim": "After conditioning shared HSRL noise, alpha1064 should alter a released aerosol product only when its worst-declared-calibration-and-scattering-model risk improvement `DeltaR_1064(q,z)` is positive.",
+  "sub_claims": [
+    {
+      "id": "c1",
+      "statement": "A Schur-complement conditional likelihood isolates alpha1064 information from noise and calibration components already present in the 3beta+2alpha baseline.",
+      "supports_which_aspect": "separates the molecular channel's contribution from beta1064 and shared-channel covariance"
+    },
+    {
+      "id": "c2",
+      "statement": "Cross-model product risk can be negative even when nominal goal-oriented information gain is positive, because the operational inversion is fixed while calibration and particle physics vary outside it.",
+      "supports_which_aspect": "distinguishes harmful model-specific contraction from genuine inverse-problem conditioning"
+    },
+    {
+      "id": "c3",
+      "statement": "The sign of `DeltaR_1064(q,z)` yields a falsifiable height-by-product release policy that preserves the baseline when the channel is uncertified.",
+      "supports_which_aspect": "turns hardware value into an operational algorithm and explicit validity map"
+    }
+  ],
+  "key_equations": [
+    {
+      "id": "eq1",
+      "linked_step_id": "S4",
+      "latex": "\\mu_{s\\mid 0}^{(m)}(x)=F_s^{(m)}(x)+R_{s0}R_{00}^{-1}\\left(y_0-F_0^{(m)}(x)\\right)",
+      "description": "Conditional alpha1064 prediction after accounting for the baseline-channel residual carried by correlated noise.",
+      "description_zh": "在扣除与基线通道相关的噪声信息后，得到条件 alpha1064 预测。"
+    },
+    {
+      "id": "eq2",
+      "linked_step_id": "S4",
+      "latex": "S_{s\\mid 0}=R_{ss}-R_{s0}R_{00}^{-1}R_{0s}",
+      "description": "Schur-complement variance of the genuinely new random information in alpha1064.",
+      "description_zh": "Schur 补给出 alpha1064 相对已有通道真正新增的随机信息方差。"
+    },
+    {
+      "id": "eq3",
+      "linked_step_id": "S5",
+      "latex": "\\Delta R_m(q,z)=\\mathbb{E}_m\\!\\left[(q-a_0(y_0))^2-(q-a_1(y_0,s_m))^2\\mid y_0\\right]",
+      "description": "Paired product-risk improvement under one independently declared calibration and scattering model.",
+      "description_zh": "在一个独立指定的标定与散射模型下，比较加入 alpha1064 前后的成对产品风险。"
+    },
+    {
+      "id": "eq4",
+      "linked_step_id": "S5",
+      "latex": "\\Delta R_{1064}(q,z)=\\min_{m\\in\\mathcal{M}}\\Delta R_m(q,z)",
+      "description": "Worst-declared-model channel-value certificate used for product release.",
+      "description_zh": "取声明模型集合中的最差风险改善，作为产品是否采用 alpha1064 的证书。"
+    },
+    {
+      "id": "eq5",
+      "linked_step_id": "S7",
+      "latex": "p_{\\mathrm{out}}(q)=\\mathbb{1}[\\Delta R_{1064}>0]p(q\\mid y_0,s)+\\mathbb{1}[\\Delta R_{1064}\\leq0]p(q\\mid y_0)",
+      "description": "Product-specific release rule: update only when robust channel value is positive.",
+      "description_zh": "按产品执行发布门控：稳健通道价值为正才采用增强后验，否则保留基线后验。"
+    }
+  ],
+  "method_flow": {
+    "high_level_pipeline": "RCCV-HSRL begins with the exact operational 3beta+2alpha retrieval and treats measured alpha1064 as a held-out observation rather than an automatic input. It estimates the joint channel covariance, conditions away information correlated with y0, and then replays the fixed operational update under an outer set of measured calibration states and spherical/nonspherical scattering models. Paired baseline and updated losses produce `DeltaR_1064(q,z)`, whose worst-model sign decides whether alpha1064 may alter each released product. Synthetic truth and independent field products test whether this certificate predicts realized error and coverage rather than merely posterior narrowing.",
+    "steps": [
+      {
+        "step_id": "S1",
+        "title": "Calibrate the joint observation model",
+        "what_changes": "Estimate R00, R0s, Rs0, and Rss from raw molecular/combined counts, overlap and filter calibration, clear-air repeats, native range bins, and observed count level; retain all quality-controlled calibration states.",
+        "why_this_step": "Shared noise must be conditionally removed before alpha1064 can be credited with independent information.",
+        "linked_component": "engineering",
+        "linked_falsification": "metric_specification",
+        "input": "raw HSRL counts and calibration records",
+        "output": "joint covariance blocks and calibration-state set"
+      },
+      {
+        "step_id": "S2",
+        "title": "Declare nominal and outer physics models",
+        "what_changes": "Build operational F0 and Fs, then construct an independently fixed outer set from miepython, GRASP, and T-matrix kernels over OPAC and AERONET particle states.",
+        "why_this_step": "The value certificate must expose particle-model mismatch rather than silently marginalizing it away with the same model used for inference.",
+        "linked_component": "engineering",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "scattering codes, aerosol components, and measured calibration states",
+        "output": "nominal forward model and declared outer model set M"
+      },
+      {
+        "step_id": "S3",
+        "title": "Run the unchanged baseline inversion",
+        "what_changes": "Infer the baseline posterior and estimator a0 from y0 only while holding prior, vertical coupling, acceptance-window rules, and code fixed across every arm.",
+        "why_this_step": "An identical baseline is the controlled object that separates hardware value from changes in regularization or architecture.",
+        "linked_component": "engineering",
+        "linked_falsification": "both",
+        "input": "y0, R00, nominal F0, and the operational prior",
+        "output": "baseline posterior samples, a0, and products q_z"
+      },
+      {
+        "step_id": "S4",
+        "title": "Form the conditional alpha1064 channel",
+        "what_changes": "Compute the conditional alpha1064 mean and Schur-complement variance for each baseline-compatible state and each outer model.",
+        "why_this_step": "This is the mathematical correction that prevents correlated y0 information from being counted twice.",
+        "linked_component": "theory",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "baseline samples, y0 residuals, Fs, and all covariance blocks",
+        "output": "conditional alpha1064 predictive distributions"
+      },
+      {
+        "step_id": "S5",
+        "title": "Estimate robust product risk",
+        "what_changes": "For each m, replay hypothetical alpha1064 updates with the fixed nominal inversion, average paired squared-loss differences, and take their minimum as `DeltaR_1064(q,z)`.",
+        "why_this_step": "The worst-model paired loss is the load-bearing artifact that can identify a nominally informative but deployment-harmful channel.",
+        "linked_component": "theory",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "conditional channel draws, q truth states, a0, and nominal updated estimator a1",
+        "output": "per-model risk changes and robust certificate `DeltaR_1064`"
+      },
+      {
+        "step_id": "S6",
+        "title": "Compute occupied-method baselines",
+        "what_changes": "Compute classical goal-oriented posterior-variance reduction and the local covariance variance-minus-bias approximation without allowing either to control product release.",
+        "why_this_step": "The comparison proves whether robust cross-model risk adds anything beyond known GO-OED or a sensitivity proxy.",
+        "linked_component": "theory",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "baseline posterior covariances and nominal likelihood",
+        "output": "GO-OED and local diagnostic scores"
+      },
+      {
+        "step_id": "S7",
+        "title": "Release products conditionally",
+        "what_changes": "Use measured alpha1064 in p(s|x,y0) only for products with positive `DeltaR_1064`; otherwise release the unchanged y0 posterior with an uncertified-channel flag.",
+        "why_this_step": "Differentiated treatment converts the scientific diagnostic into an operational algorithm while preserving a safe baseline.",
+        "linked_component": "engineering",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "measured alpha1064, baseline samples, and robust certificate",
+        "output": "paired baseline/augmented posteriors and provenance flags"
+      },
+      {
+        "step_id": "S8",
+        "title": "Test on controlled aerosol truth",
+        "what_changes": "Compare y0-only, unconditional-alpha1064, GO-OED gating, and RCCV-HSRL under every declared synthetic noise, calibration, and scattering-model arm.",
+        "why_this_step": "Known truth isolates realized product risk from posterior confidence and directly exercises the negative-control prediction.",
+        "linked_component": "engineering",
+        "linked_falsification": "metric_specification",
+        "input": "OPAC/AERONET-derived scenes and measured instrument error model",
+        "output": "RMSE, proper scores, coverage, and conditioning diagnostics"
+      },
+      {
+        "step_id": "S9",
+        "title": "Transfer to independent field products",
+        "what_changes": "Validate column or isolated-layer products with AERONET Version 3 Level 2 and use vertical in-situ data only for height-resolved claims.",
+        "why_this_step": "Real transfer prevents the held-out diagnostic from remaining a synthetic-only result or mismatching column and layer estimands.",
+        "linked_component": "engineering",
+        "linked_falsification": "metric_specification",
+        "input": "coincident HSRL, AERONET, and available vertical in-situ observations",
+        "output": "field error, coverage, and aerosol/SNR regime map"
+      },
+      {
+        "step_id": "S10",
+        "title": "Condition on optional spectral depolarization",
+        "what_changes": "Repeat the full certificate with delta355 and delta1064 included in y0 when those channels become available.",
+        "why_this_step": "This establishes whether alpha1064 remains independently valuable after the final hardware configuration already constrains particle shape.",
+        "linked_component": "engineering",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "optional depolarization channels and all prior artifacts",
+        "output": "incremental alpha1064 value conditional on 1delta versus 3delta configurations"
+      }
+    ],
+    "design_reasoning_echo": "The design treats sensor value as a controlled causal comparison rather than another regularizer: beta1064, the prior, vertical coupling, and code stay fixed while alpha1064 is conditionally revealed. Ordinary Fisher information and goal-oriented OED were rejected as the headline because their value is nonnegative under the same assumed model and collision retrieval already contains Gq-optimality; they cannot diagnose an installed channel that harms products under misspecification. Fully integrating the outer discrepancy set into the inner likelihood was also rejected because a correctly specified Bayesian update cannot have negative expected value. RCCV-HSRL instead freezes the operational inversion and uses independently declared calibration and physics alternatives as an outer deployment test, yielding a scoped worst-model certificate rather than a universal optimality claim."
+  },
+  "plain_method_steps_en": [
+    {
+      "step_id": "S1",
+      "what_to_do": "Estimate the full covariance between the baseline channels and α1064 from raw molecular and combined counts, overlap and filter calibration, repeated clear-air profiles, native range bins, and count level. Keep every calibration state that passes the instrument's quality control.",
+      "why_this_makes_sense": "α1064 shares noise and calibration effects with y0, so those shared parts must be removed before the channel can be called independent."
+    },
+    {
+      "step_id": "S2",
+      "what_to_do": "Build the operational forward models F0 and Fs, then create an outer model set from miepython, GRASP, and T-matrix calculations over OPAC and AERONET particle states. Fix this set before looking at retrieval outcomes.",
+      "why_this_makes_sense": "The outer set represents plausible particle and calibration mismatch that the deployed nominal inversion may not contain."
+    },
+    {
+      "step_id": "S3",
+      "what_to_do": "Run the existing inversion on y0 only. Keep its prior, vertical coupling, code, and swept acceptance rules identical for all later comparisons, and record the baseline estimator a0 and posterior products q_z.",
+      "why_this_makes_sense": "An unchanged baseline ensures that any arm difference comes from revealing α1064 rather than from a new regularizer or model architecture."
+    },
+    {
+      "step_id": "S4",
+      "what_to_do": "For each baseline-compatible state, compute the α1064 prediction conditioned on y0 and the Schur-complement random-error variance using the joint covariance blocks.",
+      "why_this_makes_sense": "This prevents the same correlated observation information from being counted once in y0 and again in α1064."
+    },
+    {
+      "step_id": "S5",
+      "what_to_do": "Under each outer model m, generate conditional α1064, replay the fixed nominal update, and average the paired change in squared product loss. Set `DeltaR_1064(q,z)` to the smallest model-specific improvement.",
+      "why_this_makes_sense": "A positive minimum means the channel helps the declared product under every calibration and scattering model being defended."
+    },
+    {
+      "step_id": "S6",
+      "what_to_do": "Also compute classical goal-oriented posterior-variance reduction and the local covariance variance-minus-bias score, but use them only as comparison diagnostics.",
+      "why_this_makes_sense": "These established scores show whether the robust risk certificate adds information beyond ordinary GO-OED or a local sensitivity proxy."
+    },
+    {
+      "step_id": "S7",
+      "what_to_do": "When `DeltaR_1064(q,z)` is positive, update that product with measured α1064 through p(s|x,y0). Otherwise keep the y0 posterior and attach an uncertified-channel flag.",
+      "why_this_makes_sense": "The method converts the diagnostic into a product-specific release rule without forcing a weak or biased channel into every result."
+    },
+    {
+      "step_id": "S8",
+      "what_to_do": "On OPAC/AERONET-derived synthetic truth, compare y0-only, unconditional α1064, GO-OED gating, and RCCV-HSRL under every declared noise, calibration, and scattering-model arm.",
+      "why_this_makes_sense": "Known truth separates real error and coverage from a posterior that merely becomes narrower."
+    },
+    {
+      "step_id": "S9",
+      "what_to_do": "Validate column products or isolated single layers with AERONET Version 3 Level 2, and make height-resolved claims only where collocated vertical in-situ measurements exist.",
+      "why_this_makes_sense": "This preserves the same estimand between lidar and reference data and tests whether the controlled result transfers to field observations."
+    },
+    {
+      "step_id": "S10",
+      "what_to_do": "If δ355 and δ1064 become available, add them to y0 and repeat the entire certificate calculation.",
+      "why_this_makes_sense": "This directly tests whether spectral depolarization already removes the ambiguity that α1064 was intended to resolve."
+    }
+  ],
+  "plain_method_steps_zh": [
+    {
+      "step_id": "S1",
+      "what_to_do": "利用分子/混合通道原始计数、重叠因子与滤波器标定、重复晴空廓线、原生距离门和计数水平，估计基线通道与 α1064 的完整联合协方差，并保留所有通过仪器质量控制的标定状态。",
+      "why_this_makes_sense": "α1064 与 y0 共享噪声和标定误差，必须先扣除共享部分，才能讨论它的独立信息。"
+    },
+    {
+      "step_id": "S2",
+      "what_to_do": "建立实际运行的 F0 和 Fs，再用 miepython、GRASP、T-matrix 以及 OPAC/AERONET 粒子状态构成外层模型集合；在查看反演结果前固定该集合。",
+      "why_this_makes_sense": "外层集合表示部署时可能存在、但标称反演器未充分包含的粒子与标定失配。"
+    },
+    {
+      "step_id": "S3",
+      "what_to_do": "只用 y0 运行现有反演，所有比较分支保持同一先验、垂直耦合、代码和接受规则扫描，记录基线估计 a0 与后验产品 q_z。",
+      "why_this_makes_sense": "冻结基线后，分支差异才能归因于 α1064，而不是新的正则化或网络结构。"
+    },
+    {
+      "step_id": "S4",
+      "what_to_do": "对每个与基线一致的状态，利用联合协方差计算给定 y0 后的条件 α1064 预测及 Schur 补随机误差方差。",
+      "why_this_makes_sense": "这样可避免相关观测信息在 y0 和 α1064 中被重复计算。"
+    },
+    {
+      "step_id": "S5",
+      "what_to_do": "在每个外层模型 m 下生成条件 α1064，用冻结的标称反演器重放更新，并计算成对平方产品损失的平均变化；将最小改善定义为 `DeltaR_1064(q,z)`。",
+      "why_this_makes_sense": "最小改善为正，表示该通道对正在论证的产品在所有声明模型下都有帮助。"
+    },
+    {
+      "step_id": "S6",
+      "what_to_do": "同时计算经典目标导向后验方差缩减和局部协方差的方差减偏差分数，但仅把它们作为对照诊断。",
+      "why_this_makes_sense": "这些已知分数可检验稳健风险证书是否超越普通 GO-OED 或局部敏感度代理。"
+    },
+    {
+      "step_id": "S7",
+      "what_to_do": "当 `DeltaR_1064(q,z)` 为正时，通过 p(s|x,y0) 用实测 α1064 更新该产品；否则保留 y0 后验并附加通道未认证标志。",
+      "why_this_makes_sense": "该步骤把科学诊断变成按产品执行的发布规则，避免把弱信号或有偏通道强行用于所有结果。"
+    },
+    {
+      "step_id": "S8",
+      "what_to_do": "在由 OPAC/AERONET 构造的合成真值上，对比仅 y0、无条件 α1064、GO-OED 门控和 RCCV-HSRL，并覆盖所有声明的噪声、标定与散射模型分支。",
+      "why_this_makes_sense": "已知真值可区分真实误差/覆盖率改善与仅仅变窄的后验区间。"
+    },
+    {
+      "step_id": "S9",
+      "what_to_do": "使用 AERONET Version 3 Level 2 验证列积分产品或单一主导层；只有存在协同垂直原位观测时，才提出高度分辨产品结论。",
+      "why_this_makes_sense": "这样可保证激光雷达与参考数据验证的是同一个量，并检验受控结果能否迁移到真实场景。"
+    },
+    {
+      "step_id": "S10",
+      "what_to_do": "如果未来获得 δ355 和 δ1064，将它们加入 y0，并完整重复通道价值证书计算。",
+      "why_this_makes_sense": "这能直接判断光谱退偏是否已经消除了原本需要 α1064 解决的歧义。"
+    }
+  ]
+}

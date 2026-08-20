@@ -1,0 +1,12 @@
+{
+  "falsification_structure_check": {
+    "minimal_experiment_named": "yes",
+    "outcome_metric_named": "yes",
+    "load_bearing_variable": "I_pair, the whitened paired-Jacobian smallest singular value",
+    "negative_control_target": "outcome_metric",
+    "verdict": "sound",
+    "reasoning": "The chamber and field comparisons name decreasing kappa RMSE and dry-extinction MAE as downstream outcomes, while RH-label/pair permutation intervenes on the producer of I_pair and predicts those errors return toward the static baseline. The strengthen-only rewrite preserves the original experiment, metrics, claim, I_pair variable, permutation control, and HTDMA control, and only adds the authorized equal-budget static-channel arm."
+  },
+  "verdict": "advance",
+  "verdict_rationale": "The rewritten paragraph remains structurally falsifiable and the added equal-detector/equal-photon static-channel comparison satisfies the audit's strengthen-only contract without weakening or replacing any prior commitment."
+}

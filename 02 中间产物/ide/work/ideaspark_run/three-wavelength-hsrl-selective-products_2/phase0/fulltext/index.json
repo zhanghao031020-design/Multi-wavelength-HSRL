@@ -1,0 +1,92 @@
+{
+  "openalex:W7130943340": {
+    "file": "fulltext/openalex_W7130943340.md",
+    "title": "TiARA (Version 2.1): Simulations of Particle Microphysical Parameters Retrievals Based on MERRA-2 Synthetic Organic Carbon–Dust Mixtures in the Context of Multiwavelength Lidar Data",
+    "tier": "T2",
+    "source_used": "failed",
+    "intro_chars": 1409,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "openalex:W7160867105": {
+    "file": "fulltext/openalex_W7160867105.md",
+    "title": "Quantifying Discrepancies Between Spaceborne and Ground-Based Lidar Aerosol Vertical Profiles over Coastal Sea–Land Transition Zones",
+    "tier": "T2",
+    "source_used": "failed",
+    "intro_chars": 1597,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "openalex:W7135230961": {
+    "file": "fulltext/openalex_W7135230961.md",
+    "title": "Synergistic Retrieval of Aerosol Chemical Composition Profiles from Airborne Multiwavelength Lidar and Polarimeter Observations ",
+    "tier": "T2",
+    "source_used": "failed",
+    "intro_chars": 2966,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "openalex:W7165025018": {
+    "file": "fulltext/openalex_W7165025018.md",
+    "title": "Model of Randomly Oriented Spheroids for the Retrieval of Non-Spherical Particle Microphysical Parameters from 3β + 2α + 3δ Lidar Measurements, Part 3: Case Studies",
+    "tier": "A",
+    "source_used": "failed",
+    "intro_chars": 1667,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "openalex:W7162782979": {
+    "file": "fulltext/openalex_W7162782979.md",
+    "title": "Global retrieval dataset of UV-VIS extinction and absorption of above-cloud aerosols from synergy of A-train active-passive measurements: part I—Above-cloud aerosol optical depth from CALIOP depolarization ratio method",
+    "tier": "T2",
+    "source_used": "pdf_paper_url_pymupdf",
+    "intro_chars": 4338,
+    "method_chars": 20000,
+    "warning": null
+  },
+  "openalex:W7165732846": {
+    "file": "fulltext/openalex_W7165732846.md",
+    "title": "Range-resolved retrieval of aerosol particle size distribution during Saharan dust intrusions over the Bavarian Alps using multiwavelength lidar observations",
+    "tier": "T2",
+    "source_used": "pdf_paper_url_pymupdf",
+    "intro_chars": 10000,
+    "method_chars": 20000,
+    "warning": null
+  },
+  "openalex:W7130988361": {
+    "file": "fulltext/openalex_W7130988361.md",
+    "title": "China Aerosol Raman Lidar Network (CARLNET)—Part II: Quality Assessment of Lidar Raw Data",
+    "tier": "T2",
+    "source_used": "failed",
+    "intro_chars": 1702,
+    "method_chars": 0,
+    "warning": "fetch failed across all paths; intro filled with abstract; method empty"
+  },
+  "openalex:W7167737967": {
+    "file": "fulltext/openalex_W7167737967.md",
+    "title": "Vertical profiling and aerosol typing using fluorescence Raman and depolarization lidar measurements over Thessaloniki, Greece",
+    "tier": "T2",
+    "source_used": "pdf_paper_url_pymupdf",
+    "intro_chars": 9983,
+    "method_chars": 20000,
+    "warning": null
+  },
+  "openalex:W7164559395": {
+    "file": "fulltext/openalex_W7164559395.md",
+    "title": "Aerosol optical-to-microphysical conversion factors for lidars and ceilometers from extended AERONET data analyses: POLIPHON update",
+    "tier": "T2",
+    "source_used": "pdf_paper_url_pymupdf",
+    "intro_chars": 2750,
+    "method_chars": 4459,
+    "warning": null
+  },
+  "openalex:W7134891322": {
+    "file": "fulltext/openalex_W7134891322.md",
+    "title": "Vertical Profiles of Aerosol Chemical Species Concentration retrieved through Synergy of Spaceborne Lidar and Polarimeter Observations",
+    "tier": "T2",
+    "source_used": "pdf_paper_url_pymupdf",
+    "intro_chars": 10000,
+    "method_chars": 20000,
+    "warning": null
+  }
+}

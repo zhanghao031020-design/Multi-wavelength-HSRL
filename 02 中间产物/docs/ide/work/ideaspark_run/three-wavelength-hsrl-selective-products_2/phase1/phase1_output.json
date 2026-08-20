@@ -1,0 +1,340 @@
+{
+  "intake": {
+    "domain": "fixed-vertical multiwavelength HSRL aerosol remote sensing with 355/532/1064 nm molecular and combined channels plus 532 nm depolarization",
+    "venue": "Atmospheric Measurement Techniques",
+    "time": "5 months",
+    "data": [
+      "range-resolved 355/532/1064 nm molecular and combined HSRL profiles",
+      "range-resolved 532 nm co- and cross-polarized profiles",
+      "synthetic forward-model optical vectors and any available collocated reference observations for validation, but no excluded modality as an algorithm input"
+    ],
+    "compute": "80GB-class GPUs (A100/H100), up to 8 concurrent (one node), approximately 150 GPU-days over 5 months, plus ~$10k inference/API budget for the full falsification campaign",
+    "expertise": "aerosol lidar optics, HSRL retrieval, and regularized inverse problems",
+    "preference": "both",
+    "baseline": "channel-matched TiARA/ATLAS2.0 optical-to-microphysical inversion, EARLINET intensive-property aerosol typing, and POLIPHON optical-to-microphysical conversion",
+    "user_direction": "由这套硬件独特支撑的大气气溶胶应用与算法",
+    "excluded_direction": "不得依赖387 nm氮气Raman、407 nm水汽Raman、转动Raman温度、相对湿度、荧光或多角度观测",
+    "limitation": "The algorithm must use only the fixed 3-alpha + 3-beta + delta532 HSRL channel set, must state which products are and are not retrievable, and must demonstrate hardware value through channel deletion and literature-collision tests.",
+    "contribution_type": "method",
+    "_inferred_fields": [
+      "venue",
+      "time",
+      "data",
+      "compute",
+      "expertise",
+      "preference",
+      "baseline",
+      "contribution_type"
+    ]
+  },
+  "fulltext_degraded": false,
+  "bottleneck_statement": "For optical-to-microphysical retrieval from partially polarized multiwavelength lidar, the structural bottleneck is channel-conditioned identifiability: when the measured vector is exactly alpha355, alpha532, alpha1064, beta355, beta532, beta1064, and delta532, changes in size distribution, particle shape, complex refractive index, and mixing state can compensate one another, so a fixed inversion cannot tell which downstream quantity is determined by the observations rather than selected by its aerosol model. The nearest nonspherical inversion requires 3beta + 2alpha + 3delta and a sphere-spheroid mixture (openalex:W7165025018), whereas a range-resolved size retrieval makes the problem tractable by fixing spherical Mie particles, refractive index, and a bimodal lognormal form (openalex:W7165732846), and lidar-polarimeter chemical profiling explicitly states that lidar alone cannot distinguish its chemical species (openalex:W7134891322). The user's 3alpha + 3beta + delta532 hardware lies between these established regimes, but the retrieved literature does not establish its product boundary; consequently, neither a selective aerosol application nor the marginal scientific value of its third extinction channel can yet be claimed without conflating measurement information with prior assumptions.",
+  "closest_adjacent": [
+    {
+      "paper_id": "openalex:W7165025018",
+      "is_anchor": true,
+      "summary_and_residue": "ATLAS2.0 fits a sphere-spheroid aerosol model to experimental HSRL-2 3beta + 2alpha + 3delta observations and compares the resulting microphysics and single-scattering albedo with TiARA and in situ measurements. It does not establish what remains identifiable after replacing two depolarization wavelengths with alpha1064, and its reported closure covers only two cases under the selected sphere-spheroid family. [residue is abstract-level: anchor fulltext unfetchable]"
+    },
+    {
+      "paper_id": "openalex:W7165732846",
+      "is_anchor": false,
+      "summary_and_residue": "The method substitutes a predefined two-mode lognormal size distribution into multiwavelength lidar signal ratios and retrieves a range-resolved effective radius without apparatus constants or a prescribed lidar ratio. Its method admits many similarly good parameter sets, fixes spherical particles and refractive index, and lacks particle depolarization for quantitative nonsphericity correction, so it does not separate data-supported size information from those assumptions in mixed aerosol layers."
+    },
+    {
+      "paper_id": "openalex:W7134891322",
+      "is_anchor": false,
+      "summary_and_residue": "AEROCHEMPro combines multispectral lidar with multi-angle radiance and polarization to retrieve three vertical aerosol modes and their chemical fractions in a synthetic full-retrieval experiment. Its method explicitly says the lidar measurements alone are insufficient to distinguish the chemical species and additionally fixes mode structure, mixing rules, shape fractions, and humidity-dependent water uptake, so those chemical and water products are unavailable to the user's lidar-only channel set."
+    },
+    {
+      "paper_id": "openalex:W7167737967",
+      "is_anchor": false,
+      "summary_and_residue": "THELISYS combines a conventional 3beta + 2alpha + 1delta optical vector with water-vapor Raman and fluorescence measurements to classify aerosol layers, including biologically derived particles that conventional lidar cannot reliably discriminate. Its fluorescence capacity depends on both fluorescence and nitrogen-Raman signals, and the study never isolates what its conventional channels alone can identify or whether an added alpha1064 changes the class boundary."
+    },
+    {
+      "paper_id": "openalex:W7164559395",
+      "is_anchor": false,
+      "summary_and_residue": "The POLIPHON update supplies wavelength- and aerosol-type-dependent factors that convert lidar optical profiles into mass, CCN, and INP profiles across 355, 532, 911, and 1064 nm. Those products require an aerosol type chosen before conversion and inherit climatological factor variability, so the method does not resolve unknown mixtures from a simultaneous 3alpha + 3beta + delta532 observation or establish the marginal information carried by each channel."
+    }
+  ],
+  "what_phase_0_did_not_address": [
+    "No retrieved frontier establishes, under realistic noise and mixed nonspherical aerosols, which individual optical, typing, and microphysical products are identifiable from the exact 3alpha + 3beta + delta532 vector and which are only prior-selected — stakes: observatories can publish plausible but nonunique vertical products, while instrument builders cannot justify the scientific return of the uncommon 1064 nm extinction measurement.",
+    "No retrieved frontier establishes whether its claimed product and downstream aerosol decision survive loss of each molecular, combined, or depolarization channel in this fixed hardware configuration — stakes: operators may maintain costly channels that add no decision-relevant information or remove the one constraint that prevents a wrong aerosol classification or microphysical estimate.",
+    "No retrieved paper tests whether one predetermined microphysical or compositional state vector should be inverted across every aerosol regime from a partially polarized multiwavelength lidar channel set — stakes: if this shared assumption is false, accuracy claims from regularized, lookup-table, and joint-inversion pipelines will not transfer to unmodeled mixtures, leaving the field without a principled basis for deciding which products a sensor may report."
+  ],
+  "method_lineage": {
+    "line": "Channel-conditioned inversion from multiwavelength lidar optical profiles to aerosol type, microphysics, and application products",
+    "nodes": [
+      {
+        "node_id": "n0",
+        "method": "Elastic-backscatter lidar inversion (Klett/Fernald family)",
+        "move": "Base formulation retrieves aerosol backscatter from attenuated elastic return using a reference condition and an assumed extinction-to-backscatter relation.",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": ">16y",
+        "confidence": "high",
+        "residual_problem": "Aerosol extinction and backscatter remain entangled, so the profile and any derived aerosol product depend on the prescribed lidar ratio.",
+        "is_frontier_leaf": false,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n1",
+        "method": "Raman or HSRL separation of aerosol extinction and backscatter",
+        "move": "Adds a molecular or inelastic reference so extinction and backscatter can be retrieved independently instead of closing the elastic equation with a fixed lidar ratio.",
+        "parent": "n0",
+        "provenance": "parametric",
+        "age_band": ">16y",
+        "confidence": "high",
+        "residual_problem": "Even an independently measured spectral optical vector remains many-to-one with aerosol size, refractive index, shape, and mixing state.",
+        "is_frontier_leaf": false,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n2",
+        "method": "Regularized 3beta + 2alpha optical-to-microphysical inversion",
+        "move": "Jointly fits spectral backscatter and extinction with scattering kernels and regularization to estimate a low-dimensional size and refractive-index state.",
+        "parent": "n1",
+        "provenance": "parametric",
+        "age_band": "8-16y",
+        "confidence": "high",
+        "residual_problem": "Ill-posedness is controlled by smoothing, state-vector dimension, and usually spherical scattering assumptions, leaving nonspherical mixtures prior-sensitive.",
+        "is_frontier_leaf": false,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n3",
+        "method": "Depolarization-aware nonspherical inversion (ATLAS2.0 lineage)",
+        "move": "Adds multiwavelength particle depolarization and sphere-spheroid kernels to constrain nonsphericity within the regularized inversion.",
+        "parent": "n2",
+        "provenance": "parametric",
+        "age_band": "2-4y",
+        "confidence": "medium",
+        "residual_problem": "The constraint depends on dense depolarization coverage and a chosen shape family; the information boundary for partially polarized channel sets remains unknown.",
+        "is_frontier_leaf": false,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n4",
+        "method": "ATLAS2.0 3beta + 2alpha + 3delta experimental case studies",
+        "move": "Applies the nonspherical inversion to HSRL-2 observations and obtains optical closure with a sphere-spheroid mixture.",
+        "parent": "n3",
+        "provenance": "retrieved:openalex:W7165025018",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "Only two cases and a 3delta configuration are tested; identifiability for 3alpha + 3beta + delta532 and sensitivity to channel removal are not established.",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n5",
+        "method": "TiARA v2.1 synthetic organic-carbon and dust-mixture inversion",
+        "move": "Automates Tikhonov inversion and adds a modified gradient-correlation stabilizer for noisy synthetic aerosol mixtures.",
+        "parent": "n2",
+        "provenance": "retrieved:openalex:W7130943340",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "The spherical Lorenz-Mie kernel mismatches dust, evaluation is synthetic, and real-data robustness for a partially polarized HSRL vector is untested.",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n6",
+        "method": "Signal-ratio bimodal APSD retrieval for Saharan dust",
+        "move": "Directly substitutes a low-parameter bimodal lognormal distribution into adjacent-range multiwavelength signal ratios to retrieve effective radius.",
+        "parent": "n2",
+        "provenance": "retrieved:openalex:W7165732846",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "Multiple parameter sets fit similarly, particle shape and refractive index are fixed, and measured depolarization is not used to correct nonsphericity.",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n7",
+        "method": "POLIPHON wavelength- and type-conditioned conversion factors",
+        "move": "Maps lidar optical profiles to mass, CCN, and INP profiles with long-term AERONET-derived conversion factors for predefined aerosol types.",
+        "parent": "n1",
+        "provenance": "retrieved:openalex:W7164559395",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "Unknown mixtures and regional variability are not identified by the conversion itself, so errors in the upstream aerosol type propagate directly to the product.",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n8",
+        "method": "AEROCHEMPro lidar-polarimeter chemical profiling",
+        "move": "Adds multi-angle polarized radiance and a constrained three-mode chemical model to vertical lidar profiles to retrieve species fractions.",
+        "parent": "n2",
+        "provenance": "retrieved:openalex:W7134891322",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "The paper states that lidar alone cannot distinguish the species, and its retrieved chemistry and water content rely on excluded polarimetry, humidity, and fixed mixture assumptions.",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "n9",
+        "method": "Fluorescence-Raman-depolarization aerosol typing",
+        "move": "Adds fluorescence capacity and Raman-derived quantities to conventional intensive lidar properties to distinguish smoke, dust, continental aerosol, and pollen.",
+        "parent": "n1",
+        "provenance": "retrieved:openalex:W7167737967",
+        "age_band": "0-2y",
+        "confidence": "high",
+        "residual_problem": "Biological and mixed-layer discrimination depends on fluorescence and nitrogen-Raman measurements that the fixed HSRL does not have.",
+        "is_frontier_leaf": true,
+        "is_collateral": false
+      },
+      {
+        "node_id": "c0",
+        "method": "Rodgers-style optimal-estimation information-content and averaging-kernel analysis",
+        "move": "Quantifies degrees of freedom, retrieval sensitivity, and prior contribution before interpreting a retrieved state.",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": ">16y",
+        "confidence": "high",
+        "residual_problem": "Classical analyses are often local and linear-Gaussian, and no retrieved work applies them to the exact 3alpha + 3beta + delta532 mixed-aerosol product set.",
+        "is_frontier_leaf": false,
+        "is_collateral": true
+      },
+      {
+        "node_id": "c1",
+        "method": "AERONET/GRASP multi-angle polarimetric inversion",
+        "move": "Uses angular polarized radiance to constrain size, shape, refractive index, and composition through a global radiative-transfer inversion.",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": "8-16y",
+        "confidence": "high",
+        "residual_problem": "The strongest constraints are column-integrated, depend on passive surface and illumination modeling, and are unavailable to a fixed vertical lidar alone.",
+        "is_frontier_leaf": false,
+        "is_collateral": true
+      },
+      {
+        "node_id": "c2",
+        "method": "In situ and airborne optical-closure validation",
+        "move": "Measures particle size, composition, or scattering along aircraft tracks to determine whether remote optical inversions close against direct observations.",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": ">16y",
+        "confidence": "high",
+        "residual_problem": "Validation is sparse and collocation-limited and cannot itself provide continuous ground-site products or identify which remote channel supplied the information.",
+        "is_frontier_leaf": false,
+        "is_collateral": true
+      },
+      {
+        "node_id": "c3",
+        "method": "EARLINET intensive-property aerosol typing",
+        "move": "Classifies layers by reference distributions or Mahalanobis distance over lidar ratio, Angstrom exponents, and depolarization rather than solving full microphysics.",
+        "parent": null,
+        "provenance": "parametric",
+        "age_band": "4-8y",
+        "confidence": "high",
+        "residual_problem": "Mixed or unseen aerosol regimes and shifts in available intensive properties can make the class assignment ambiguous, and a class label does not identify continuous microphysics.",
+        "is_frontier_leaf": false,
+        "is_collateral": true
+      }
+    ],
+    "notes": "Retrieved nodes are grounded and citable as prior art. Parametric nodes are awareness-only reconstructions used to prevent regression; their dates and attributions are approximate and do not support hard novelty claims. The ancestry is limited to concrete methods known on this line, while the collateral families cover information-content analysis, passive multi-angle inversion, in situ closure, and intensive-property typing; collateral nodes are not gap sites and are not used as shared ancestors."
+  },
+  "domain_pattern_distribution": {
+    "n_total": 20,
+    "n_on_topic": 20,
+    "patterns": [
+      {
+        "pattern_id": "assumption_audit_and_pivot",
+        "count": 7,
+        "share": 0.35,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "architectural_operator_substitution",
+        "count": 4,
+        "share": 0.20,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "generative_process_redesign",
+        "count": 0,
+        "share": 0.00,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "controlled_diagnostic_design",
+        "count": 7,
+        "share": 0.35,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "unify_into_shared_representation",
+        "count": 4,
+        "share": 0.20,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "reframe_as_solvable_object",
+        "count": 4,
+        "share": 0.20,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "self_supervised_signal_engineering",
+        "count": 0,
+        "share": 0.00,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "structural_prior_encoding",
+        "count": 7,
+        "share": 0.35,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "algebraic_equivalence_unification",
+        "count": 0,
+        "share": 0.00,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "heterogeneous_decomposition",
+        "count": 10,
+        "share": 0.50,
+        "saturation_band": "saturated"
+      },
+      {
+        "pattern_id": "decompose_and_delegate",
+        "count": 0,
+        "share": 0.00,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "relax_discrete_search_to_continuous",
+        "count": 0,
+        "share": 0.00,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "adapt_via_conditioning",
+        "count": 0,
+        "share": 0.00,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "characterize_limit_then_surpass",
+        "count": 0,
+        "share": 0.00,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "targeted_self_supervised_objective",
+        "count": 0,
+        "share": 0.00,
+        "saturation_band": "untested"
+      }
+    ],
+    "saturation_threshold_saturated": 0.50,
+    "saturation_threshold_untested_count": 1,
+    "notes": "heterogeneous_decomposition is the most-used pattern, and its closest lidar papers tend to stop at fixed aerosol modes, particle families, or externally supplied type labels whose validity under mixed regimes and partial channel sets is not established."
+  },
+  "state": "proceed",
+  "ood_reasons": [],
+  "remedial_steps": []
+}

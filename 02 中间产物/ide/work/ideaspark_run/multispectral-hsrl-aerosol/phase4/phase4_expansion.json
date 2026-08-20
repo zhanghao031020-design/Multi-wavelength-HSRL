@@ -1,0 +1,746 @@
+{
+  "title": "Paired-State Hygro-HSRL for Aerosol Water and Dry Extinction Profiles",
+  "title_zh": "成对状态 Hygro-HSRL：气溶胶含水量与干态消光廓线反演",
+  "method_name": "Paired-State Hygro-HSRL (PSH-HSRL)",
+  "hook": "A static multiwavelength HSRL retrieval can look well conditioned while assigning hygroscopic water to dry aerosol composition. Measuring the same aerosol across a humidity transition should increase the paired observation Jacobian's smallest singular value and reduce both kappa and dry-extinction error, even when the two mixtures are indistinguishable in a single snapshot.",
+  "abstract_draft": "Multiwavelength high-spectral-resolution lidar can retrieve aerosol extinction, backscatter, and depolarization profiles, yet the mapping from those optical coefficients to dry composition and aerosol water remains many-to-one. Recent methods stabilize the inversion with prescribed particle families or add external multi-angle polarimetry; AEROCHEMPro explicitly notes that lidar alone is not expected to distinguish all species (openalex:W7134891322), while static particle-size inversion remains non-unique under shape and refractive-index assumptions (openalex:W7165732846). We propose Paired-State Hygro-HSRL, which adds co-registered water-vapor and temperature Raman channels and jointly observes the same dry aerosol across a relative-humidity transition. A shared dry state, per-state loading nuisance, kappa-Kohler growth model, and measured scattering operator convert the transition into a loading-projected differential observation; a whitened Jacobian singular value determines when kappa, aerosol liquid water, and dry extinction are identifiable and when the system must abstain. The falsification compares paired-state retrieval with static optimal estimation on chamber mixtures deliberately matched within single-snapshot HSRL noise, followed by field transfer and RH-label permutation. A fixed-detector, fixed-photon control additionally tests whether this thermodynamic state observation carries more product information than another static optical channel. Success would justify a specific hardware architecture from application-level information gain rather than channel count alone.",
+  "motivation": {
+    "problem_framing": "The general problem is not simply an ill-conditioned inversion; it is an observation-design failure. For a single atmospheric state, changes in dry size distribution, complex refractive index, particle shape, mixture fraction, and absorbed water can compensate across wavelength, so a precise optical vector can still map to several physically different aerosol states. In this class of inverse problems, regularization can select one answer and narrow its numerical uncertainty without adding the missing physical contrast.\n\nThe recent frontier makes the boundary visible. AEROCHEMPro combines lidar with multi-angle polarimetry because lidar alone does not separate all chemical species (openalex:W7134891322; openalex:W7135230961). Range-resolved size retrieval imposes a bimodal family and still admits comparable fits from different parameters (openalex:W7165732846), while fluorescence and depolarization improve class typing but do not yield quantitative dry-versus-water separation in mixtures (openalex:W7167737967). The hardware question is therefore whether a new receiver channel changes the rank and conditioning of the physical observation operator under realistic mixtures, not whether it lowers residual error inside a favored particle model.",
+    "why_now": "This gap is timely because four pieces have converged: multiwavelength HSRL now supplies stable extinction/backscatter/depolarization profiles; Raman receivers can co-register water vapor and temperature with the same 355-nm transmitter; modern differentiable Mie/MOPSMAP or GRASP-compatible forward models expose channel Jacobians; and 2026 studies now attempt real chemical profiling, nonspherical 3-beta + 2-alpha + 3-delta inversion, fluorescence typing, and optical-to-microphysical conversion (openalex:W7135230961; openalex:W7165025018; openalex:W7167737967; openalex:W7164559395). These advances make it possible to test hardware configurations by measured identifiability and independent chamber truth instead of by simulated retrieval error alone.",
+    "why_prior_stopped": [
+      {
+        "paper_id": "openalex:W7134891322",
+        "venue_year": "arXiv 2026-03",
+        "what_they_did": "AEROCHEMPro/GRASP combined multispectral lidar and multi-angle polarized radiances to retrieve three aerosol modes, six chemical species, and associated water profiles.",
+        "what_they_did_not_do": "It did not test whether a controlled humidity transition can make dry state and water uptake identifiable from active observations without the polarimeter.",
+        "structural_reason_they_stopped": "Its observation design supplied the missing constraints through angular passive polarization, so thermodynamic state variation and active-only Jacobian rank were outside its mechanism."
+      },
+      {
+        "paper_id": "openalex:W7135230961",
+        "venue_year": "arXiv 2026-03",
+        "what_they_did": "The airborne study applied AEROCHEMPro to collocated three-wavelength HSRL-2 and nine-band Research Scanning Polarimeter measurements.",
+        "what_they_did_not_do": "It did not isolate which active channels identify dry composition versus aerosol water or compare them with an equal-budget RH/T observation.",
+        "structural_reason_they_stopped": "Its scientific objective was active-passive chemical retrieval, not causal attribution of information to a hardware channel or atmospheric state transition."
+      },
+      {
+        "paper_id": "openalex:W7165732846",
+        "venue_year": "arXiv 2026-06",
+        "what_they_did": "The Saharan-dust study retrieved range-resolved particle-size distributions by fitting a prescribed bimodal lognormal model to multiwavelength lidar data.",
+        "what_they_did_not_do": "It did not share a dry latent state across measured humidity conditions or separate hygroscopic growth from concentration and refractive-index compensation.",
+        "structural_reason_they_stopped": "The static observation was made solvable by spherical-particle, refractive-index, and distribution-family assumptions rather than by acquiring a new identifying contrast."
+      },
+      {
+        "paper_id": "openalex:W7167737967",
+        "venue_year": "arXiv 2026-07",
+        "what_they_did": "The Thessaloniki study combined fluorescence, Raman, and depolarization measurements to improve vertical typing of smoke, dust, continental aerosol, and pollen.",
+        "what_they_did_not_do": "It did not retrieve quantitative kappa, aerosol liquid water, or dry extinction from matched thermodynamic states in optically degenerate mixtures.",
+        "structural_reason_they_stopped": "Fluorescence adds a biochemical class cue, whereas dry-versus-water separation requires a controlled state change and a shared-state physical inversion."
+      }
+    ],
+    "what_changes_when_gap_closes": "The instrument can report vertical aerosol liquid water and humidity-corrected dry extinction with a defensible non-identifiable flag, enabling the AOD-to-surface-PM relationship to distinguish vertical humidification from dry loading (directly relevant to openalex:W7160637612). It also replaces fixed aerosol-type conversion factors such as those in openalex:W7164559395 with state-conditioned products and gives hardware engineers an information-per-budget criterion for choosing Raman thermodynamic channels versus another static optical channel."
+  },
+  "core_claim": "At an equal detector and photon budget, a co-registered RH/T state transition can add more independent information about aerosol kappa and dry extinction than another static optical channel, and the gain is measurable before a product is reported.",
+  "sub_claims": [
+    {
+      "id": "c1",
+      "statement": "Sharing one dry aerosol state across humidity conditions separates thermodynamic growth from per-state loading whenever the loading-projected paired Jacobian has sufficient rank.",
+      "supports_which_aspect": "closes the single-snapshot dry-composition versus aerosol-water ambiguity"
+    },
+    {
+      "id": "c2",
+      "statement": "The smallest singular value of the whitened paired Jacobian provides a product-level gate that distinguishes photon-limited uncertainty from structural non-identifiability.",
+      "supports_which_aspect": "prevents apparently precise but prior-dominated products"
+    },
+    {
+      "id": "c3",
+      "statement": "A fixed-detector, fixed-photon counterfactual can rank the RH/T receiver against an extra static channel using application information rather than channel count.",
+      "supports_which_aspect": "turns the aerosol application into a hardware design argument"
+    }
+  ],
+  "key_equations": [
+    {
+      "id": "eq1",
+      "linked_step_id": "S5",
+      "latex": "g(h,\\kappa)=\\left(1+\\kappa\\frac{h}{1-h}\\right)^{1/3}",
+      "description": "Subsaturated kappa-Kohler growth factor used to map a dry radius to its humidified radius when Kelvin effects are negligible.",
+      "description_zh": "在忽略 Kelvin 效应的适用粒径范围内，用 κ-Kohler 关系把干粒径映射为湿粒径。"
+    },
+    {
+      "id": "eq2",
+      "linked_step_id": "S5",
+      "latex": "P_{\\perp}=I-u\\left(u^{\\top}\\Sigma_y^{-1}u\\right)^{-1}u^{\\top}\\Sigma_y^{-1}",
+      "description": "Noise-weighted projection that removes a spectrally common multiplicative loading direction before comparing humidity states.",
+      "description_zh": "在比较湿度状态前，用噪声加权投影消除各通道共同的颗粒物负载变化。"
+    },
+    {
+      "id": "eq3",
+      "linked_step_id": "S6",
+      "latex": "I_{\\mathrm{pair}}=\\sigma_{\\min}\\left(\\Sigma_y^{-1/2}J_{\\mathrm{pair}}\\right)",
+      "description": "Local identifiability score: the weakest normalized state direction that the paired observation can distinguish above measured noise.",
+      "description_zh": "局部可辨识性分数：成对观测在实测噪声之上最难区分的归一化状态方向。"
+    },
+    {
+      "id": "eq4",
+      "linked_step_id": "S7",
+      "latex": "\\Delta U=\\log\\det\\left(H_{\\mathrm{pair}}+\\Lambda\\right)-\\log\\det\\left(H_{\\mathrm{static+}}+\\Lambda\\right)",
+      "description": "Equal-budget hardware utility contrast between thermodynamic paired observations and one additional static optical channel.",
+      "description_zh": "在相同硬件预算下，比较热力学成对观测与新增静态光学通道的信息效用。"
+    }
+  ],
+  "method_flow": {
+    "high_level_pipeline": "PSH-HSRL first extends a conventional multiwavelength HSRL receiver with co-registered water-vapor and temperature Raman channels and calibrates a joint observation covariance. A controlled chamber campaign creates aerosol mixtures that are indistinguishable in a static HSRL snapshot but are observed at multiple RH states with independent microphysical truth. The inversion shares the dry aerosol state across those observations, models humidification through kappa-Kohler physics, projects out common loading changes, and reports products only when the measured paired Jacobian is identifiable. An equal-budget channel counterfactual and a field parcel-matching stage then test whether the thermodynamic observation justifies the hardware outside the chamber.",
+    "steps": [
+      {
+        "step_id": "S1",
+        "title": "Add co-registered thermodynamic channels",
+        "what_changes": "Add nitrogen-Raman, water-vapor-Raman, and rotational-Raman receiver paths to the shared 355/532/1064-nm HSRL telescope and timing chain.",
+        "why_this_step": "The mechanism requires RH and temperature in exactly the range-volume whose aerosol optical vector is inverted.",
+        "linked_component": "engineering",
+        "linked_falsification": "metric_specification",
+        "input": "shared telescope photon return",
+        "output": "raw HSRL and thermodynamic channel counts"
+      },
+      {
+        "step_id": "S2",
+        "title": "Calibrate the joint observation model",
+        "what_changes": "Estimate overlap, transmission, polarization cross-talk, thermodynamic retrieval coefficients, and the range-time covariance Sigma_y; reject nonpositive or low-SNR log channels using calibrated q_snr.",
+        "why_this_step": "Information rank is meaningful only relative to measured channel noise and a common sampling volume.",
+        "linked_component": "engineering",
+        "linked_falsification": "metric_specification",
+        "input": "raw counts, molecular returns, radiosondes, lamp and etalon checks",
+        "output": "quality-controlled y, RH, temperature, Sigma_y, and flags"
+      },
+      {
+        "step_id": "S3",
+        "title": "Construct paired chamber truth",
+        "what_changes": "Observe controlled mixtures of ammonium sulfate, black-carbon surrogate, and Arizona Test Dust across RH while SMPS, HTDMA, nephelometer, and aerosol-mass-spectrometer instruments measure independent truth.",
+        "why_this_step": "C02 requires same-source controlled instances and an oracle independent of the retrieval under test.",
+        "linked_component": "engineering",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "reference aerosols, RH controller, and reference instruments",
+        "output": "Paired-HSRL Chamber Set"
+      },
+      {
+        "step_id": "S4",
+        "title": "Find snapshot-degenerate mixtures",
+        "what_changes": "Use Mie/MOPSMAP and measured noise to select mixture pairs whose static HSRL vectors overlap while kappa or dry basis weights differ.",
+        "why_this_step": "The test must isolate structural ambiguity rather than reward a method on easy, already separable aerosols.",
+        "linked_component": "theory",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "chamber library, forward scattering models, and Sigma_y",
+        "output": "pre-registered confound-isolating test partition"
+      },
+      {
+        "step_id": "S5",
+        "title": "Fit the shared dry-state posterior",
+        "what_changes": "Jointly fit dry size and basis weights, kappa, and per-state loading across humidity states using kappa-Kohler growth and the noise-weighted loading projector.",
+        "why_this_step": "Sharing the dry state makes humidity an identifying intervention instead of two unrelated static retrievals.",
+        "linked_component": "theory",
+        "linked_falsification": "metric_specification",
+        "input": "valid paired optical/RH/T observations and scattering bases",
+        "output": "posterior kappa, aerosol liquid water, dry extinction, and uncertainty"
+      },
+      {
+        "step_id": "S6",
+        "title": "Gate products by identifiability",
+        "what_changes": "Differentiate the forward model, compute I_static and I_pair, and emit a retrieval only when I_pair clears the chamber-calibrated tau_I gate.",
+        "why_this_step": "A narrow posterior caused by a strong prior must not be confused with information supplied by the hardware.",
+        "linked_component": "theory",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "posterior neighborhood, J_pair, and Sigma_y",
+        "output": "accepted aerosol products or a non-identifiable flag"
+      },
+      {
+        "step_id": "S7",
+        "title": "Run the equal-budget hardware counterfactual",
+        "what_changes": "Compare paired RH/T channels with one additional static elastic/polarization channel after equalizing detector count and detected-photon budget; rank feasible configurations by Delta_U.",
+        "why_this_step": "This converts the application into a causal hardware-selection result and avoids merely re-confirming known hygroscopic growth.",
+        "linked_component": "engineering",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "chamber Jacobians, calibrated noise, laser and detector constraints",
+        "output": "hardware utility ordering and selected receiver configuration"
+      },
+      {
+        "step_id": "S8",
+        "title": "Initialize atmospheric state pairs",
+        "what_changes": "Use wind advection, measured layer boundaries, depolarization, and quality flags only to propose quasi-Lagrangian field pairs, with a calibrated tracker score and deterministic tie-break.",
+        "why_this_step": "Field pairing must not consume the dry-state posterior that it is supposed to enable.",
+        "linked_component": "engineering",
+        "linked_falsification": "metric_specification",
+        "input": "time-height HSRL stream and ERA5 or Doppler-wind fields",
+        "output": "initial field pair candidates"
+      },
+      {
+        "step_id": "S9",
+        "title": "Refine or reject field pairs",
+        "what_changes": "Alternate joint inversion and posterior dry-state continuity pruning for a bounded number of rounds, abstaining when pair membership oscillates or does not converge.",
+        "why_this_step": "The largest field risk is false parcel correspondence, so uncertainty in pairing must propagate to the product decision.",
+        "linked_component": "both",
+        "linked_falsification": "mechanism_distinguisher",
+        "input": "initial pairs and the calibrated paired-state model",
+        "output": "converged field posterior or non-identifiable flag"
+      },
+      {
+        "step_id": "S10",
+        "title": "Validate transfer to ambient profiles",
+        "what_changes": "Compare paired and static products during vertically coupled boundary-layer episodes against AERONET, radiosonde, and surface HTDMA/SMPS references at an ACTRIS/EARLINET supersite.",
+        "why_this_step": "The controlled diagnostic must survive outside the chamber and its claims must remain scoped to observable coupled layers.",
+        "linked_component": "engineering",
+        "linked_falsification": "both",
+        "input": "field products and independent reference observations",
+        "output": "validated kappa, liquid-water, dry-extinction, and abstention regimes"
+      }
+    ],
+    "design_reasoning_echo": "The design treats humidity as an observed state transition because another static optical coefficient cannot, by itself, prevent size, refractive index, shape, loading, and water from compensating. Chamber pairing supplies the independent oracle and isolates that contrast; sharing the dry state and fitting loading as a nuisance makes the transition computable, while I_pair prevents regularization from masquerading as information. The decomposition into dry-invariant and RH-responsive parts uses the same paired tensor rather than a second ad hoc module. Passive multi-angle polarimetry was rejected as the central move because recent AEROCHEMPro work already occupies that path, and fluorescence was rejected because it answers class identity rather than the primary dry-versus-water application. The equal-budget static-channel arm is retained because it makes the hardware claim causal and reviewer-checkable."
+  },
+  "plain_motivation_en": "A multiwavelength HSRL (High-Spectral-Resolution Lidar) measures aerosol extinction, backscatter, and depolarization at different heights. Those measurements can be precise and still be physically ambiguous: a change in particle size, refractive index, shape, dry mixture, or absorbed water can produce nearly the same optical vector. A regularized inversion may select one answer, but that does not prove the instrument observed enough independent information to distinguish dry aerosol from water.\n\nRecent work shows the limit clearly. AEROCHEMPro adds multi-angle polarimetry because lidar alone is not expected to separate all chemical species. Other studies make static lidar inversion tractable by prescribing a bimodal size distribution, adding multiwavelength depolarization, or using fluorescence for class labels. These are useful, but they do not test whether the same dry aerosol observed before and after a humidity change supplies a new identifying signal.\n\nThe idea is timely because an existing 355-nm transmitter can support co-registered Raman water-vapor and temperature channels, while differentiable scattering models can calculate exactly which state directions each channel constrains. A chamber can now provide matched aerosol mixtures, controlled RH (relative humidity), and independent HTDMA (Hygroscopic Tandem Differential Mobility Analyzer), SMPS (Scanning Mobility Particle Sizer), nephelometer, and composition truth.\n\nIf the gap closes, the lidar can report vertical κ hygroscopicity, aerosol liquid water, and humidity-corrected dry extinction only where the paired observation is identifiable, and emit a non-identifiable flag elsewhere. The same experiment also answers the hardware question directly: at the same detector and detected-photon budget, does adding RH/T state information help more than adding another static optical channel?",
+  "plain_motivation_zh": "多波长 HSRL（高光谱分辨率激光雷达）可以测量不同高度上的气溶胶消光、后向散射和退偏振。问题是，即使这些量测得很准，物理解释仍可能不唯一：粒径、复折射率、形状、干态混合比例和吸湿水分的变化可以互相补偿，产生几乎相同的光学向量。正则化反演可以选出一个答案，但这并不等于硬件真的获得了足够的独立信息来区分干气溶胶与水分。\n\n近期工作已经把这个边界暴露出来。AEROCHEMPro 需要加入多角度偏振观测，因为仅靠激光雷达难以区分全部化学组分；其他方法通过预设双峰粒径分布、增加多波长退偏振，或利用荧光进行类型判别，使静态反演更容易求解。这些方法都很有价值，但尚未直接检验：同一干气溶胶在湿度变化前后的成对观测，能否提供一个新的可辨识方向。\n\n现在做这件事的条件已经成熟。现有 355 nm 发射机可以同时支持水汽 Raman 和温度 Raman 接收通道；可微散射模型可以计算每个通道究竟约束了哪个状态方向；气溶胶舱还能提供固定干态混合物、可控 RH（相对湿度），以及独立的 HTDMA、SMPS、积分浊度仪和成分真值。\n\n如果这个缺口被补上，系统就能在信息充分的高度层输出 κ 吸湿性、气溶胶液态水和湿度校正后的干态消光，在信息不足时明确标记“不可辨识”，而不是给出一个先验主导的数值。更重要的是，它可以直接回答硬件选型问题：在探测器数量和探测光子预算相同的条件下，增加 RH/T 状态信息是否比再增加一个静态光学通道更有价值。",
+  "plain_method_steps_en": [
+    {
+      "step_id": "S1",
+      "what_to_do": "Add nitrogen-Raman, water-vapor-Raman, and rotational-Raman receiver paths to the existing 355/532/1064-nm HSRL telescope and timing system.",
+      "why_this_makes_sense": "RH and temperature must describe the same range-volume and acquisition time as the aerosol optical vector."
+    },
+    {
+      "step_id": "S2",
+      "what_to_do": "Calibrate overlap, transmission, polarization leakage, RH/T coefficients, and the joint noise covariance Σ_y; keep only positive channels above the calibrated q_snr threshold.",
+      "why_this_makes_sense": "A channel only adds information if its response and noise are known in the common sampling volume."
+    },
+    {
+      "step_id": "S3",
+      "what_to_do": "Measure controlled ammonium-sulfate, black-carbon-surrogate, and Arizona Test Dust mixtures across RH while HTDMA, SMPS, a nephelometer, and an aerosol mass spectrometer provide independent truth.",
+      "why_this_makes_sense": "The test needs the same dry mixture at different humidity states and ground truth that does not come from the lidar inversion."
+    },
+    {
+      "step_id": "S4",
+      "what_to_do": "Use Mie/MOPSMAP forward calculations and measured noise to select mixture pairs whose static HSRL vectors overlap even though κ or dry mixture weights differ.",
+      "why_this_makes_sense": "These deliberately difficult pairs isolate the ambiguity the new observation is meant to remove."
+    },
+    {
+      "step_id": "S5",
+      "what_to_do": "Fit one shared dry size/composition state and κ across the RH sequence, allow a separate loading value for each state, and use κ-Kohler growth plus a noise-weighted loading projection.",
+      "why_this_makes_sense": "The shared dry state turns humidity into an intervention; separate loading terms stop concentration drift from being mistaken for water uptake."
+    },
+    {
+      "step_id": "S6",
+      "what_to_do": "Differentiate the forward model, compute I_static and I_pair, and output κ, liquid water, and dry extinction only when I_pair passes the chamber-calibrated τ_I gate.",
+      "why_this_makes_sense": "The gate tests information supplied by the observation rather than confidence created by a strong prior."
+    },
+    {
+      "step_id": "S7",
+      "what_to_do": "Compare the paired RH/T receiver with one extra static elastic or polarization channel after equalizing detector count and detected-photon budget; rank the options by ΔU.",
+      "why_this_makes_sense": "This comparison directly tells the hardware team which use of the same budget adds more application information."
+    },
+    {
+      "step_id": "S8",
+      "what_to_do": "Propose atmospheric pairs using wind advection, measured aerosol-layer boundaries, depolarization, and quality flags, without using the dry-state posterior.",
+      "why_this_makes_sense": "Pair selection must be independent of the answer that the paired inversion will later produce."
+    },
+    {
+      "step_id": "S9",
+      "what_to_do": "Alternate paired inversion and dry-state continuity pruning for at most R_pair rounds; mark the cell non-identifiable if membership oscillates or fails to converge.",
+      "why_this_makes_sense": "False parcel correspondence is a major field failure mode, so pairing uncertainty must reach the final product decision."
+    },
+    {
+      "step_id": "S10",
+      "what_to_do": "Compare paired and static products at an ACTRIS/EARLINET supersite against AERONET, radiosonde, HTDMA, and SMPS references during vertically coupled boundary-layer episodes.",
+      "why_this_makes_sense": "The chamber finding must transfer to real air, while the claim remains limited to layers for which parcel continuity can be checked."
+    }
+  ],
+  "plain_method_steps_zh": [
+    {
+      "step_id": "S1",
+      "what_to_do": "在现有 355/532/1064 nm HSRL 的共用望远镜和时序系统上，增加氮气 Raman、水汽 Raman 和转动 Raman 温度接收支路。",
+      "why_this_makes_sense": "RH 和温度必须与气溶胶光学向量来自同一距离单元和同一采集时刻。"
+    },
+    {
+      "step_id": "S2",
+      "what_to_do": "标定重叠因子、光谱透过率、偏振串扰、RH/T 系数和联合噪声协方差 Σ_y，只保留信号为正且超过 q_snr 门限的通道。",
+      "why_this_makes_sense": "只有在共同采样体积内响应和噪声都已知，某个通道才算真正增加信息。"
+    },
+    {
+      "step_id": "S3",
+      "what_to_do": "在不同 RH 下测量硫酸铵、黑碳替代物和 Arizona Test Dust 的受控混合物，并用 HTDMA、SMPS、积分浊度仪和气溶胶质谱仪提供独立真值。",
+      "why_this_makes_sense": "检验需要同一干态混合物的不同湿度状态，而且真值不能来自被评估的激光雷达反演本身。"
+    },
+    {
+      "step_id": "S4",
+      "what_to_do": "结合 Mie/MOPSMAP 正演和实测噪声，筛选静态 HSRL 向量重合、但 κ 或干态混合权重不同的样本对。",
+      "why_this_makes_sense": "这些刻意构造的困难样本能单独暴露新观测希望消除的多解性。"
+    },
+    {
+      "step_id": "S5",
+      "what_to_do": "在整个 RH 序列上联合拟合同一个干态粒径/成分状态和 κ，同时允许每个状态有独立负载量，并使用 κ-Kohler 增长关系与噪声加权负载投影。",
+      "why_this_makes_sense": "共享干态把湿度变成识别干湿差异的干预量；独立负载项避免把浓度漂移误认为吸湿增长。"
+    },
+    {
+      "step_id": "S6",
+      "what_to_do": "对正演模型求导，计算 I_static 和 I_pair；只有当 I_pair 通过气溶胶舱标定的 τ_I 门限时，才输出 κ、液态水和干态消光。",
+      "why_this_makes_sense": "这个门控检查的是观测本身提供的信息，而不是强先验制造出来的置信度。"
+    },
+    {
+      "step_id": "S7",
+      "what_to_do": "在探测器数量和探测光子预算相同的条件下，把成对 RH/T 接收方案与新增一个静态弹性或偏振通道比较，并用 ΔU 排序。",
+      "why_this_makes_sense": "这个比较能直接告诉硬件团队，同一预算投入在哪里能获得更多应用信息。"
+    },
+    {
+      "step_id": "S8",
+      "what_to_do": "只利用风场平流、实测气溶胶层边界、退偏振和质量标志提出大气状态对，不使用干态后验。",
+      "why_this_makes_sense": "状态配对必须独立于后续成对反演将要给出的答案。"
+    },
+    {
+      "step_id": "S9",
+      "what_to_do": "在不超过 R_pair 轮的范围内交替进行成对反演和干态连续性筛选；若配对成员振荡或不收敛，就标记为不可辨识。",
+      "why_this_makes_sense": "错误的气团对应关系是外场应用的主要风险，因此配对不确定性必须影响最终产品是否输出。"
+    },
+    {
+      "step_id": "S10",
+      "what_to_do": "在 ACTRIS/EARLINET 超级站的边界层垂直耦合时段，将成对与静态产品同 AERONET、探空、HTDMA 和 SMPS 参考观测比较。",
+      "why_this_makes_sense": "气溶胶舱中的发现必须能迁移到真实大气，同时结论只覆盖能够检验气团连续性的层结。"
+    }
+  ],
+  "plain_method_modules_en": [
+    {
+      "module_id": "M0_background",
+      "purpose_oneline": "Build and calibrate the co-registered optical and thermodynamic observation vector.",
+      "step_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "module_id": "M1_controlled_pairs",
+      "purpose_oneline": "Create independently verified aerosol pairs that isolate single-snapshot ambiguity.",
+      "step_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "module_id": "M2_paired_inversion",
+      "purpose_oneline": "Jointly retrieve dry and water-responsive states and abstain when they are not identifiable.",
+      "step_ids": [
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "module_id": "M3_hardware_design",
+      "purpose_oneline": "Compare thermodynamic state sensing with another static channel under the same hardware budget.",
+      "step_ids": [
+        "S7"
+      ]
+    },
+    {
+      "module_id": "M4_field_transfer",
+      "purpose_oneline": "Match atmospheric states without circularity and propagate pairing uncertainty.",
+      "step_ids": [
+        "S8",
+        "S9"
+      ]
+    },
+    {
+      "module_id": "M5_validation",
+      "purpose_oneline": "Test whether the chamber result survives in independently observed ambient boundary layers.",
+      "step_ids": [
+        "S10"
+      ]
+    }
+  ],
+  "plain_method_modules_zh": [
+    {
+      "module_id": "M0_background",
+      "purpose_oneline": "构建并标定共体积的光学与热力学观测向量。",
+      "step_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "module_id": "M1_controlled_pairs",
+      "purpose_oneline": "建立带独立真值的气溶胶状态对，单独检验静态观测多解性。",
+      "step_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "module_id": "M2_paired_inversion",
+      "purpose_oneline": "联合反演干态与水分响应状态，并在不可辨识时拒绝输出。",
+      "step_ids": [
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "module_id": "M3_hardware_design",
+      "purpose_oneline": "在相同硬件预算下比较热力学状态观测与新增静态通道。",
+      "step_ids": [
+        "S7"
+      ]
+    },
+    {
+      "module_id": "M4_field_transfer",
+      "purpose_oneline": "无循环地匹配大气状态，并传播配对不确定性。",
+      "step_ids": [
+        "S8",
+        "S9"
+      ]
+    },
+    {
+      "module_id": "M5_validation",
+      "purpose_oneline": "检验气溶胶舱结论能否迁移到有独立观测的真实边界层。",
+      "step_ids": [
+        "S10"
+      ]
+    }
+  ],
+  "falsification_prediction": "Create chamber mixtures of ammonium sulfate, black-carbon surrogate, and Arizona Test Dust that are matched within the measured noise of a single-state HSRL vector, acquire each mixture across a controlled RH sequence, and compare static optimal estimation with the paired-state retrieval against HTDMA/SMPS/nephelometer truth; then repeat the comparison on vertically coupled boundary-layer episodes at an ACTRIS/EARLINET site. If the mechanism works, paired-state kappa RMSE and humidity-corrected dry-extinction MAE decrease, posterior interval coverage becomes better calibrated, and I_pair exceeds I_static most strongly for the deliberately snapshot-degenerate cases. The single load-bearing variable is I_pair, the whitened paired-Jacobian smallest singular value: as a negative control, permute RH labels and pair identities across chamber runs while preserving every snapshot and its SNR, then rerun the full inversion; kappa RMSE and dry-extinction MAE should return toward the static baseline rather than merely changing I_pair by definition. As a positive/full-observation control, replace the retrieved kappa with the independent HTDMA value while retaining the same HSRL forward model; this bounds how much downstream dry-extinction error comes from hygroscopic-state ambiguity rather than scattering-model mismatch. As an equal-budget hardware control, route the same detector count to one extra static elastic/polarization channel at an existing laser line, equalize the total detected-photon budget by calibrated count thinning, and rerun the unchanged chamber comparison; if the thermodynamic state transition is load-bearing, kappa RMSE and dry-extinction MAE remain lower for the paired RH/T arm than for this extra-static-channel arm.",
+  "compute_budget": "Approximately 8 GPU-day on one 80GB-class GPU (derived: 20 candidate channel sets x 20 bootstrap fits x 0.5 GPU-hour per fit = 200 GPU-hours, rounded to 8 GPU-day) + $0 paid-API cost; the chamber and field campaigns use the built receiver plus existing SMPS/HTDMA/nephelometer/radiosonde facilities and are the dominant non-compute resource.",
+  "almost_prior_paper_id": "openalex:W7134891322",
+  "almost_prior_venue_year": "arXiv 2026-03",
+  "what_step_was_missed": "It did not construct or observe the same dry aerosol at multiple relative-humidity states, share the dry latent state across those observations, and test whether the resulting transition raises the active-only observation Jacobian rank before reporting water and dry optical products.",
+  "feasibility_validation": {
+    "compute": {
+      "verdict": "feasible",
+      "rationale": "GPU line ≈ 8 vs 150 GPU-day (5%) → feasible; API line ≈ $0 vs $10000 (0%) → feasible. Overall (worse line) → feasible."
+    },
+    "data": {
+      "verdict": "tight",
+      "rationale": "The chamber mixture set and paired in-situ truth are modest to build but require HTDMA/SMPS/nephelometer access; GRASP/MOPSMAP simulations plus public ACTRIS/EARLINET and AERONET data can support prototyping but cannot replace the final controlled truth campaign."
+    },
+    "theoretical": {
+      "verdict": "tight",
+      "rationale": "Local Jacobian identifiability is tractable, but defensible state normalization, nonspherical model mismatch, and the relation between local rank and multimodal posterior behavior need careful derivation and chamber calibration."
+    },
+    "engineering": {
+      "verdict": "tight",
+      "rationale": "The receiver additions reuse the 355-nm transmitter, but weak Raman counts, overlap matching, cross-channel calibration, and reliable field parcel pairing are binding engineering costs."
+    },
+    "falsification": {
+      "verdict": "tight",
+      "rationale": "The chamber mixture, RH-label permutation, HTDMA oracle, and equal-budget channel controls are executable, while the ambient same-parcel transfer test depends on a suitable supersite collaboration and vertically coupled episodes."
+    },
+    "overall": "tight"
+  },
+  "differentiation_from_lit": [
+    {
+      "paper_id": "openalex:W7134891322",
+      "venue_year": "arXiv 2026-03",
+      "delta": "AEROCHEMPro adds multi-angle passive polarimetry to a static lidar observation and assumes three chemical modes, whereas this candidate constructs a humidity-state transition observable, measures its Jacobian information gain, and retrieves active-only dry extinction and aerosol water with an abstention condition."
+    },
+    {
+      "paper_id": "openalex:W7135230961",
+      "venue_year": "arXiv 2026-03",
+      "delta": "The airborne HSRL-2 plus RSP study demonstrates real active-passive chemical profiling; this candidate removes the polarimeter, adds co-registered Raman RH/temperature states, and validates dry-versus-water separation on snapshot-degenerate mixtures (abstract-only inference because its full method was unavailable)."
+    },
+    {
+      "paper_id": "openalex:W7165732846",
+      "venue_year": "arXiv 2026-06",
+      "delta": "Its static bimodal inversion accepts non-unique parameter sets under fixed refractive-index and spherical assumptions, while the candidate shares a dry state across measured humidity perturbations and treats loading drift and non-identifiability explicitly."
+    },
+    {
+      "paper_id": "openalex:W7167737967",
+      "venue_year": "arXiv 2026-07",
+      "delta": "Fluorescence capacity plus depolarization improves regional aerosol class typing, while this system targets quantitative hygroscopicity, aerosol liquid water, and dry extinction using a controlled thermodynamic state transition rather than a fluorescence label."
+    }
+  ],
+  "reviewer_concerns_and_responses": [
+    {
+      "attack": "Un-retrieved mechanism family flagged by the audit (parametric knowledge, not in the retrieved pool): The pool did not cover the older aerosol hygroscopic-enhancement literature; run a dedicated scoop check for the families 'Raman-lidar aerosol hygroscopic growth factor f(RH)', 'multiwavelength lidar hygroscopicity retrieval', and 'humidified nephelometer/HTDMA optical closure' before hardware investment. — novelty vs this family is UNVERIFIED; run a targeted scoop-check on that vocabulary before investing.",
+      "severity": "non_blocking",
+      "response": "A targeted scoop check must determine whether earlier Raman-lidar f(RH) or multiwavelength hygroscopicity methods already share one dry latent state across RH, remove loading as a nuisance, gate products by the paired Jacobian, and compare against an equal-budget extra static channel. The candidate's novelty survives only if that full combination, especially the hardware counterfactual and non-identifiable product gate, is absent; the current zero-hit collision result is not evidence because the connectors were degraded.",
+      "fields_changed_to_address": [
+        "core_mechanism",
+        "falsification_prediction"
+      ]
+    },
+    {
+      "attack": "Gap-closure reject-check borderline on gap 1 (C02 (Design a Confound-Isolating Diagnostic)): A diagnostic that only re-confirms a shortcut already known in advance, surfacing no previously unmeasurable failure, is read as confirmatory rather than as a contribution.",
+      "severity": "non_blocking",
+      "response": "The revised core mechanism makes the primary result ΔU under equal detector and photon budgets, not the already-known observation that particles grow with RH. The falsification paragraph adds the extra-static-channel control while retaining independent chamber truth, RH-label permutation, and real-atmosphere transfer, so a null result directly rejects the hardware argument.",
+      "fields_changed_to_address": [
+        "core_mechanism",
+        "falsification_prediction"
+      ]
+    }
+  ],
+  "domain_landscape": {
+    "n_papers": 20,
+    "pattern_distribution": [
+      {
+        "pattern_id": "assumption_audit_and_pivot",
+        "count": 7,
+        "share": 0.35,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "architectural_operator_substitution",
+        "count": 4,
+        "share": 0.2,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "generative_process_redesign",
+        "count": 0,
+        "share": 0.0,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "controlled_diagnostic_design",
+        "count": 7,
+        "share": 0.35,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "unify_into_shared_representation",
+        "count": 4,
+        "share": 0.2,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "reframe_as_solvable_object",
+        "count": 4,
+        "share": 0.2,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "self_supervised_signal_engineering",
+        "count": 0,
+        "share": 0.0,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "structural_prior_encoding",
+        "count": 7,
+        "share": 0.35,
+        "saturation_band": "mid_frequency"
+      },
+      {
+        "pattern_id": "algebraic_equivalence_unification",
+        "count": 0,
+        "share": 0.0,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "heterogeneous_decomposition",
+        "count": 10,
+        "share": 0.5,
+        "saturation_band": "saturated"
+      },
+      {
+        "pattern_id": "decompose_and_delegate",
+        "count": 0,
+        "share": 0.0,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "relax_discrete_search_to_continuous",
+        "count": 0,
+        "share": 0.0,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "adapt_via_conditioning",
+        "count": 0,
+        "share": 0.0,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "characterize_limit_then_surpass",
+        "count": 0,
+        "share": 0.0,
+        "saturation_band": "untested"
+      },
+      {
+        "pattern_id": "targeted_self_supervised_objective",
+        "count": 0,
+        "share": 0.0,
+        "saturation_band": "untested"
+      }
+    ],
+    "candidate_uses": [
+      {
+        "pattern_id": "controlled_diagnostic_design",
+        "role": "closes Gap 1",
+        "sub_pattern_id": "C02 (Design a Confound-Isolating Diagnostic)",
+        "saturation_in_domain": "mid_frequency"
+      }
+    ],
+    "position_note": "The candidate uses a mid-frequency controlled-diagnostic pattern as its primary contribution and confines the saturated heterogeneous-decomposition move to a measured dry-versus-water response, rather than introducing free aerosol groups as an independent heuristic."
+  },
+  "literature_breakdown": {
+    "summary": {
+      "n_phase0_total": 20,
+      "n_phase0_on_topic": 20,
+      "n_phase0_outside_taxonomy": 0,
+      "n_phase3_collision": 0
+    },
+    "phase0_by_pattern": [
+      {
+        "pattern_id": "architectural_operator_substitution",
+        "pattern_name": "Substitute the Operator or Representation",
+        "papers": [
+          {
+            "paper_id": "openalex:W7138892005",
+            "title": "A physics-based AI algorithm integrating radiative transfer and machine learning for joint retrieval of aerosol layer height and optical thickness from hyperspectral satellite observations over the ocean",
+            "venue_year": "Remote Sensing of Environment 2026",
+            "bottleneck_targeted": "Efficient joint inference of aerosol layer height and optical thickness from hyperspectral radiances while retaining radiative-transfer physics"
+          },
+          {
+            "paper_id": "openalex:W4409516239",
+            "title": "Machine learning-driven characterization and prescription of aerosol optical properties for atmospheric models",
+            "venue_year": "Geoscientific model development 2026",
+            "bottleneck_targeted": "Replacing costly explicit optical-property calculations with an observation-constrained regime classifier and prescription usable in operational models"
+          },
+          {
+            "paper_id": "openalex:W7131223278",
+            "title": "Microphysical evolution and column loading drive nonlinear regional contrast in black carbon top-of-atmosphere forcing",
+            "venue_year": "arXiv 2026-02",
+            "bottleneck_targeted": "Producing high-resolution, interpretable black-carbon radiative forcing estimates without repeatedly running expensive radiative transfer"
+          }
+        ]
+      },
+      {
+        "pattern_id": "assumption_audit_and_pivot",
+        "pattern_name": "Audit and Pivot an Assumption",
+        "papers": [
+          {
+            "paper_id": "openalex:W7160637612",
+            "title": "Vertical Aerosol Structure Matters: Improving the AOD–PM <sub>2.5</sub> Link for Air Quality and Exposure",
+            "venue_year": "Environmental Science & Technology 2026",
+            "bottleneck_targeted": "Failure of a single bulk AOD-to-surface-PM2.5 relationship when aerosol layers and humidity profiles vary vertically"
+          },
+          {
+            "paper_id": "openalex:W7170145528",
+            "title": "A novel laboratory methodology to evaluate the particle extinction-to-backscatter ratio or particle lidar ratio of aerosols",
+            "venue_year": "Scientific Reports 2026",
+            "bottleneck_targeted": "Directly measuring lidar ratio for complex particles without assuming size, shape, or complex refractive index"
+          },
+          {
+            "paper_id": "openalex:W7160658758",
+            "title": "Stratospheric aerosol forcing for CMIP7 – Part 1: optical properties for pre-industrial, historical, and scenario simulations",
+            "venue_year": "Geoscientific model development 2026",
+            "bottleneck_targeted": "Bias in CMIP6 stratospheric aerosol forcing caused by sparse pre-satellite proxies and inconsistent treatment of observational eras"
+          },
+          {
+            "paper_id": "openalex:W7162782979",
+            "title": "Global retrieval dataset of UV-VIS extinction and absorption of above-cloud aerosols from synergy of A-train active-passive measurements: part I—Above-cloud aerosol optical depth from CALIOP depolarization ratio method",
+            "venue_year": "Frontiers in Environmental Science 2026",
+            "bottleneck_targeted": "Retrieving aerosol optical depth above opaque clouds without detailed aerosol vertical-profile or microphysical assumptions"
+          },
+          {
+            "paper_id": "openalex:W4412583192",
+            "title": "Cross-hemispheric transport of the Hunga aerosol plume: in situ evidence and radiative effects from the northern hemisphere",
+            "venue_year": "Atmospheric chemistry and physics 2026",
+            "bottleneck_targeted": "Correcting the hemispherically restricted view of Hunga aerosol impacts by detecting northern mid-latitude transport and forcing"
+          },
+          {
+            "paper_id": "openalex:W7130654343",
+            "title": "Volcanic plume height during the 2021 Tajogaite eruption (La Palma) from two complementary monitoring methods – implications for satellite-based products",
+            "venue_year": "Atmospheric measurement techniques 2026",
+            "bottleneck_targeted": "Quantifying how fixed or biased plume-height assumptions propagate into satellite aerosol-layer and SO2-emission products"
+          },
+          {
+            "paper_id": "openalex:W4416960144",
+            "title": "Extension of interferometric particle imaging to small ice-crystal sizes using the discrete dipole approximation",
+            "venue_year": "Optics & Laser Technology 2026",
+            "bottleneck_targeted": "Extending interferometric particle imaging below its roughly 100-wavelength size regime using rigorous small-particle scattering simulation"
+          }
+        ]
+      },
+      {
+        "pattern_id": "controlled_diagnostic_design",
+        "pattern_name": "Design a Confound-Isolating Diagnostic",
+        "papers": [
+          {
+            "paper_id": "openalex:W7130988361",
+            "title": "China Aerosol Raman Lidar Network (CARLNET)—Part II: Quality Assessment of Lidar Raw Data",
+            "venue_year": "Remote Sensing 2026",
+            "bottleneck_targeted": "Automatic, network-scale detection of saturation, Rayleigh-fit failure, limited range, and hardware faults in raw multiwavelength lidar signals"
+          },
+          {
+            "paper_id": "openalex:W7134045552",
+            "title": "Two Decades of Aerosol Optical Depth evolution from CAMS Reanalysis",
+            "venue_year": "arXiv 2026-03",
+            "bottleneck_targeted": "Separating true long-term AOD evolution from reanalysis and satellite-assimilation effects across regions and decades"
+          },
+          {
+            "paper_id": "openalex:W7160867105",
+            "title": "Quantifying Discrepancies Between Spaceborne and Ground-Based Lidar Aerosol Vertical Profiles over Coastal Sea–Land Transition Zones",
+            "venue_year": "Remote Sensing 2026",
+            "bottleneck_targeted": "Isolating detection-target, instrument, meteorological, and microphysical contributions to cross-platform aerosol-profile discrepancies"
+          }
+        ]
+      },
+      {
+        "pattern_id": "heterogeneous_decomposition",
+        "pattern_name": "Decompose for Differentiated Treatment",
+        "papers": [
+          {
+            "paper_id": "openalex:W7164559395",
+            "title": "Aerosol optical-to-microphysical conversion factors for lidars and ceilometers from extended AERONET data analyses: POLIPHON update",
+            "venue_year": "Atmospheric measurement techniques 2026",
+            "bottleneck_targeted": "Harmonizing optical-to-microphysical conversion across wavelengths, platforms, and aerosol types for CCN and INP profiling"
+          }
+        ]
+      },
+      {
+        "pattern_id": "reframe_as_solvable_object",
+        "pattern_name": "Reframe as a Solvable Object",
+        "papers": [
+          {
+            "paper_id": "openalex:W7130943340",
+            "title": "TiARA (Version 2.1): Simulations of Particle Microphysical Parameters Retrievals Based on MERRA-2 Synthetic Organic Carbon–Dust Mixtures in the Context of Multiwavelength Lidar Data",
+            "venue_year": "Remote Sensing 2026",
+            "bottleneck_targeted": "Stabilizing an ill-posed optical-to-microphysical inversion for mixed spherical and nonspherical aerosols under noisy multiwavelength observations"
+          },
+          {
+            "paper_id": "openalex:W7165732846",
+            "title": "Range-resolved retrieval of aerosol particle size distribution during Saharan dust intrusions over the Bavarian Alps using multiwavelength lidar observations",
+            "venue_year": "arXiv 2026-06",
+            "bottleneck_targeted": "Making range-resolved particle-size inversion tractable by reducing it to a small set of parameters in a prescribed bimodal distribution"
+          }
+        ]
+      },
+      {
+        "pattern_id": "structural_prior_encoding",
+        "pattern_name": "Encode Structure by Construction",
+        "papers": [
+          {
+            "paper_id": "openalex:W7165025018",
+            "title": "Model of Randomly Oriented Spheroids for the Retrieval of Non-Spherical Particle Microphysical Parameters from 3β + 2α + 3δ Lidar Measurements, Part 3: Case Studies",
+            "venue_year": "Remote Sensing 2026",
+            "bottleneck_targeted": "Retrieving nonspherical aerosol microphysics by explicitly using three-wavelength depolarization together with backscatter and extinction"
+          }
+        ]
+      },
+      {
+        "pattern_id": "unify_into_shared_representation",
+        "pattern_name": "Unify Heterogeneous Inputs into One Space",
+        "papers": [
+          {
+            "paper_id": "openalex:W7167737967",
+            "title": "Vertical profiling and aerosol typing using fluorescence Raman and depolarization lidar measurements over Thessaloniki, Greece",
+            "venue_year": "arXiv 2026-07",
+            "bottleneck_targeted": "Discriminating smoke, dust, continental aerosol, and pollen in a complex source region by combining fluorescence and conventional lidar observables"
+          },
+          {
+            "paper_id": "openalex:W7134891322",
+            "title": "Vertical Profiles of Aerosol Chemical Species Concentration retrieved through Synergy of Spaceborne Lidar and Polarimeter Observations",
+            "venue_year": "arXiv 2026-03",
+            "bottleneck_targeted": "Recovering vertically resolved aerosol chemical speciation from complementary active and passive optical measurements"
+          },
+          {
+            "paper_id": "openalex:W7135230961",
+            "title": "Synergistic Retrieval of Aerosol Chemical Composition Profiles from Airborne Multiwavelength Lidar and Polarimeter Observations",
+            "venue_year": "arXiv 2026-03",
+            "bottleneck_targeted": "Jointly retrieving altitude-resolved concentrations of multiple aerosol species from real HSRL-2 and polarimeter measurements"
+          }
+        ]
+      }
+    ],
+    "phase0_outside_taxonomy": [],
+    "phase3_collision": []
+  }
+}

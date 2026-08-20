@@ -1,0 +1,15 @@
+{
+ "signature_terms": [
+  "Lagrangian aerosol parcel humidity matching",
+  "aerosol liquid water vertical profiling",
+  "humidity-differential aerosol lidar observables",
+  "identifiability-driven lidar channel design",
+  "paired-state hygroscopic HSRL inversion"
+ ],
+ "alias_terms": [
+  "Bayesian optimal estimation aerosol retrieval",
+  "HTDMA kappa hygroscopic growth inversion",
+  "multi-angle polarimetric aerosol inversion",
+  "multi-condition system identification"
+ ]
+}

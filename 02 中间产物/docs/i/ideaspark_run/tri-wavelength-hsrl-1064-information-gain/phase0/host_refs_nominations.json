@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Information content and sensitivity of the 3 beta + 2 alpha lidar measurement system for aerosol microphysical retrievals",
+    "id_hint": "10.5194/amt-9-5555-2016",
+    "why": "Load-bearing baseline that quantifies the information limits of the standard 3beta+2alpha configuration against which the incremental 1064-nm extinction constraint must be measured.",
+    "relevance": "core",
+    "source": "websearch"
+  },
+  {
+    "title": "Arrange and average algorithm for the retrieval of aerosol parameters from multiwavelength high-spectral-resolution lidar/Raman lidar data",
+    "id_hint": "10.1364/ao.53.007252",
+    "why": "Load-bearing inversion baseline for ill-posed multiwavelength HSRL/Raman aerosol retrievals and a direct comparator for conditioning-aware assimilation.",
+    "relevance": "core",
+    "source": "websearch"
+  },
+  {
+    "title": "Airborne High Spectral Resolution Lidar for profiling aerosol optical properties",
+    "id_hint": "10.1364/ao.47.006734",
+    "why": "Foundational hardware and optical-retrieval baseline needed to separate genuine molecular-channel information from ordinary elastic 1064-nm backscatter use.",
+    "relevance": "adjacent",
+    "source": "websearch"
+  }
+]

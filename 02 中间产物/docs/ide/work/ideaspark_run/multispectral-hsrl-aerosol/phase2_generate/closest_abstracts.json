@@ -1,0 +1,125 @@
+[
+  {
+    "title": "Range-resolved retrieval of aerosol particle size distribution during Saharan dust intrusions over the Bavarian Alps using multiwavelength lidar observations",
+    "title_norm": "range resolved retrieval of aerosol particle size distribution during saharan du",
+    "abstract": "Abstract. We present ground-based remote sensing observations of Saharan dust over the Bavarian Alps during three events on 29 February, 29 March, and 29 April 2024, with emphasis on aerosol particle size distribution (APSD) retrieval from multiwavelength lidar measurements. Raman–depolarization lidar observations from Garmisch-Partenkirchen were combined with sun-photometer data from the summit of Zugspitze. Long-range transport from North Africa was confirmed using back-trajectory analysis and aerosol forecasts. Elevated dust layers extending up to 6–7 km a.s.l. were observed, frequently structured into multiple layers. APSDs were retrieved by applying an inversion method that directly substitutes predefined (bi-modal log-normal) size distributions into the lidar equations, reducing the inversion to the estimation of a limited set of microphysical parameters. This approach enables range-resolved retrievals of effective particle radius, yielding values up to 3–4 µm within dust layers and decreasing with altitude. Comparison with column-integrated sun-photometer retrievals shows consistent coarse-mode effective radii (1.2–1.4 µm). The results highlight both the strengths and limitations of APSD retrieval from lidar, particularly regarding assumptions on particle shape and refractive index.",
+    "year": 2026,
+    "venue": "",
+    "authors": [
+      "Michał Posyniak",
+      "S. Sitarek",
+      "Johannes Speidel",
+      "T. Stacewicz",
+      "Hannes Vogelmann"
+    ],
+    "citations": 0,
+    "source": "openalex",
+    "source_id": "W7165732846",
+    "doi": "10.5194/egusphere-2026-1060",
+    "arxiv_id": null,
+    "paper_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-1060/egusphere-2026-1060.pdf",
+    "published_iso": "2026-06-24",
+    "oa_field": "Environmental Science",
+    "semantic_recall": false,
+    "from_query": [
+      "multiwavelength Raman lidar aerosol composition retrieval"
+    ],
+    "paper_id": "openalex:W7165732846",
+    "year_month": "2026-06",
+    "retrieved_via": "openalex",
+    "relevance": "core"
+  },
+  {
+    "title": "Vertical profiling and aerosol typing using fluorescence Raman and depolarization lidar measurements over Thessaloniki, Greece",
+    "title_norm": "vertical profiling and aerosol typing using fluorescence raman and depolarizatio",
+    "abstract": "Abstract. In this study, we present the first fluorescence lidar observations over Thessaloniki, Greece, (40.63° N, 22.96° E; 60 m a.s.l.) using a multiwavelength Raman and depolarization lidar with fluorescence capabilities. For the first time in the Eastern Mediterranean fluorescence backscattering coefficient and the spectral fluorescence capacity parameter are retrieved and combined with particle depolarization ratio, lidar ratios, and Ångström exponents to characterize the aerosol load over Thessaloniki, a region influenced by diverse aerosol sources. Representative case studies of biomass-burning smoke, Saharan dust, and mixed pollen event showing distinct fluorescence properties are discussed in detail, while an extended dataset covering the period April 2024 – December 2025 is further analysed, comprising 108 aerosol layers from 50 measurement cases. A sub-dataset is also compared with the EARLINET Mahalanobis distance–based typing algorithm, highlighting the importance and complementarity of fluorescence lidar observations on the aerosol characterization in complex environments. Based on the spectral fluorescence capacity and the particle depolarization ratio, the identified layers are classified into smoke, dust, polluted continental, clean continental and mixed pollen. THELISYS retrievals show that the spectral fluorescence capacity depends on aerosol type, with smoke showing the highest values (3.5 × 10−6 − 12.7 × 10−6 𝑛𝑚−1), followed by mixed pollen (2.3 × 10−6 − 4.8 × 10−6 𝑛𝑚−1), polluted continental (1.0 × 10−6 − 3.3 × 10−6 𝑛𝑚−1), clean continental (0.3 × 10−6 − 1.2 × 10−6 𝑛𝑚−1) and dust (0.6 × 10−6 − 1.3 × 10−6 𝑛𝑚−1). The fluorescence capacity values observed for all aerosol types are comparable with other studies across central and northern Europe, however the linear particle depolarization ratio measurements attributed to pollen differ from those reported at more northern latitudes, possibly reflecting differences in pollen type.",
+    "year": 2026,
+    "venue": "",
+    "authors": [
+      "Georgia Peletidou",
+      "Kalliopi Artemis Voudouri",
+      "Konstantinos Michailidis",
+      "Peristera Paschou",
+      "Νικόλαος Σιώμος",
+      "Jens Reichardt"
+    ],
+    "citations": 0,
+    "source": "openalex",
+    "source_id": "W7167737967",
+    "doi": "10.5194/egusphere-2026-3856",
+    "arxiv_id": null,
+    "paper_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3856/egusphere-2026-3856.pdf",
+    "published_iso": "2026-07-08",
+    "oa_field": "Environmental Science",
+    "semantic_recall": false,
+    "from_query": [
+      "multiwavelength Raman lidar aerosol composition retrieval"
+    ],
+    "paper_id": "openalex:W7167737967",
+    "year_month": "2026-07",
+    "retrieved_via": "openalex",
+    "relevance": "core"
+  },
+  {
+    "title": "Vertical Profiles of Aerosol Chemical Species Concentration retrieved through Synergy of Spaceborne Lidar and Polarimeter Observations",
+    "title_norm": "vertical profiles of aerosol chemical species concentration retrieved through sy",
+    "abstract": "Abstract. We present a novel methodology, AEROCHEMPro/GRASP (AEROsol CHEMical PROfiling), for retrieving vertical concentration profiles of aerosol chemical species by synergistically combining co-located measurements from a multiwavelength lidar and a multi-angular polarimeter. AEROCHEMPro represents the first retrieval framework for remote sensing of the vertically-resolved aerosol chemical composition, and it is based on an improved, vertical profiling version of the GRASP (Generalized Retrieval of Aerosol and Surface Properties) chemical component framework. The methodology is developed within the context of the Atmosphere Observing System (AOS) international initiative, which proposes a spaceborne observing system to advance our knowledge of aerosols, clouds, convection, and precipitation. Moreover, the retrieval strategy remains broadly applicable to future satellite missions and observing systems involving combined lidar and multi-angular polarimeter aerosol remote sensing. Based on a statistically optimized and physically-constrained inversion, AEROCHEMPro/GRASP delivers three distinct aerosol vertical profiles: (i) a fine mode composed of black carbon, brown carbon, inorganic salts, and associated water uptake; (ii) a coarse mode representing mineral dust, decomposed into iron oxide and quartz species; and (iii) a hydrophilic coarse mode consisting of sea salt particles and their associated water content. The approach explicitly retrieves these three aerosol profiles, along with the fractional abundance of each of the six mentioned aerosol chemical species and their water content. This retrieval of aerosol chemical composition vertical profiles offers, for the first time, a direct observational link between aerosol optical measurements and their speciation resolved in altitude. We demonstrate the feasibility and performance of this technique through an innovative retrieval experiment, where synthetic lidar and polarimeter observations are generated using the MOCAGE chemical transport model and a comprehensive radiative transfer simulator. These pseudo-observations include multi-wavelength attenuated backscatter and depolarization ratios, along with polarized radiances across multiple viewing angles and spectral bands. Results from global-scale transects spanning marine, urban, dust, and complex mixture-dominated regions show that the retrieval captures with good fidelity the main features of vertical aerosol composition and their bulk optical properties. Fine-mode species are well retrieved, particularly in the boundary layer, even for atmospheres with complex mixtures of multiple aerosol species. Dust is accurately retrieved and well defined in terms of vertical extent, load, and composition, and sea salt concentrations are very well reproduced. Some limitations for deriving water content in the upper atmospheric layers are remarked. AEROCHEMPro/GRASP reliably derives optical properties such as aerosol optical depth (AOD), single scattering albedo (SSA), and lidar ratio (LR), demonstrating the approach's robustness. This new retrieval approach represents a significant advancement in spaceborne aerosol remote sensing, as it provides vertically resolved chemical speciation that is directly related to chemical transport model results. It offers new opportunities to improve our understanding of aerosol processes and their effects on climate and air quality.",
+    "year": 2026,
+    "venue": "",
+    "authors": [
+      "Abou Bakr Merdji",
+      "Juan Cuesta",
+      "Fazzal Qayyum",
+      "Anton Lopatin",
+      "Oleg Dubovik",
+      "Durgesh Nandan Piyush"
+    ],
+    "citations": 0,
+    "source": "openalex",
+    "source_id": "W7134891322",
+    "doi": "10.5194/egusphere-2026-767",
+    "arxiv_id": null,
+    "paper_url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-767/egusphere-2026-767.pdf",
+    "published_iso": "2026-03-11",
+    "oa_field": "Environmental Science",
+    "semantic_recall": false,
+    "from_query": [
+      "spectrally constrained aerosol lidar optimal estimation"
+    ],
+    "paper_id": "openalex:W7134891322",
+    "year_month": "2026-03",
+    "retrieved_via": "openalex",
+    "relevance": "core"
+  },
+  {
+    "title": "Synergistic Retrieval of Aerosol Chemical Composition Profiles from Airborne Multiwavelength Lidar and Polarimeter Observations ",
+    "title_norm": "synergistic retrieval of aerosol chemical composition profiles from airborne mul",
+    "abstract": "Understanding the vertical distribution of aerosol chemical species is vital for assessing their impact on climate, air quality, and human health. Airborne measurements, providing high-resolution vertical profiles, capture local and regional variability, which is often missed by ground-based or satellite observations. Such measurements are essential for validating retrieval methodologies and improving chemistry–transport models. Specifically, airborne campaigns equipped with lidars and polarimeters offer unique observational constraints on aerosol optical, microphysical, and chemical properties, supporting the refinement of advanced retrieval algorithms.In this context, we have developed a new synergistic approach for retrieving vertically resolved aerosol chemical species simultaneously present in the atmospheric column by jointly exploiting lidar and polarimeter measurements. This method, termed Aerosol Chemical Profiling (AEROCHEMPro) is implemented within the GRASP (Generalized Retrieval of Atmosphere and Surface Properties) inversion framework. While AEROCHEMPro has previously been evaluated using synthetic lidar–polarimeter observations, the present study reports its first application to real airborne measurements. The AEROCHEMPro retrieval exploits multispectral lidar capabilities to discriminate aerosol modes and their associated chemical composition: a fine mode containing black carbon, brown carbon, inorganic salts, and aerosol water content; a coarse desert dust mode composed of iron oxide and quartz; and a second coarse mode consisting of sea salt and aerosol water content. By providing a statistically optimized estimate within a continuous solution space, the method delivers detailed vertical distributions of aerosol species, strengthening the link between remote sensing observations and aerosol chemical composition. This capability is critical for understanding aerosol chemical evolution and for evaluating numerical simulations produced by chemistry–transport models.In this work, the AEROCHEMPro methodology is applied to airborne measurements acquired by two advanced instruments operated onboard the same aircraft: the second-generation High Spectral Resolution Lidar-2 (HSRL-2) and the Research Scanning Polarimeter (RSP). HSRL-2 provides high-accuracy active remote sensing of aerosol at 3 wavelengths, with high-spectral and depolarization capabilities, while RSP, a passive multi-angular polarimeter, measures radiance and linear polarization across nine spectral bands from the visible/near-infrared to the shortwave infrared. The combined use of these complementary datasets demonstrates the capability of AEROCHEMPro to retrieve vertically resolved concentrations of multiple aerosol chemical species, as well as type-specific aerosol chemical, optical, and microphysical properties from airborne observations, highlighting its potential for broader application to future multi-sensor remote-sensing studies.",
+    "year": 2026,
+    "venue": "",
+    "authors": [
+      "Abou Bakr Merdji",
+      "Juan Cuesta",
+      "Fazzal Qayyum",
+      "Anton Lopatin",
+      "Oleg Dubovik",
+      "Alaa Mhawish"
+    ],
+    "citations": 0,
+    "source": "openalex",
+    "source_id": "W7135230961",
+    "doi": "10.5194/egusphere-egu26-8032",
+    "arxiv_id": null,
+    "paper_url": "https://openalex.org/W7135230961",
+    "published_iso": "2026-03-13",
+    "oa_field": "Environmental Science",
+    "semantic_recall": false,
+    "from_query": [
+      "multiwavelength high spectral resolution lidar aerosol"
+    ],
+    "paper_id": "openalex:W7135230961",
+    "year_month": "2026-03",
+    "retrieved_via": "openalex",
+    "relevance": "core"
+  }
+]

@@ -1,0 +1,444 @@
+{
+  "arxiv": [
+    {
+      "title": "Expanded flow rate range of high-resolution nanoDMAs via improved sample flow injection at the aerosol inlet slit",
+      "authors": [
+        "Juan Fernandez de la Mora"
+      ],
+      "year": 2019,
+      "abstract": "High-resolution DMAs requiring hundreds of liters per minute of sheath gas flow Q to classify 1 nm particles have not been previously examined and optimized under the modest Q values (tens of liters per minute) needed to classify particles well above 10 nm. Here we study the resolving power R (based on the relative width of the transfer function) of the Halfmini DMA, at sample flow rates q beyond 1 l/min. The charge-reduced electrosprayed ovalbumin protein used as test aerosol has an accurately determinable Gaussian mobility distribution, which limits the measurable R to at most 25 to 30. Non-ideal DMA response can however be precisely probed by comparing measured peak widths with the convolution of the protein's mobility distribution with the triangular Knutson-Whitby distribution associated to the finite qi/Q ratio. For the unmodified Halfmini DMA, R departs considerably from ideal at qi/Q values as modest as 2%, revealing a problem with the aerosol inlet flow. This imperfection is not removed by either increasing or decreasing the slit width, nor by reorienting axially the sample flow jet as it merges with the sheath gas. By introducing a ring with many perforations upstream of the inlet slit, which favors a more symmetric distribution of the sample flow over the slit perimeter, R values close to ideal are approached with qi/Q ratios as large as 6 to 12%. This improvement enables (in principle) classification of particles larger than 30 nm.",
+      "url": "http://arxiv.org/abs/1904.11339v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2019-04-25",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "1904.11339"
+    },
+    {
+      "title": "Fault tolerance for holonomic quantum computation",
+      "authors": [
+        "Ognyan Oreshkov",
+        "Todd A. Brun",
+        "Daniel A. Lidar"
+      ],
+      "year": 2013,
+      "abstract": "We review an approach to fault-tolerant holonomic quantum computation on stabilizer codes. We explain its workings as based on adiabatic dragging of the subsystem containing the logical information around suitable loops along which the information remains protected.",
+      "url": "http://arxiv.org/abs/1312.0165v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2013-12-01",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "1312.0165"
+    },
+    {
+      "title": "Stratospheric Aerosol Particles Size Distribution Based on Multi-Color Polarization Measurements of the Twilight Sky",
+      "authors": [
+        "Oleg S. Ugolnikov",
+        "Igor A. Maslov"
+      ],
+      "year": 2017,
+      "abstract": "Polarization measurements of the twilight background with Wide-Angle Polarization Camera (WAPC) are used to detect the depolarization effect caused by stratospheric aerosol near the altitude of 20 km. Based on a number of observations in central Russia in spring and summer 2016, we found the parameters of lognormal size distribution of aerosol particles. This confirmed the previously published results of the colorimetric method as applied to the same twilights. The mean particle radius (about 0.1 micrometers) and size distribution are also in agreement with the recent data of in situ and space-based remote sensing of stratospheric aerosol. Methods considered here provide two independent techniques of the stratospheric aerosol study based on the twilight sky analysis.",
+      "url": "http://arxiv.org/abs/1705.04290v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2017-05-11",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "1705.04290"
+    },
+    {
+      "title": "Chemical Characterization of Aerosol Particles Using On-chip Photonic Cavity Enhanced Spectroscopy",
+      "authors": [
+        "Robin Singh",
+        "Danhao Ma",
+        "Lionel Kimerling",
+        "Anu Agarwal",
+        "Brian W. Anthony"
+      ],
+      "year": 2018,
+      "abstract": "We demonstrate the chemical characterization of aerosol particles with on-chip spectroscopy using a photonic cavity enhanced silicon nitride (Si3N4) racetrack resonator-based sensor. The sensor operates over a broad and continuous wavelength range, showing cavity enhanced sensitivity at specific resonant wavelengths. Analysis of the relative change in the quality factor of the cavity resonances successfully yields the absorption spectrum of the aerosol particles deposited on the resonators. Detection of N-methyl aniline-based aerosol detection in the Near InfraRed (NIR) range of 1500 nm to 1600 nm is demonstrated. Our aerosol sensor spectral data compares favorably with that from a commercial spectrometer, indicating good accuracy. The small size of the device is advantageous in remote, environmental, medical and body-wearable sensing applications.",
+      "url": "http://arxiv.org/abs/1806.06669v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2018-05-30",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "1806.06669"
+    },
+    {
+      "title": "Towards effective information content assessment: analytical derivation of information loss in the reconstruction of random fields with model uncertainty",
+      "authors": [
+        "Aleksei Cherkasov",
+        "Kirill M. Gerke",
+        "Aleksey Khlyupin"
+      ],
+      "year": 2023,
+      "abstract": "Structures are abundant in both natural and human-made environments and usually studied in the form of images or scattering patterns. To characterize structures a huge variety of descriptors is available spanning from porosity to radial and correlation functions. In addition to morphological structural analysis, such descriptors are necessary for stochastic reconstructions, stationarity and representativity analysis. The most important characteristic of any such descriptor is its information content - or its ability to describe the structure at hand. For example, from crystallography it is well known that experimentally measurable $S_2$ correlation function lacks necessary information content to describe majority of structures. The information content of this function can be assessed using Monte-Carlo methods only for very small 2D images due to computational expenses. Some indirect quantitative approaches for this and other correlation function were also proposed. Yet, to date no methodology to obtain information content for arbitrary 2D or 3D image is available. In this work, we make a step toward developing a general framework to perform such computations analytically. We show, that one can assess the entropy of a perturbed random field and that stochastic perturbation of fields correlation function decreases its information content. In addition to analytical expression, we demonstrate that different regions of correlation function are in different extent informative and sensitive for perturbation. Proposed model bridges the gap between descriptor-based heterogeneous media reconstruction and information theory and opens way for computationally effective way to compute information content of any descriptor as applied to arbitrary structure.",
+      "url": "http://arxiv.org/abs/2305.13870v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2023-05-23",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2305.13870"
+    },
+    {
+      "title": "Avoiding COVID-19: Aerosol Guidelines",
+      "authors": [
+        "Matthew Evans"
+      ],
+      "year": 2020,
+      "abstract": "The COVID-19 pandemic has brought into sharp focus the need to understand respiratory virus transmission mechanisms. In preparation for an anticipated influenza pandemic, a substantial body of literature has developed over the last few decades showing that the short-range aerosol route is an important, though often neglected transmission path. We develop a simple mathematical model for COVID-19 transmission via aerosols, apply it to known outbreaks, and present quantitative guidelines for ventilation and occupancy in the workplace.",
+      "url": "http://arxiv.org/abs/2005.10988v3",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2020-05-22",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2005.10988"
+    },
+    {
+      "title": "Post-Volcanic Aerosol Altitude and Particle Size Measurements Basing on Twilight Sky Polarimetry",
+      "authors": [
+        "Oleg S. Ugolnikov",
+        "Igor A. Maslov"
+      ],
+      "year": 2020,
+      "abstract": "Measurements of the background intensity and polarization of the twilight sky were conducted during the \"purple lights\" epoch that was potentially caused by the Raikoke volcano eruption in the summer of 2019. An increase in sky brightness paired with a decrease in polarization was registered, especially noticeable in the dusk segment. Using techniques developed in previous works, altitude distribution and the mean particle size of additional aerosol was found. The mean radius of (0.11 micrometers) is typical for background or moderate eruption conditions, however, aerosols were mostly observed in the upper troposphere and near the tropopause rather than in the stratosphere. A comparison with existing aerosol data after mid-latitude eruptions like the Kasatochi volcano eruption one decade ago showed similar properties, which can be used as confirmation that the \"purple lights\" event in 2019 was of volcanic nature.",
+      "url": "http://arxiv.org/abs/2001.06034v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2020-01-16",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2001.06034"
+    },
+    {
+      "title": "Extended Aerosol Optical Depth (AOD) time series analysis in an Alpine Valley: A Comparative Study from 2007 to 2023",
+      "authors": [
+        "Jochen Wagner",
+        "Alma Anna Ubele",
+        "Verena Schenzinger",
+        "Axel Kreuter"
+      ],
+      "year": 2023,
+      "abstract": "This study presents an extended analysis of aerosol optical depth at 501 nm (AOD) in the Alpine valley of Innsbruck, Austria, from 2007 to 2023, and offers a comparative analysis with the Alpine station of Davos, Switzerland. AOD is derived from ground-based sunphotometer measurements of direct spectral irradiance during daytime. The Davos Station is part of the AErosol Robotic NETwork (AERONET), a global network providing high quality, ground based remote sensing aerosol data and complies with the relevant 5 requirements. The Innsbruck station does not belong to AERONET, but the AOD retrieval algorithm is very similar. Building upon previous research conducted until 2012, the presented study aims to provide a comprehensive understanding of the long-term trends and seasonal variations in aerosol characteristics in Central Alpine regions. We observed the typical mid lattitude annual cycle with a maximum in July and a minimum in December. The AOD trends per decade for both stations are declining.",
+      "url": "http://arxiv.org/abs/2312.17362v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2023-12-28",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2312.17362"
+    }
+  ],
+  "dblp": [],
+  "open_alex": [],
+  "openreview": [],
+  "semantic_scholar": [
+    {
+      "title": "Retrieval of Intensive Aerosol Microphysical Parameters from Multiwavelength Raman/HSRL Lidar: Feasibility Study with Artificial Neural Networks",
+      "authors": [
+        "M. Mamun",
+        "D. Müller"
+      ],
+      "year": 2016,
+      "abstract": "Abstract. We present results of a feasibility study that uses Artificial Neural Networks (ANN) for the retrieval of intensive microphysical parameters of atmospheric pollution from combinations of backscatter (β) and extinction coefficients (α) that can be measured with multiwavelength Raman and high-spectral resolution lidar at 355, 532, and 1064 nm. We investigated particle effective radius, and the real and imaginary part of the complex refractive index. ANN could be a useful alternative or supplementary method over the traditional approach of retrieving microphysical particle properties with classical inversion algorithms because data analysis with ANN is significantly faster and allows for investigating the information content of the optical input data. We investigated the data combinations 3β+2α, 3β+1α (355 and or 532 nm), 2β (532, 1064 nm) +1α (532 nm), and 3β with Feedforward Backpropagation Multilayer Perceptron Neural Networks. The synthetic optical data were computed with a Mie-scattering algorithm for monomodal particle size distributions. Mean radii of the size distributions ranged between 0.01 and 0.5 µm, and mode widths ranged between 1.4 and 2.5 resulting in effective radii between 0.13 and 4.1 µm. We tested real parts between 1.2 and 2, and imaginary parts between 0.0i and 0.1i. The complexity of developing the networks did not allow us to test the influence of measurement errors of the optical data but the error produced by the ANN can be quantified. From the five basic data combinations, our current network design allows us to derive effective radius with an accuracy of approximately ±16 to ±35 %, and ±17 to ±39 % if the true mean radii is in the range from 110−250 nm, and 260−500 nm, respectively. The real part can be derived with an accuracy of approximately ±7 to ±10 %. We find retrieval errors of approximately ±31 to ±38 % for the imaginary part. We show that ANN can potentially estimate some particle parameters with various levels of uncertainty not only from what we denote as 3β+2α information but also from data combinations of 3β+1α (355 or 532), 2β (532, 1064) +1α (532), and 3β. We hypothesize that the ANN carries out first a pre-selections of various values of extinction-based Angstrom exponents with regard to effective radius and then uses this information to create the strong correlation between particle effective radius and lidar ratios in all particle size distributions (PSDs) we investigated.",
+      "url": "https://www.semanticscholar.org/paper/8ca14a41ba3658f9dde200e33fbd54aab0410ae9",
+      "venue": "",
+      "citation_count": 7,
+      "publication_date": "2016-02-29",
+      "source": "semantic_scholar",
+      "doi": "10.5194/AMT-2016-7",
+      "arxiv_id": null
+    },
+    {
+      "title": "Research on Effective Radius Retrievals of Aerosol Particles Based on Dual-Wavelength Lidar",
+      "authors": [
+        "Zuokun Lv",
+        "Dong Liu",
+        "J. Mao",
+        "Zhenzhu Wang",
+        "Decheng Wu",
+        "Shuai Zhang",
+        "Zhiqiang Kuang",
+        "Qibing Shi",
+        "Yingjian Wang"
+      ],
+      "year": 2025,
+      "abstract": "In this study, the effective radius of aerosol particles was experimentally retrieved using a self-developed dual-wavelength atmospheric aerosol lidar. A single-valued lookup table was first established, based on the OPAC database and the Gamma size distribution model, to define the relationship between the extinction coefficient ratio and the effective radius of atmospheric aerosol particles. The extinction coefficients corresponding to the 355 nm and 1064 nm wavelengths were then calculated using the echo signals retrieved horizontally by the lidar, in conjunction with the Mie scattering lidar equation. Subsequently, the lookup table was used to retrieve the real-time effective radius of aerosol particles by inputting the extinction coefficient ratio of the two wavelengths. Finally, the retrieval results were compared with the effective radii measured by an optical particle spectrometer, which had been corrected for relative humidity. An analysis over six months showed a coefficient of determination (R2) greater than 0.83. The results demonstrated that the dual-wavelength lidar exhibits a stable performance, the retrieval method is valid, and the detection results are accurate and reliable.",
+      "url": "https://www.semanticscholar.org/paper/f2160d139515d20331f64d3e4f77ee26385d726c",
+      "venue": "Remote Sensing",
+      "citation_count": 3,
+      "publication_date": "2025-04-13",
+      "source": "semantic_scholar",
+      "doi": "10.3390/rs17081383",
+      "arxiv_id": null
+    },
+    {
+      "title": "Model of Randomly Oriented Spheroids for the Retrieval of Non-Spherical Particle Microphysical Parameters from 3β + 2α + 3δ Lidar Measurements, Part 1: Structure and Analysis of the Information Content of a Central Spheroid Look-Up Table",
+      "authors": [
+        "Alexei Kolgotin",
+        "Detlef Müller"
+      ],
+      "year": 2026,
+      "abstract": "We developed a reference look-up table (RLUT) of particles of spheroidal shape. This RLUT will be used in our lidar-data inversion algorithm we have developed in the past 25 years for the retrieval of microphysical parameters of non-spherical particles from 3β + 2α + 3δ optical datasets measured with Raman/HSRL lidar. The optical datasets are described by particle backscatter coefficients (β) at three wavelengths λ = 355, 532, and 1064 nm, particle extinction coefficients (α) at two wavelengths λ = 355 and 532 nm, and particle linear depolarization ratios (PLDRs, δ) at three wavelengths λ = 355, 532, and 1064 nm. The RLUT contains 64,032 synthetic 3β + 2α + 3δ—datasets calculated on the basis of a light-scattering model of randomly oriented spheroids and spheroid particle size distributions described by different particle complex refractive indices (CRIs) and lognormal functions with different Gauss parameters such as mean radius (μ) and standard deviation (σ). We investigate major features of the RLUT such as information content encoded in the 3β + 2α + 3δ datasets, conditionality, determinacy and the sensitivity of the retrievals to the underlying measurement errors. We find that major features of the sphere and spheroid RLUTs are similar; however, extra information is encoded in the PLDRs. The PLDR spectrum on the domain λ ∈ [355; 1064] μm contains significant information about the size of spheroid particles. The analysis of the information content is more productive if we use the cross-polarized backscatter-related Ångström exponent (CrPBAE) at the wavelength pairs 355 and 532 nm [β˙⊥(355/532)] and the wavelength pairs 532 and 1064 nm [β˙⊥(532/1064)]. In particular, the cycloid-like behavior of the interdependency β˙⊥(355/532) versus β˙⊥(532/1064), i.e., hysteresis, means that non-spherical particle size changes.",
+      "url": "https://www.semanticscholar.org/paper/3c69a98c9cd352367ed5b79a28bf9dda07ad3f8d",
+      "venue": "Remote Sensing",
+      "citation_count": 1,
+      "publication_date": "2026-05-16",
+      "source": "semantic_scholar",
+      "doi": "10.3390/rs18101595",
+      "arxiv_id": null
+    },
+    {
+      "title": "Applications of a Generalized Lidar-Aerosol Retrieval Algorithm to Smoke retrieval – Case Study and Inversions of Extensive Observations in Wildfire Seasons",
+      "authors": [
+        "Yuyang Chang",
+        "Qiaoyun Hu",
+        "P. Goloub",
+        "I. Veselovskii",
+        "T. Podvin",
+        "G. Dubois"
+      ],
+      "year": 2025,
+      "abstract": "Vertical distribution, optical and microphysical properties of smoke aerosols are of great significance for the radiative effect estimates and the understanding of smoke emission, transport and aging processes. We demonstrate the capability of the Basic Algorithm for Retrieval of Aerosol with Lidar (BOREAL) algorithm to retrieve smoke aerosols by inverting the lidar observations of two individual smoke cases and extensive observations during the wildfire seasons in 2023. The volume concentration (Vt), volume size distribution (VSD), effective radius (reff), complex refractive index (CRI) and single scattering albedo (SSA) retrieved from 3β (backscattering coefficients at 355, 532 and 1064 nm) + 2α (extinction coefficients at 355 and 532 nm) lidar measurements are compared with AERONET retrievals as well as results of lidar inversions and airborne in situ measurements from previous literatures. According to the retrievals and measurements, contrasts of the smoke aerosols in different altitudes and the influence of assuming non-spherical particles for smoke retrieval are discussed.",
+      "url": "https://www.semanticscholar.org/paper/82ec54936c0182fcdc4e277d199a2d250e7692fb",
+      "venue": "Journal of Physics, Conference Series",
+      "citation_count": 1,
+      "publication_date": "2025-07-01",
+      "source": "semantic_scholar",
+      "doi": "10.1088/1742-6596/3055/1/012046",
+      "arxiv_id": null
+    },
+    {
+      "title": "Retrievals of vertically resolved aerosol microphysical particle parameters with regularization from spaceborne Aerosol and Carbon dioxide Detection Lidar (ACDL)",
+      "authors": [
+        "Ziyu Bi",
+        "Jianbo Hu",
+        "Yuan Xie",
+        "D. Bi",
+        "Xiaopeng Zhu",
+        "Jiqiao Liu",
+        "Weibiao Chen"
+      ],
+      "year": 2025,
+      "abstract": "Abstract. Using an improved regularization method, we attempt to derive microphysical parameters (effective radius reff, surface area concentration St, volume concentration Vt) of aerosol particle size distribution directly from the detection results of Aerosol and Carbon dioxide Detection Lidar (ACDL), which is the first spaceborne high spectral resolution lidar (HSRL) based iodine filter. The backscatter and extinction coefficients at 532, 1064, and 1572 nm are adopted for regularization algorithm. Preliminary simulations for different aerosol types with monomodal and bimodal lognormal size distributions demonstrate the algorithm performance of the 3α + 3β optical data combination. For monomodal aerosols, the retrieval errors are constrained within 15 % for reff, 30 % for St, and 35 % for Vt. In bimodal cases, errors increase to 18 %–35 % for reff, 35 % for St, and up to 60 % for Vt. Sensitivity analysis confirms that systematic errors of ±20 % in input optical data induce parameter uncertainties below 60 %. Case studies reveal four typical aerosols profiles: urban (reff ∼ 0.47 µm), smoke (reff ∼ 0.57 µm), dust (reff ∼ 0.61 µm), and marine (reff ∼ 0.83 µm). The inversion reff is compared with CALIPSO and LIVAS, which confirms high consistency for marine and dust, while urban and smoke retrievals show slightly larger. The inclusion of 1572 nm significantly enhances coarse-mode retrieval accuracy. The error statistics of the simulations and the actual comparison results show that the proposed inversion algorithm can reliably derive the particle size distribution parameters from the spaceborne multi-wavelength lidar ACDL. This work provides preliminary validation of ACDL's capability to retrieve vertically resolved global aerosol microphysical characterization.",
+      "url": "https://www.semanticscholar.org/paper/21d1e12e62ecd16cd9786cfd24f765e2c8aff4f7",
+      "venue": "Atmospheric Measurement Techniques",
+      "citation_count": 0,
+      "publication_date": "2025-12-12",
+      "source": "semantic_scholar",
+      "doi": "10.5194/amt-18-7565-2025",
+      "arxiv_id": null
+    },
+    {
+      "title": "Improvement of Aerosol Coarse-Mode Detection through Additional Use of Infrared Wavelengths in the Inversion of Arctic Lidar Data",
+      "authors": [
+        "Christine Böckmann",
+        "Christoph Ritter",
+        "Sandra Graßl"
+      ],
+      "year": 2024,
+      "abstract": "An Nd:YAG-based Raman lidar provides a mature technology to derive profiles of the optical properties of aerosols over a wide altitude range. However, the derivation of micro-physical parameters is an ill-posed problem. Hence, increasing the information content of lidar data is desirable. Recently, ceilometers and wind lidar systems, both operating in the near-infrared region, have been successfully employed in aerosol research. In this study, we demonstrate that the inclusion of additional backscatter coefficients from these two latter instruments clearly improves the inversion of micro-physical parameters such as volume distribution function, effective radius, or single-scattering albedo. We focus on the Arctic aerosol and start with the typical volume distribution functions of Arctic haze and boreal biomass burning. We forward calculate the optical coefficients that the lidar systems should have seen and include or exclude the backscatter coefficients of the ceilometer (910 nm) and wind lidar data (1500 nm) to analyze the value of these wavelengths in their ability to reproduce the volume distribution function, which may be mono- or bimodal. We found that not only the coarse mode but also the properties of the accumulation mode improved when the additional wavelengths were considered. Generally, the 1500 nm wavelength has greater value in correctly reproducing the aerosol properties.",
+      "url": "https://www.semanticscholar.org/paper/b87d5400b6765dd7309db098132ac5a402783292",
+      "venue": "Remote Sensing",
+      "citation_count": 3,
+      "publication_date": "2024-04-29",
+      "source": "semantic_scholar",
+      "doi": "10.3390/rs16091576",
+      "arxiv_id": null
+    },
+    {
+      "title": "Information content and sensitivity of the 3 β + 2 α lidar measurement system for aerosol microphysical retrievals",
+      "authors": [
+        "S. Burton",
+        "E. Chemyakin",
+        "Xu Liu",
+        "K. Knobelspiesse",
+        "S. Stamnes",
+        "P. Sawamura",
+        "R. Moore",
+        "C. Hostetler",
+        "R. Ferrare"
+      ],
+      "year": 2016,
+      "abstract": "Abstract. There is considerable interest in retrieving profiles of aerosol effective radius, total number concentration, and complex refractive index from lidar measurements of extinction and backscatter at several wavelengths. The combination of three backscatter channels plus two extinction channels (3β + 2α) is particularly important since it is believed to be the minimum configuration necessary for the retrieval of aerosol microphysical properties and because the technological readiness of lidar systems permits this configuration on both an airborne and future spaceborne instrument. The second-generation NASA Langley airborne High Spectral Resolution Lidar (HSRL-2) has been making 3β + 2α measurements since 2012. The planned NASA Aerosol/Clouds/Ecosystems (ACE) satellite mission also recommends the 3β + 2α combination. Here we develop a deeper understanding of the information content and sensitivities of the 3β + 2α system in terms of aerosol microphysical parameters of interest. We use a retrieval-free methodology to determine the basic sensitivities of the measurements independent of retrieval assumptions and constraints. We calculate information content and uncertainty metrics using tools borrowed from the optimal estimation methodology based on Bayes' theorem, using a simplified forward model look-up table, with no explicit inversion. The forward model is simplified to represent spherical particles, monomodal log-normal size distributions, and wavelength-independent refractive indices. Since we only use the forward model with no retrieval, the given simplified aerosol scenario is applicable as a best case for all existing retrievals in the absence of additional constraints. Retrieval-dependent errors due to mismatch between retrieval assumptions and true atmospheric aerosols are not included in this sensitivity study, and neither are retrieval errors that may be introduced in the inversion process. The choice of a simplified model adds clarity to the understanding of the uncertainties in such retrievals, since it allows for separately assessing the sensitivities and uncertainties of the measurements alone that cannot be corrected by any potential or theoretical improvements to retrieval methodology but must instead be addressed by adding information content. The sensitivity metrics allow for identifying (1) information content of the measurements vs. a priori information; (2) error bars on the retrieved parameters; and (3) potential sources of cross-talk or \"compensating\" errors wherein different retrieval parameters are not independently captured by the measurements. The results suggest that the 3β + 2α measurement system is underdetermined with respect to the full suite of microphysical parameters considered in this study and that additional information is required, in the form of additional coincident measurements (e.g., sun-photometer or polarimeter) or a priori retrieval constraints. A specific recommendation is given for addressing cross-talk between effective radius and total number concentration.",
+      "url": "https://www.semanticscholar.org/paper/9d2fe847b291972d6b97c4fa5e3c7d0e3b39ac86",
+      "venue": "",
+      "citation_count": 64,
+      "publication_date": "2016-11-22",
+      "source": "semantic_scholar",
+      "doi": "10.5194/AMT-9-5555-2016",
+      "arxiv_id": null
+    },
+    {
+      "title": "A Method for Retrieving Stratospheric Aerosol Extinction and Particle Size from Ground-Based Rayleigh-Mie-Raman Lidar Observations",
+      "authors": [
+        "J. Zalach",
+        "C. Savigny",
+        "A. Langenbach",
+        "G. Baumgarten",
+        "F. Lübken",
+        "A. Bourassa"
+      ],
+      "year": 2020,
+      "abstract": "We report on the retrieval of stratospheric aerosol particle size and extinction coefficient profiles from multi-color backscatter measurements with the Rayleigh–Mie–Raman lidar operated at the Arctic Lidar Observatory for Middle Atmosphere Research (ALOMAR) in northern Norway. The retrievals are based on a two-step approach. In a first step, the median radius of an assumed monomodal log-normal particle size distribution with fixed width is retrieved based on a color index formed from the measured backscatter ratios at the wavelengths of 1064 nm and 532 nm. An intrinsic ambiguity of the retrieved aerosol size information is discussed. In a second step, this particle size information is used to convert the measured lidar backscatter ratio to aerosol extinction coefficients. The retrieval is currently based on monthly-averaged lidar measurements and the results for March 2013 are discussed. A sensitivity study is presented that allows for establishing an error budget for the aerosol retrievals. Assuming a monomodal log-normal aerosol particle size distribution with a geometric width of S = 1.5, median radii on the order of below 100 nm are retrieved. The median radii are found to generally decrease with increasing altitude. The retrieved aerosol extinction profiles are compared to observations with the OSIRIS (Optical Spectrograph and InfraRed Imager System) and the OMPS-LP (Ozone Mapping Profiling Suite Limb Profiler) satellite instruments in the 60∘ N to 80∘ N latitude band. The extinction profiles that were retrieved from the lidar measurements show good agreement with the observations of the two satellite instruments when taking the different wavelengths of the instruments into account.",
+      "url": "https://www.semanticscholar.org/paper/83a70c06a42c0c8284f1ee534d993bde7093dfb3",
+      "venue": "Atmosphere",
+      "citation_count": 4,
+      "publication_date": "2020-07-22",
+      "source": "semantic_scholar",
+      "doi": "10.3390/atmos11080773",
+      "arxiv_id": null
+    }
+  ],
+  "crossref": [
+    {
+      "title": "An iterative algorithm to simultaneously retrieve aerosol extinction and effective radius profiles using the CALIOP lidar",
+      "authors": [
+        "Liang Chang",
+        "Jing Li",
+        "Jingjing Ren",
+        "Changrui Xiong",
+        "Lu Zhang"
+      ],
+      "year": null,
+      "abstract": "<jats:p>Abstract. The Cloud-Aerosol Lidar with Orthogonal Polarization (CALIOP) onboard the Cloud-Aerosol Lidar and Infrared Pathfinder Satellite Observation (CALIPSO) satellite has been widely used in climate and environment studies to obtain the vertical profiles of atmospheric aerosols. To retrieve the vertical profile of aerosol extinction, the CALIOP algorithm assumes column-averaged lidar ratios based on a clustering of aerosol optical properties measured at surface stations. On one hand, these lidar ratio assumptions may not be appropriate or representative at certain locations. One the other hand, the two-wavelength design of CALIOP has the potential to constrain aerosol size information, which has not been considered in the operational algorithm. In this study, we present a modified inversion algorithm to simultaneously retrieve aerosol extinction and effective radius profiles using two-wavelength elastic lidars such as the CALIOP. Specifically, a look-up table is built to relate the lidar ratio with the Ångström exponent calculated using aerosol extinction at the two wavelengths, and the lidar ratio is then determined iteratively without a priori assumption. The retrieved two-wavelength extinction at each layer is then converted to particle effective radius assuming a lognormal distribution. The algorithm is tested on synthetic data, Raman lidar measurements and then finally the real CALIOP backscatter measurements. Results show improvements over the CALIPSO operational algorithm by comparing with ground-based Raman lidar profiles.</jats:p>",
+      "url": "https://doi.org/10.5194/amt-2023-223",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.5194/amt-2023-223",
+      "arxiv_id": null
+    },
+    {
+      "title": "Benefit of depolarization ratio at λ = 1064 nm for the retrieval of the aerosol microphysics from lidar measurements",
+      "authors": [
+        "J. Gasteiger",
+        "V. Freudenthaler"
+      ],
+      "year": null,
+      "abstract": "<jats:p>Abstract. A better quantification of aerosol microphysical and optical properties is required to improve the modelling of aerosol effects on weather and climate. This task is methodologically demanding due to the huge diversity of aerosol composition and of their shape and size distribution, and due to the complexity of the relation between the microphysical and optical properties. Lidar remote sensing is a valuable tool to gain spatially and temporally resolved information on aerosol properties. Advanced lidar systems provide sufficient information on the aerosol optical properties for the retrieval of important aerosol microphysical properties. Recently, the mass concentration of transported volcanic ash, which is relevant for the flight safety of airplanes, was retrieved from measurements of such lidar systems in Southern Germany. The relative uncertainty of the retrieved mass concentration was on the order of ±50%.  The present study investigates improvements of the retrieval accuracy when the capability of measuring the linear depolarization ratio at 1064 nm is added to the lidar setup. The lidar setups under investigation are based on the setup of MULIS and POLIS of the LMU in Munich which measure the linear depolarization ratio at 355 nm and 532 nm with high accuracy. By comparing results of retrievals applied to simulated lidar measurements with and without the depolarization at 1064 nm it is found that the availability of 1064 nm depolarization measurements reduces the uncertainty of the retrieved mass concentration and effective particle size by a factor of about 2–3. This significant improvement in accuracy is the result of the increased sensitivity of the lidar setup to larger particles. However, the retrieval of the single scattering albedo, which is relevant for the radiative transfer in aerosol layers, does hardly benefit from the availability of 1064 nm depolarization measurements.</jats:p>",
+      "url": "https://doi.org/10.5194/amtd-7-5095-2014",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.5194/amtd-7-5095-2014",
+      "arxiv_id": null
+    },
+    {
+      "title": "1064 nm rotational Raman lidar for particle extinction and lidar-ratio profiling: cirrus case study",
+      "authors": [
+        "Moritz Haarig",
+        "Ronny Engelmann",
+        "Albert Ansmann",
+        "Igor Veselovskii",
+        "David N. Whiteman",
+        "Dietrich Althausen"
+      ],
+      "year": 2016,
+      "abstract": "<jats:p>Abstract. For the first time, vertical profiles of the 1064 nm particle extinction coefficient obtained from Raman lidar observations at 1058 nm (nitrogen and oxygen rotational Raman backscatter) are presented. We applied the new technique in the framework of test measurements and performed several cirrus observations of particle backscatter and extinction coefficients, and corresponding extinction-to-backscatter ratios at the wavelengths of 355, 532, and 1064 nm. The cirrus backscatter coefficients were found to be equal for all three wavelengths keeping the retrieval uncertainties in mind. The multiple-scattering-corrected cirrus extinction coefficients at 355 nm were on average about 20–30 % lower than the ones for 532 and 1064 nm. The cirrus-mean extinction-to-backscatter ratio (lidar ratio) was 31 ± 5 sr (355 nm), 36 ± 5 sr (532 nm), and 38 ± 5 sr (1064 nm) in this single study. We further discussed the requirements needed to obtain aerosol extinction profiles in the lower troposphere at 1064 nm with good accuracy (20 % relative uncertainty) and appropriate temporal and vertical resolution.</jats:p>",
+      "url": "https://doi.org/10.5194/amt-9-4269-2016",
+      "venue": "Atmospheric Measurement Techniques",
+      "citation_count": 55,
+      "publication_date": "2016-09-01",
+      "source": "crossref",
+      "doi": "10.5194/amt-9-4269-2016",
+      "arxiv_id": null
+    },
+    {
+      "title": "1064 nm Raman lidar for extinction and lidar ratio profiling:  Cirrus case study",
+      "authors": [
+        "Moritz Haarig",
+        "Ronny Engelmann",
+        "Albert Ansmann",
+        "Igor Veselovskii",
+        "David N. Whiteman",
+        "Dietrich Althausen"
+      ],
+      "year": null,
+      "abstract": "<jats:p>Abstract. For the first time, vertical profiles of the 1064 nm particle extinction coefficient obtained from Raman lidar observations at 1058 nm (nitrogen rotational Raman backscatter) are presented. We applied the new technique in the framework of test measurements and performed several cirrus observations of particle backscatter and extinction coefficients, and corresponding extinction-to-backscatter ratios at the wavelengths of 355, 532m and 1064 nm.</jats:p>",
+      "url": "https://doi.org/10.5194/amt-2016-100",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.5194/amt-2016-100",
+      "arxiv_id": null
+    },
+    {
+      "title": "ON THE RETRIEVAL OF URBAN AEROSOL MASS CONCENTRATION BY A 532 AND 1064 nm LIDAR",
+      "authors": [
+        "Massimo Del Guasta",
+        "Stefano Marini"
+      ],
+      "year": 2000,
+      "abstract": "",
+      "url": "https://doi.org/10.1016/s0021-8502(00)00049-5",
+      "venue": "Journal of Aerosol Science",
+      "citation_count": 15,
+      "publication_date": "2000-12",
+      "source": "crossref",
+      "doi": "10.1016/s0021-8502(00)00049-5",
+      "arxiv_id": null
+    },
+    {
+      "title": "Study of urban aerosols in florence (Italy) by means of a 532-1064 nm LIDAR",
+      "authors": [
+        "M. Del Guasta",
+        "S. Marini",
+        "M. Morandi",
+        "F. Castagnoli"
+      ],
+      "year": 2000,
+      "abstract": "",
+      "url": "https://doi.org/10.1016/s0021-8502(00)90117-4",
+      "venue": "Journal of Aerosol Science",
+      "citation_count": 0,
+      "publication_date": "2000-09",
+      "source": "crossref",
+      "doi": "10.1016/s0021-8502(00)90117-4",
+      "arxiv_id": null
+    },
+    {
+      "title": "Retrieval of atmospheric NO2, O3, aerosol optical depth, effective radius and variance information from SAGE II multi-spectral extinction measurements",
+      "authors": [
+        "A.A. Lacis",
+        "B.E. Carlson",
+        "J.E. Hansen"
+      ],
+      "year": 2000,
+      "abstract": "",
+      "url": "https://doi.org/10.1016/s0096-3003(99)00200-3",
+      "venue": "Applied Mathematics and Computation",
+      "citation_count": 4,
+      "publication_date": "2000-11",
+      "source": "crossref",
+      "doi": "10.1016/s0096-3003(99)00200-3",
+      "arxiv_id": null
+    },
+    {
+      "title": "Retrieval of aerosol backscatter, extinction, and lidar ratio from Raman lidar with optimal estimation",
+      "authors": [
+        "A. C. Povey",
+        "R. G. Grainger",
+        "D. M. Peters",
+        "J. L. Agnew"
+      ],
+      "year": null,
+      "abstract": "<jats:p>Abstract. Optimal estimation retrieval is a form of non-linear regression which determines the most probable circumstances that produced a given observation, weighted against any prior knowledge of the system. This paper applies the technique to the estimation of aerosol backscatter and extinction (or lidar ratio) from two-channel Raman lidar observations. It produces results from simulated and real data consistent with existing Raman lidar analyses and additionally returns a more rigorous estimate of its uncertainties while automatically selecting an appropriate resolution without the imposition of artificial constraints. Backscatter is retrieved at the instrument's native resolution with an uncertainty between 2 and 20%. Extinction is less well constrained, retrieved at a resolution of 0.1–1 km depending on the quality of the data. The uncertainty in extinction is &gt;15%, in part due to the consideration of short one-minute integrations, but is comparable to fair estimates of the error when using the standard Raman lidar technique.  The retrieval is then applied to several hours of observation on 19 April 2010 of ash from the Eyjafjallajökull eruption. A highly depolarizing ash layer is found with a lidar ratio of 20–30 sr, much lower values than observed by previous studies. This potentially indicates a growth of the particles after 12–24 h within the planetary boundary layer. A lower concentration of ash within a residual layer exhibited a backscatter of 10 Mm−1 sr−1 and lidar ratio of 40 sr.</jats:p>",
+      "url": "https://doi.org/10.5194/amtd-6-9297-2013",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.5194/amtd-6-9297-2013",
+      "arxiv_id": null
+    }
+  ]
+}

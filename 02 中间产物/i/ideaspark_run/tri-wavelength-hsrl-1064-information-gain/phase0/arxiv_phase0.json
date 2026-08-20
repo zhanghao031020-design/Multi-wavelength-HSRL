@@ -1,0 +1,822 @@
+[
+ {
+  "title": "Surfactant effect on collective bubble bursting and aerosol emission",
+  "title_norm": "surfactant effect on collective bubble bursting and aerosol emission",
+  "abstract": "Bubbles entrained by breaking waves rise to the ocean surface where they cluster and burst, emitting sea spray aerosols into the atmosphere. Bubble bursting thereby links seawater biogeochemistry and aerosol chemistry, influencing the ability of emitted aerosols to serve as cloud condensation nuclei or ice nucleating particles. The mechanisms of film drop and jet drop production are modulated by organic material present in seawater, which may affect the size, number, and composition of resulting aerosols. We disentangle the effect of surfactant on collective bursting processes using laboratory experiments with detailed bubble and aerosol measurements down to small sizes, multiple bubble size configurations, and measurements of bubble lifetime. Submicron aerosol emission, linked to film drop production, increased with surfactant up to an optimal concentration, while production of supermicron aerosols emitted through jet drop production was shut down. Our work paves the way to integrate organic composition into sea spray emission functions.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Megan Mazzatenta",
+   "Samuel M. Koblensky",
+   "Luc Deike"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.21000v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.21000v1",
+  "published_iso": "2026-04-22T18:46:16Z",
+  "from_query": [
+   "multiwavelength HSRL aerosol backscatter extinction profiles",
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "LLandMark: A Multi-Agent Framework for Landmark-Aware Multimodal Interactive Video Retrieval",
+  "title_norm": "llandmark a multi agent framework for landmark aware multimodal interactive vide",
+  "abstract": "The increasing diversity and scale of video data demand retrieval systems capable of multimodal understanding, adaptive reasoning, and domain-specific knowledge integration. This paper presents LLandMark, a modular multi-agent framework for landmark-aware multimodal video retrieval to handle real-world complex queries. The framework features specialized agents that collaborate across four stages: query parsing and planning, landmark reasoning, multimodal retrieval, and reranked answer synthesis. A key component, the Landmark Knowledge Agent, detects cultural or spatial landmarks and reformulates them into descriptive visual prompts, enhancing CLIP-based semantic matching for Vietnamese scenes. To expand capabilities, we introduce an LLM-assisted image-to-image pipeline, where a large language model (Gemini 2.5 Flash) autonomously detects landmarks, generates image search queries, retrieves representative images, and performs CLIP-based visual similarity matching, removing the need for manual image input. In addition, an OCR refinement module leveraging Gemini and LlamaIndex improves Vietnamese text recognition. Experimental results show that LLandMark achieves adaptive, culturally grounded, and explainable retrieval performance.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Minh-Chi Phung",
+   "Thien-Bao Le",
+   "Cam-Tu Tran-Thi",
+   "Thu-Dieu Nguyen-Thi",
+   "Vu-Hung Dao"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2603.02888v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2603.02888v1",
+  "published_iso": "2026-03-03T11:36:34Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Assessing Emulator Design and Training for Modal Aerosol Microphysics Parameterizations in E3SMv2",
+  "title_norm": "assessing emulator design and training for modal aerosol microphysics parameteri",
+  "abstract": "Toward the goal of using Scientific Machine Learning (SciML) emulators to improve the numerical representation of aerosol processes in global atmospheric models, we explore the emulation of aerosol microphysics processes under cloud-free conditions in the 4-mode Modal Aerosol Module (MAM4) within the Energy Exascale Earth System Model version 2 (E3SMv2). To develop an in-depth understanding of the challenges and opportunities in applying SciML to aerosol processes, we begin with a simple feedforward neural network architecture that has been used in earlier studies, but we systematically examine key emulator design choices, including architecture complexity and variable normalization, while closely monitoring training convergence behavior.\n  Our results show that optimization convergence, scaling strategy, and network complexity strongly influence emulation accuracy. When effective scaling is applied and convergence is achieved, the relatively simple architecture, used together with a moderate network size, can reproduce key features of the microphysics-induced aerosol concentration changes with promising accuracy. These findings provide practical clues for the next stages of emulator development; they also provide general insights that are likely applicable to the emulation of other aerosol processes, as well as other atmospheric physics involving multi-scale variability.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Shady E. Ahmed",
+   "Hui Wan",
+   "Saad Qadeer",
+   "Panos Stinis",
+   "Kezhen Chong",
+   "Mohammad Taufiq Hassan Mozumder",
+   "Kai Zhang",
+   "Ann S. Almgren"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.21233v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.21233v1",
+  "published_iso": "2026-04-23T02:58:50Z",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability",
+   "multiwavelength HSRL aerosol backscatter extinction profiles"
+  ]
+ },
+ {
+  "title": "Information content on Venusian aerosols in VIRTIS-M infrared data",
+  "title_norm": "information content on venusian aerosols in virtis m infrared data",
+  "abstract": "Venus presents a complex cloud structure with aerosol particles of different sizes located mainly between 48 km and 70 km in altitude. However, the number of free parameters that can describe such a cloud structure is usually overwhelming, and a number of simplified parameterizations are commonly assumed. In this work, we re-analyze the information content on aerosol vertical distribution provided by the nightside infrared data collected by VIRTIS instrument onboard Venus Express. Starting from Haus et al. (2013) aerosol vertical distribution description, we use the archNEMESIS radiative transfer code and retrieval suite together with the Bayesian inference tool Multinest to compute the evidence supporting different models based on alternative choices of model parameters. This study analyzes locations at three different regions: mid-latitudes, the so-called cold collar, and the South Polar Vortex. We use a data cube that covers all of these regions simultaneously and additional observations distributed throughout the Venus Express mission. We find that these observations provide significant information about the peak particle number density, base altitude and layer thickness of aerosol modes 2, 2' and 3 when individual parameters are retrieved - a more informative description than the scaling `mode factors' often used in similar retrievals. Including mode 1 in our models, however, does not provide a significant increase of Bayesian evidence. Our retrieved cloud and temperature profiles are in general agreement with previous studies, although we find higher cloud tops in the South Polar Vortex locations. This initial computing effort provides an optimal parameterization that will allow us to study in greater detail the instantaneous horizontal cloud and temperature structure from the entire VIRTIS-M infrared database, which we will discuss in a forthcoming paper.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Jaime Reyes-Guerrero",
+   "Santiago Pérez-Hoyos",
+   "Itziar Garate-Lopez"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2607.22187v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2607.22187v1",
+  "published_iso": "2026-07-24T10:56:28Z",
+  "from_query": [
+   "lidar aerosol information content optimal channel selection",
+   "multiwavelength HSRL aerosol backscatter extinction profiles"
+  ]
+ },
+ {
+  "title": "A framework for modeling aerosol-cloud-lightning interactions: Validation of charge structure and aerosol effects",
+  "title_norm": "a framework for modeling aerosol cloud lightning interactions validation of char",
+  "abstract": "This study develops a novel framework within the Weather Research and Forecast Model for modeling aerosol-cloud-lightning interactions. The framework explicitly represents aerosol-cloud interactions by prescribing aerosols with two configurations: an idealized setup, where both cloud condensation nuclei (CCN) and ice nucleating particles (IN) are assumed to have a single chemical composition and spatially uniform distributions; and a quasi-realistic configuration, with multi-species aerosols assigned spatially varying distributions, where hygroscopic components act as CCN, dust particles act as IN, and all aerosol species influence radiative transfer. Cloud microphysics is coupled with detailed charge separation and discharge processes to enable the lightning simulation. The framework is evaluated using two thunderstorms in Guangdong, China. For an isolated storm, the model successfully reproduces the observed tripolar charge structure (positive-negative-positive), demonstrating its capability in simulating cloud electrification. For a frontal storm, it captures well the observed precipitation and lightning, and shows that increasing CCN suppresses the rainfall while enhancing the lightning. Higher CCN concentrations produce more numerous but smaller cloud droplets, which suppresses the coalescence into rain droplets, allows a greater number of droplets to loft into the upper troposphere, and forms more but smaller cloud ice particles. This boosts graupel-ice collisions, intensifies non-inductive charging, strengthens the upper positive charge and the vertical electric-field gradient, ultimately increasing the lightning frequency. In contrast, no significant aerosol-induced invigoration of updrafts is observed. These results highlight the dominant role of aerosol microphysical effects over dynamical invigoration in modulating thunderstorm electrification and lightning activity.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Weishan Wang",
+   "Guoxing Chen",
+   "Yijun Zhang",
+   "Jen-Ping Chen",
+   "Dong Zheng",
+   "Liangtao Xu"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2603.14253v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2603.14253v1",
+  "published_iso": "2026-03-15T07:20:22Z",
+  "from_query": [
+   "multiwavelength HSRL aerosol backscatter extinction profiles",
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Lost in Decoding? Reproducing and Stress-Testing the Look-Ahead Prior in Generative Retrieval",
+  "title_norm": "lost in decoding reproducing and stress testing the look ahead prior in generati",
+  "abstract": "Generative retrieval (GR) ranks documents by autoregressively generating document identifiers. Because many GR methods rely on trie-constrained beam search, they are vulnerable to early pruning of relevant prefixes under finite-beam decoding. Planning Ahead in Generative Retrieval (PAG) mitigates this failure mode by using simultaneous decoding to compute a document-level look-ahead prior that guides subsequent sequential decoding. We reproduce PAG at inference time and stress-test its decoding behavior. Using the authors' released checkpoint and identifier/trie artifacts under the reported decoding setup, we reproduce the main effectiveness results on MS MARCO Dev and TREC-DL 2019/2020, and corroborate the reported beam-size-latency trade-off in our hardware setting. Beyond reproduction, we introduce plan drift diagnostics that quantify how intent-preserving query variations alter the planner's top-n candidate set and highest-weight planner tokens, and how these changes affect guided decoding. We find that PAG's planning signal is brittle under lexical surface-form variation: intent-preserving typos can trigger plan collapse, where the planned candidate pool shifts enough that the look-ahead bonus provides little useful guidance, effectively reverting decoding toward weaker unguided search. We further evaluate fixed-index cross-lingual robustness using non-English mMARCO queries against an English index, and assess query-side mitigation strategies that require no re-indexing; query translation provides the strongest recovery in our setting. Overall, our results confirm PAG's reported effectiveness and the benefit of planning-guided decoding under the released inference setup, while showing that these gains depend on the stability of the planning signal under realistic query variation and query-document mismatch.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Kidist Amde Mekonnen",
+   "Yongkang Li",
+   "Yubao Tang",
+   "Simon Lupart",
+   "Maarten de Rijke"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.23396v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.23396v1",
+  "published_iso": "2026-04-25T17:58:15Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Hardware-triggered Time Synchronization of Roadside Multi-lidar, Multi-camera Measurement System for Accurate Data Alignment",
+  "title_norm": "hardware triggered time synchronization of roadside multi lidar multi camera mea",
+  "abstract": "Accurate temporal alignment of heterogeneous sensors is necessary for reliable environment perception in roadside multi-lidar, multi-camera systems, particularly in dense urban traffic. For this purpose, an open-source, simple, modular, and configurable hardware-triggered time-synchronization circuit is presented in this work to perform temporal alignment or accurate time synchronization between a lidar and multiple cameras. In the designed circuit, a lidar synchronization pulse is used as a reference input, and independently programmable, time-delayed trigger pulses are generated for each camera, allowing flexible adaptation to varying sensor setups and mounting geometries. A series of experiments is conducted on a roadside-mounted perception system comprised of lidar and three cameras, in which the trigger delay is systematically varied, and its impact on spatial-temporal alignment is evaluated. For different classes of road users, the overlap between lidar point cloud measurements and camera measurements is quantified to identify delay configurations that maximize cross-sensor consistency. The proposed circuit is shown to achieve robust and repeatable synchronization while remaining straightforward to deploy, reconfigure, and extend due to its simple and open-source design. Following validation on a three-camera roadside system, the circuit is extended to a vehicle platform with seven cameras and a lidar, providing a low-cost, extensible solution for multi-sensor synchronization across infrastructure and vehicle setups. All hardware circuit design files and source codes are available at https://github.com/shiva-THI/hardware-trigger-time-sync-lidar-cameras.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Shiva Agrawal",
+   "Savankumar Bhanderi",
+   "Zhiran Yan",
+   "Gordon Elger"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2607.15889v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2607.15889v1",
+  "published_iso": "2026-07-17T12:04:18Z",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability",
+   "lidar aerosol information content optimal channel selection"
+  ]
+ },
+ {
+  "title": "Parameter Estimation of Mutual Information Maximized Channels",
+  "title_norm": "parameter estimation of mutual information maximized channels",
+  "abstract": "We study the problem of estimating a parametric discrete memoryless channel \\( p(y \\mid x; \\boldsymbolθ) \\) when the transmitter selects its input distribution \\( π\\) to maximize mutual information under the true parameter \\( \\boldsymbolθ^* \\). Using only i.i.d.\\ observations of the channel output, we aim to jointly estimate the capacity-achieving input distribution \\( \\boldsymbolπ^* \\) and the true channel parameter \\( \\boldsymbolθ^* \\). In general, recovery of \\( \\boldsymbolπ^* \\) and \\( \\boldsymbolθ^* \\) can be challenging. To that end, we propose two efficient algorithms based on the Blahut--Arimoto (BA) optimality conditions: (i) a bilevel fixed-point method and (ii) an augmented Lagrangian method. Empirical results demonstrate that both proposed algorithms successfully recover the true \\( \\boldsymbolθ^* \\) and \\( \\boldsymbolπ^* \\), whereas a naive maximum-likelihood approach that ignores the mutual-information maximization constraint fails to do so.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Hassan Tavakoli",
+   "Thinh Nguyen",
+   "Bella Bose"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2605.11352v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2605.11352v1",
+  "published_iso": "2026-05-12T00:15:36Z",
+  "from_query": [
+   "lidar aerosol information content optimal channel selection"
+  ]
+ },
+ {
+  "title": "A Reciprocity-Based Signal Compensation Framework for Ultrasonic Backscatter Measurements in Heterogeneous Scattering Media",
+  "title_norm": "a reciprocity based signal compensation framework for ultrasonic backscatter mea",
+  "abstract": "Ultrasonic backscatter measurements are widely used for microstructural characterisation. However, in materials containing strong anisotropy and spatial heterogeneity, the interpretation of backscatter signals becomes challenging because distance-dependent propagation effects can obscure genuine microstructural variations across depth. In this paper, a cross-directional compensation method is presented for ultrasonic backscatter measurements acquired from opposing inspection surfaces. The method exploits the reciprocal constraint that the dominant through-thickness propagation bias should contain a shared component between opposing inspection directions. A shared distance-dependent baseline is estimated in the logarithmic amplitude domain using an anchor-based fitting approach and subsequently used to compensate the measured backscatter profiles with depth. The method is demonstrated on two macrozone-containing Ti--6Al--4V samples, where conventional attenuation-based compensation is shown to be insufficient to consistently reconcile opposing-face backscatter profiles. Across six opposing-face signal pairs, the proposed method reduces the mean standard deviation of the directional mismatch profile from $0.367$ to $0.120$ and the mean absolute fitted gradient from $0.171$ to $0.0067$, outperforming conventional attenuation compensation. These results demonstrate that reciprocity-based compensation can reduce propagation-related bias while preserving local direction-dependent scattering variations, providing a practical signal-normalisation framework for backscatter analysis in heterogeneous anisotropic materials.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Wei Yi Yeoh",
+   "Bo Lan",
+   "Michael J. S. Lowe"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2605.22024v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2605.22024v1",
+  "published_iso": "2026-05-21T05:50:17Z",
+  "from_query": [
+   "multiwavelength HSRL aerosol backscatter extinction profiles"
+  ]
+ },
+ {
+  "title": "Efficient Mode Conversion at 1064 nm via Bilayer Inverse Taper on Thin-Film Lithium Niobate",
+  "title_norm": "efficient mode conversion at 1064 nm via bilayer inverse taper on thin film lith",
+  "abstract": "Efficient fiber-to-chip coupling remains challenging for thin-film lithium niobate (TFLN) devices operating at 1064 nm. Here, we fabricate and characterize an on-chip optical mode converter based on a bilayer inverse taper. The proposed structure demonstrated a coupling loss of 1.9 dB per facet for the TE mode, with a 1 dB bandwidth spanning 1055--1085 nm. The polarization-dependent alignment tolerance was measured along the lateral and vertical directions. Theoretical and simulation analyses indicate that, when using a lensed fiber with a mode field diameter of 2.5 $μ$m, the coupling loss can be reduced to as low as 0.48 dB per facet. These results demonstrate the feasibility of providing a high-efficiency solution for on-chip optical coupling at 1064 nm.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Ruidong Xue",
+   "Jobayer Hossain",
+   "Joshua Arnold",
+   "Jiuyi Zhang",
+   "Xiaofeng Zhu",
+   "Marco Moller de Freitas",
+   "Christopher J. Cullen",
+   "Shouyuan Shi",
+   "Peng Yao",
+   "Timothy Creazzo",
+   "Dennis Prather"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2608.00833v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2608.00833v1",
+  "published_iso": "2026-08-01T19:20:18Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Person Detection and Tracking from an Overhead Crane LiDAR",
+  "title_norm": "person detection and tracking from an overhead crane lidar",
+  "abstract": "This paper investigates person detection and tracking in an industrial indoor workspace using a LiDAR mounted on an overhead crane. The overhead viewpoint introduces a strong domain shift from common vehicle-centric LiDAR benchmarks, and limited availability of suitable public training data. Henceforth, we curate a site-specific overhead LiDAR dataset with 3D human bounding-box annotations and adapt selected candidate 3D detectors under a unified training and evaluation protocol. We further integrate lightweight tracking-by-detection using AB3DMOT and SimpleTrack to maintain person identities over time. Detection performance is reported with distance-sliced evaluation to quantify the practical operating envelope of the sensing setup. The best adapted detector configurations achieve average precision (AP) up to 0.84 within a 5.0 m horizontal radius, increasing to 0.97 at 1.0 m, with VoxelNeXt and SECOND emerging as the most reliable backbones across this range. The acquired results contribute in bridging the domain gap between standard driving datasets and overhead sensing for person detection and tracking. We also report latency measurements, highlighting practical real-time feasibility. Finally, we release our dataset and implementations in GitHub to support further research",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Nilusha Jayawickrama",
+   "Henrik Toikka",
+   "Risto Ojala"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2603.04938v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2603.04938v1",
+  "published_iso": "2026-03-05T08:37:36Z",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability",
+   "lidar aerosol information content optimal channel selection"
+  ]
+ },
+ {
+  "title": "Delay-Doppler Domain Channel Estimation: What if Sparsity is Unknown?",
+  "title_norm": "delay doppler domain channel estimation what if sparsity is unknown",
+  "abstract": "Sparsity in the delay-Doppler (DD) domain enables efficient channel estimation, but the realization-wise sparsity level is rarely known in advance, and it fluctuates. What if we could estimate the channel without ever knowing how many delays or Dopplers are active? This paper answers that question. We propose a sparsity-agnostic structured estimator that requires no prior knowledge of delay or Doppler sparsity budgets. The key idea is to exploit the Cartesian-product structure of DD support (active delays share a common Doppler set) and to select the support dimensions directly from the data via the Bayesian information criterion. We instantiate the framework on an affine frequency division multiplexing system, where the observation model naturally admits an on-grid DD representation. Numerical results demonstrate that it recovers the exact support with high probability and achieves near-oracle channel reconstruction accuracy, consistently outperforming fixed-budget baselines and sparse Bayesian learning. The approach is waveform-agnostic and offers a practical, adaptive solution for DD-domain channel estimation under unknown and time-varying sparsity.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Zijian Yang",
+   "Yulin Shao",
+   "Fen Hou",
+   "Shaodan Ma"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2605.00049v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2605.00049v1",
+  "published_iso": "2026-04-29T12:22:48Z",
+  "from_query": [
+   "lidar aerosol information content optimal channel selection"
+  ]
+ },
+ {
+  "title": "ReFeed: Retrieval Feedback-Guided Dataset Construction for Style-Aware Query Rewriting",
+  "title_norm": "refeed retrieval feedback guided dataset construction for style aware query rewr",
+  "abstract": "Retrieval systems often fail when user queries differ stylistically or semantically from the language used in domain documents. Query rewriting has been proposed to bridge this gap, improving retrieval by reformulating user queries into semantically equivalent forms. However, most existing approaches overlook the stylistic characteristics of target documents-their domain-specific phrasing, tone, and structure-which are crucial for matching real-world data distributions. We introduce a retrieval feedback-driven dataset generation framework that automatically identifies failed retrieval cases, leverages large language models to rewrite queries in the style of relevant documents, and verifies improvement through re-retrieval. The resulting corpus of (original, rewritten) query pairs enables the training of rewriter models that are explicitly aware of document style and retrieval feedback. This work highlights a new direction in data-centric information retrieval, emphasizing how feedback loops and document-style alignment can enhance the reasoning and adaptability of RAG systems in real-world, domain-specific contexts.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Jiyoon Myung",
+   "Jungki Son",
+   "Kyungro Lee",
+   "Jihyeon Park",
+   "Joohyung Han"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2603.01417v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2603.01417v1",
+  "published_iso": "2026-03-02T03:43:53Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Spike Hijacking in Late-Interaction Retrieval",
+  "title_norm": "spike hijacking in late interaction retrieval",
+  "abstract": "Late-interaction retrieval models rely on hard maximum similarity (MaxSim) to aggregate token-level similarities. Although effective, this winner-take-all pooling rule may structurally bias training dynamics. We provide a mechanistic study of gradient routing and robustness in MaxSim-based retrieval. In a controlled synthetic environment with in-batch contrastive training, we demonstrate that MaxSim induces significantly higher patch-level gradient concentration than smoother alternatives such as Top-k pooling and softmax aggregation. While sparse routing can improve early discrimination, it also increases sensitivity to document length: as the number of document patches grows, MaxSim degrades more sharply than mild smoothing variants. We corroborate these findings on a real-world multi-vector retrieval benchmark, where controlled document-length sweeps reveal similar brittleness under hard max pooling. Together, our results isolate pooling-induced gradient concentration as a structural property of late-interaction retrieval and highlight a sparsity-robustness tradeoff. These findings motivate principled alternatives to hard max pooling in multi-vector retrieval systems.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Karthik Suresh",
+   "Tushar Vatsa",
+   "Tracy King",
+   "Asim Kadav",
+   "Michael Friedrich"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.05253v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.05253v1",
+  "published_iso": "2026-04-06T23:31:03Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "AeroMELD: A Linear Embedding of Aerosol Populations for Diagnostics and Latent Dynamics",
+  "title_norm": "aeromeld a linear embedding of aerosol populations for diagnostics and latent dy",
+  "abstract": "Accurately representing atmospheric aerosol populations is essential for simulating aerosol-cloud interactions, radiative forcing, and ice nucleation, yet existing reduced schemes impose structural assumptions that limit their ability to capture composition diversity and mixing state. Machine-learning approaches offer more flexible representations, but standard autoencoders do not preserve the mathematical structure of aerosol populations and therefore cannot support physically meaningful process operators. We introduce AeroMELD (Aerosol Measure Embedding for Latent Dynamics), a mathematically grounded framework for constructing low-dimensional latent variables that retain this structure. We show that any permutation-invariant linear encoder must take a scale-shape decomposition, with total number concentration represented explicitly and latent shape given by a barycentric combination of per-particle embeddings. This aggregated latent state retains the diagnostic expressiveness of a Deep Sets model by moving the nonlinear post-aggregation stage into the learned diagnostic map while preserving latent linearity. Using particle-resolved data as ground truth, we encode weighted particle populations directly rather than binned aerosol states; size-resolved mass and number distributions serve only as diagnostic targets and visual summaries. The latent space accurately reconstructs these distributions, CCN spectra, optical coefficients, and immersion-freezing behavior while preserving the linear population structure needed for hybrid ML-physics models. Although the experiments focus on diagnostic reconstruction, the embedding is designed so that emissions and mixing can be represented exactly and nonlinear microphysical processes learned in a controlled latent space. This work establishes a foundation for learning aerosol-process evolution directly in latent space.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Ehsan Saleh",
+   "Saba Ghaffari",
+   "Wenhan Tang",
+   "Jeffrey H. Curtis",
+   "Lekha Patel",
+   "Peter A. Bosler",
+   "Nicole Riemer",
+   "Matthew West"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2607.11073v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2607.11073v1",
+  "published_iso": "2026-07-13T04:25:21Z",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "On the Information Velocity over a Tandem of Erasure Channels",
+  "title_norm": "on the information velocity over a tandem of erasure channels",
+  "abstract": "Information velocity (IV) is a recently proposed notion to capture the speed of reliable information dissemination over a large-scale network. It is the speed at which reliable end-to-end communication over $k$ hops can be achieved within $t$ time instances, and is defined formally as the asymptotic ratio $k/t$ as $k$ tends to infinity subject to vanishing error probability. To date, even for a tandem of binary erasure channels without feedback, the optimal IV for disseminating multiple (say $m$) bits remains unknown. We make progress on this open problem by characterizing the optimal IV for the regime where the message size $m = o(k^{1/2})$. The main contribution lies in achievability, where we propose a simple bit-separation scheme that pipelines message bits in an orderly fashion with carefully designed temporal spacing so that the flows of different bits do not collide with one another with high probability. This is in sharp contrast to previous attempts in the literature where schemes involve coding over time and across nodes. To go beyond the regime $m = o(k^{1/2})$, we further investigate the setting where every node in the network has strictly causal access to the state information of the BEC links in the entire network. For such a setting with global state information (GSI), we develop an enhanced scheme and characterize the optimal IV for the regime where the message size $m = o(k)$. Interestingly, for the regime $m = o(k^{1/2})$, GSI does not improve the information velocity.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Kai-Chun Chen",
+   "I-Hsiang Wang"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.13588v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.13588v1",
+  "published_iso": "2026-04-15T07:47:52Z",
+  "from_query": [
+   "lidar aerosol information content optimal channel selection"
+  ]
+ },
+ {
+  "title": "Chorusing Synchronization Signals for Ambient 5G Backscatter",
+  "title_norm": "chorusing synchronization signals for ambient 5g backscatter",
+  "abstract": "5G backscatter communication presents an emerging energy-efficient IoT connectivity solution with enhanced availability and data rate advantages over traditional wireless networks. For 5G backscatter, synchronization is crucial as it ensures high-quality transmission. Popular synchronization methods employ autocorrelation and cross-correlation for accurate timing, yet they are constrained by resources. Traditional cross-correlation-based methods for resource utilization optimization also fail in 5G backscatter due to the presence of multiple templates for 5G. A synchronization strategy that supports high accuracy and low power would be highly attractive for wireless backscatter communication. We propose Symmetric Differential (SD)-based Sync, an accurate and resource-efficient synchronization method for 5G backscatter. We have observed that the envelope of the 5G Primary Synchronization Signal (PSS) exhibits a unique mirror symmetry, which enables us to employ differential techniques for low-power PSS detection. We extensively evaluated our design using a testbed of backscatter hardware, SDR gNodeB, and User Equipment (UE). Results show that our SD consumes 3,175 D flip-flops, which is 87x lower than NR fine timing (NFT), 181x lower than symmetry-based semi-template sync (SST), and 30x lower than symmetric autocorrelation (SA)-based sync.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Yunyun Feng",
+   "Chenhong Cao",
+   "Si Chen",
+   "Wei Gong"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.25641v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.25641v1",
+  "published_iso": "2026-04-28T13:41:08Z",
+  "from_query": [
+   "multiwavelength HSRL aerosol backscatter extinction profiles"
+  ]
+ },
+ {
+  "title": "When to Retrieve During Reasoning: Adaptive Retrieval for Large Reasoning Models",
+  "title_norm": "when to retrieve during reasoning adaptive retrieval for large reasoning models",
+  "abstract": "Large reasoning models such as DeepSeek-R1 and OpenAI o1 generate extended chains of thought spanning thousands of tokens, yet their integration with retrieval-augmented generation (RAG) remains fundamentally misaligned. Current RAG systems optimize for providing context before reasoning begins, while reasoning models require evidence injection during multi-step inference chains. We introduce ReaLM-Retrieve, a reasoning-aware retrieval framework that addresses this mismatch through three key innovations: (1) a step-level uncertainty detector that identifies knowledge gaps at reasoning-step granularity rather than token or sentence level; (2) a retrieval intervention policy that learns when external evidence maximally benefits ongoing reasoning; and (3) an efficiency-optimized integration mechanism that reduces per-retrieval overhead by 3.2x compared to naive integration. Experiments on MuSiQue, HotpotQA, and 2WikiMultiHopQA demonstrate that ReaLM-Retrieve achieves on average 10.1% absolute improvement in answer F1 over standard RAG (range: 9.0-11.8% across the three benchmarks) while reducing retrieval calls by 47% compared to fixed-interval approaches like IRCoT (all improvements significant at p<0.01, paired bootstrap). On the challenging MuSiQue benchmark requiring 2-4 hop reasoning, our method achieves 71.2% F1 with an average of only 1.8 retrieval calls per question. Analysis shows that ReaLM-Retrieve also improves retrieval quality itself, achieving 81.3% Recall@5 with consistently higher precision and MRR than fixed-interval baselines on supporting evidence, establishing new state-of-the-art efficiency-accuracy trade-offs for reasoning-intensive retrieval tasks.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Dongxin Guo",
+   "Jikun Wu",
+   "Siu Ming Yiu"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.26649v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.26649v1",
+  "published_iso": "2026-04-29T13:15:44Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Calibrated Conformal Prediction Intervals for Microphysical Process Rates",
+  "title_norm": "calibrated conformal prediction intervals for microphysical process rates",
+  "abstract": "Conformal prediction can yield statistically valid prediction intervals for any regression model, with no model modifications and small computational costs. To assess its practical value, we apply conformal methods to quantify uncertainty in machine learning emulators of six microphysical process rates. Microphysical process rates describe small-scale processes in atmospheric clouds such as precipitation formation and aerosol-cloud interactions, and help understand weather and climate. The emulators are trained on simulation output from the ICOsahedral Nonhydrostatic (ICON) model in a limited-area numerical weather prediction configuration. We compare split conformal prediction for deterministic emulators with conformalized quantile regression for quantile regression emulators. Both conformal prediction methods yield well-calibrated and sharp prediction intervals on average, but conformalized quantile regression provides more consistent intervals across several orders of magnitude, making it preferable for the uncertainty quantification of climate variables.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Miriam Simm",
+   "Corinna Hoose",
+   "Tom Beucler"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2603.27699v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2603.27699v1",
+  "published_iso": "2026-03-29T13:55:50Z",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "EHR-RAGp: Retrieval-Augmented Prototype-Guided Foundation Model for Electronic Health Records",
+  "title_norm": "ehr ragp retrieval augmented prototype guided foundation model for electronic he",
+  "abstract": "Electronic Health Records (EHR) contain rich longitudinal patient information and are widely used in predictive modeling applications. However, effectively leveraging historical data remains challenging due to long trajectories, heterogeneous events, temporal irregularity, and the varying relevance of past clinical context. Existing approaches often rely on fixed windows or uniform aggregation, which can obscure clinically important signals. In this work, we introduce EHR-RAGp, a retrieval-augmented foundation model that dynamically integrates the most relevant patient history across diverse clinical event types. We propose a prototype-guided retrieval module that acts as an alignment mechanism and estimates the relevance of retrieved historical chunks with respect to a given prediction task, guiding the model towards the most informative context. Across multiple clinical prediction tasks, EHR-RAGp consistently outperforms state-of-the-art EHR foundation models and transformer-based baselines. Furthermore, integrating EHR-RAGp with existing clinical foundation models yields substantial performance gains. Overall, EHR-RAGp provides a scalable and efficient framework for leveraging long-range clinical context to improve downstream performance.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Saeed Shurrab",
+   "Mariam Al-Omari",
+   "Dana El Samad",
+   "Farah E. Shamout"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2605.12335v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2605.12335v1",
+  "published_iso": "2026-05-12T16:17:03Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Identity-Decoupled Anonymization for Visual Evidence in Multi-modal Retrieval-Augmented Generation",
+  "title_norm": "identity decoupled anonymization for visual evidence in multi modal retrieval au",
+  "abstract": "Multi-modal retrieval-augmented generation (MRAG) systems retrieve visual evidence from large image corpora to ground the responses of large multi-modal models, yet the retrieved images frequently contain human faces whose identities constitute sensitive personal information. Existing anonymization techniques that destroy the non-identity visual cues that downstream reasoning depends on or fail to provide principled privacy guarantees. We propose Identity-Decoupled MRAG, a framework that interposes a generative anonymization module between retrieval and generation. Our approach consists of three components: (i)a disentangled variational encoder that factorizes each face into an identity code and a spatially-structured attribute code, regularized by a mutual-information penalty and a gradient-based independence term; (ii)a manifold-aware rejection sampler that replaces the identity code with a synthetic one guaranteed to be both distinct from the original and realistic; and (iii)a conditional latent diffusion generator that synthesizes the anonymized face from the replacement identity and the preserved attributes, distilled into a latent consistency model for low-latency deployment. Privacy is enforced through a multi-oracle ensemble of face recognition models with a hinge-based loss that halts optimization once identity similarity drops below the impostor-regime threshold.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Zehua Cheng",
+   "Wei Dai",
+   "Jiahao Sun"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.23584v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.23584v1",
+  "published_iso": "2026-04-26T07:42:33Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Colour changes of Jupiter's Oval BA through microphysical modelling",
+  "title_norm": "colour changes of jupiter s oval ba through microphysical modelling",
+  "abstract": "Jupiter's Oval BA undergoes recurrent colour changes whose physical origin remains uncertain. Radiative transfer retrievals indicate that these changes occur in the upper chromophore haze of the vortex annulus, around and above the 0.2-bar level, and are primarily associated with a decrease in optical depth, with no significant change in particle size or haze altitude. We apply a one-dimensional microphysical model to this haze layer, constrained by the retrieved aerosol properties of the red annulus in 2016 and the whiter annulus in 2020, and use it to reproduce the observed colour-change timescale of approximately 0.5 years. Our results indicate that this transition is best reproduced by changes in tropospheric vertical transport within a subsiding annulus, corresponding to preferred downwelling velocities of order $10^{-4}-10^{-3}$ m s$^{-1}$ at chromophore-bearing pressures. These small vertical velocities may help explain why no clear dynamical signature has yet been identified.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Asier Anguiano-Arteaga",
+   "Santiago Pérez-Hoyos",
+   "Agustín Sánchez-Lavega",
+   "Patrick G. J. Irwin"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2607.00801v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2607.00801v1",
+  "published_iso": "2026-07-01T11:30:13Z",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "How Do LLMs Cite? A Mechanistic Interpretation of Attribution in Retrieval-Augmented Generation",
+  "title_norm": "how do llms cite a mechanistic interpretation of attribution in retrieval augmen",
+  "abstract": "Retrieval-Augmented Generation (RAG) aims to enhance the trustworthiness of Large Language Models (LLMs) by grounding their outputs in external documents, often using inline citations for verifiability. However, the faithfulness of these citations -- whether the model genuinely uses a source to generate an answer -- remains a critical, unverified assumption. This paper offers the first mechanistic account of how a large language model decides whether to attach an inline citation while answering a factoid question. Using the Llama-3.1-8B-Instruct model in a controlled experimental environment based on the PopQA dataset, we employ an activation patching approach. We map the underlying mechanism responsible for citation, discovering that it is not a single, localized component but a distributed, multi-stage \"attributional ensemble\" of attention heads and MLP layers. We show that amplifying or attenuating only those critical heads and MLPs repairs over 90% of missed citations and eliminates 69% of spurious ones on PopQA without harming answer accuracy. Although gains on the multi-document HotpotQA benchmark are modest, the same component set still moves citation rates in the intended direction, indicating that the underlying mechanism is not dataset-specific. The results reveal a potential disconnect between the model's apparent reasoning and its internal computational pathway, suggesting that inline citations can create a false sense of security.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Ian van Dort",
+   "Maria Heuss"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2606.28358v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2606.28358v1",
+  "published_iso": "2026-06-09T07:06:13Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Joint Diagnostics of Circumsolar Sky Brightness Using Coronagraphic Measurements and Aerosol Optical Inversions at Mauna Loa",
+  "title_norm": "joint diagnostics of circumsolar sky brightness using coronagraphic measurements",
+  "abstract": "Atmospheric aerosols strongly influence daytime sky quality for solar coronal imaging, yet few studies directly link aerosol properties and sky-brightness measurements within ~2° of the Sun. Here we compare externally occulted coronagraphic measurements of near-Sun radiance with aerosol-constrained inferences derived from direct-Sun and sky photometry. Our analysis focuses on Mauna Loa Observatory, a well-characterized high-altitude site for atmospheric and solar observations. We present coronagraphic measurements of near-Sun radiance at 1.54 +/- 0.77° from solar disk center acquired between 2006 and 2007 by an ATST Sky Brightness Monitor (SBM). These data are directly compared with circumsolar radiances inferred at 1.54° using AERONET almucantar measurements and aerosol optical retrievals. We find quantitative agreement between these two approaches, enabling extension to multi-decadal analyses of circumsolar radiance and its relationship to aerosol properties and related proxies (e.g., the Angstrom exponent) using AERONET data from 2000-2025. Near-Sun radiances are expressed relative to the solar disk-center radiance, facilitating direct comparison with related studies. Finally, we synthesize physically based true-color images of the circumsolar sky under representative aerosol conditions as an observational aid, in part to illustrate that visually enhanced solar aureoles do not necessarily imply poor infrared coronal observing conditions. This methodology provides an extended framework for assessing daytime coronal sky quality at existing and future observing sites.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Thomas A. Schad",
+   "Paul Bryans",
+   "Andre Fehlmann",
+   "Sarah Gibson",
+   "David M. Harrington",
+   "Lucas A. Tarr",
+   "Steven Tomczyk",
+   "Jeffrey G. Yepez"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2603.09196v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2603.09196v1",
+  "published_iso": "2026-03-10T05:10:03Z",
+  "from_query": [
+   "three wavelength lidar aerosol microphysical inversion identifiability"
+  ]
+ },
+ {
+  "title": "Controlling Authority Retrieval: A Missing Retrieval Objective for Authority-Governed Knowledge",
+  "title_norm": "controlling authority retrieval a missing retrieval objective for authority gove",
+  "abstract": "In law, regulatory regimes for pharmaceuticals and software security, newer authorities can revoke older established ones even when semantically distant. We call this CAR: retrieving the currently active authority frontier for a semantic anchor q, that is, front(cl(A_k(q))). This differs from finding the most similar document by relevance score: argmax_d s(q, d). Theorem 4 characterizes when a set R truly covers the active authority set for q with TCA(R, q)=1, providing conditions necessary and sufficient for any retrieved set R: frontier inclusion (front(cl(A_k(q))) contained in R) and no-ignored-superseder (no superseding document exists in the corpus outside R). Proposition 2 shows that TCA@k <= phi(q) * R_anchor(q) in the worst case over any scope-indexed algorithm, proved by an adversarial permutation argument. We evaluated on three real-world datasets: security advisories (Dense TCA@5=0.270, two-stage 0.975), SCOTUS overruling pairs (Dense TCA=0.172, two-stage 0.926), and FDA drug records (Dense TCA=0.064, two-stage 0.774). A GPT-4o-mini experiment shows Dense RAG produces explicit \"not patched\" claims for 39% of queries where a patch exists; two-stage cuts this to 16%. Four benchmark datasets, domain adapters, and a single-command scorer are released at https://github.com/andremir/car-retrieval.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Andre Bacellar"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.14488v3",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.14488v3",
+  "published_iso": "2026-04-15T23:56:35Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Task-Adaptive Retrieval over Agentic Multi-Modal Web Histories via Learned Graph Memory",
+  "title_norm": "task adaptive retrieval over agentic multi modal web histories via learned graph",
+  "abstract": "Retrieving relevant observations from long multi-modal web interaction histories is challenging because relevance depends on the evolving task state, modality (screenshots, HTML text, structured signals), and temporal distance. Prior approaches typically rely on static similarity thresholds or fixed-capacity buffers, which fail to adapt relevance to the current task context. We propose \\textbf{ACGM}, a learned graph-memory retriever that constructs \\emph{task-adaptive} relevance graphs over agent histories using policy-gradient optimization from downstream task success. ACGM captures heterogeneous temporal dynamics with modality-specific decay (visual decays $4.3\\times$ faster than text: $λ_v{=}0.47$ vs.\\ $λ_x{=}0.11$) and learns sparse connectivity (3.2 edges/node), enabling efficient $O(\\log T)$ retrieval. Across WebShop, VisualWebArena, and Mind2Web, ACGM improves retrieval quality to \\textbf{82.7 nDCG@10} (+9.3 over GPT-4o, $p{<}0.001$) and \\textbf{89.2\\% Precision@10} (+7.7), outperforming 19 strong dense, re-ranking, multi-modal, and graph-based baselines. Code to reproduce our results is available at{\\color{blue}\\href{https://github.com/S-Forouzandeh/ACGM-Agentic-Web}{Saman Forouzandeh}}.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Saman Forouzandeh",
+   "Kamal Berahmand",
+   "Mahdi Jalili"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.07863v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.07863v1",
+  "published_iso": "2026-04-09T06:24:16Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Tensor Manifold-Based Graph-Vector Fusion for AI-Native Academic Literature Retrieval",
+  "title_norm": "tensor manifold based graph vector fusion for ai native academic literature retr",
+  "abstract": "The rapid development of large language models and AI agents has triggered a paradigm shift in academic literature retrieval, putting forward new demands for fine-grained, time-aware, and programmable retrieval. Existing graph-vector fusion methods still face bottlenecks such as matrix dependence, storage explosion, semantic dilution, and lack of AI-native support. This paper proposes a geometry-unified graph-vector fusion framework based on tensor manifold theory, which formally proves that an academic literature graph is a discrete projection of a tensor manifold, realizing the native unification of graph topology and vector geometric embedding. Based on this theoretical conclusion, we design four core modules: matrix-independent temporal diffusion signature update, hierarchical temporal manifold encoding, temporal Riemannian manifold indexing, and AI-agent programmable retrieval. Theoretical analysis and complexity proof show that all core algorithms have linear time and space complexity, which can adapt to large-scale dynamic academic literature graphs. This research provides a new theoretical framework and engineering solution for AI-native academic literature retrieval, promoting the industrial application of graph-vector fusion technology in the academic field.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Xing Wei",
+   "Yang Yu"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.16416v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.16416v1",
+  "published_iso": "2026-04-02T10:14:02Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Evaluating Multi-Hop Reasoning in RAG Systems: A Comparison of LLM-Based Retriever Evaluation Strategies",
+  "title_norm": "evaluating multi hop reasoning in rag systems a comparison of llm based retrieve",
+  "abstract": "Retrieval-augmented generation (RAG) enhances large language models (LLMs) with external knowledge to answer questions more accurately.\n  However, research on evaluating RAG systems-particularly the retriever component-remains limited, as most existing work focuses on single-context retrieval rather than multi-hop queries, where individual contexts may appear irrelevant in isolation but are essential when combined. In this research, we use the HotPotQA, MuSiQue, and SQuAD datasets to simulate a RAG system and compare three LLM-as-judge evaluation strategies, including our proposed Context-Aware Retriever Evaluation (CARE). Our goal is to better understand how multi-hop reasoning can be most effectively evaluated in RAG systems.\n  Experiments with LLMs from OpenAI, Meta, and Google demonstrate that CARE consistently outperforms existing methods for evaluating multi-hop reasoning in RAG systems. The performance gains are most pronounced in models with larger parameter counts and longer context windows, while single-hop queries show minimal sensitivity to context-aware evaluation. Overall, the results highlight the critical role of context-aware evaluation in improving the reliability and accuracy of retrieval-augmented generation systems, particularly in complex query scenarios. To ensure reproducibility, we provide the complete data of our experiments at https://github.com/lorenzbrehme/CARE.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Lorenz Brehme",
+   "Thomas Ströhle",
+   "Ruth Breu"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.18234v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.18234v1",
+  "published_iso": "2026-04-20T13:20:57Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Developing an Intelligent Job Recommendation System Using Semantic Retrieval and Explainable AI Techniques",
+  "title_norm": "developing an intelligent job recommendation system using semantic retrieval and",
+  "abstract": "Online recruitment platforms require recommendation methods capable of retrieving relevant job opportunities from large and heterogeneous collections of job postings. Keyword-based search is efficient and interpretable, but it may fail to retrieve relevant postings when equivalent roles are expressed using different terminology. This study presents a metadata-driven job recommendation system that combines TF-IDF lexical matching, Sentence-BERT semantic retrieval, query-aware filtering, optional Cross-Encoder re-ranking, and explanation generation. The proposed system utilizes structured metadata fields including job title, company name, location, seniority level, job function, employment type, and industry without relying on full job descriptions or user interaction histories. Experiments conducted on a cleaned LinkedIn job posting dataset containing 31262 records demonstrate that the best hybrid configuration achieved a Precision at 10 score of 0.8032 and an nDCG at 10 score of 0.9496. Under the internal evaluation protocol, Cross-Encoder re-ranking improved Precision at 10 from 0.7896 to 0.7948 and nDCG at 10 from 0.9666 to 0.9739. These findings indicate that lexical and semantic retrieval techniques can be effectively combined to provide explainable job recommendations when only structured metadata is available.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Hussein Al Awad",
+   "Khaled Fathi Omar"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2605.27656v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2605.27656v1",
+  "published_iso": "2026-05-26T20:16:42Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "A Parametric Memory Head for Continual Generative Retrieval",
+  "title_norm": "a parametric memory head for continual generative retrieval",
+  "abstract": "Generative information retrieval (GenIR) consolidates retrieval into a single neural model that decodes document identifiers (docids) directly from queries. While this model-as-index paradigm offers architectural simplicity, it is poorly suited to dynamic document collections. Unlike modular systems, where indexes are easily updated, GenIR's knowledge is parametrically encoded in its weights; consequently, standard adaptation methods such as full and parameter-efficient fine-tuning can induce catastrophic forgetting. We show that sequential adaptation improves retrieval on newly added documents but substantially degrades performance on earlier slices, exposing a pronounced stability-plasticity trade-off. To address this, we propose post-adaptation memory tuning (PAMT), a memory-only stabilization stage that augments an adapted model with a modular parametric memory head (PMH). PAMT freezes the backbone and attaches a product-key memory with fixed addressing. During prefix-trie constrained decoding, decoder hidden states sparsely query PMH to produce residual corrections in hidden space; these corrections are mapped to score adjustments via the frozen output embedding matrix, computed only over trie-valid tokens. This guides docid generation while keeping routing and backbone parameters fixed. To limit cross-slice interference, PAMT updates only a fixed budget of memory values selected using decoding-time access statistics, prioritizing entries frequently activated by the current slice and rarely used in prior sessions. Experiments on MS MARCO and Natural Questions under sequential, disjoint corpus increments show that PAMT substantially improves retention on earlier slices with minimal impact on retrieval performance for newly added documents, while modifying only a sparse subset of memory values per session.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Kidist Amde Mekonnen",
+   "Yubao Tang",
+   "Maarten de Rijke"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.23388v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.23388v1",
+  "published_iso": "2026-04-25T17:38:51Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Guardian Crawler: Retrieval-First Knowledge Discovery with Bounded LLM Augmentation for Noisy Web Intelligence",
+  "title_norm": "guardian crawler retrieval first knowledge discovery with bounded llm augmentati",
+  "abstract": "Retrieving relevant evidence from noisy web data is challenging, particularly in sensitive domains containing incomplete reports, heterogeneous language, and irrelevant content. We present Guardian Crawler, a reproducible retrieval-first testbed for controlled experiments on knowledge discovery and evidence-grounded summarization over synthetic web-like corpora. The architecture combines BM25 retrieval with risk-aware, embedding-augmented, and hybrid reranking, followed by constrained retrieval-augmented generation with explicit document citations. Experiments on a synthetic 900-document corpus and 10 queries produced the highest descriptive retrieval scores under risk-based reranking, with P@10 = 1.00 and NDCG@10 = 0.94, compared with 0.94 and 0.81 for BM25. The best hybrid and BM25+Semantic configurations reached NDCG@10 values of 0.94 and 0.88, respectively. All 41 evaluable generated bullets passed the lexical coverage threshold; an automated LLM judge classified 36 as supported, one as partially supported, and four as unsupported. These results demonstrate the feasibility of Guardian Crawler as a controlled testbed but do not establish statistical superiority, human-validated faithfulness, or transfer to live-web investigative environments.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Joshua Castillo",
+   "Santosh Nukavarapu",
+   "Ravi Mukkamala"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2608.08994v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2608.08994v1",
+  "published_iso": "2026-08-10T01:28:11Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA",
+  "title_norm": "regime conditional retrieval theory and a transferable router for two hop qa",
+  "abstract": "Two-hop QA retrieval splits queries into two regimes determined by whether the hop-2 entity is explicitly named in the question (Q-dominant) or only in the bridge passage (B-dominant). We formalize this split with three theorems: (T1) per-query AUC is a monotone function of the cosine separation margin, with R^2 >= 0.90 for six of eight type-encoder pairs; (T2) regime is characterized by two surface-text predicates, with P1 decisive for routing and P2 qualifying the B-dominant case, holding across three encoders and three datasets; and (T3) bridge advantage requires the relation-bearing sentence, not entity name alone, with removal causing an 8.6-14.1 pp performance drop (p < 0.001). Building on this theory, we propose RegimeRouter, a lightweight binary router that selects between question-only and question-plus-relation-sentence retrieval using five text features derived directly from the predicate definitions. Trained on 2WikiMultiHopQA (n = 881, 5-fold cross-fitted) and applied zero-shot to MuSiQue and HotpotQA, RegimeRouter achieves +5.6 pp (p < 0.001), +5.3 pp (p = 0.002), and +1.1 pp (non-significant, no-regret) R@5 improvement, respectively, with artifact-driven.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Andre Bacellar"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2604.09019v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2604.09019v2",
+  "published_iso": "2026-04-10T06:31:51Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Temporal Decay of Co-Citation Predictability: A 20-Year Statute Retrieval Benchmark from 396M Ukrainian Court Citations",
+  "title_norm": "temporal decay of co citation predictability a 20 year statute retrieval benchma",
+  "abstract": "Co-citation structure is widely assumed to provide stable retrieval signal in legal information systems. We test this assumption longitudinally by constructing UA-StatuteRetrieval, a benchmark that measures co-citation predictability across 20 annual snapshots (2007-2026) of 396 million codex citations from 101 million Ukrainian court decisions. Using a leave-one-out protocol over the full bipartite citation graph, we find that Adamic-Adar MRR declines 33% on a fixed set of articles (from 0.43 to 0.29) and 47% under a train/test temporal split (from 0.51 to 0.27) confirming genuine temporal decay rather than compositional shift or evaluation artifact. The decay is non-uniform: criminal procedure maintains stable co-citation patterns (MRR ~0.40), while civil law degrades from 0.35 to 0.15, coinciding with the 2017 judicial reform. Hub articles (>100K citations) resist decay, but mid-frequency articles (1K-10K) -- the practical retrieval frontier lose half their predictability. A BM25 text baseline decays even faster (31%), and embedding drift analysis with E5-large reveals a 4.3% semantic shift in how articles are cited, providing a mechanistic explanation for the observed decay. The benchmark is released at https://huggingface.co/datasets/overthelex/ua-statute-retrieval.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Volodymyr Ovcharov"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2605.17639v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2605.17639v1",
+  "published_iso": "2026-05-17T20:15:37Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "MPR-CiteG: Enhancing RAG with Multi-Portfolio Retrieval and Citation-Grounded Generation",
+  "title_norm": "mpr citeg enhancing rag with multi portfolio retrieval and citation grounded gen",
+  "abstract": "This paper presents the MPR-CiteG framework, which achieved second place in the ScienceON AI Challenge by addressing two fundamental challenges in generative AI: inefficient retrieval and the absence of source verification. We propose a dual-component system, termed MPR-CiteG, in which the Multi-Portfolio Retriever (MPR) efficiently retrieves diverse and relevant information, while the Citation-Grounded Generation (CiteG) module ensures that every generated output remains factually consistent and explicitly attributed to its source. MPR-CiteG represents a significant step toward building more trustworthy and accurate LLMs that are not only capable of generating information but also of grounding their responses in reliable evidence, thereby mitigating common issues like model hallucination. Extensive experiments on the challenge dataset validate the effectiveness and reliability of our approach. Our code is available at https://github.com/2noweyh/MPR-citeG.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Hyewon Lee",
+   "Minkyung Song",
+   "Junghyun Oh",
+   "Seunghoon Han",
+   "Sungsu Lim"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2607.22706v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2607.22706v1",
+  "published_iso": "2026-07-20T08:17:12Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "MolE-RAG: Molecular Structure-Enhanced Retrieval-Augmented Generation for Chemistry",
+  "title_norm": "mole rag molecular structure enhanced retrieval augmented generation for chemist",
+  "abstract": "Large language models (LLMs) have shown promise for molecular property prediction, but their ability to reason over chemical structures remains limited, as molecular representations such as SMILES differ substantially from the natural language on which LLMs are primarily trained. To bridge this semantic and chemical knowledge gap, we propose MolE-RAG, a training-free, molecule-centric retrieval-augmented generation framework for LLM-based molecular property prediction. MolE-RAG augments each prediction with three complementary sources of inference-time context: retrieved chemistry literature, molecule-specific information including compound synonyms, identifiers, functional group annotations, and physicochemical descriptors, and structurally similar molecules retrieved from the training set. We evaluate MolE-RAG across nine molecular property prediction tasks using proprietary, chemistry-specialized, and open-source LLMs. Across general-purpose LLMs, MolE-RAG improves ROC-AUC by up to 28 percentage points on classification tasks and reduces regression RMSE by up to 67% relative to a SMILES-only baseline. We further find that the utility of each context source varies across models and tasks, with different models benefiting most from textual retrieval, molecular context, or structural retrieval. These results suggest that molecule-centric retrieval can improve LLM-based molecular property prediction without model fine-tuning while providing a flexible framework for integrating heterogeneous chemical knowledge at inference time.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Joey Chan",
+   "Wonbin Kweon",
+   "Ashley Shin",
+   "Niharika Bhattacharjee",
+   "Pengcheng Jiang",
+   "Yue Guo",
+   "Jiawei Han"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2606.05693v2",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2606.05693v2",
+  "published_iso": "2026-06-04T04:19:53Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "FiRE: Enhancing MLLMs with Fine-Grained Context Learning for Complex Image Retrieval",
+  "title_norm": "fire enhancing mllms with fine grained context learning for complex image retrie",
+  "abstract": "Due to their strong generalizable multimodal processing and reasoning capabilities, Multimodal Large Language Models (MLLMs) have demonstrated significant potential as universal image retrievers, effectively addressing diverse real-world image retrieval tasks. Nevertheless, pioneering studies, while promising, overlook the potential of fine-grained context modeling and disentangled fine-tuning objectives in enhancing MLLMs' retrieval performance, particularly for complex tasks such as long-text-to-image retrieval, visual dialog retrieval, and composed image retrieval (CIR). Therefore, in this work, we propose an automated fine-grained multimodal quintuple dataset construction pipeline and a novel two-stage fine-grained multimodal fine-tuning strategy. The dataset generation pipeline produces a comprehensive CIR dataset with fine-grained image captions and modification text, facilitating fine-grained context modeling. Beyond the previously entangled fine-tuning paradigm, our approach separates the fine-tuning process into two distinct stages: (1) fine-grained context reasoning-oriented fine-tuning and (2) fine-grained retrieval-oriented fine-tuning. These stages aim to sequentially enhance the model's context understanding and query-target alignment capabilities, thereby improving retrieval performance. Extensive experiments across five datasets encompassing diverse and complex image retrieval tasks demonstrate the remarkable superiority of our method over existing approaches in zero-shot retrieval settings, even with a more lightweight MLLM backbone compared to those methods.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Bohan Hou",
+   "Haoqiang Lin",
+   "Xuemeng Song",
+   "Haokun Wen",
+   "Meng Liu",
+   "Yupeng Hu",
+   "Xiangyu Zhao"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2607.27959v1",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2607.27959v1",
+  "published_iso": "2026-07-30T10:06:11Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ },
+ {
+  "title": "Hydra: Unifying Document Retrieval and Generation in a Single Vision-Language Model",
+  "title_norm": "hydra unifying document retrieval and generation in a single vision language mod",
+  "abstract": "Visual document understanding typically requires separate retrieval and generation models, doubling memory and system complexity. We present Hydra, a dual-head approach that provides both ColBERT-style late-interaction retrieval and autoregressive generation from a single vision-language model. A single LoRA adapter, trained only for retrieval, is toggled at inference: enabling it produces multi-vector embeddings; disabling it recovers the base model's generation quality, with 426 of 426 language-model weight tensors byte-for-byte identical to a freshly-loaded Qwen3.5-4B. We identify two failure modes that can silently break generation in retrieval-fine-tuned VLMs (attention-mode restoration and lm_head preservation) plus an efficiency requirement (KV-cache-aware decoding); Hydra sidesteps the first two structurally and addresses the third in the decode loop. We release two scales, Hydra-4B and Hydra-0.8B, sharing LoRA hyperparameters (r=32, alpha=32) and optimisation recipe; data mix and projection dim differ across scales. The single-model design cuts peak GPU memory from 28.85 GB to 10.77 GB at 4B (62.7% reduction) and from 5.79 GB to 2.37 GB at 0.8B (59.1%) relative to a co-resident two-model deployment. A controlled ablation finds GritLM-style joint training matches Hydra's retrieval-only training on the evaluated modes while its LoRA-on generation mode collapses. A proof-of-concept on Qwen2.5-Omni-3B preserves generation equivalence on a non-Qwen3.5 backbone and transfers image retrieval within 2-8 pp of Hydra-4B, with zero-shot audio retrieval emerging through the frozen Whisper encoder.",
+  "year": 2026,
+  "venue": "arXiv",
+  "authors": [
+   "Athos Georgiou"
+  ],
+  "citations": null,
+  "source": "arxiv",
+  "source_id": "2603.28554v3",
+  "doi": "",
+  "paper_url": "https://arxiv.org/abs/2603.28554v3",
+  "published_iso": "2026-03-30T15:17:41Z",
+  "from_query": [
+   "1064 nm molecular channel HSRL aerosol retrieval"
+  ]
+ }
+]

@@ -1,0 +1,1191 @@
+{
+  "proposed_claim": "For a fixed vertical HSRL with molecular+combined channels at 355/532/1064 nm and 532 particle depolarization, test whether directly measured alpha_1064 uniquely increases coverage-calibrated identifiability of coarse-mode effective radius in nonspherical coarse aerosol layers versus standard 3beta+2alpha deletion and equal-photon shortwave-repeat controls; use product-specific profile-likelihood confidence sets and abstain elsewhere.",
+  "claim_axes": {
+    "problem_framing": "Test incremental, coverage-calibrated identifiability of coarse-mode effective radius attributable specifically to measured alpha_1064, against both channel deletion and equal-photon shortwave-repeat controls, with abstention outside supported cases.",
+    "core_mechanism": "Use a fixed vertical HSRL measuring molecular and combined channels at 355, 532, and 1064 nm plus 532 nm particle depolarization, and compare product-specific profile-likelihood confidence sets across controlled observation products.",
+    "key_insight": "Separate genuinely new longwave extinction information from a generic photon-count or repeated-shortwave benefit; claim a gain only where calibrated confidence-set coverage and identifiability improve.",
+    "application_domain": "Nonspherical coarse aerosol layers, with coarse-mode effective radius as the target product."
+  },
+  "deduplication": {
+    "input_files": [
+      "query1.json",
+      "query2.json",
+      "query3.json"
+    ],
+    "input_record_count": 35,
+    "unique_paper_count": 32,
+    "duplicate_records_merged": 3,
+    "normalized_match_fields": [
+      "title",
+      "doi",
+      "arxiv_id"
+    ]
+  },
+  "papers": [
+    {
+      "title": "Expanded flow rate range of high-resolution nanoDMAs via improved sample flow injection at the aerosol inlet slit",
+      "date": "2019-04-25",
+      "url": "http://arxiv.org/abs/1904.11339v1",
+      "doi": null,
+      "arxiv_id": "1904.11339",
+      "abstract": "High-resolution DMAs requiring hundreds of liters per minute of sheath gas flow Q to classify 1 nm particles have not been previously examined and optimized under the modest Q values (tens of liters per minute) needed to classify particles well above 10 nm. Here we study the resolving power R (based on the relative width of the transfer function) of the Halfmini DMA, at sample flow rates q beyond 1 l/min. The charge-reduced electrosprayed ovalbumin protein used as test aerosol has an accurately determinable Gaussian mobility distribution, which limits the measurable R to at most 25 to 30. Non-ideal DMA response can however be precisely probed by comparing measured peak widths with the convolution of the protein's mobility distribution with the triangular Knutson-Whitby distribution associated to the finite qi/Q ratio. For the unmodified Halfmini DMA, R departs considerably from ideal at qi/Q values as modest as 2%, revealing a problem with the aerosol inlet flow. This imperfection is not removed by either increasing or decreasing the slit width, nor by reorienting axially the sample flow jet as it merges with the sheath gas. By introducing a ring with many perforations upstream of the inlet slit, which favors a more symmetric distribution of the sample flow over the slit perimeter, R values close to ideal are approached with qi/Q ratios as large as 6 to 12%. This improvement enables (in principle) classification of particles larger than 30 nm.",
+      "authors": [
+        "Juan Fernandez de la Mora"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Optimize the resolving power of a nano differential mobility analyzer at higher aerosol sample-flow ratios.",
+        "core_mechanism": "Modify aerosol inlet flow using a perforated ring and compare measured peak widths with a convolutional transfer-function model.",
+        "key_insight": "More symmetric sample injection keeps resolving power near ideal at larger sample-to-sheath-flow ratios.",
+        "application_domain": "Laboratory electrical-mobility classification of nanometer aerosol and protein particles."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "The word aerosol is shared, but this is an inlet-flow and mobility-classifier study, not an atmospheric HSRL microphysical-identifiability study.",
+      "source_provenance": [
+        {
+          "input_file": "query1.json",
+          "query_number": 1,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/1904.11339v1",
+          "doi": null,
+          "arxiv_id": "1904.11339"
+        },
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/1904.11339v1",
+          "doi": null,
+          "arxiv_id": "1904.11339"
+        }
+      ]
+    },
+    {
+      "title": "Simulation Studies of the Backscattering Signal in HSRL Technique",
+      "date": "2012-04-04",
+      "url": "http://arxiv.org/abs/1204.1089v1",
+      "doi": null,
+      "arxiv_id": "1204.1089",
+      "abstract": "The technique of High Spectral Resolution Lidar (HSRL) for atmospheric monitoring allows the determination of the aerosol to molecular ratio and can be used in UHECR Observatories using air fluorescence telescopes. By this technique a more accurate estimate of the Cherenkov radiation superimposed to the fluorescence signal can be achieved. A laboratory setup was developed to determine the backscattering coefficients using microparticles diluted in water and diffusion interfaces. In this setup we used a CW SLM laser at 532 nm and a 250 mm Newtonian telescope. Simulations of the above experimental configuration have been made using Scatlab\\c{opyright}, FINESSE\\c{opyright} 0.99.8 and MATLAB\\c{opyright} and are presented in this work. We compare the simulated 2-dimensional Fabry-Perot fringe images of the backscattering signal recorded in the CCD sensor with that of experimental ones. Additionally, we simulated the backscattering of the laser beam by the atmosphere at a height of 2000 m and we have studied the influence of the beam and its diameter on the fringe image.",
+      "authors": [
+        "Angelika Georgakopoulou"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Simulate and compare Fabry-Perot fringe images for an HSRL laboratory setup and an atmospheric backscatter case.",
+        "core_mechanism": "Use Scatlab, FINESSE, and MATLAB to simulate a 532 nm continuous-wave HSRL optical configuration.",
+        "key_insight": "Fringe-image behavior can be checked against laboratory observations and used to study beam-diameter effects.",
+        "application_domain": "HSRL backscatter instrumentation for atmospheric monitoring and air-fluorescence observatories."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "It concerns HSRL signal simulation at 532 nm, but does not retrieve aerosol effective radius, compare wavelength-channel information, or address coarse nonspherical layers.",
+      "source_provenance": [
+        {
+          "input_file": "query1.json",
+          "query_number": 1,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/1204.1089v1",
+          "doi": null,
+          "arxiv_id": "1204.1089"
+        }
+      ]
+    },
+    {
+      "title": "Stratospheric Aerosol Particles Size Distribution Based on Multi-Color Polarization Measurements of the Twilight Sky",
+      "date": "2017-05-11",
+      "url": "http://arxiv.org/abs/1705.04290v1",
+      "doi": null,
+      "arxiv_id": "1705.04290",
+      "abstract": "Polarization measurements of the twilight background with Wide-Angle Polarization Camera (WAPC) are used to detect the depolarization effect caused by stratospheric aerosol near the altitude of 20 km. Based on a number of observations in central Russia in spring and summer 2016, we found the parameters of lognormal size distribution of aerosol particles. This confirmed the previously published results of the colorimetric method as applied to the same twilights. The mean particle radius (about 0.1 micrometers) and size distribution are also in agreement with the recent data of in situ and space-based remote sensing of stratospheric aerosol. Methods considered here provide two independent techniques of the stratospheric aerosol study based on the twilight sky analysis.",
+      "authors": [
+        "Oleg S. Ugolnikov",
+        "Igor A. Maslov"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Retrieve a lognormal stratospheric aerosol size distribution from polarization of the twilight sky.",
+        "core_mechanism": "Use wide-angle, multicolor twilight-polarization observations and compare them with a colorimetric method.",
+        "key_insight": "The depolarization signature near 20 km supports an independent estimate of approximately 0.1 micrometer mean radius.",
+        "application_domain": "Fine stratospheric aerosol observed by passive twilight-sky imaging."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "It retrieves aerosol size from polarization, but uses passive sky observations rather than HSRL and targets fine stratospheric particles rather than nonspherical coarse layers.",
+      "source_provenance": [
+        {
+          "input_file": "query1.json",
+          "query_number": 1,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/1705.04290v1",
+          "doi": null,
+          "arxiv_id": "1705.04290"
+        }
+      ]
+    },
+    {
+      "title": "Overcoming low-utility facets for complex answer retrieval",
+      "date": "2018-11-21",
+      "url": "http://arxiv.org/abs/1811.08772v1",
+      "doi": "10.1007/s10791-018-9343-0",
+      "arxiv_id": "1811.08772",
+      "abstract": "Many questions cannot be answered simply; their answers must include numerous nuanced details and additional context. Complex Answer Retrieval (CAR) is the retrieval of answers to such questions. In their simplest form, these questions are constructed from a topic entity (e.g., `cheese') and a facet (e.g., `health effects'). While topic matching has been thoroughly explored, we observe that some facets use general language that is unlikely to appear verbatim in answers. We call these low-utility facets. In this work, we present an approach to CAR that identifies and addresses low-utility facets. We propose two estimators of facet utility. These include exploiting the hierarchical structure of CAR queries and using facet frequency information from training data. To improve the retrieval performance on low-utility headings, we also include entity similarity scores using knowledge graph embeddings. We apply our approaches to a leading neural ranking technique, and evaluate using the TREC CAR dataset. We find that our approach perform significantly better than the unmodified neural ranker and other leading CAR techniques. We also provide a detailed analysis of our results, and verify that low-utility facets are indeed more difficult to match, and that our approach improves the performance for these difficult queries.",
+      "authors": [
+        "Sean MacAvaney",
+        "Andrew Yates",
+        "Arman Cohan",
+        "Luca Soldaini",
+        "Kai Hui",
+        "Nazli Goharian",
+        "Ophir Frieder"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Improve retrieval of complex textual answers when query facets use low-utility general language.",
+        "core_mechanism": "Estimate facet utility from query hierarchy and training frequency, then add knowledge-graph entity similarity to a neural ranker.",
+        "key_insight": "Facet-aware features improve answer ranking for difficult headings.",
+        "application_domain": "Information retrieval on the TREC Complex Answer Retrieval dataset."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "This is text information retrieval; its use of the word retrieval is unrelated to aerosol remote sensing.",
+      "source_provenance": [
+        {
+          "input_file": "query1.json",
+          "query_number": 1,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/1811.08772v1",
+          "doi": "10.1007/s10791-018-9343-0",
+          "arxiv_id": "1811.08772"
+        }
+      ]
+    },
+    {
+      "title": "Chemical Characterization of Aerosol Particles Using On-chip Photonic Cavity Enhanced Spectroscopy",
+      "date": "2018-05-30",
+      "url": "http://arxiv.org/abs/1806.06669v1",
+      "doi": null,
+      "arxiv_id": "1806.06669",
+      "abstract": "We demonstrate the chemical characterization of aerosol particles with on-chip spectroscopy using a photonic cavity enhanced silicon nitride (Si3N4) racetrack resonator-based sensor. The sensor operates over a broad and continuous wavelength range, showing cavity enhanced sensitivity at specific resonant wavelengths. Analysis of the relative change in the quality factor of the cavity resonances successfully yields the absorption spectrum of the aerosol particles deposited on the resonators. Detection of N-methyl aniline-based aerosol detection in the Near InfraRed (NIR) range of 1500 nm to 1600 nm is demonstrated. Our aerosol sensor spectral data compares favorably with that from a commercial spectrometer, indicating good accuracy. The small size of the device is advantageous in remote, environmental, medical and body-wearable sensing applications.",
+      "authors": [
+        "Robin Singh",
+        "Danhao Ma",
+        "Lionel Kimerling",
+        "Anu Agarwal",
+        "Brian W. Anthony"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Chemically characterize deposited aerosol particles using a compact optical sensor.",
+        "core_mechanism": "Measure changes in quality factor across resonances of a silicon-nitride racetrack cavity to recover near-infrared absorption spectra.",
+        "key_insight": "Cavity enhancement enables on-chip spectra that agree with a commercial spectrometer.",
+        "application_domain": "Laboratory chemical sensing of deposited aerosol in the 1500-1600 nm range."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "The study measures aerosol absorption with a chip sensor, not atmospheric lidar extinction or coarse-mode radius identifiability.",
+      "source_provenance": [
+        {
+          "input_file": "query1.json",
+          "query_number": 1,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/1806.06669v1",
+          "doi": null,
+          "arxiv_id": "1806.06669"
+        }
+      ]
+    },
+    {
+      "title": "Review of `Retrieval of Intensive Aerosol Microphysical Parameters from Multiwavelength Raman/HSRL Lidar: Feasibility Study with Artificial Neural Networks'",
+      "date": "2016-03-30",
+      "url": "https://doi.org/10.5194/amt-2016-7-rc2",
+      "doi": "10.5194/amt-2016-7-rc2",
+      "arxiv_id": null,
+      "abstract": "",
+      "authors": [],
+      "venue": null,
+      "four_axis_summary": {
+        "problem_framing": "Not stated in the available metadata; the title identifies this item as a review comment on a multiwavelength Raman/HSRL aerosol-retrieval manuscript.",
+        "core_mechanism": "Not stated in the available metadata.",
+        "key_insight": "Not stated in the available metadata.",
+        "application_domain": "Scholarly review comment in atmospheric lidar remote sensing."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "This is a review-comment record with no abstract, not an independent prior-work contribution; the underlying paper is assessed separately.",
+      "source_provenance": [
+        {
+          "input_file": "query1.json",
+          "query_number": 1,
+          "source": "crossref",
+          "url": "https://doi.org/10.5194/amt-2016-7-rc2",
+          "doi": "10.5194/amt-2016-7-rc2",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Retrieval of Intensive Aerosol Microphysical Parameters from  Multiwavelength Raman/HSRL Lidar: Feasibility Study with  Artificial Neural Networks",
+      "date": null,
+      "url": "https://doi.org/10.5194/amt-2016-7",
+      "doi": "10.5194/amt-2016-7",
+      "arxiv_id": null,
+      "abstract": "<jats:p>Abstract. We present results of a feasibility study that uses Artificial Neural Networks (ANN) for the retrieval of intensive microphysical parameters of atmospheric pollution from combinations of backscatter (β) and extinction coefficients (α) that can be measured with multiwavelength Raman and high-spectral resolution lidar at 355, 532, and 1064 nm. We investigated particle effective radius, and the real and imaginary part of the complex refractive index. ANN could be a useful alternative or supplementary method over the traditional approach of retrieving microphysical particle properties with classical inversion algorithms because data analysis with ANN is significantly faster and allows for investigating the information content of the optical input data. We investigated the data combinations 3β+2α, 3β+1α (355 and or 532 nm), 2β (532, 1064 nm) +1α (532 nm), and 3β with Feedforward Backpropagation Multilayer Perceptron Neural Networks. The synthetic optical data were computed with a Mie-scattering algorithm for monomodal particle size distributions. Mean radii of the size distributions ranged between 0.01 and 0.5 µm, and mode widths ranged between 1.4 and 2.5 resulting in effective radii between 0.13 and 4.1 µm. We tested real parts between 1.2 and 2, and imaginary parts between 0.0i and 0.1i. The complexity of developing the networks did not allow us to test the influence of measurement errors of the optical data but the error produced by the ANN can be quantified. From the five basic data combinations, our current network design allows us to derive effective radius with an accuracy of approximately ±16 to ±35 %, and ±17 to ±39 % if the true mean radii is in the range from 110−250 nm, and 260−500 nm, respectively. The real part can be derived with an accuracy of approximately ±7 to ±10 %. We find retrieval errors of approximately ±31 to ±38 % for the imaginary part. We show that ANN can potentially estimate some particle parameters with various levels of uncertainty not only from what we denote as 3β+2α information but also from data combinations of 3β+1α (355 or 532), 2β (532, 1064) +1α (532), and 3β. We hypothesize that the ANN carries out first a pre-selections of various values of extinction-based Ångström exponents with regard to effective radius and then uses this information to create the strong correlation between particle effective radius and lidar ratios in all particle size distributions (PSDs) we investigated.</jats:p>",
+      "authors": [
+        "M. Mustafa Mamun",
+        "Detlef Müller"
+      ],
+      "venue": null,
+      "four_axis_summary": {
+        "problem_framing": "Estimate effective radius and complex refractive index from alternative 355/532/1064 nm backscatter-extinction channel combinations, including 3beta+2alpha and reduced-input cases.",
+        "core_mechanism": "Train feedforward multilayer-perceptron networks on synthetic Mie calculations for monomodal particle-size distributions.",
+        "key_insight": "Channel combinations encode different amounts of microphysical information, and lidar ratios plus extinction Angstrom exponents correlate with effective radius.",
+        "application_domain": "Atmospheric aerosol microphysical retrieval under spherical Mie, monomodal synthetic assumptions; the tested radius range extends into coarse sizes."
+      },
+      "overlap_score": 3,
+      "relevant": true,
+      "relevance_reason": "This is a close channel-combination and effective-radius retrieval study, but it does not isolate alpha_1064 with equal-photon controls, model nonspherical coarse layers, or use coverage-calibrated profile-likelihood confidence sets.",
+      "source_provenance": [
+        {
+          "input_file": "query1.json",
+          "query_number": 1,
+          "source": "crossref",
+          "url": "https://doi.org/10.5194/amt-2016-7",
+          "doi": "10.5194/amt-2016-7",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Using Combined 532 NM HSRL and 1064 NM Elastic-Scatter Lidar Observations to Verify and Update CRAM Dual-Wavelength Aerosol Retrieval Models",
+      "date": "2008",
+      "url": "https://doi.org/10.1109/igarss.2008.4779055",
+      "doi": "10.1109/igarss.2008.4779055",
+      "arxiv_id": null,
+      "abstract": "",
+      "authors": [
+        "John A. Reagan",
+        "Christopher J. McPherson",
+        "Richard Ferrare",
+        "Chris Hostetler",
+        "Johnathan Hair"
+      ],
+      "venue": "IGARSS 2008 - 2008 IEEE International Geoscience and Remote Sensing Symposium",
+      "four_axis_summary": {
+        "problem_framing": "Verify and update dual-wavelength aerosol retrieval models using combined 532 nm HSRL and 1064 nm elastic-scatter observations.",
+        "core_mechanism": "The available metadata names a combined-channel observational update; no abstract supplies algorithmic details.",
+        "key_insight": "Not stated in the available metadata.",
+        "application_domain": "Atmospheric aerosol retrieval from 532/1064 nm lidar observations."
+      },
+      "overlap_score": 1,
+      "relevant": true,
+      "relevance_reason": "The title places it in multiwavelength HSRL aerosol retrieval, but 1064 nm is elastic backscatter rather than directly measured extinction and no coarse-radius identifiability controls are stated.",
+      "source_provenance": [
+        {
+          "input_file": "query1.json",
+          "query_number": 1,
+          "source": "crossref",
+          "url": "https://doi.org/10.1109/igarss.2008.4779055",
+          "doi": "10.1109/igarss.2008.4779055",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "THE ADVANTAGES OF AN ADDITIONAL RAMAN CHANNEL IN MULTI-WAVELENGTH LIDAR WITHIN 355-1064 NM FOR RETRIEVAL OF THE AEROSOL MICROPHYSICAL CHARACTERISTICS",
+      "date": "2023-08-25",
+      "url": "https://doi.org/10.15372/aoo20230803",
+      "doi": "10.15372/aoo20230803",
+      "arxiv_id": null,
+      "abstract": "<jats:p>Исследуются возможности и преимущества дополнительного канала комбинационного рассеяния в ИК-области спектра при определении микрофизических параметров аэрозоля. Рассмотрены особенности совместного восстановления комплексного показателя преломления m = mreal + i × mimage и бимодальной функции распределения сферических частиц по размерам U ( r ) по лидарным данным. Возможность оценки m + U ( r ) исследуется для слабопоглощающих частиц с mimage ≤ 0,010 при mfine ≠ mcoarse. Тестирование алгоритмов проводится для одного mfine = 1,50 + i × 0,01 и девяти mcoarse ( mreal = 1,40; 1,50; 1,60, mimage = 0,0001; 0; mreal = 1,40; 1,50; 1,60, mimage = 0,0001; 0,001; 0,01). Для учета влияния вклада частиц различных фракций в их суммарную концентрацию используются 462 эмпирические модели U ( r ).</jats:p>\n                                                                                            <jats:p>In the present work, we have studied the potentials of an additional Raman channel in the IR region of spectrum for the determination of the aerosol microphysical parameters. A procedure is suggested for simultaneous retrieving the characteristics of a spherical particle, the complex refractivity index m = mreal + i × mimage and the bimodal size distribution function U ( r ), using laser sensing data. A possibility of a separate fraction-wise estimation of m + U ( r ) is studied for weakly absorbing particles for mimage ≤ 0.010, when mfine ≠ mcoarse. The algorithms are tested for one mfine = 1.50 + i × 0.01 and nine mcoarse( mreal = 1.40, 1.50, and 1.60, mimage = 0.0001 and 0; mreal = 1.40, 1.50, and 1.60; mimage = 0.0001, 0.001, and 0.01). In order to take into account the influence of the contribution from the modal particles into the total concentration, 462 empirical models of U ( r ) are used.</jats:p>",
+      "authors": [
+        "С.В. САМОЙЛОВА",
+        "Г.П. КОХАНЕНКО",
+        "Ю.С. БАЛИН"
+      ],
+      "venue": "Optika atmosfery i okeana",
+      "four_axis_summary": {
+        "problem_framing": "Test the benefit of an additional infrared Raman channel for jointly retrieving refractive index and bimodal particle-size distributions over 355-1064 nm.",
+        "core_mechanism": "Invert synthetic lidar data for separate fine/coarse refractive indices and size distributions across 462 empirical bimodal models.",
+        "key_insight": "An infrared Raman channel may add microphysical constraint beyond conventional multiwavelength lidar inputs.",
+        "application_domain": "Weakly absorbing spherical aerosol mixtures with distinct fine and coarse modes."
+      },
+      "overlap_score": 3,
+      "relevant": true,
+      "relevance_reason": "It directly studies an added infrared Raman channel and coarse-mode microphysics, but assumes spheres and does not state alpha_1064-specific deletion, equal-photon repeats, profile likelihoods, or coverage calibration.",
+      "source_provenance": [
+        {
+          "input_file": "query1.json",
+          "query_number": 1,
+          "source": "crossref",
+          "url": "https://doi.org/10.15372/aoo20230803",
+          "doi": "10.15372/aoo20230803",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Pre-filter analysis for retrieval of microphysical particle parameters: a quality-assurance method applied to 3 backscatter (β) +2 extinction (α) optical data taken with HSRL/Raman lidar",
+      "date": "2023-07-01",
+      "url": "https://doi.org/10.1364/ao.483151",
+      "doi": "10.1364/ao.483151",
+      "arxiv_id": null,
+      "abstract": "<jats:p>\n                    We analyze the solution space of 3\n                    <jats:italic>β</jats:italic>\n                    +2\n                    <jats:italic>α</jats:italic>\n                    optical data inferred from lidar measurements, i.e., backscatter coefficients at three wavelengths and extinction coefficients at two wavelengths. These optical data are governed by microphysical parameters that can be expressed in terms of particle size distribution, effective radius, and complex refractive index (CRI). In our analysis, we consider two scenarios of the solution space. First, it can be expressed in terms of monomodal particle size distributions represented either by fine modes or by coarse modes. Secondly, the particle size distributions contain a fine mode as well as a coarse mode. Consideration of both scenarios and different values of the effective radius and CRI allows us to find synthetic 3\n                    <jats:italic>β</jats:italic>\n                    +2\n                    <jats:italic>α</jats:italic>\n                    optical data and corresponding intensive parameters (IPs) such as lidar ratios, backscatter- and extinction-related Ångström exponents at the available measurement wavelengths. Based on interdependencies between synthetic IPs and various microphysical properties, the\n                    <jats:italic toggle=\"yes\">qualitative</jats:italic>\n                    and\n                    <jats:italic toggle=\"yes\">quantitative</jats:italic>\n                    criteria for the optical data quality-assurance tool are developed. We derive the conditions of\n                    <jats:italic toggle=\"yes\">smoothness</jats:italic>\n                    ,\n                    <jats:italic toggle=\"yes\">closeness</jats:italic>\n                    ,\n                    <jats:italic toggle=\"yes\">convergence,</jats:italic>\n                    and\n                    <jats:italic toggle=\"yes\">stability</jats:italic>\n                    of the solution space for the\n                    <jats:italic toggle=\"yes\">quantitative</jats:italic>\n                    criteria to test the quality of the 3\n                    <jats:italic>β</jats:italic>\n                    +2\n                    <jats:italic>α</jats:italic>\n                    optical data. Our novel methodology, to the best of our knowledge, can be used not only for particles of spherical shape, but also for cases in which particles are irregularly shaped. Another strength of our methodology is that it also works for the case of a size-dependent and wavelength-dependent CRI. We show the potential of this methodology for a measurement case from the ORACLES campaign. Data were taken with NASA Langley’s airborne HSRL-2 instrument on September 24, 2016.\n                  </jats:p>",
+      "authors": [
+        "Alexei Kolgotin",
+        "Detlef Müller",
+        "Igor Veselovskii",
+        "Mikhail Korenskiy",
+        "Xuan Wang"
+      ],
+      "venue": "Applied Optics",
+      "four_axis_summary": {
+        "problem_framing": "Characterize and quality-assure the solution space linking 3beta+2alpha lidar optical data to effective radius, refractive index, and size distributions.",
+        "core_mechanism": "Generate synthetic monomodal and bimodal optical data, derive intensive-parameter criteria, and test smoothness, closeness, convergence, and stability before inversion.",
+        "key_insight": "Explicit solution-space diagnostics can reject optical inputs that do not support stable microphysical retrievals.",
+        "application_domain": "Fine and coarse atmospheric aerosols, including irregular particle shapes and wavelength/size-dependent refractive index; demonstrated on an ORACLES HSRL-2 case."
+      },
+      "overlap_score": 3,
+      "relevant": true,
+      "relevance_reason": "It strongly overlaps the identifiability/abstention motivation and covers irregular coarse particles, but evaluates standard 3beta+2alpha quality rather than the unique contribution of directly measured alpha_1064.",
+      "source_provenance": [
+        {
+          "input_file": "query1.json",
+          "query_number": 1,
+          "source": "crossref",
+          "url": "https://doi.org/10.1364/ao.483151",
+          "doi": "10.1364/ao.483151",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "AMReX-Astrophysics Microphysics: A set of microphysics routines for astrophysical simulation codes based on the AMReX library",
+      "date": "2026-08-06",
+      "url": "http://arxiv.org/abs/2608.06466v1",
+      "doi": "10.21105/joss.10422",
+      "arxiv_id": "2608.06466",
+      "abstract": "The AMReX-Astrophysics Microphysics library provides a common set of microphysics routines (reaction networks and associated physics, equations of state, and various transport coefficients) as well as solvers (stiff ODE integrators, nonlinear system solvers) for astrophysical simulation codes built around the AMReX adaptive mesh refinement library (W. Zhang et al., 2019). Several multi-dimensional simulation codes, including the compressible hydrodynamics code Castro (Almgren et al., 2010), the low-Mach number hydrodynamics code MAESTROeX (Fan et al., 2019), and the radiation-hydrodynamics code Quokka (Wibking & Krumholz, 2022) use Microphysics to provide the physics and solvers needed to close the hydrodynamics systems that they evolve. The library is implemented in C++ with GPU-offloading a key design feature.",
+      "authors": [
+        "AMReX-Astro Microphysics Team",
+        "Khanak Bhargava",
+        "Abigail Bishop",
+        "Zhi Chen",
+        "Doreen Fan",
+        "Carl Fields",
+        "Adam M. Jacobs",
+        "Eric T. Johnson",
+        "Max P. Katz",
+        "Mark Krumholz",
+        "Chris Malone",
+        "Andy Nonaka",
+        "Piyush Sharda",
+        "Alexander Smith Clark",
+        "Frank Timmes",
+        "Ben Wibking",
+        "Don E. Willcox",
+        "Michael Zingale"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Provide reusable microphysics and solver routines for AMReX-based astrophysical simulation codes.",
+        "core_mechanism": "Implement reaction networks, equations of state, transport coefficients, and nonlinear/ODE solvers in GPU-capable C++.",
+        "key_insight": "A shared accelerated library supplies closure physics to several hydrodynamics codes.",
+        "application_domain": "Computational astrophysics."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "Astrophysical microphysics is unrelated to aerosol lidar despite the shared term microphysics.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/2608.06466v1",
+          "doi": "10.21105/joss.10422",
+          "arxiv_id": "2608.06466"
+        }
+      ]
+    },
+    {
+      "title": "Emulating Aerosol Microphysics with Machine Learning",
+      "date": "2021-09-22",
+      "url": "http://arxiv.org/abs/2109.10593v2",
+      "doi": null,
+      "arxiv_id": "2109.10593",
+      "abstract": "Aerosol particles play an important role in the climate system by absorbing and scattering radiation and influencing cloud properties. They are also one of the biggest sources of uncertainty for climate modeling. Many climate models do not include aerosols in sufficient detail. In order to achieve higher accuracy, aerosol microphysical properties and processes have to be accounted for. This is done in the ECHAM-HAM global climate aerosol model using the M7 microphysics model, but increased computational costs make it very expensive to run at higher resolutions or for a longer time. We aim to use machine learning to approximate the microphysics model at sufficient accuracy and reduce the computational cost by being fast at inference time. The original M7 model is used to generate data of input-output pairs to train a neural network on it. By using a special logarithmic transform we are able to learn the variables tendencies achieving an average $R^2$ score of $89\\%$. On a GPU we achieve a speed-up of 120 compared to the original model.",
+      "authors": [
+        "Paula Harder",
+        "Duncan Watson-Parris",
+        "Dominik Strassel",
+        "Nicolas Gauger",
+        "Philip Stier",
+        "Janis Keuper"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Emulate computationally expensive aerosol microphysics tendencies in a global climate model.",
+        "core_mechanism": "Train a neural network on M7 model input-output pairs using a logarithmic transform.",
+        "key_insight": "A learned surrogate can reproduce tendencies with substantial inference speedup.",
+        "application_domain": "Global climate-model aerosol-process simulation."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "This predicts climate-model process tendencies and does not invert lidar observations or assess optical-channel identifiability.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/2109.10593v2",
+          "doi": null,
+          "arxiv_id": "2109.10593"
+        }
+      ]
+    },
+    {
+      "title": "Physics-Informed Learning of Aerosol Microphysics",
+      "date": "2022-07-24",
+      "url": "http://arxiv.org/abs/2207.11786v1",
+      "doi": null,
+      "arxiv_id": "2207.11786",
+      "abstract": "Aerosol particles play an important role in the climate system by absorbing and scattering radiation and influencing cloud properties. They are also one of the biggest sources of uncertainty for climate modeling. Many climate models do not include aerosols in sufficient detail due to computational constraints. In order to represent key processes, aerosol microphysical properties and processes have to be accounted for. This is done in the ECHAM-HAM global climate aerosol model using the M7 microphysics, but high computational costs make it very expensive to run with finer resolution or for a longer time. We aim to use machine learning to emulate the microphysics model at sufficient accuracy and reduce the computational cost by being fast at inference time. The original M7 model is used to generate data of input-output pairs to train a neural network on it. We are able to learn the variables' tendencies achieving an average $R^2$ score of $77.1\\% $. We further explore methods to inform and constrain the neural network with physical knowledge to reduce mass violation and enforce mass positivity. On a GPU we achieve a speed-up of up to over 64x compared to the original model.",
+      "authors": [
+        "Paula Harder",
+        "Duncan Watson-Parris",
+        "Philip Stier",
+        "Dominik Strassel",
+        "Nicolas R. Gauger",
+        "Janis Keuper"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Build a fast, physically constrained surrogate for aerosol microphysics in a global climate model.",
+        "core_mechanism": "Train a neural emulator of M7 tendencies with mass-conservation and positivity constraints.",
+        "key_insight": "Physics-informed constraints reduce unphysical surrogate outputs while retaining speed.",
+        "application_domain": "Global climate-model aerosol-process simulation."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "This is a process-model emulator, not a multiwavelength lidar inversion or channel-information experiment.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/2207.11786v1",
+          "doi": null,
+          "arxiv_id": "2207.11786"
+        }
+      ]
+    },
+    {
+      "title": "Avoiding COVID-19: Aerosol Guidelines",
+      "date": "2020-05-22",
+      "url": "http://arxiv.org/abs/2005.10988v3",
+      "doi": null,
+      "arxiv_id": "2005.10988",
+      "abstract": "The COVID-19 pandemic has brought into sharp focus the need to understand respiratory virus transmission mechanisms. In preparation for an anticipated influenza pandemic, a substantial body of literature has developed over the last few decades showing that the short-range aerosol route is an important, though often neglected transmission path. We develop a simple mathematical model for COVID-19 transmission via aerosols, apply it to known outbreaks, and present quantitative guidelines for ventilation and occupancy in the workplace.",
+      "authors": [
+        "Matthew Evans"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Model short-range airborne transmission of COVID-19 and derive ventilation and occupancy guidance.",
+        "core_mechanism": "Apply a simple mathematical aerosol-transmission model to known outbreaks.",
+        "key_insight": "Quantitative occupancy and ventilation limits can reduce transmission risk.",
+        "application_domain": "Indoor respiratory-virus aerosols and public-health guidance."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "Respiratory aerosol transmission is unrelated to atmospheric aerosol optical retrieval.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/2005.10988v3",
+          "doi": null,
+          "arxiv_id": "2005.10988"
+        }
+      ]
+    },
+    {
+      "title": "Implementation of Rotational Raman Channel in Multiwavelength Aerosol Lidar to Improve Measurements of Particle Extinction and Backscattering at 532 NM",
+      "date": "2016-06-01",
+      "url": "https://www.semanticscholar.org/paper/d3328dd464045c44e8f3b0f3b5d3609e567a137c",
+      "doi": "10.1051/EPJCONF/201611917002",
+      "arxiv_id": null,
+      "abstract": "We describe a practical implementation of rotational Raman (RR) measurements in an existing Mie-Raman lidar to obtain measurements of aerosol extinction and backscattering at 532 nm. A 2.3 nm width interference filter was used to select a spectral range characterized by low temperature sensitivity within the anti-Stokes branch of the RR spectrum. Simulations demonstrate that the temperature dependence of the scattering cross section does not exceed 1.0% in the 230-300K range making accurate correction for this dependence quite easy. With this upgrade, the NASA/GSFC multiwavelength Raman lidar has demonstrated useful α532 measurements and was used for regular observations. Examples of lidar measurements and inversion of optical data to the particle microphysics will be given in presentation.",
+      "authors": [
+        "I. Veselovskii",
+        "D. Whiteman",
+        "M. Korenskiy",
+        "A. Suvorina",
+        "D. Pérez-Ramírez"
+      ],
+      "venue": null,
+      "four_axis_summary": {
+        "problem_framing": "Add a 532 nm rotational Raman channel to an existing multiwavelength lidar to improve aerosol extinction and backscatter measurement.",
+        "core_mechanism": "Select a low-temperature-sensitivity anti-Stokes rotational Raman band with a 2.3 nm interference filter and demonstrate alpha_532 observations.",
+        "key_insight": "The selected rotational Raman spectral range limits cross-section temperature dependence to about one percent.",
+        "application_domain": "Ground-based multiwavelength atmospheric aerosol lidar and subsequent particle-microphysics inversion."
+      },
+      "overlap_score": 2,
+      "relevant": true,
+      "relevance_reason": "It is a concrete added-extinction-channel implementation, but at 532 nm rather than 1064 nm and without coarse nonsphericity, controlled photon budgets, or likelihood-based identifiability.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/d3328dd464045c44e8f3b0f3b5d3609e567a137c",
+          "doi": "10.1051/EPJCONF/201611917002",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Retrievals of aerosol microphysics from simulations of spaceborne multiwavelength lidar measurements",
+      "date": "2018",
+      "url": "https://www.semanticscholar.org/paper/6ec8c4ffd96cefbbd0665b4500eced5b6c063258",
+      "doi": "10.1016/J.JQSRT.2017.09.009",
+      "arxiv_id": null,
+      "abstract": "",
+      "authors": [
+        "D. Whiteman",
+        "D. Pérez-Ramírez",
+        "I. Veselovskii",
+        "P. Colarco",
+        "V. Buchard"
+      ],
+      "venue": null,
+      "four_axis_summary": {
+        "problem_framing": "Retrieve aerosol microphysics from simulated spaceborne multiwavelength lidar measurements, as indicated by the title.",
+        "core_mechanism": "Not stated in the available metadata.",
+        "key_insight": "Not stated in the available metadata.",
+        "application_domain": "Spaceborne multiwavelength atmospheric aerosol lidar."
+      },
+      "overlap_score": 2,
+      "relevant": true,
+      "relevance_reason": "The title is directly adjacent to the proposed inverse problem, but the missing abstract makes its channel set, coarse-mode assumptions, and uncertainty treatment ambiguous.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/6ec8c4ffd96cefbbd0665b4500eced5b6c063258",
+          "doi": "10.1016/J.JQSRT.2017.09.009",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Aerosol Typing from Linear estimations for the Analytical Separation (ATLAS) of complex aerosol mixtures and improved identification of microphysical parameters from multiwavelength lidar data, part 2: case studies.",
+      "date": "2024-12-12",
+      "url": "https://www.semanticscholar.org/paper/5e1fd8eec7462d69ab603e69d2d06b66843ffe07",
+      "doi": "10.1364/josaa.537287",
+      "arxiv_id": null,
+      "abstract": "We developed a new methodology for the improved identification of particle microphysical parameters (PMPs) from multiwavelength lidar measurements. The underlying problem is underdetermined and relates to the class of ill-posed problems. In this study, we apply our new methodology to lidar measurements. We investigate how results obtained for typical aerosol mixtures (AMs) in the atmosphere can be improved if information about aerosol types and the number of aerosol types in such an AM is available. We have developed a methodology of Aerosol Typing from Linear estimations for the Analytical Separation (ATLAS) of complex aerosol mixtures in the first part of our study. ATLAS allows us to decompose a complex AM into individual aerosol types in terms of optical data measured by lidar. Optical data derived for individual aerosol types are then separately considered and inverted into PMPs with our automated unsupervised data-inversion methodology TiARA (Tikhonov Advanced Regularization Algorithm). We apply our new two-stage (ATLAS-TiARA) synergetic methodology to three lidar-measurement cases corresponding to two-, three-, and four-component AMs. The measurements we use for this study were carried out in the frameworks of the ORACLES-2016 and SHADOW field campaigns and lidar observations at the University of Lille (France), respectively. Results of the new methodology agree with results obtained with data collected by in situ instruments during the ORACLES-2016 campaign. Deviations of number concentration and single-scattering albedo at 532 nm retrieved with the new methodology from respective in situ measurements do not exceed 25% and 0.05, respectively. We find both fine- and coarse-mode particles from all three measurement cases. Fine-mode particles are represented by urban and smoke (haze), whereas coarse-mode particles can be attributed to dust, marine, and pollen aerosols. In summary, the methodology allows us to obtain a more detailed insight into microphysical particle properties.",
+      "authors": [
+        "Alexei Kolgotin",
+        "Detlef Mueller",
+        "P. Goloub",
+        "Qiaoyun Hu",
+        "T. Podvin",
+        "Xuan Wang"
+      ],
+      "venue": "Journal of The Optical Society of America A-optics Image Science and Vision",
+      "four_axis_summary": {
+        "problem_framing": "Improve microphysical retrieval from underdetermined multiwavelength lidar observations of complex aerosol mixtures by using aerosol-type information.",
+        "core_mechanism": "Separate mixture optical data into component aerosol types with ATLAS, then invert each component using TiARA Tikhonov regularization.",
+        "key_insight": "Typing and component separation constrain an otherwise ill-posed inversion and enable more detailed microphysical estimates.",
+        "application_domain": "Observed multi-component layers containing fine urban/smoke and coarse dust, marine, and pollen aerosol."
+      },
+      "overlap_score": 2,
+      "relevant": true,
+      "relevance_reason": "It addresses ill-posed retrieval and real coarse aerosol mixtures, but gains identifiability from aerosol typing rather than alpha_1064 and does not use the proposed controlled likelihood design.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/5e1fd8eec7462d69ab603e69d2d06b66843ffe07",
+          "doi": "10.1364/josaa.537287",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Simulations of spaceborne multiwavelength lidar measurements and retrievals of aerosol microphysics",
+      "date": "2016-06-07",
+      "url": "https://www.semanticscholar.org/paper/083dda46b19b685bc13879417b8e56254a01816d",
+      "doi": "10.5194/AMT-2016-174",
+      "arxiv_id": null,
+      "abstract": "Abstract. In support of the Aerosol, Clouds, Ecosystems missions, simulations of a spaceborne multiwavelength lidar are performed based on global model simulations of the atmosphere along a satellite orbit track. The yield for aerosol microphysical inversions is quantified and comparisons are made between the aerosol microphysics inherent in the global model and those inverted from both the model's optical data and the simulated lidar measurements, which are based on the model's optical data. We find that yield can be significantly increased if inversions based on reduced optical data are acceptable. In general, retrieval performance is better for cases where the aerosol fine mode dominates. Lack of sensitivity to coarse mode cases is found, in agreement with earlier studies. Surface area is generally the most robustly retrieved quantity. The work here points toward the need for ancillary data to aid in the constraints of the lidar inversions and also for the need for joint inversions involving lidar and polarimeter measurements.",
+      "authors": [
+        "D. Whiteman",
+        "D. Pérez-Ramírez",
+        "I. Veselovskii",
+        "P. Colarco",
+        "V. Buchard"
+      ],
+      "venue": null,
+      "four_axis_summary": {
+        "problem_framing": "Quantify inversion yield and retrieval performance for simulated spaceborne multiwavelength lidar, including reduced optical-data cases and coarse-mode sensitivity.",
+        "core_mechanism": "Drive a satellite-orbit lidar simulator with a global atmospheric model and compare inverted microphysics with model truth.",
+        "key_insight": "Reduced inputs may increase retrieval yield, but coarse-mode cases remain poorly constrained and may require ancillary or joint polarimeter data.",
+        "application_domain": "Spaceborne atmospheric aerosol microphysics, explicitly contrasting fine- and coarse-mode cases."
+      },
+      "overlap_score": 3,
+      "relevant": true,
+      "relevance_reason": "It directly exposes coarse-mode information limitations and reduced-channel yield, but does not test measured alpha_1064 against equal-photon repeats or provide profile-likelihood confidence sets.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/083dda46b19b685bc13879417b8e56254a01816d",
+          "doi": "10.5194/AMT-2016-174",
+          "arxiv_id": null
+        },
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "crossref",
+          "url": "https://doi.org/10.5194/amt-2016-174",
+          "doi": "10.5194/amt-2016-174",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "AecroFormer: First Noise-Robust Aerosol Microphysical Retrieval With Transformer Framework for Multiwavelength Raman Lidar Data",
+      "date": "2025",
+      "url": "https://www.semanticscholar.org/paper/3611a2822c18e742e0523b019a5f98b39579d210",
+      "doi": "10.1109/TGRS.2025.3594223",
+      "arxiv_id": null,
+      "abstract": "In this study, we present AecroFormer, a novel neural network model for aerosol microphysical retrieval from multiwavelength Raman lidar observations. Integrating multihead attention (MHA) into a lightweight multilayer perceptron (MLP) backbone, AecroFormer addresses the limitations of traditional retrieval methods in terms of accuracy, noise sensitivity, and computational efficiency. The model effectively captures the nonlinear and coupled relationships inherent in inversions based on Mie light-scattering theory, which assumes spherical particle geometry. It is trained on 1.1 million synthetic samples using various channel combinations (e.g., <inline-formula> <tex-math notation=\"LaTeX\">$3\\beta + 3\\alpha $ </tex-math></inline-formula> and <inline-formula> <tex-math notation=\"LaTeX\">$3\\beta + 2 \\alpha $ </tex-math></inline-formula>), where <inline-formula> <tex-math notation=\"LaTeX\">$\\beta $ </tex-math></inline-formula> represents particle backscatter coefficients and <inline-formula> <tex-math notation=\"LaTeX\">$\\alpha $ </tex-math></inline-formula> represents particle extinction coefficients at one or more of the commonly used observation wavelengths (355, 532, and 1064 nm). Under 10% Gaussian noise, AecroFormer achieves mean absolute errors (MAEs) below 0.07 (<inline-formula> <tex-math notation=\"LaTeX\">$m_{r}$ </tex-math></inline-formula>) and 0.015 (<inline-formula> <tex-math notation=\"LaTeX\">$m_{i}$ </tex-math></inline-formula>) of the real and imaginary part of the complex refractive index of aerosol particles. AecroFormer keeps the relative error of the effective radius (<inline-formula> <tex-math notation=\"LaTeX\">$r_{e}$ </tex-math></inline-formula>) of the investigated monomodal particle size distributions (PSDs) below 30%. The per-point inference time is <inline-formula> <tex-math notation=\"LaTeX\">$7.4\\times 10^{-5}$ </tex-math></inline-formula> s. The <inline-formula> <tex-math notation=\"LaTeX\">$3\\beta + 2 \\alpha $ </tex-math></inline-formula> configuration is identified as the minimal viable Raman lidar setup, with extinction channels critical for constraining refractive index-related parameters. Validation is limited by the availability of suitable datasets. However, we identified one published case that enabled testing the AecroFormer concept using real lidar and in situ aircraft observations, confirming its physical consistency under realistic atmospheric conditions. Overall, AecroFormer offers a robust, generalizable, and efficient solution for lidar-based aerosol retrieval, demonstrating strong potential for operational deployment.",
+      "authors": [
+        "Weijie Zou",
+        "Detlef Müller"
+      ],
+      "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+      "four_axis_summary": {
+        "problem_framing": "Retrieve effective radius and refractive index robustly under noise from 355/532/1064 nm multiwavelength Raman-lidar channel combinations, including 3beta+3alpha and 3beta+2alpha.",
+        "core_mechanism": "Train an attention-augmented MLP on 1.1 million synthetic Mie samples and compare channel configurations under Gaussian noise.",
+        "key_insight": "Extinction channels are important for microphysical constraint, while 3beta+2alpha is presented as a minimal viable setup.",
+        "application_domain": "Atmospheric aerosol retrieval for spherical monomodal particle-size distributions, with limited real-case validation."
+      },
+      "overlap_score": 3,
+      "relevant": true,
+      "relevance_reason": "It is a close alpha_1064/channel-ablation comparator for effective radius, but it assumes spherical monomodal particles and reports prediction error rather than coverage-calibrated product-specific confidence sets or equal-photon controls.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "semantic_scholar",
+          "url": "https://www.semanticscholar.org/paper/3611a2822c18e742e0523b019a5f98b39579d210",
+          "doi": "10.1109/TGRS.2025.3594223",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Review of \"Simulations of spaceborne multiwavelength lidar measurements and retrievals of aerosol microphysics\" D. Whiteman et al.",
+      "date": "2016-07-25",
+      "url": "https://doi.org/10.5194/amt-2016-174-rc1",
+      "doi": "10.5194/amt-2016-174-rc1",
+      "arxiv_id": null,
+      "abstract": "",
+      "authors": [],
+      "venue": null,
+      "four_axis_summary": {
+        "problem_framing": "Not stated in the available metadata; the title identifies this item as a review comment on a spaceborne multiwavelength-lidar simulation manuscript.",
+        "core_mechanism": "Not stated in the available metadata.",
+        "key_insight": "Not stated in the available metadata.",
+        "application_domain": "Scholarly review comment in atmospheric lidar remote sensing."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "This is a review-comment record with no abstract, not an independent technical contribution; the underlying paper is assessed separately.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "crossref",
+          "url": "https://doi.org/10.5194/amt-2016-174-rc1",
+          "doi": "10.5194/amt-2016-174-rc1",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Hybrid regularization method for the ill-posed inversion of multiwavelength lidar data in the retrieval of aerosol size distributions",
+      "date": "2001-03-20",
+      "url": "https://doi.org/10.1364/ao.40.001329",
+      "doi": "10.1364/ao.40.001329",
+      "arxiv_id": null,
+      "abstract": "",
+      "authors": [
+        "Christine Böckmann"
+      ],
+      "venue": "Applied Optics",
+      "four_axis_summary": {
+        "problem_framing": "Recover aerosol size distributions from ill-posed multiwavelength lidar inversions.",
+        "core_mechanism": "Apply a hybrid regularization method; further details are not present in the available metadata.",
+        "key_insight": "Not stated in the available metadata.",
+        "application_domain": "Atmospheric aerosol size-distribution retrieval from multiwavelength lidar."
+      },
+      "overlap_score": 2,
+      "relevant": true,
+      "relevance_reason": "This is foundational inverse-problem work in the same domain, but the available metadata does not indicate alpha_1064 isolation, nonspherical coarse layers, photon controls, or profile-likelihood confidence sets.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "crossref",
+          "url": "https://doi.org/10.1364/ao.40.001329",
+          "doi": "10.1364/ao.40.001329",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Review of paper \"Target categorization of aerosol and clouds by continuous multiwavelength-polarization lidar measurements\"",
+      "date": "2017-03-21",
+      "url": "https://doi.org/10.5194/amt-2016-410-rc1",
+      "doi": "10.5194/amt-2016-410-rc1",
+      "arxiv_id": null,
+      "abstract": "",
+      "authors": [],
+      "venue": null,
+      "four_axis_summary": {
+        "problem_framing": "Not stated in the available metadata; the title identifies a review comment on continuous multiwavelength-polarization lidar target categorization.",
+        "core_mechanism": "Not stated in the available metadata.",
+        "key_insight": "Not stated in the available metadata.",
+        "application_domain": "Scholarly review comment on aerosol/cloud lidar categorization."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "This is a review-comment record without an abstract and not an independent microphysical-identifiability contribution.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "crossref",
+          "url": "https://doi.org/10.5194/amt-2016-410-rc1",
+          "doi": "10.5194/amt-2016-410-rc1",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Inversion of multiwavelength Raman lidar data for retrieval of bimodal aerosol size distribution",
+      "date": "2004-02-10",
+      "url": "https://doi.org/10.1364/ao.43.001180",
+      "doi": "10.1364/ao.43.001180",
+      "arxiv_id": null,
+      "abstract": "",
+      "authors": [
+        "Igor Veselovskii",
+        "Alexei Kolgotin",
+        "Vadim Griaznov",
+        "Detlef Müller",
+        "Kathleen Franke",
+        "David N. Whiteman"
+      ],
+      "venue": "Applied Optics",
+      "four_axis_summary": {
+        "problem_framing": "Retrieve a bimodal aerosol size distribution from multiwavelength Raman-lidar data.",
+        "core_mechanism": "Perform an inversion of multiwavelength Raman optical inputs; algorithmic details are not present in the available metadata.",
+        "key_insight": "Not stated in the available metadata.",
+        "application_domain": "Atmospheric aerosol with a bimodal size distribution, encompassing size-distribution retrieval relevant to coarse-mode separation."
+      },
+      "overlap_score": 2,
+      "relevant": true,
+      "relevance_reason": "It is closely related classical size-distribution inversion, but the metadata does not show a direct alpha_1064 information test, nonspherical treatment, controlled photon budget, or profile-likelihood coverage.",
+      "source_provenance": [
+        {
+          "input_file": "query2.json",
+          "query_number": 2,
+          "source": "crossref",
+          "url": "https://doi.org/10.1364/ao.43.001180",
+          "doi": "10.1364/ao.43.001180",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Fault tolerance for holonomic quantum computation",
+      "date": "2013-12-01",
+      "url": "http://arxiv.org/abs/1312.0165v1",
+      "doi": null,
+      "arxiv_id": "1312.0165",
+      "abstract": "We review an approach to fault-tolerant holonomic quantum computation on stabilizer codes. We explain its workings as based on adiabatic dragging of the subsystem containing the logical information around suitable loops along which the information remains protected.",
+      "authors": [
+        "Ognyan Oreshkov",
+        "Todd A. Brun",
+        "Daniel A. Lidar"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Review fault-tolerant holonomic quantum computation on stabilizer codes.",
+        "core_mechanism": "Adiabatically drag a protected logical subsystem around suitable loops.",
+        "key_insight": "Logical information remains protected along the holonomic path.",
+        "application_domain": "Quantum information and fault-tolerant computation."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "The author surname Lidar triggered a lexical match; the paper is unrelated to remote sensing.",
+      "source_provenance": [
+        {
+          "input_file": "query3.json",
+          "query_number": 3,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/1312.0165v1",
+          "doi": null,
+          "arxiv_id": "1312.0165"
+        }
+      ]
+    },
+    {
+      "title": "Minimum Energy Analysis for Robust Gaussian Joint Source-Channel Coding with a Square-Law Profile",
+      "date": "2019-08-05",
+      "url": "http://arxiv.org/abs/1908.01463v2",
+      "doi": null,
+      "arxiv_id": "1908.01463",
+      "abstract": "A distortion-noise profile is a function indicating the maximum allowed source distortion value for each noise level in the channel. In this paper, the minimum energy required to achieve a distortion noise profile is studied for Gaussian sources which are transmitted robustly over Gaussian channels. We provide improved lower and upper bounds for the minimum energy behavior of the square-law profile using a family of lower bounds and our proposed coding scheme.",
+      "authors": [
+        "Mohammadamin Baniasadi",
+        "Ertem Tuncel"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Bound the energy needed for robust Gaussian joint source-channel coding under a square-law distortion-noise profile.",
+        "core_mechanism": "Derive lower bounds and propose a coding scheme for Gaussian sources over Gaussian channels.",
+        "key_insight": "Improved bounds characterize the energy behavior of the target profile.",
+        "application_domain": "Information theory and communications."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "Profile and channel terminology is coincidental; this is not lidar or aerosol retrieval.",
+      "source_provenance": [
+        {
+          "input_file": "query3.json",
+          "query_number": 3,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/1908.01463v2",
+          "doi": null,
+          "arxiv_id": "1908.01463"
+        }
+      ]
+    },
+    {
+      "title": "Towards effective information content assessment: analytical derivation of information loss in the reconstruction of random fields with model uncertainty",
+      "date": "2023-05-23",
+      "url": "http://arxiv.org/abs/2305.13870v1",
+      "doi": null,
+      "arxiv_id": "2305.13870",
+      "abstract": "Structures are abundant in both natural and human-made environments and usually studied in the form of images or scattering patterns. To characterize structures a huge variety of descriptors is available spanning from porosity to radial and correlation functions. In addition to morphological structural analysis, such descriptors are necessary for stochastic reconstructions, stationarity and representativity analysis. The most important characteristic of any such descriptor is its information content - or its ability to describe the structure at hand. For example, from crystallography it is well known that experimentally measurable $S_2$ correlation function lacks necessary information content to describe majority of structures. The information content of this function can be assessed using Monte-Carlo methods only for very small 2D images due to computational expenses. Some indirect quantitative approaches for this and other correlation function were also proposed. Yet, to date no methodology to obtain information content for arbitrary 2D or 3D image is available. In this work, we make a step toward developing a general framework to perform such computations analytically. We show, that one can assess the entropy of a perturbed random field and that stochastic perturbation of fields correlation function decreases its information content. In addition to analytical expression, we demonstrate that different regions of correlation function are in different extent informative and sensitive for perturbation. Proposed model bridges the gap between descriptor-based heterogeneous media reconstruction and information theory and opens way for computationally effective way to compute information content of any descriptor as applied to arbitrary structure.",
+      "authors": [
+        "Aleksei Cherkasov",
+        "Kirill M. Gerke",
+        "Aleksey Khlyupin"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Assess information loss in descriptor-based reconstruction of uncertain random fields.",
+        "core_mechanism": "Analytically evaluate entropy under stochastic perturbations of correlation functions.",
+        "key_insight": "Different descriptor regions carry unequal information and respond differently to perturbation.",
+        "application_domain": "Image/scattering-based reconstruction of heterogeneous random media."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "It studies general descriptor information content, not wavelength-channel information in aerosol HSRL retrieval.",
+      "source_provenance": [
+        {
+          "input_file": "query3.json",
+          "query_number": 3,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/2305.13870v1",
+          "doi": null,
+          "arxiv_id": "2305.13870"
+        }
+      ]
+    },
+    {
+      "title": "On mutual information, likelihood-ratios and estimation error for the additive Gaussian channel",
+      "date": "2004-09-28",
+      "url": "http://arxiv.org/abs/math/0409548v2",
+      "doi": "10.1109/TIT.2005.853297",
+      "arxiv_id": "math/0409548",
+      "abstract": "This paper considers the model of an arbitrary distributed signal x observed through an added independent white Gaussian noise w, y=x+w. New relations between the minimal mean square error of the non-causal estimator and the likelihood ratio between y and ωare derived. This is followed by an extended version of a recently derived relation between the mutual information I(x;y) and the minimal mean square error. These results are applied to derive infinite dimensional versions of the Fisher information and the de Bruijn identity. The derivation of the results is based on the Malliavin calculus.",
+      "authors": [
+        "Moshe Zakai"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Relate mutual information, likelihood ratios, and estimation error in an additive white Gaussian-noise channel.",
+        "core_mechanism": "Use Malliavin calculus to derive MMSE, Fisher-information, and de Bruijn-identity relations.",
+        "key_insight": "Likelihood-ratio identities connect information and noncausal estimation error.",
+        "application_domain": "Mathematical information theory for Gaussian channels."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "Its likelihood-ratio terminology is mathematically unrelated to aerosol profile likelihoods or lidar measurements.",
+      "source_provenance": [
+        {
+          "input_file": "query3.json",
+          "query_number": 3,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/math/0409548v2",
+          "doi": "10.1109/TIT.2005.853297",
+          "arxiv_id": "math/0409548"
+        }
+      ]
+    },
+    {
+      "title": "LiDAR-NeRF: Novel LiDAR View Synthesis via Neural Radiance Fields",
+      "date": "2023-04-20",
+      "url": "http://arxiv.org/abs/2304.10406v2",
+      "doi": null,
+      "arxiv_id": "2304.10406",
+      "abstract": "We introduce a new task, novel view synthesis for LiDAR sensors. While traditional model-based LiDAR simulators with style-transfer neural networks can be applied to render novel views, they fall short of producing accurate and realistic LiDAR patterns because the renderers rely on explicit 3D reconstruction and exploit game engines, that ignore important attributes of LiDAR points. We address this challenge by formulating, to the best of our knowledge, the first differentiable end-to-end LiDAR rendering framework, LiDAR-NeRF, leveraging a neural radiance field (NeRF) to facilitate the joint learning of geometry and the attributes of 3D points. However, simply employing NeRF cannot achieve satisfactory results, as it only focuses on learning individual pixels while ignoring local information, especially at low texture areas, resulting in poor geometry. To this end, we have taken steps to address this issue by introducing a structural regularization method to preserve local structural details. To evaluate the effectiveness of our approach, we establish an object-centric multi-view LiDAR dataset, dubbed NeRF-MVL. It contains observations of objects from 9 categories seen from 360-degree viewpoints captured with multiple LiDAR sensors. Our extensive experiments on the scene-level KITTI-360 dataset, and on our object-level NeRF-MVL show that our LiDAR-NeRF surpasses the model-based algorithms significantly.",
+      "authors": [
+        "Tang Tao",
+        "Longfei Gao",
+        "Guangrun Wang",
+        "Yixing Lao",
+        "Peng Chen",
+        "Hengshuang Zhao",
+        "Dayang Hao",
+        "Xiaodan Liang",
+        "Mathieu Salzmann",
+        "Kaicheng Yu"
+      ],
+      "venue": "arXiv",
+      "four_axis_summary": {
+        "problem_framing": "Synthesize novel LiDAR sensor views with realistic point geometry and attributes.",
+        "core_mechanism": "Use a neural radiance field with structural regularization and a new multiview LiDAR dataset.",
+        "key_insight": "Local structural constraints improve geometry beyond pixelwise NeRF learning.",
+        "application_domain": "Autonomous-driving and object-centric three-dimensional LiDAR rendering."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "This uses time-of-flight LiDAR for scene rendering, not high-spectral-resolution atmospheric aerosol retrieval.",
+      "source_provenance": [
+        {
+          "input_file": "query3.json",
+          "query_number": 3,
+          "source": "arxiv",
+          "url": "http://arxiv.org/abs/2304.10406v2",
+          "doi": null,
+          "arxiv_id": "2304.10406"
+        }
+      ]
+    },
+    {
+      "title": "Review of CALIOP lidar level 3 aerosol profile product: version 3 algorithm design",
+      "date": "2018-05-01",
+      "url": "https://doi.org/10.5194/amt-2018-97-rc3",
+      "doi": "10.5194/amt-2018-97-rc3",
+      "arxiv_id": null,
+      "abstract": "",
+      "authors": [],
+      "venue": null,
+      "four_axis_summary": {
+        "problem_framing": "Not stated in the available metadata; the title identifies a review comment on the CALIOP level-3 aerosol profile product.",
+        "core_mechanism": "Not stated in the available metadata.",
+        "key_insight": "Not stated in the available metadata.",
+        "application_domain": "Scholarly review comment on a satellite aerosol profile product."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "This is a review comment without an abstract and does not state microphysical-radius or alpha_1064 identifiability methods.",
+      "source_provenance": [
+        {
+          "input_file": "query3.json",
+          "query_number": 3,
+          "source": "crossref",
+          "url": "https://doi.org/10.5194/amt-2018-97-rc3",
+          "doi": "10.5194/amt-2018-97-rc3",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Review of `CALIPSO lidar level 3 aerosol profile product: version 3 algorithm design'",
+      "date": "2018-04-23",
+      "url": "https://doi.org/10.5194/amt-2018-97-rc1",
+      "doi": "10.5194/amt-2018-97-rc1",
+      "arxiv_id": null,
+      "abstract": "",
+      "authors": [],
+      "venue": null,
+      "four_axis_summary": {
+        "problem_framing": "Not stated in the available metadata; the title identifies a review comment on the CALIPSO level-3 aerosol profile product.",
+        "core_mechanism": "Not stated in the available metadata.",
+        "key_insight": "Not stated in the available metadata.",
+        "application_domain": "Scholarly review comment on a satellite aerosol profile product."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "This is a review comment without an abstract and does not state microphysical-radius or alpha_1064 identifiability methods.",
+      "source_provenance": [
+        {
+          "input_file": "query3.json",
+          "query_number": 3,
+          "source": "crossref",
+          "url": "https://doi.org/10.5194/amt-2018-97-rc1",
+          "doi": "10.5194/amt-2018-97-rc1",
+          "arxiv_id": null
+        },
+        {
+          "input_file": "query3.json",
+          "query_number": 3,
+          "source": "crossref",
+          "url": "https://doi.org/10.5194/amt-2018-97-rc2",
+          "doi": "10.5194/amt-2018-97-rc2",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Mount St. Helens lidar",
+      "date": "2010",
+      "url": "https://doi.org/10.3133/gip116",
+      "doi": "10.3133/gip116",
+      "arxiv_id": null,
+      "abstract": "",
+      "authors": [
+        "Vivian R. Queija"
+      ],
+      "venue": "General Information Product",
+      "four_axis_summary": {
+        "problem_framing": "Not stated in the available metadata.",
+        "core_mechanism": "Not stated in the available metadata.",
+        "key_insight": "Not stated in the available metadata.",
+        "application_domain": "A general-information publication titled Mount St. Helens lidar."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "The search result provides no abstract or indication of aerosol microphysical inversion; it does not support overlap with the claim.",
+      "source_provenance": [
+        {
+          "input_file": "query3.json",
+          "query_number": 3,
+          "source": "crossref",
+          "url": "https://doi.org/10.3133/gip116",
+          "doi": "10.3133/gip116",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "title": "Lidar postcards",
+      "date": "2011",
+      "url": "https://doi.org/10.3133/gip124",
+      "doi": "10.3133/gip124",
+      "arxiv_id": null,
+      "abstract": "",
+      "authors": [
+        "Heather A. Schreppel",
+        "Matthew J. Cimitile"
+      ],
+      "venue": "General Information Product",
+      "four_axis_summary": {
+        "problem_framing": "Not stated in the available metadata.",
+        "core_mechanism": "Not stated in the available metadata.",
+        "key_insight": "Not stated in the available metadata.",
+        "application_domain": "A general-information publication titled Lidar postcards."
+      },
+      "overlap_score": 0,
+      "relevant": false,
+      "relevance_reason": "The search result provides no abstract or indication of aerosol microphysical inversion; it does not support overlap with the claim.",
+      "source_provenance": [
+        {
+          "input_file": "query3.json",
+          "query_number": 3,
+          "source": "crossref",
+          "url": "https://doi.org/10.3133/gip124",
+          "doi": "10.3133/gip124",
+          "arxiv_id": null
+        }
+      ]
+    }
+  ],
+  "high_potential_candidates": [
+    {
+      "rank": 1,
+      "title": "Retrieval of Intensive Aerosol Microphysical Parameters from  Multiwavelength Raman/HSRL Lidar: Feasibility Study with  Artificial Neural Networks",
+      "date": null,
+      "url": "https://doi.org/10.5194/amt-2016-7",
+      "doi": "10.5194/amt-2016-7",
+      "arxiv_id": null,
+      "overlap_score": 3,
+      "selection_reason": "Directly compares 355/532/1064 nm beta/alpha channel combinations for effective-radius retrieval, making it the closest historical channel-deletion comparator."
+    },
+    {
+      "rank": 2,
+      "title": "THE ADVANTAGES OF AN ADDITIONAL RAMAN CHANNEL IN MULTI-WAVELENGTH LIDAR WITHIN 355-1064 NM FOR RETRIEVAL OF THE AEROSOL MICROPHYSICAL CHARACTERISTICS",
+      "date": "2023-08-25",
+      "url": "https://doi.org/10.15372/aoo20230803",
+      "doi": "10.15372/aoo20230803",
+      "arxiv_id": null,
+      "overlap_score": 3,
+      "selection_reason": "Explicitly tests the advantage of an added infrared Raman channel for bimodal fine/coarse microphysics, although only for spherical particles."
+    },
+    {
+      "rank": 3,
+      "title": "Pre-filter analysis for retrieval of microphysical particle parameters: a quality-assurance method applied to 3 backscatter (β) +2 extinction (α) optical data taken with HSRL/Raman lidar",
+      "date": "2023-07-01",
+      "url": "https://doi.org/10.1364/ao.483151",
+      "doi": "10.1364/ao.483151",
+      "arxiv_id": null,
+      "overlap_score": 3,
+      "selection_reason": "Examines 3beta+2alpha solution-space stability for effective radius and uniquely includes irregular/coarse particles plus a quality-rejection concept."
+    },
+    {
+      "rank": 4,
+      "title": "Simulations of spaceborne multiwavelength lidar measurements and retrievals of aerosol microphysics",
+      "date": "2016-06-07",
+      "url": "https://www.semanticscholar.org/paper/083dda46b19b685bc13879417b8e56254a01816d",
+      "doi": "10.5194/AMT-2016-174",
+      "arxiv_id": null,
+      "overlap_score": 3,
+      "selection_reason": "Quantifies retrieval yield, reduced-input performance, and the known loss of sensitivity in coarse-mode cases, closely informing the proposed identifiability endpoint."
+    },
+    {
+      "rank": 5,
+      "title": "AecroFormer: First Noise-Robust Aerosol Microphysical Retrieval With Transformer Framework for Multiwavelength Raman Lidar Data",
+      "date": "2025",
+      "url": "https://www.semanticscholar.org/paper/3611a2822c18e742e0523b019a5f98b39579d210",
+      "doi": "10.1109/TGRS.2025.3594223",
+      "arxiv_id": null,
+      "overlap_score": 3,
+      "selection_reason": "Recent 3beta+3alpha versus 3beta+2alpha effective-radius study under noise; it is a critical comparator despite spherical Mie and point-error evaluation."
+    },
+    {
+      "rank": 6,
+      "title": "Retrievals of aerosol microphysics from simulations of spaceborne multiwavelength lidar measurements",
+      "date": "2018",
+      "url": "https://www.semanticscholar.org/paper/6ec8c4ffd96cefbbd0665b4500eced5b6c063258",
+      "doi": "10.1016/J.JQSRT.2017.09.009",
+      "arxiv_id": null,
+      "overlap_score": 2,
+      "selection_reason": "The title indicates a directly adjacent spaceborne multiwavelength aerosol-microphysics retrieval, while the missing abstract leaves its detailed overlap unresolved."
+    },
+    {
+      "rank": 7,
+      "title": "Aerosol Typing from Linear estimations for the Analytical Separation (ATLAS) of complex aerosol mixtures and improved identification of microphysical parameters from multiwavelength lidar data, part 2: case studies.",
+      "date": "2024-12-12",
+      "url": "https://www.semanticscholar.org/paper/5e1fd8eec7462d69ab603e69d2d06b66843ffe07",
+      "doi": "10.1364/josaa.537287",
+      "arxiv_id": null,
+      "overlap_score": 2,
+      "selection_reason": "Uses observed complex mixtures with coarse dust, marine, and pollen aerosol and tackles ill-posed microphysical identification through typing and regularization."
+    }
+  ]
+}
